@@ -85,21 +85,9 @@ function InlineHistoricalVideo({ video }: { readonly video: HistoricalVideo }) {
 
 const exhibitImageSizes = "(max-width: 760px) calc(100vw - 48px), 48vw";
 
-function ExhibitPhoto({
-  photo,
-  active,
-  neighbours,
-}: {
-  photo: PrehistoryGalleryImage;
-  active: boolean;
-  neighbours: readonly string[];
-}) {
+function ExhibitPhoto({ photo, active }: { photo: PrehistoryGalleryImage; active: boolean }) {
   const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
   const [attempt, setAttempt] = useState(0);
-  const saveData =
-    active &&
-    typeof navigator !== "undefined" &&
-    (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
   return (
     <>
       <Image
@@ -135,29 +123,6 @@ function ExhibitPhoto({
           )}
         </div>
       )}
-      {active &&
-        status === "ready" &&
-        !saveData &&
-        neighbours.map((src) => {
-          const { props } = getImageProps({
-            src,
-            alt: "",
-            fill: true,
-            sizes: exhibitImageSizes,
-            unoptimized: src.toLowerCase().endsWith(".gif"),
-          });
-          return (
-            <link
-              key={src}
-              rel="preload"
-              as="image"
-              href={props.src}
-              imageSrcSet={props.srcSet}
-              imageSizes={props.sizes}
-              fetchPriority="low"
-            />
-          );
-        })}
     </>
   );
 }
@@ -271,15 +236,42 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
   const photo = typeof displayedChoice === "number" ? visual.gallery?.[displayedChoice] : undefined;
   const showPhoto = photo && (selected < 2 || (canBrowse && typeof imageChoice === "number"));
   const multipleItems = showVideo ? videos.length > 1 : multipleImages;
+  const adjacentImage = (direction: number) => {
+    const count = visual.gallery?.length ?? 0;
+    if (!count) return;
+    const current = showPhoto && typeof displayedChoice === "number" ? displayedChoice : lastImage;
+    return (current + direction + count) % count;
+  };
+  const prepareImage = (direction: number) => {
+    if (
+      showVideo ||
+      !active ||
+      (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData
+    )
+      return;
+    const index = adjacentImage(direction);
+    const item = index === undefined ? undefined : visual.gallery?.[index];
+    if (!item) return;
+    const { props } = getImageProps({
+      src: item.src,
+      alt: "",
+      fill: true,
+      sizes: exhibitImageSizes,
+      unoptimized: item.src.toLowerCase().endsWith(".gif"),
+    });
+    const img = new window.Image();
+    img.fetchPriority = "low";
+    if (props.sizes) img.sizes = props.sizes;
+    if (props.srcSet) img.srcset = props.srcSet;
+    img.src = props.src;
+  };
   const browseMedia = (direction: number) => {
     if (showVideo) {
       setVideoIndex((index) => (index + direction + videos.length) % videos.length);
       return;
     }
-    const count = visual.gallery?.length ?? 0;
-    if (!count) return;
-    const current = showPhoto && typeof displayedChoice === "number" ? displayedChoice : lastImage;
-    const next = (current + direction + count) % count;
+    const next = adjacentImage(direction);
+    if (next === undefined) return;
     setLastImage(next);
     setImageChoice(next);
   };
@@ -386,25 +378,7 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
           </div>
           <div className="exhibit-drawing" id={`${panelId}-visual`} key={selected}>
             {showPhoto ? (
-              <ExhibitPhoto
-                key={photo.src}
-                photo={photo}
-                active={active}
-                neighbours={
-                  multipleImages && typeof displayedChoice === "number" && visual.gallery
-                    ? [
-                        ...new Set(
-                          [1, -1].map((offset) => {
-                            const gallery = visual.gallery!;
-                            return gallery[
-                              (displayedChoice + offset + gallery.length) % gallery.length
-                            ]!.src;
-                          }),
-                        ),
-                      ]
-                    : []
-                }
-              />
+              <ExhibitPhoto key={photo.src} photo={photo} active={active} />
             ) : showVideo ? (
               <InlineHistoricalVideo key={inlineVideo.id} video={inlineVideo} />
             ) : showImageSpace ? (
@@ -424,6 +398,8 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
                   type="button"
                   aria-label={showVideo ? "Previous video" : "Previous image"}
                   aria-controls={`${panelId}-visual`}
+                  onPointerEnter={() => prepareImage(-1)}
+                  onFocus={() => prepareImage(-1)}
                   onClick={() => browseMedia(-1)}
                 >
                   <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -447,6 +423,8 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
                   type="button"
                   aria-label={showVideo ? "Next video" : "Next image"}
                   aria-controls={`${panelId}-visual`}
+                  onPointerEnter={() => prepareImage(1)}
+                  onFocus={() => prepareImage(1)}
                   onClick={() => browseMedia(1)}
                 >
                   <svg viewBox="0 0 24 24" aria-hidden="true">

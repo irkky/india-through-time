@@ -1462,15 +1462,68 @@ html:has(.reading-dialog[open]) {
   padding: 0.35rem 0.75rem;
   cursor: pointer;
 }
+.reading-trigger.enlarge-image {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 5px 12px;
+  border: 1px solid #d9b980;
+  border-radius: 999px;
+  background: #182c26;
+  color: #ffedcc;
+  box-shadow: 0 2px 7px #0005;
+  font-weight: 600;
+  text-decoration: none;
+}
+.enlarge-image svg {
+  flex: none;
+}
+.reading-trigger.enlarge-image:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+@media (hover: hover) {
+  .reading-trigger.enlarge-image:hover {
+    background: #ecd2a1;
+    color: #17231f;
+  }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .enlarge-image svg {
+    transition: transform 150ms ease-out;
+  }
+  .enlarge-image:hover svg {
+    transform: scale(1.12);
+  }
+}
+@media (max-width: 760px) {
+  .reading-trigger.enlarge-image {
+    min-height: 44px;
+  }
+  .exhibit-drawing > .enlarge-image {
+    width: 44px;
+    padding: 0;
+  }
+  .exhibit-drawing > .enlarge-image svg {
+    width: 20px;
+    height: 20px;
+  }
+  .exhibit-drawing .enlarge-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
 .exhibit-drawing > .enlarge-image {
   position: absolute;
   right: 6px;
   bottom: 6px;
   z-index: 1;
-  background: #142622ee;
-  color: #fff4dd;
-  border-radius: 6px;
-  padding: 5px 9px;
 }
 .reading-dialog {
   position: fixed;

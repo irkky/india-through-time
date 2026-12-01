@@ -17,7 +17,7 @@ function ReadingDialog({
   className = "",
 }: {
   title: string;
-  label: string;
+  label: ReactNode;
   children: ReactNode;
   className?: string;
 }) {
@@ -251,7 +251,26 @@ export function EnlargeImage({ item }: { item: PrehistoryGalleryImage }) {
   return (
     <ReadingDialog
       title={item.title}
-      label={item.comparison ? "Compare seal & impression" : "Enlarge image"}
+      label={
+        <>
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.6"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 3h5v5m0-5-5.5 5.5M8 17H3v-5m0 5 5.5-5.5" />
+          </svg>
+          <span className="enlarge-label">
+            {item.comparison ? "Compare seal & impression" : "Enlarge image"}
+          </span>
+        </>
+      }
       className="enlarge-image"
     >
       <ImageDetail item={item} />

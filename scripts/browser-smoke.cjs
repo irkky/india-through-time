@@ -176,6 +176,8 @@ async function main() {
     };
     await send("Runtime.enable");
     if (process.env.BROWSER_IMAGE_LOADING_ONLY) {
+      await send("Page.bringToFront");
+      await send("Emulation.setFocusEmulationEnabled", { enabled: true });
       const scene = '.visual-scene[aria-hidden="false"] ';
       const pendingImages = [];
       socket.addEventListener("message", ({ data }) => {
@@ -186,16 +188,20 @@ async function main() {
       await waitFor(
         "document.querySelector('.historical-experience-layer')?.getAttribute('aria-hidden') === 'false'",
       );
-      await send("Fetch.enable", { patterns: [{ urlPattern: "*dholavira-city-layout.svg*" }] });
+      await send("Fetch.enable", { patterns: [{ urlPattern: "*dholavira-water-system*" }] });
       await navigate("dholavira-water-city");
       await click(scene + ".exhibit-point:first-child");
       await waitFor(active + "?.querySelector('.enlarge-image') != null");
       assert.ok(
-        await evaluate(
-          "!!document.querySelector('link[rel=preload][href*=dholavira-city-layout]')",
-        ),
+        await evaluate("!document.querySelector('link[rel=preload][href*=dholavira-water-system]')"),
       );
-      await click(scene + '[aria-label="Next image"]');
+      assert.equal(pendingImages.length, 0);
+      await evaluate(
+        active + ".querySelector('[aria-label=\"Previous image\"]').focus({preventScroll:true})",
+      );
+      for (let i = 0; i < 100 && !pendingImages.length; i++) await delay(50);
+      assert.ok(pendingImages.length, "Focusing Previous image starts the adjacent image request");
+      await click(scene + '[aria-label="Previous image"]');
       await waitFor(
         active + ".querySelector('.exhibit-image-feedback')?.textContent.includes('Loading')",
       );
@@ -214,13 +220,13 @@ async function main() {
       await click(scene + '[aria-label="Previous image"]');
       await waitFor(
         active +
-          ".querySelector('.exhibit-drawing img')?.src.includes('city-layout') && !!" +
+          ".querySelector('.exhibit-drawing img')?.src.includes('water-system') && !!" +
           active +
           ".querySelector('.enlarge-image')",
       );
       assert.deepEqual(errors, []);
       console.log(
-        "PASS adjacent image preload, pending state, failed download, retry and rapid navigation",
+        "PASS on-demand image preparation, pending state, failed download, retry and rapid navigation",
       );
       return;
     }
