@@ -401,7 +401,7 @@
   .exhibit-kicker {
     order: 0;
   }
-  .prehistory-exhibit h2 {
+  .prehistory-exhibit-copy > h2 {
     order: 2;
     max-width: 22ch;
     font-size: 34px;
@@ -1672,6 +1672,11 @@ html:has(.reading-dialog[open]) {
 .saved-collection summary {
   cursor: pointer;
   font-weight: 600;
+}
+.save-event:enabled,
+.copy-event:enabled,
+.evidence-back:enabled {
+  cursor: pointer;
 }
 .save-event {
   border: 1px solid currentColor;

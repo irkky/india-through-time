@@ -175,6 +175,41 @@ async function main() {
       fs.writeFileSync(path.join(artifactDir, `${name}.png`), Buffer.from(result.data, "base64"));
     };
     await send("Runtime.enable");
+    if (process.env.BROWSER_EVIDENCE_HEADER_ONLY) {
+      for (const [width, height] of [
+        [412, 924],
+        [320, 640],
+        [1440, 900],
+      ]) {
+        await send("Emulation.setDeviceMetricsOverride", {
+          width,
+          height,
+          deviceScaleFactor: 1,
+          mobile: width < 600,
+        });
+        await send("Page.navigate", { url: base + "/#event=maratha-expansion" });
+        await waitFor(active + "?.dataset.timelinePointId === 'maratha-expansion'");
+        await click('.visual-scene[aria-hidden="false"] .gallery-jump');
+        await waitFor("!!document.querySelector('.exhibit-dialog[open]')");
+        for (const scroll of [0, 900]) {
+          await evaluate("document.querySelector('.exhibit-dialog[open]').scrollTop=" + scroll);
+          const fits = await evaluate(`(()=>{
+            const dialog=document.querySelector('.exhibit-dialog[open]');
+            const button=dialog.querySelector('header button');
+            const title=dialog.querySelector('header h2').getBoundingClientRect();
+            const r=button.getBoundingClientRect();
+            return title.right <= r.left && button.scrollWidth <= button.clientWidth+1 &&
+              button.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2));
+          })()`);
+          assert.ok(fits, `Close beside title at ${width}x${height}, scroll ${scroll}`);
+        }
+        await click(".exhibit-dialog[open] header button");
+        await waitFor("!document.querySelector('.exhibit-dialog[open]')");
+        console.log("PASS evidence header at " + width + "x" + height);
+      }
+      assert.deepEqual(errors, []);
+      return;
+    }
     if (process.env.BROWSER_LEARNING_ONLY) {
       for (const width of [1440, 390]) {
         await send("Emulation.setDeviceMetricsOverride", {
