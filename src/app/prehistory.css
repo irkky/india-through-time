@@ -1577,12 +1577,29 @@ html:has(.reading-dialog[open]) {
   position: absolute;
   z-index: 45;
   top: 24px;
-  left: 24px;
-  padding: 10px 4px;
-  color: #f2e5ce;
-  font-size: 0.82rem;
-  text-decoration: underline;
-  text-underline-offset: 4px;
+  left: clamp(12px, 4vw, 24px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid #bc9b64;
+  border-radius: 999px;
+  background: #21332c;
+  color: #f5e4c4;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+@media (hover: hover) {
+  .opening-chapters:hover {
+    background: #ecd2a1;
+    color: #17231f;
+  }
+}
+.opening-chapters:focus-visible {
+  outline: 2px solid #f5dfb4;
+  outline-offset: 3px;
 }
 .chapter-index {
   padding: clamp(2rem, 5vw, 4rem) max(1.4rem, calc((100% - 56rem) / 2));
