@@ -175,6 +175,55 @@ async function main() {
       fs.writeFileSync(path.join(artifactDir, `${name}.png`), Buffer.from(result.data, "base64"));
     };
     await send("Runtime.enable");
+    if (process.env.BROWSER_IMAGE_LOADING_ONLY) {
+      const scene = '.visual-scene[aria-hidden="false"] ';
+      const pendingImages = [];
+      socket.addEventListener("message", ({ data }) => {
+        const msg = JSON.parse(data);
+        if (msg.method === "Fetch.requestPaused") pendingImages.push(msg.params.requestId);
+      });
+      await send("Page.navigate", { url: base + "/#event=lower-palaeolithic-scaffold" });
+      await waitFor(
+        "document.querySelector('.historical-experience-layer')?.getAttribute('aria-hidden') === 'false'",
+      );
+      await send("Fetch.enable", { patterns: [{ urlPattern: "*dholavira-city-layout.svg*" }] });
+      await navigate("dholavira-water-city");
+      await click(scene + ".exhibit-point:first-child");
+      await waitFor(active + "?.querySelector('.enlarge-image') != null");
+      assert.ok(
+        await evaluate(
+          "!!document.querySelector('link[rel=preload][href*=dholavira-city-layout]')",
+        ),
+      );
+      await click(scene + '[aria-label="Next image"]');
+      await waitFor(
+        active + ".querySelector('.exhibit-image-feedback')?.textContent.includes('Loading')",
+      );
+      assert.ok(pendingImages.length);
+      await send("Fetch.failRequest", { requestId: pendingImages.shift(), errorReason: "Failed" });
+      await waitFor(active + ".querySelector('.exhibit-image-feedback button') != null");
+      await send("Fetch.disable");
+      await click(scene + ".exhibit-image-feedback button");
+      await waitFor(
+        active +
+          ".querySelector('.exhibit-drawing img')?.naturalWidth > 0 && !" +
+          active +
+          ".querySelector('.exhibit-image-feedback')",
+      );
+      await click(scene + '[aria-label="Next image"]');
+      await click(scene + '[aria-label="Previous image"]');
+      await waitFor(
+        active +
+          ".querySelector('.exhibit-drawing img')?.src.includes('city-layout') && !!" +
+          active +
+          ".querySelector('.enlarge-image')",
+      );
+      assert.deepEqual(errors, []);
+      console.log(
+        "PASS adjacent image preload, pending state, failed download, retry and rapid navigation",
+      );
+      return;
+    }
     if (process.env.BROWSER_EVIDENCE_HEADER_ONLY) {
       for (const [width, height] of [
         [412, 924],

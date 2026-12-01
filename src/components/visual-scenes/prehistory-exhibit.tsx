@@ -1,7 +1,8 @@
 ﻿"use client";
 
 import { EventActions } from "@/components/historical-events/event-actions";
-import Image from "next/image";
+import Image, { getImageProps } from "next/image";
+import type { PrehistoryGalleryImage } from "@/types/prehistory-exhibit";
 import { useContext, useCallback, useEffect, useId, useRef, useState } from "react";
 import type { HistoricalVideo } from "@/types/history";
 import type { TimelineDisplayEvent } from "@/types/timeline-presentation";
@@ -82,6 +83,85 @@ function InlineHistoricalVideo({ video }: { readonly video: HistoricalVideo }) {
   );
 }
 
+const exhibitImageSizes = "(max-width: 760px) calc(100vw - 48px), 48vw";
+
+function ExhibitPhoto({
+  photo,
+  active,
+  neighbours,
+}: {
+  photo: PrehistoryGalleryImage;
+  active: boolean;
+  neighbours: readonly string[];
+}) {
+  const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
+  const [attempt, setAttempt] = useState(0);
+  const saveData =
+    active &&
+    typeof navigator !== "undefined" &&
+    (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
+  return (
+    <>
+      <Image
+        key={attempt}
+        src={photo.src}
+        alt={photo.alt}
+        fill
+        sizes={exhibitImageSizes}
+        loading={active ? "eager" : "lazy"}
+        unoptimized={photo.src.toLowerCase().endsWith(".gif")}
+        onLoad={() => setStatus("ready")}
+        onError={() => setStatus("error")}
+      />
+      {status === "ready" ? (
+        <EnlargeImage item={photo} />
+      ) : (
+        <div className="exhibit-image-feedback" role="status">
+          {status === "loading" ? (
+            "Loading image…"
+          ) : (
+            <>
+              Image could not load.
+              <button
+                type="button"
+                onClick={() => {
+                  setStatus("loading");
+                  setAttempt((n) => n + 1);
+                }}
+              >
+                Retry
+              </button>
+            </>
+          )}
+        </div>
+      )}
+      {active &&
+        status === "ready" &&
+        !saveData &&
+        neighbours.map((src) => {
+          const { props } = getImageProps({
+            src,
+            alt: "",
+            fill: true,
+            sizes: exhibitImageSizes,
+            unoptimized: src.toLowerCase().endsWith(".gif"),
+          });
+          return (
+            <link
+              key={src}
+              rel="preload"
+              as="image"
+              href={props.src}
+              imageSrcSet={props.srcSet}
+              imageSizes={props.sizes}
+              fetchPriority="low"
+            />
+          );
+        })}
+    </>
+  );
+}
+
 export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEvent }) {
   const [selected, setSelectedState] = useState(() => selectedStageByEvent.get(event.id) ?? 0);
   const navigate = useContext(NavigateToEvent);
@@ -90,6 +170,7 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
   const [imageChoice, setImageChoice] = useState<number | "video" | null>(null);
   const [lastImage, setLastImage] = useState(0);
   const [videoIndex, setVideoIndex] = useState(0);
+  const [active, setActive] = useState(false);
   const panelId = useId();
   const rootRef = useRef<HTMLDivElement>(null);
   const openerRef = useRef<HTMLButtonElement | null>(null);
@@ -132,13 +213,20 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
   useEffect(() => {
     const scene = rootRef.current?.closest<HTMLElement>(".visual-scene");
     if (!scene) return;
+    const layer = scene.closest(".historical-experience-layer");
     const closeWhenInactive = () => {
+      setActive(
+        scene.getAttribute("aria-hidden") === "false" &&
+          !scene.inert &&
+          layer?.getAttribute("aria-hidden") !== "true",
+      );
       if (scene.getAttribute("aria-hidden") !== "true" && !scene.inert) return;
       if (dialogRef.current?.open) dialogRef.current.close();
       setOpen(false);
     };
     const observer = new MutationObserver(closeWhenInactive);
     observer.observe(scene, { attributes: true, attributeFilter: ["aria-hidden", "inert"] });
+    if (layer) observer.observe(layer, { attributes: true, attributeFilter: ["aria-hidden"] });
     closeWhenInactive();
     return () => observer.disconnect();
   }, []);
@@ -298,18 +386,25 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
           </div>
           <div className="exhibit-drawing" id={`${panelId}-visual`} key={selected}>
             {showPhoto ? (
-              <>
-                {" "}
-                <Image
-                  src={photo.src}
-                  alt={photo.alt}
-                  fill
-                  sizes="(max-width: 760px) calc(100vw - 48px), 48vw"
-                  loading="lazy"
-                  unoptimized={photo.src.toLowerCase().endsWith(".gif")}
-                />
-                <EnlargeImage item={photo} />
-              </>
+              <ExhibitPhoto
+                key={photo.src}
+                photo={photo}
+                active={active}
+                neighbours={
+                  multipleImages && typeof displayedChoice === "number" && visual.gallery
+                    ? [
+                        ...new Set(
+                          [1, -1].map((offset) => {
+                            const gallery = visual.gallery!;
+                            return gallery[
+                              (displayedChoice + offset + gallery.length) % gallery.length
+                            ]!.src;
+                          }),
+                        ),
+                      ]
+                    : []
+                }
+              />
             ) : showVideo ? (
               <InlineHistoricalVideo key={inlineVideo.id} video={inlineVideo} />
             ) : showImageSpace ? (

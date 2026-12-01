@@ -1445,6 +1445,23 @@ html:has(.reading-dialog[open]) {
   text-underline-offset: 3px;
   font-size: 0.78rem;
 }
+.exhibit-image-feedback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  background: #172622;
+  color: #f2ead9;
+  font-size: 0.875rem;
+}
+.exhibit-image-feedback button {
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 0.35rem 0.75rem;
+  cursor: pointer;
+}
 .exhibit-drawing > .enlarge-image {
   position: absolute;
   right: 6px;
