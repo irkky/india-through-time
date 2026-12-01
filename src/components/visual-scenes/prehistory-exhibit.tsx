@@ -584,6 +584,7 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
               }}
             >
               Back to sections
+              <span aria-hidden="true">↑</span>
             </button>
           </>
         )}

@@ -189,8 +189,29 @@ async function main() {
         });
         await send("Page.navigate", { url: base + "/#event=maratha-expansion" });
         await waitFor(active + "?.dataset.timelinePointId === 'maratha-expansion'");
+        await waitFor(active + "?.querySelector('.gallery-jump') != null");
         await click('.visual-scene[aria-hidden="false"] .gallery-jump');
         await waitFor("!!document.querySelector('.exhibit-dialog[open]')");
+        const actions = await evaluate(`(() => {
+          const row = document.querySelector('.exhibit-dialog[open] .record-actions');
+          const bounds = row.getBoundingClientRect();
+          return Array.from(row.querySelectorAll('button, a'), el => {
+            const rect = el.getBoundingClientRect(), style = getComputedStyle(el);
+            return { height: rect.height, top: rect.top, border: style.borderTopWidth,
+              radius: style.borderRadius, decoration: style.textDecorationLine,
+              fits: rect.left >= bounds.left - 1 && rect.right <= bounds.right + 1 };
+          });
+        })()`);
+        assert.equal(actions.length, 3);
+        for (const action of actions) {
+          assert.ok(action.fits);
+          assert.equal(action.border, "1px");
+          assert.equal(action.radius, actions[0].radius);
+          assert.equal(action.decoration, "none");
+          assert.equal(action.height, actions[0].height);
+          if (width < 761) assert.ok(action.height >= 44);
+          else assert.equal(action.top, actions[0].top);
+        }
         for (const scroll of [0, 900]) {
           await evaluate("document.querySelector('.exhibit-dialog[open]').scrollTop=" + scroll);
           const fits = await evaluate(`(()=>{
@@ -203,6 +224,21 @@ async function main() {
           })()`);
           assert.ok(fits, `Close beside title at ${width}x${height}, scroll ${scroll}`);
         }
+        const back = ".exhibit-dialog[open] .evidence-back";
+        const button = `document.querySelector('${back}')`;
+        const before = await evaluate(`(() => {
+          const b = ${button};
+          b.scrollIntoView({block:'center'});
+          return { scroll: b.closest('dialog').scrollTop, height: b.getBoundingClientRect().height,
+            radius: getComputedStyle(b).borderRadius, arrow: b.querySelector('[aria-hidden=true]').textContent };
+        })()`);
+        assert.equal(before.arrow, "↑");
+        assert.equal(before.radius, actions[0].radius);
+        if (width < 761) assert.ok(before.height >= 44);
+        await click(back);
+        await waitFor(
+          `document.activeElement.matches('.evidence-sections') && ${button}.closest('dialog').scrollTop < ${before.scroll}`,
+        );
         await click(".exhibit-dialog[open] header button");
         await waitFor("!document.querySelector('.exhibit-dialog[open]')");
         console.log("PASS evidence header at " + width + "x" + height);
