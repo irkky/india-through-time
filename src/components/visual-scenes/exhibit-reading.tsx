@@ -152,9 +152,33 @@ export function ClippedStoryText({
 
 function ImageDetail({ item }: { item: PrehistoryGalleryImage }) {
   const [zoom, setZoom] = useState(1);
+  const [view, setView] = useState(-1);
+  const comparison = item.comparison;
+  const crop = comparison?.views[view];
   const viewport = useRef<HTMLDivElement>(null);
   return (
     <>
+      {comparison && (
+        <div className="image-comparison">
+          <p>{comparison.prompt}</p>
+          <div role="group" aria-label="Compare the seal and impression">
+            {["Both objects", ...comparison.views.map((part) => part.label)].map((label, index) => (
+              <button
+                key={label}
+                type="button"
+                aria-pressed={view === index - 1}
+                onClick={() => {
+                  setView(index - 1);
+                  setZoom(1);
+                  viewport.current?.scrollTo(0, 0);
+                }}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
       <div className="zoom-tools" role="group" aria-label="Image magnification">
         <button
           type="button"
@@ -194,7 +218,21 @@ function ImageDetail({ item }: { item: PrehistoryGalleryImage }) {
         aria-label="Enlarged image, scroll to pan"
       >
         <div style={{ position: "relative", width: zoom * 100 + "%", height: zoom * 100 + "%" }}>
-          <Image src={item.src} alt={item.alt} fill unoptimized style={{ objectFit: "contain" }} />
+          {crop && comparison ? (
+            <svg width="100%" height="100%" viewBox="0 0 1 1" role="img" aria-label={crop.label}>
+              <svg width="1" height="1" viewBox={crop.viewBox} overflow="hidden">
+                <image href={item.src} width={comparison.width} height={comparison.height} />
+              </svg>
+            </svg>
+          ) : (
+            <Image
+              src={item.src}
+              alt={item.alt}
+              fill
+              unoptimized
+              style={{ objectFit: "contain" }}
+            />
+          )}
         </div>
       </div>
       <details className="zoom-caption">
@@ -211,7 +249,11 @@ function ImageDetail({ item }: { item: PrehistoryGalleryImage }) {
 
 export function EnlargeImage({ item }: { item: PrehistoryGalleryImage }) {
   return (
-    <ReadingDialog title={item.title} label="Enlarge image" className="enlarge-image">
+    <ReadingDialog
+      title={item.title}
+      label={item.comparison ? "Compare seal & impression" : "Enlarge image"}
+      className="enlarge-image"
+    >
       <ImageDetail item={item} />
     </ReadingDialog>
   );

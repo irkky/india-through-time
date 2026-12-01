@@ -153,7 +153,10 @@ async function main() {
         if (await evaluate(expression)) return;
         await delay(80);
       }
-      throw Error(`Browser condition failed: ${expression}`);
+      const page = await evaluate(
+        "({url:location.href, target:document.querySelector(':target')?.id, ready:document.readyState})",
+      );
+      throw Error(`Browser condition failed: ${expression} (${JSON.stringify(page)})`);
     };
     const click = async (selector) =>
       evaluate(
@@ -208,7 +211,7 @@ async function main() {
         await click(".saved-collection summary");
         await click(".saved-collection li a");
         await waitFor("document.querySelector('details:target')?.open === true");
-        await click("details:target > a[href^='/#event=']");
+        await click("details:target .record-actions a[href^='/#event=']");
         await waitFor(
           active +
             "?.dataset.timelinePointId != null && document.querySelector('.historical-experience-layer')?.getAttribute('aria-hidden')==='false'",
@@ -337,6 +340,8 @@ async function main() {
           );
           await screenshot("compact-navigation-" + width);
           await click(".journey-toolbar > button");
+          await click(".mobile-event-picker summary");
+          await waitFor("document.querySelector('.mobile-event-picker').open");
           await waitFor("document.querySelector('.mobile-event-picker select').offsetHeight > 0");
           await evaluate(
             "(()=>{const el=document.querySelector('.mobile-event-picker select');el.value='dholavira-water-city';el.dispatchEvent(new Event('change',{bubbles:true}));})()",
@@ -368,6 +373,7 @@ async function main() {
         const finalHref = await evaluate("document.querySelector('.ending-event').href");
         await click(".opening-chapters");
         await waitFor("document.querySelectorAll('#chapter-index li').length === 8");
+        await waitFor("!!document.querySelector('.history-reader .save-event:not(:disabled)')");
         await waitFor(
           "Array.from(document.querySelectorAll('#chapter-index li a:first-of-type')).every(a=>document.getElementById(a.hash.slice(1)))",
         );
@@ -378,7 +384,27 @@ async function main() {
         await click(".date-help-button");
         await waitFor("document.querySelector('#journey-dates').matches(':popover-open')");
         await click("#journey-dates button");
+        if (width < 761) {
+          await send("Emulation.setTouchEmulationEnabled", { enabled: true, maxTouchPoints: 1 });
+          const point = await evaluate(
+            "(()=>{const r=document.querySelector('.journey-toolbar > button').getBoundingClientRect();return {x:r.left+r.width/2,y:r.top+r.height/2}})()",
+          );
+          await send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [point] });
+          await send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+          await waitFor("!!document.querySelector('dialog[open] input[type=search]')");
+          assert.equal(
+            await evaluate("document.activeElement.matches('input[type=search]')"),
+            false,
+          );
+          await click('[aria-label="Close explorer"]');
+        }
         await click(".journey-toolbar > button");
+        await waitFor("document.activeElement.matches('input[type=search]')");
+        if (width < 761)
+          assert.equal(
+            await evaluate("document.querySelector('.mobile-event-picker').open"),
+            false,
+          );
         await click(".history-dialog-switch button:last-child");
         await waitFor(
           "document.querySelector('.history-dialog-switch button:last-child').getAttribute('aria-pressed') === 'true'",
@@ -418,6 +444,12 @@ async function main() {
           "document.querySelector('.exhibit-dialog[open] .gallery-selected h4')?.textContent === " +
             JSON.stringify(caption),
         );
+        if (width < 761)
+          assert.ok(
+            await evaluate(
+              "document.querySelector('.exhibit-dialog[open] .gallery-selected').getBoundingClientRect().bottom <= document.querySelector('.exhibit-dialog[open] .gallery-choices').getBoundingClientRect().top",
+            ),
+          );
         for (const n of [2, 3, 1]) {
           await click(".evidence-sections button:nth-child(" + n + ")");
           await waitFor("document.activeElement.id.endsWith('-section-" + (n - 1) + "')");
@@ -430,8 +462,15 @@ async function main() {
         );
         await click(".evidence-back");
         await waitFor("document.activeElement.classList.contains('evidence-sections')");
-        await click(".evidence-sections a");
+        await click(".exhibit-dialog[open] .evidence-read-link");
         await waitFor("document.querySelector(" + JSON.stringify(record) + ")?.open === true");
+        await waitFor("document.querySelector('details:target .record-breadcrumb a') !== null");
+        await click("details:target .record-continuation a");
+        await waitFor(
+          "document.querySelector('details:target')?.open && !location.hash.endsWith('sandhav-coastal-occupation')",
+        );
+        await send("Page.navigate", { url: base + "/read#read-" + id });
+        await waitFor("document.querySelector(" + JSON.stringify(record) + ")?.matches(':target')");
         await click(record + " a[href^='/#event=']");
         await waitFor(active + "?.dataset.timelinePointId === " + JSON.stringify(id));
         await waitFor("localStorage.getItem('history-last-event') === " + JSON.stringify(id));
@@ -440,10 +479,101 @@ async function main() {
         await waitFor(
           "document.querySelector('.journey-resume')?.textContent.includes('Toolmaking near the coast')",
         );
+        await send("Input.dispatchMouseEvent", {
+          type: "mouseWheel",
+          x: 10,
+          y: 120,
+          deltaX: 0,
+          deltaY: 500,
+        });
+        await waitFor("document.querySelector('.opening-start-layer').inert");
+        await send("Input.dispatchMouseEvent", {
+          type: "mouseWheel",
+          x: 10,
+          y: 120,
+          deltaX: 0,
+          deltaY: -650,
+        });
+        await waitFor("scrollY===0 && !document.querySelector('.opening-start-layer').inert");
+        assert.ok(
+          await evaluate(
+            "(()=>{const b=document.querySelector('.journey-resume'); const r=b.getBoundingClientRect(); return b.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2))})()",
+          ),
+        );
         await click(".journey-resume");
         await waitFor(active + "?.dataset.timelinePointId === " + JSON.stringify(id));
         await send("Page.navigate", { url: base + "/#event=brahmagupta-628" });
         await waitFor(active + "?.dataset.timelinePointId === 'brahmagupta-628'");
+        const scene = '.visual-scene[aria-hidden="false"] ';
+        await navigate("indus-seals-writing");
+        await click(scene + ".exhibit-point:first-child");
+        await click(scene + ".enlarge-image");
+        for (const n of [2, 3]) {
+          await click(".image-comparison button:nth-child(" + n + ")");
+          await waitFor("document.querySelector('.zoom-viewport svg[role=img] image') !== null");
+          assert.match(
+            await evaluate("document.querySelector('.zoom-viewport svg[role=img]').ariaLabel"),
+            n === 2 ? /Ancient seal/ : /Modern impression/,
+          );
+        }
+        await click(".image-comparison button:first-child");
+        await waitFor("document.querySelector('.zoom-viewport img')?.naturalWidth > 0");
+        await click(".reading-dialog .history-dialog-header button");
+        await navigate("republic-maratha-unesco");
+        await click(scene + ".exhibit-point:first-child");
+        await waitFor(active + ".querySelector('figcaption strong')?.textContent.includes('2018')");
+        await click(scene + ".gallery-jump");
+        await waitFor(
+          "document.querySelector('.exhibit-dialog[open] .gallery-selected img')?.naturalWidth > 0",
+        );
+        assert.equal(
+          await evaluate(
+            "document.querySelector('.exhibit-dialog[open] .gallery-choices') === null",
+          ),
+          true,
+        );
+        await send("Browser.grantPermissions", {
+          origin: new URL(base).origin,
+          permissions: ["clipboardReadWrite", "clipboardSanitizedWrite"],
+        });
+        await send("Page.bringToFront");
+        await send("Emulation.setFocusEmulationEnabled", { enabled: true });
+        await click(".exhibit-dialog[open] .copy-event");
+        await waitFor(
+          "document.querySelector('.exhibit-dialog[open] .copy-feedback')?.textContent === 'Event link copied.'",
+        );
+        const deepLink = base + "/#event=republic-maratha-unesco";
+        assert.equal(await evaluate("navigator.clipboard.readText()"), deepLink);
+        await click(".exhibit-dialog[open] .history-dialog-header button");
+        await click('[aria-label="Finish timeline"]');
+        await waitFor(
+          "document.activeElement.id==='journey-ending' && document.querySelector('.ending-event').getBoundingClientRect().bottom <= innerHeight + 1",
+        );
+        await click(".ending-event");
+        await waitFor(
+          "document.querySelector('details:target .save-event:not(:disabled)') !== null",
+        );
+        await click("details:target .copy-event");
+        await waitFor(
+          "document.querySelector('details:target .copy-feedback')?.textContent === 'Event link copied.'",
+        );
+        assert.equal(await evaluate("navigator.clipboard.readText()"), deepLink);
+        // Exercise the manual-copy path on a page without the Clipboard API.
+        await evaluate(
+          "Object.defineProperty(navigator,'clipboard',{value:undefined,configurable:true}); true",
+        );
+        await click("details:target .copy-event");
+        await waitFor(
+          "document.querySelector('details:target .copy-fallback')?.value === " +
+            JSON.stringify(deepLink),
+        );
+        await evaluate("delete navigator.clipboard");
+        assert.equal(
+          await evaluate(
+            "document.querySelector('details:target').textContent.split('2025 dates recognition').length - 1",
+          ),
+          1,
+        );
         console.log(
           "PASS: evidence, reader round trip, resume, shared link, dates and ranked search at " +
             width +
@@ -719,15 +849,17 @@ async function main() {
         );
         assert.equal(
           await evaluate(`${active}.querySelectorAll('.gallery-choices button').length`),
-          count,
+          count > 1 ? count : 0,
         );
         for (let index = 0; index < count; index++) {
-          await click(
-            `.visual-scene[aria-hidden="false"] .gallery-choices button:nth-child(${index + 1})`,
-          );
-          await waitFor(
-            `${active}.querySelector('.gallery-choices button:nth-child(${index + 1})').getAttribute('aria-pressed') === 'true'`,
-          );
+          if (count > 1) {
+            await click(
+              `.visual-scene[aria-hidden="false"] .gallery-choices button:nth-child(${index + 1})`,
+            );
+            await waitFor(
+              `${active}.querySelector('.gallery-choices button:nth-child(${index + 1})').getAttribute('aria-pressed') === 'true'`,
+            );
+          }
           await evaluate(
             `${active}.querySelector('.gallery-image-surface').scrollIntoView({block:'center',inline:'nearest'})`,
           );

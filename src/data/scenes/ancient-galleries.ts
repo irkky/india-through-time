@@ -2,6 +2,16 @@ import type { PrehistoryGalleryImage } from "@/types/prehistory-exhibit";
 export const indusSealImage: PrehistoryGalleryImage = {
   src: "/assets/images/ancient_india/indus-seal-met-49-40-1.jpg",
   title: "Ancient seal, modern impression",
+  comparison: {
+    width: 1200,
+    height: 1199,
+    prompt:
+      "Follow the animal’s horn, then the signs above it. What changes direction when the seal leaves an impression?",
+    views: [
+      { label: "Ancient seal · left", viewBox: "128 444 422 422" },
+      { label: "Modern impression · right", viewBox: "545 436 430 430" },
+    ],
+  },
   category: "Artefact",
   alt: "Square stone seal at left and its modern clay impression at right, showing reversed animal and inscription",
   caption:

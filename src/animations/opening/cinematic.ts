@@ -81,6 +81,7 @@ export function createOpeningCinematic({
     });
     const cueExitProgress = Math.min(boundedProgress / 0.045, 1);
     const cueOpacity = 1 - cueExitProgress * cueExitProgress * (3 - 2 * cueExitProgress);
+    cue.inert = cueOpacity < 0.05;
     gsap.set(cue, {
       autoAlpha: cueOpacity,
       y: reducedMotion ? 0 : -10 * cueExitProgress,

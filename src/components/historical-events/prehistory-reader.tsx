@@ -1,4 +1,4 @@
-import { SaveEvent } from "@/components/historical-events/saved-events";
+import { EventActions } from "./event-actions";
 import type { HistoricalEra } from "@/types/history";
 import { compareHistoricalDates, formatHistoricalDate } from "@/lib/historical-date";
 import { prehistoryGaps } from "@/data/timeline/prehistory/gaps";
@@ -20,6 +20,12 @@ export function PrehistoryReader({
     readonly missing: readonly string[];
   }[];
 }) {
+  const periods = era.periods.map((period) => ({
+    ...period,
+    events: [...period.events].sort((a, b) => compareHistoricalDates(a.dateStart, b.dateStart)),
+  }));
+  const records = periods.flatMap((period) => period.events);
+  const following = new Map(records.map((event, index) => [event.id, records[index + 1]]));
   return (
     <section
       id={id}
@@ -67,7 +73,7 @@ export function PrehistoryReader({
             </a>
           ))}
         </nav>
-        {era.periods.map((period) => (
+        {periods.map((period) => (
           <section
             key={period.id}
             id={`read-${period.id}`}
@@ -91,9 +97,16 @@ export function PrehistoryReader({
                 </ul>
               </div>
             ))}
-            {[...period.events]
-              .sort((a, b) => compareHistoricalDates(a.dateStart, b.dateStart))
-              .map((event) => (
+            {period.events.map((event) => {
+              const next = following.get(event.id);
+              const detailed = new Set(event.details?.map((detail) => detail.text.trim()));
+              const notes = event.interpretationNotes ?? [];
+              let scope = event.dateScope?.trim();
+              for (const note of notes) {
+                const text = note.text.trim();
+                if (text && scope?.endsWith(text)) scope = scope.slice(0, -text.length).trim();
+              }
+              return (
                 <details
                   key={event.id}
                   id={`read-${event.id}`}
@@ -109,27 +122,49 @@ export function PrehistoryReader({
                         ` — ${formatHistoricalDate(event.dateEnd, { approximate: event.approximateDate })}`}
                     </span>
                   </summary>
-                  <SaveEvent id={event.id} />
-                  <a className="mt-3 inline-block underline" href={"/#event=" + event.id}>
-                    View on timeline
-                  </a>
-                  <p className="mt-4 leading-7">{event.description}</p>
-                  {event.dateScope && (
+                  <nav className="record-breadcrumb" aria-label="Reading position">
+                    <a href={`#${id}`}>{era.title}</a>
+                    <span aria-hidden="true"> / </span>
+                    <a href={`#read-${period.id}`}>{period.title}</a>
+                  </nav>
+                  <div className="record-actions">
+                    <EventActions id={event.id} />
+                    <a className="mt-3 inline-block underline" href={"/#event=" + event.id}>
+                      View on timeline
+                    </a>
+                  </div>
+                  {!detailed.has(event.description.trim()) && (
+                    <p className="mt-4 leading-7">{event.description}</p>
+                  )}
+                  {scope && (
                     <p className="mt-3 text-sm">
                       <strong>Date scope: </strong>
-                      {event.dateScope}
+                      {scope}
                     </p>
                   )}
                   {event.regions && (
                     <p className="mt-3 text-sm">Location: {event.regions.join("; ")}</p>
                   )}
-                  {event.significance && <p className="mt-3 leading-7">{event.significance}</p>}
-                  {event.interpretationNotes?.map((note, index) => (
-                    <p key={index} className="mt-4 border-l-2 border-[#8f3e28] pl-4 leading-7">
-                      <strong>Evidence note: </strong>
-                      {note.text}
-                    </p>
-                  ))}
+                  {event.significance &&
+                    event.significance !== event.description &&
+                    !detailed.has(event.significance.trim()) && (
+                      <p className="mt-3 leading-7">{event.significance}</p>
+                    )}
+                  {notes
+                    .filter(
+                      (note) =>
+                        !event.details?.some(
+                          (detail) =>
+                            detail.text.trim() === note.text.trim() &&
+                            note.sourceIds?.every((id) => detail.sourceIds.includes(id)),
+                        ),
+                    )
+                    .map((note, index) => (
+                      <p key={index} className="mt-4 border-l-2 border-[#8f3e28] pl-4 leading-7">
+                        <strong>Evidence note: </strong>
+                        {note.text}
+                      </p>
+                    ))}
                   <EventDetails event={event} />
                   <ImageNeeds event={event} />
                   <h5 className="mt-5 font-semibold">Sources</h5>
@@ -156,8 +191,16 @@ export function PrehistoryReader({
                     ))}
                   </ul>
                   <ContentNeeds event={event} />
+                  <nav className="record-continuation" aria-label="Continue reading">
+                    {next ? (
+                      <a href={`#read-${next.id}`}>Next record: {next.title} →</a>
+                    ) : (
+                      <a href="#chapter-index">Browse all chapters →</a>
+                    )}
+                  </nav>
                 </details>
-              ))}
+              );
+            })}
             {gaps
               .filter((gap) => gap.periodId === period.id)
               .map((gap) => (

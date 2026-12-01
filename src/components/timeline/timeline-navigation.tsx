@@ -19,6 +19,7 @@ export function TimelineNavigation({
   onNavigate,
 }: TimelineNavigationProps) {
   const index = events.findIndex(({ id }) => id === activeEvent.id);
+  const isFinal = index === events.length - 1;
   return (
     <nav className="historical-navigation" aria-label="Historical timeline navigation">
       <div className="historical-navigation-inner">
@@ -48,11 +49,15 @@ export function TimelineNavigation({
             <button
               type="button"
               className="journey-button"
-              disabled={index === events.length - 1}
-              onClick={() => onNavigate(index + 1)}
-              aria-label="Next event"
+              onClick={() => {
+                if (!isFinal) return onNavigate(index + 1);
+                const ending = document.getElementById("journey-ending");
+                ending?.focus({ preventScroll: true });
+                ending?.scrollIntoView({ block: "start" });
+              }}
+              aria-label={isFinal ? "Finish timeline" : "Next event"}
             >
-              <span className="mobile-step-label">Next </span>→
+              {isFinal ? "Finish" : <span className="mobile-step-label">Next </span>} →
             </button>
           </div>
           <HistoryExplorer events={events} activeEvent={activeEvent} onNavigate={onNavigate} />

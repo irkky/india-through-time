@@ -20,6 +20,7 @@ interface HistoryExplorerProps {
 
 export function HistoryExplorer({ events, activeEvent, onNavigate }: HistoryExplorerProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
+  const searchRef = useRef<HTMLInputElement>(null);
   const [filters, setFilters] = useState(emptyHistoryFilters);
   const [showFilters, setShowFilters] = useState(false);
   const periods = [
@@ -46,7 +47,11 @@ export function HistoryExplorer({ events, activeEvent, onNavigate }: HistoryExpl
       <button
         className="journey-button"
         type="button"
-        onClick={() => dialogRef.current?.showModal()}
+        onClick={(event) => {
+          dialogRef.current?.showModal();
+          if (event.detail === 0 || window.matchMedia("(pointer: fine)").matches)
+            searchRef.current?.focus();
+        }}
       >
         <span className="desktop-browse-label">Search timeline</span>
         <span className="mobile-browse-label">Browse timeline</span>
@@ -66,7 +71,27 @@ export function HistoryExplorer({ events, activeEvent, onNavigate }: HistoryExpl
             Close ×
           </button>
         </header>
-        <SavedCollection records={events} onVisit={visit} />
+        <div className="history-search-controls">
+          <label>
+            Search events
+            <input
+              ref={searchRef}
+              type="search"
+              value={filters.query}
+              onChange={(event) => setFilters({ ...filters, query: event.target.value })}
+              placeholder="Try Aryabhata, Patan, temple…"
+            />
+          </label>
+          {filters.query && (
+            <button
+              className="search-clear"
+              type="button"
+              onClick={() => setFilters({ ...filters, query: "" })}
+            >
+              Clear search
+            </button>
+          )}
+        </div>
         <div className="history-dialog-switch" role="group" aria-label="Search scope">
           {(
             [
@@ -84,26 +109,6 @@ export function HistoryExplorer({ events, activeEvent, onNavigate }: HistoryExpl
               {label}
             </button>
           ))}
-        </div>
-        <div className="history-search-controls">
-          <label>
-            Search events
-            <input
-              type="search"
-              value={filters.query}
-              onChange={(event) => setFilters({ ...filters, query: event.target.value })}
-              placeholder="Try Aryabhata, Patan, temple…"
-            />
-          </label>
-          {filters.query && (
-            <button
-              className="search-clear"
-              type="button"
-              onClick={() => setFilters({ ...filters, query: "" })}
-            >
-              Clear search
-            </button>
-          )}
         </div>
         <button
           className="filter-disclosure journey-button"
@@ -216,19 +221,23 @@ export function HistoryExplorer({ events, activeEvent, onNavigate }: HistoryExpl
             );
           })}
         </div>
-        <label className="mobile-event-picker">
-          Jump to event
-          <select value="" onChange={(e) => visit(e.target.value)}>
-            <option value="" disabled>
-              Choose an event ({matches.length})
-            </option>
-            {matches.map((item) => (
-              <option key={item.id} value={item.id}>
-                {item.title}
+        <details className="mobile-event-picker">
+          <summary>Jump by title</summary>
+          <label>
+            Jump to event
+            <select value="" onChange={(e) => visit(e.target.value)}>
+              <option value="" disabled>
+                Choose an event ({matches.length})
               </option>
-            ))}
-          </select>
-        </label>
+              {matches.map((item) => (
+                <option key={item.id} value={item.id}>
+                  {item.title}
+                </option>
+              ))}
+            </select>
+          </label>
+        </details>
+        <SavedCollection records={events} onVisit={visit} />
 
         <p className="history-result-count" role="status">
           {matches.length} {matches.length === 1 ? "event" : "events"}

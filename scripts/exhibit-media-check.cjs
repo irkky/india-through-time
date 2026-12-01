@@ -1,4 +1,13 @@
 const assert = require("node:assert/strict");
+const { compileHistory } = require("../src/lib/content/compile.ts");
+const { indianHistoryTimeline } = require("../src/data/timeline/indian-history.ts");
+const { scenePresentations } = require("../src/data/scenes/scene-presentations.ts");
+const imageCounts = new Map(
+  compileHistory(indianHistoryTimeline, scenePresentations).events.map((event) => [
+    event.id,
+    event.exhibit?.gallery?.length ?? 0,
+  ]),
+);
 
 module.exports = async function checkExhibitMedia({
   base,
@@ -14,7 +23,8 @@ module.exports = async function checkExhibitMedia({
   await send("Emulation.setEmulatedMedia", {
     features: [{ name: "prefers-reduced-motion", value: "reduce" }],
   });
-  for (const width of [1440, 390, 320]) {
+  const widths = process.env.INDIAN_HISTORY_BROWSER_WIDTHS?.split(",").map(Number);
+  for (const width of widths ?? [1440, 390, 320]) {
     await send("Emulation.setDeviceMetricsOverride", {
       width,
       height: width === 320 ? 640 : 900,
@@ -126,6 +136,8 @@ module.exports = async function checkExhibitMedia({
       );
       if (hasControls) {
         galleryCount += 1;
+        const count = imageCounts.get(id);
+        assert.ok(count > 0);
         assert.equal(
           await evaluate(
             `${active}.querySelector('.exhibit-media-controls [role=status]').textContent`,
@@ -136,7 +148,7 @@ module.exports = async function checkExhibitMedia({
           await evaluate(
             `Array.from(${active}.querySelectorAll('.exhibit-media-controls button')).map(button=>button.getAttribute('aria-label') ?? button.textContent.trim())`,
           ),
-          ["Previous image", "Next image", "View images"],
+          count > 1 ? ["Previous image", "Next image", "View images"] : ["View images"],
         );
         await click(`${selector} .exhibit-media-controls button:last-child`);
         await waitFor(
@@ -145,8 +157,7 @@ module.exports = async function checkExhibitMedia({
         const status = await evaluate(
           `${active}.querySelector('.exhibit-media-controls [role=status]').textContent`,
         );
-        assert.match(status, /^Image 1 of \d+$/);
-        const count = Number(status.split(" of ")[1]);
+        assert.equal(status, count > 1 ? `Image 1 of ${count}` : "Image");
         assert.equal(
           await evaluate(
             `${active}.querySelector('.exhibit-media-controls button:last-child').textContent.trim()`,
@@ -159,14 +170,18 @@ module.exports = async function checkExhibitMedia({
           ),
           "true",
         );
-        assert.equal(
-          await evaluate(
-            `(()=>{const e=${active}.querySelector('.story-exhibit'); const r=${active}.querySelector('.exhibit-media-controls').getBoundingClientRect();return e.scrollWidth<=e.clientWidth+1 && e.scrollHeight<=e.clientHeight+2 && r.left>=0 && r.right<=innerWidth && r.bottom<=innerHeight})()`,
-          ),
-          true,
-          `${id} at ${width}: controls fit`,
+        const geometry = await evaluate(
+          `(()=>{const e=${active}.querySelector('.story-exhibit');const r=e.querySelector('.exhibit-media-controls').getBoundingClientRect();return {overflowX:e.scrollWidth-e.clientWidth, overflowY:e.scrollHeight-e.clientHeight,left:r.left,right:r.right,bottom:r.bottom,width:innerWidth,height:innerHeight,exhibitHeight:e.clientHeight,copyHeight:e.querySelector('.story-copy').offsetHeight}})()`,
         );
-        await click(`${selector} [aria-label="Next image"]`);
+        assert.ok(
+          geometry.overflowX <= 1 &&
+            geometry.overflowY <= 2 &&
+            geometry.left >= 0 &&
+            geometry.right <= geometry.width &&
+            geometry.bottom <= geometry.height,
+          `${id} at ${width}: controls fit ${JSON.stringify(geometry)}`,
+        );
+        if (count > 1) await click(`${selector} [aria-label="Next image"]`);
         if (count > 1)
           await waitFor(
             `${active}.querySelector('.exhibit-media-controls [role=status]').textContent !== ${JSON.stringify(status)}`,
@@ -222,7 +237,7 @@ module.exports = async function checkExhibitMedia({
           await click(".exhibit-dialog[open] .history-dialog-header button");
           await waitFor("document.querySelector('.exhibit-dialog[open]') === null");
         }
-        await click(`${selector} [aria-label="Previous image"]`);
+        if (count > 1) await click(`${selector} [aria-label="Previous image"]`);
         await waitFor(
           `${active}.querySelector('.exhibit-media-controls [role=status]').textContent === ${JSON.stringify(status)}`,
         );

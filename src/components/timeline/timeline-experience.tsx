@@ -256,7 +256,12 @@ export function TimelineExperience({ model }: { readonly model: CompiledHistory 
             </div>
           </section>
 
-          <section className="flex min-h-[55vh] items-center justify-center bg-[#f2ecdf] px-6 py-24 text-[#20251f]">
+          <section
+            id="journey-ending"
+            aria-label="India through 2025"
+            tabIndex={-1}
+            className="flex min-h-[55vh] items-center justify-center bg-[#f2ecdf] px-6 py-24 text-[#20251f]"
+          >
             <div className="max-w-xl text-center">
               <p className="text-xs font-semibold tracking-[0.2em] text-[#8f3e28] uppercase">
                 Sourced reading

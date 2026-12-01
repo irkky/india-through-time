@@ -34,7 +34,7 @@ export const classicalExhibitPresentations: Readonly<Record<string, TimelineScen
               ? {
                   gallery,
                   browseImages: true,
-                  stageImages: gallery.length > 1 ? [0, 1, null] : [null, 0, null],
+                  stageImages: gallery.length > 1 ? [0, 1, null] : [0, null, null],
                 }
               : {}),
             points: [

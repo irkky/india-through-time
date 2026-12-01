@@ -28,6 +28,12 @@ export interface PrehistoryGalleryImage {
   readonly title: string;
   readonly alt: string;
   readonly subject?: string;
+  readonly comparison?: {
+    readonly prompt: string;
+    readonly views: readonly { readonly label: string; readonly viewBox: string }[];
+    readonly width: number;
+    readonly height: number;
+  };
   readonly caption: string;
   readonly category: "Artefact" | "Site photograph" | "Teaching example" | "Map" | "Illustration";
   readonly credit?: string;

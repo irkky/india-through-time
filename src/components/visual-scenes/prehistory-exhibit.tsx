@@ -1,6 +1,6 @@
 ﻿"use client";
 
-import { SaveEvent } from "@/components/historical-events/saved-events";
+import { EventActions } from "@/components/historical-events/event-actions";
 import Image from "next/image";
 import { useContext, useCallback, useEffect, useId, useRef, useState } from "react";
 import type { HistoricalVideo } from "@/types/history";
@@ -13,6 +13,7 @@ import { EventDetails, ImageNeeds } from "@/components/historical-events/event-d
 import { HistoricalVideos } from "@/components/historical-events/historical-videos";
 
 import { JourneyEvents, NavigateToEvent } from "@/components/timeline/journey-events";
+import { storyLead } from "@/data/scenes/story-leads";
 import { contemporaryEvents } from "@/lib/history-explorer";
 
 const storyStageLabels = ["What happened", "Why it matters", "Evidence & limits"] as const;
@@ -85,7 +86,6 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
   const [selected, setSelectedState] = useState(() => selectedStageByEvent.get(event.id) ?? 0);
   const navigate = useContext(NavigateToEvent);
   const events = useContext(JourneyEvents);
-  const [copyStatus, setCopyStatus] = useState("");
   const [open, setOpen] = useState(false);
   const [imageChoice, setImageChoice] = useState<number | "video" | null>(null);
   const [lastImage, setLastImage] = useState(0);
@@ -164,7 +164,7 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
       ? (record.interpretationNotes?.[0]?.text ?? event.description)
       : field === "significance"
         ? (record.significance ?? event.description)
-        : event.description;
+        : storyLead(event.id, event.description);
   const imageIndex = visual.stageImages
     ? visual.stageImages[selected]
     : selected === 0
@@ -173,6 +173,7 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
         ? 2
         : 1;
   const canBrowse = visual.browseImages && !!visual.gallery?.length;
+  const multipleImages = (visual.gallery?.length ?? 0) > 1;
   const inlineVideo = visual.watchVideo
     ? (record.videos?.find((video) => video.mode === "youtube") ?? record.videos?.[0])
     : undefined;
@@ -196,23 +197,12 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
     const index = events.findIndex((item) => item.id === id);
     if (index >= 0) navigate(index);
   };
-  const copyLink = async () => {
-    const url = new URL(window.location.href);
-    url.hash = "event=" + event.id;
-    try {
-      await navigator.clipboard.writeText(url.href);
-      setCopyStatus("Event link copied.");
-    } catch {
-      setCopyStatus("Copy this link: " + url.href);
-    }
-  };
   const openEvidence = (opener: HTMLButtonElement, credit = false) => {
     openerRef.current = opener;
     jumpToCredit.current = credit;
     setOpen(true);
   };
   const handleDialogClose = () => {
-    setCopyStatus("");
     setOpen(false);
     const scene = rootRef.current?.closest<HTMLElement>(".visual-scene");
     if (scene?.getAttribute("aria-hidden") === "false" && !scene.inert)
@@ -258,10 +248,10 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
               </button>
             ))}
           </div>
-          <div id={panelId} className="exhibit-insight">
+          <div id={panelId} className="exhibit-insight" data-lead={point?.field === "description"}>
             <span className="exhibit-insight-number">0{selected + 1}</span>
             <div>
-              <h3>{point?.label}</h3>
+              {point?.label !== storyStageLabels[selected] && <h3>{point?.label}</h3>}
               <ClippedStoryText
                 kind="explanation"
                 title={point?.label ?? event.title}
@@ -324,29 +314,35 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
           </div>
           {canBrowse && (
             <div className="exhibit-media-controls" role="group" aria-label="Browse exhibit images">
-              <button
-                type="button"
-                aria-label="Previous image"
-                aria-controls={`${panelId}-visual`}
-                onClick={() => browseImage(-1)}
-              >
-                ←
-              </button>
+              {multipleImages && (
+                <button
+                  type="button"
+                  aria-label="Previous image"
+                  aria-controls={`${panelId}-visual`}
+                  onClick={() => browseImage(-1)}
+                >
+                  ←
+                </button>
+              )}
               <span role="status" aria-live="polite">
                 {showPhoto && typeof displayedChoice === "number"
-                  ? `Image ${displayedChoice + 1} of ${visual.gallery!.length}`
+                  ? multipleImages
+                    ? `Image ${displayedChoice + 1} of ${visual.gallery!.length}`
+                    : "Image"
                   : showVideo
                     ? "Video"
                     : "Diagram"}
               </span>
-              <button
-                type="button"
-                aria-label="Next image"
-                aria-controls={`${panelId}-visual`}
-                onClick={() => browseImage(1)}
-              >
-                →
-              </button>
+              {multipleImages && (
+                <button
+                  type="button"
+                  aria-label="Next image"
+                  aria-controls={`${panelId}-visual`}
+                  onClick={() => browseImage(1)}
+                >
+                  →
+                </button>
+              )}
               {inlineVideo && (
                 <button
                   type="button"
@@ -413,6 +409,12 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
             <p>
               {event.dateLabel} / {record.regions?.join(" / ")}
             </p>
+            <div className="record-actions">
+              <EventActions id={event.id} />
+              <a className="evidence-read-link" href={"/read#read-" + event.id}>
+                Read this event
+              </a>
+            </div>
             <nav
               tabIndex={-1}
               id={panelId + "-sections"}
@@ -433,10 +435,6 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
                   {label}
                 </button>
               ))}
-              <a className="journey-button" href={"/read#read-" + event.id}>
-                Read this event
-              </a>
-              <SaveEvent id={event.id} />
             </nav>
             <section id={panelId + "-section-0"} tabIndex={-1}>
               <h3>Images</h3>
@@ -552,9 +550,6 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
                     </div>
                   </>
                 )}
-                <button type="button" className="journey-button" onClick={copyLink}>
-                  Copy event link
-                </button>
                 {contemporaries.length > 0 && (
                   <section className="history-contemporaries">
                     <h3>Also within these dates</h3>
@@ -577,9 +572,6 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
                     </div>
                   </section>
                 )}
-                <p role="status" className="history-copy-status">
-                  {copyStatus}
-                </p>
               </div>
             </section>
             <button

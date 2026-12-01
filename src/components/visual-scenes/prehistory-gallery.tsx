@@ -19,16 +19,12 @@ export function PrehistoryGallery({
   if (!item) return null;
   return (
     <section className="prehistory-gallery" aria-label="Image collection">
-      <div className="gallery-heading">
-        <div>
-          <p className="exhibit-kicker">Look closer</p>
-          <h3>Images & visual context</h3>
-        </div>
-        <span>
-          {selected + 1} / {images.length}
-        </span>
-      </div>
-      <div className="gallery-layout">
+      {images.length > 1 && (
+        <p className="gallery-count">
+          Image {selected + 1} of {images.length}
+        </p>
+      )}
+      <div className="gallery-layout" data-single={images.length === 1}>
         <figure id={id} className="gallery-selected">
           <div className="gallery-image-surface">
             {failed === item.src ? (
@@ -72,34 +68,36 @@ export function PrehistoryGallery({
             </div>
           </figcaption>
         </figure>
-        <div className="gallery-choices" role="group" aria-label="Choose an image">
-          {images.map((image, index) => (
-            <button
-              key={image.src}
-              type="button"
-              aria-pressed={selected === index}
-              aria-controls={id}
-              onClick={() => setSelected(index)}
-            >
-              <span className="gallery-thumbnail" aria-hidden="true">
-                <Image
-                  src={image.src}
-                  alt=""
-                  fill
-                  sizes="(max-width: 760px) 132px, 70px"
-                  loading="lazy"
-                  unoptimized={image.src.toLowerCase().endsWith(".gif")}
-                />
-              </span>
-              <span>
-                <small tabIndex={-1}>
-                  {String(index + 1).padStart(2, "0")} · {image.category}
-                </small>
-                {image.title}
-              </span>
-            </button>
-          ))}
-        </div>
+        {images.length > 1 && (
+          <div className="gallery-choices" role="group" aria-label="Choose an image">
+            {images.map((image, index) => (
+              <button
+                key={image.src}
+                type="button"
+                aria-pressed={selected === index}
+                aria-controls={id}
+                onClick={() => setSelected(index)}
+              >
+                <span className="gallery-thumbnail" aria-hidden="true">
+                  <Image
+                    src={image.src}
+                    alt=""
+                    fill
+                    sizes="(max-width: 760px) 132px, 70px"
+                    loading="lazy"
+                    unoptimized={image.src.toLowerCase().endsWith(".gif")}
+                  />
+                </span>
+                <span>
+                  <small tabIndex={-1}>
+                    {String(index + 1).padStart(2, "0")} · {image.category}
+                  </small>
+                  {image.title}
+                </span>
+              </button>
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

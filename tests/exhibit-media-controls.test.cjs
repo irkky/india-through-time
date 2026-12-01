@@ -21,6 +21,8 @@ test("every gallery uses the shared arrow, image and video browser configuration
 
   for (const event of galleryEvents) {
     const gallery = event.exhibit.gallery;
+    const lead = event.exhibit.stageImages ? event.exhibit.stageImages[0] : 0;
+    assert.ok(gallery[lead], `${event.id}: missing lead image`);
     assert.equal(event.exhibit.browseImages, true, event.id);
     assert.ok(event.node.event.videos?.length, `${event.id}: gallery has no video fallback`);
     for (const imageIndex of event.exhibit.stageImages ?? []) {

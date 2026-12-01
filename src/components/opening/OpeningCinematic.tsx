@@ -34,11 +34,6 @@ export function OpeningCinematic({
       <a className="opening-chapters" href="/read#chapter-index">
         Choose a chapter
       </a>
-      {resumeTitle && (
-        <button type="button" className="journey-start-button journey-resume" onClick={onResume}>
-          Continue where you left off · {resumeTitle}
-        </button>
-      )}
       <div ref={atmosphereRef} className="opening-atmosphere" aria-hidden="true">
         <span className="opening-glow opening-glow--one" />
         <span className="opening-glow opening-glow--two" />
@@ -59,6 +54,17 @@ export function OpeningCinematic({
       </div>
 
       <div ref={cueRef} className="opening-start-layer">
+        {resumeTitle && (
+          <button
+            type="button"
+            className="journey-start-button journey-resume"
+            aria-label={`Resume: ${resumeTitle}`}
+            title={resumeTitle}
+            onClick={onResume}
+          >
+            Resume: {resumeTitle.split(":")[0]}
+          </button>
+        )}
         <div className="opening-start-map" aria-hidden="true">
           <Image
             src={openingPrelude.image.src}
