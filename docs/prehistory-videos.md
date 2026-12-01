@@ -64,7 +64,7 @@ and [player errors](https://developers.google.com/youtube/iframe_api_reference#o
 - Edit `src/data/timeline/prehistory/videos.ts` to change the period mapping and viewing notes.
 - `HistoricalVideo` in `src/types/history.ts` distinguishes YouTube embeds from external links.
 - The shared content validator checks source URLs, IDs, metadata and durations.
-- `historical-videos.tsx` owns the on-demand player; `prehistory.css` owns its responsive styles.
+- `historical-videos.tsx` owns the on-demand player; `evidence-viewer.css` owns its responsive styles.
 - Run `npm run check` and `npm run build`.
 - Start the production server, then run `node scripts/browser-videos.cjs http://localhost:3127`
   with the actual server port. This optional Chrome check exercises 1440/768/390/320px layouts,

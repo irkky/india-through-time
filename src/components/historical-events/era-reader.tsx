@@ -7,7 +7,7 @@ import { EventDetails, ImageNeeds } from "./event-details";
 import { HistoricalVideos } from "./historical-videos";
 
 /** Server-rendered evidence remains readable without the scroll animation or JavaScript. */
-export function PrehistoryReader({
+export function EraReader({
   era,
   id = "prehistory-reader",
   gaps = prehistoryGaps,

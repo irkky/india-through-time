@@ -193,7 +193,9 @@ async function main() {
       await click(scene + ".exhibit-point:first-child");
       await waitFor(active + "?.querySelector('.enlarge-image') != null");
       assert.ok(
-        await evaluate("!document.querySelector('link[rel=preload][href*=dholavira-water-system]')"),
+        await evaluate(
+          "!document.querySelector('link[rel=preload][href*=dholavira-water-system]')",
+        ),
       );
       assert.equal(pendingImages.length, 0);
       await evaluate(

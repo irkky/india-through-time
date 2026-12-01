@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import "./globals.css";
-import "./prehistory.css";
 import "./opening-polish.css";
+import "./prehistory.css";
+import "./exhibits.css";
+import "./evidence-viewer.css";
+import "./timeline.css";
+import "./reader.css";
 
 export const metadata: Metadata = {
   title: "History of India",

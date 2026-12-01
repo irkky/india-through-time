@@ -11,7 +11,7 @@ import {
   postIndependenceIndiaEra,
 } from "@/data/timeline/post-independence-india";
 import { prehistoricIndiaEra } from "@/data/timeline/prehistoric-india";
-import { PrehistoryReader } from "./prehistory-reader";
+import { EraReader } from "./era-reader";
 
 import { compareHistoricalDates, formatHistoricalDate } from "@/lib/historical-date";
 
@@ -115,7 +115,7 @@ export function AllReaders() {
         </ul>
       </nav>
       {chapters.map(({ era, id, gaps }) => (
-        <PrehistoryReader key={id} era={era} id={id} gaps={gaps} />
+        <EraReader key={id} era={era} id={id} gaps={gaps} />
       ))}
     </>
   );

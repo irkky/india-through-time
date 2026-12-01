@@ -200,8 +200,12 @@ Indian History/
 │   ├── app/                       # App Router entry points and styles
 │   │   ├── layout.tsx             # HTML shell, metadata and style imports
 │   │   ├── page.tsx               # Server compilation and chapter composition
-│   │   ├── globals.css            # Global layout and timeline styles
-│   │   ├── prehistory.css         # Shared exhibit, reader and gallery styles
+│   │   ├── globals.css            # Tailwind and site-wide defaults
+│   │   ├── prehistory.css         # Prehistoric scene artwork and maps
+│   │   ├── exhibits.css           # Shared scenes, story stages and responsive layouts
+│   │   ├── evidence-viewer.css    # Evidence dialogs, galleries, zoom and video
+│   │   ├── timeline.css           # Timeline navigation, year display and search
+│   │   ├── reader.css             # Chapter reader, saved events and record actions
 │   │   └── opening-polish.css     # Opening presentation
 │   ├── animations/
 │   │   ├── opening/               # Cinematic controller and frame transitions

@@ -127,7 +127,7 @@ function ExhibitPhoto({ photo, active }: { photo: PrehistoryGalleryImage; active
   );
 }
 
-export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEvent }) {
+export function TimelineExhibit({ event }: { readonly event: TimelineDisplayEvent }) {
   const [selected, setSelectedState] = useState(() => selectedStageByEvent.get(event.id) ?? 0);
   const navigate = useContext(NavigateToEvent);
   const events = useContext(JourneyEvents);
