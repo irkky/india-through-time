@@ -75,7 +75,7 @@ export function StorytellingScene({
               type="button"
               popoverTarget="journey-dates"
             >
-              Journey year · How dates work
+              <span className="journey-year-prefix">Journey year · </span>How dates work
             </button>
             <aside id="journey-dates" popover="auto" className="date-help">
               <h2>How dates work</h2>

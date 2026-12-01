@@ -262,6 +262,7 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
           <button
             type="button"
             className="gallery-jump"
+            aria-haspopup="dialog"
             onClick={(e) => openEvidence(e.currentTarget)}
           >
             Explore evidence

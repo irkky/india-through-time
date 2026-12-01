@@ -471,12 +471,20 @@
 
 .gallery-jump {
   margin-top: 18px;
-  border: 1px solid #e3cba655;
+  border: 1px solid var(--event-accent);
   border-radius: 999px;
   padding: 10px 16px;
+  background: #1b2c27;
   color: var(--event-accent);
   font-size: 12px;
+  font-weight: 600;
   cursor: pointer;
+}
+@media (hover: hover) {
+  .gallery-jump:hover {
+    background: var(--event-accent);
+    color: #17231f;
+  }
 }
 .prehistory-gallery {
   max-width: 1440px;
@@ -663,6 +671,20 @@
   font-weight: 500;
   letter-spacing: -0.035em;
   font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 760px) {
+  .journey-year-label {
+    margin: 0 0 3px auto;
+  }
+  .journey-year-prefix {
+    display: none;
+  }
+  .journey-year-value {
+    font-size: clamp(1.125rem, 5vw, 1.5rem);
+    font-weight: 650;
+    line-height: 1.1;
+  }
 }
 
 /* Fixed story compositions; detailed evidence scrolls only in an explicit viewer. */
@@ -856,8 +878,7 @@
 .story-steps {
   display: flex;
   gap: 2px;
-  width: fit-content;
-  max-width: 100%;
+  width: 100%;
   background: #172622;
   border: 1px solid #9e937b;
   border-radius: 12px;
@@ -995,7 +1016,7 @@
   .story-exhibit .gallery-jump {
     padding: 7px 12px;
     margin-top: 8px;
-    font-size: 10px;
+    min-height: 44px;
   }
   .story-exhibit .exhibit-figure {
     flex: 1;
@@ -1550,7 +1571,6 @@ html:has(.reading-dialog[open]) {
 .story-steps .exhibit-point:focus-visible {
   text-decoration: underline;
 }
-.story-exhibit .gallery-jump,
 .exhibit-media-controls button {
   background: transparent;
   box-shadow: none;
