@@ -2,10 +2,10 @@ const assert = require("node:assert/strict");
 const { compileHistory } = require("../src/lib/content/compile.ts");
 const { indianHistoryTimeline } = require("../src/data/timeline/indian-history.ts");
 const { scenePresentations } = require("../src/data/scenes/scene-presentations.ts");
-const imageCounts = new Map(
+const events = new Map(
   compileHistory(indianHistoryTimeline, scenePresentations).events.map((event) => [
     event.id,
-    event.exhibit?.gallery?.length ?? 0,
+    event,
   ]),
 );
 
@@ -134,21 +134,43 @@ module.exports = async function checkExhibitMedia({
       const hasControls = await evaluate(
         `${active}.querySelector('.exhibit-media-controls') !== null`,
       );
-      if (hasControls) {
+      const record = events.get(id);
+      const videos = record.node.event.videos;
+      const count = record.exhibit?.gallery?.length ?? 0;
+      assert.equal(hasControls, count > 0 || videos.length > 1);
+      if (videos.length > 1) {
+        for (let i = 0; i < videos.length; i++) {
+          await waitFor(
+            `${active}.querySelector('.inline-exhibit-video > a').href === ${JSON.stringify(videos[i].watchUrl)}`,
+          );
+          assert.equal(
+            await evaluate(
+              `${active}.querySelector('.exhibit-media-controls [role=status]').textContent`,
+            ),
+            `Video ${i + 1} of ${videos.length}`,
+          );
+          await click(`${selector} [aria-label="Next video"]`);
+        }
+        await click(`${selector} [aria-label="Previous video"]`);
+        await waitFor(
+          `${active}.querySelector('.inline-exhibit-video > a').href === ${JSON.stringify(videos.at(-1).watchUrl)}`,
+        );
+        await click(`${selector} [aria-label="Next video"]`);
+      }
+      if (count > 0) {
         galleryCount += 1;
-        const count = imageCounts.get(id);
         assert.ok(count > 0);
         assert.equal(
           await evaluate(
             `${active}.querySelector('.exhibit-media-controls [role=status]').textContent`,
           ),
-          "Video",
+          videos.length > 1 ? `Video 1 of ${videos.length}` : "Video",
         );
         assert.deepEqual(
           await evaluate(
             `Array.from(${active}.querySelectorAll('.exhibit-media-controls button')).map(button=>button.getAttribute('aria-label') ?? button.textContent.trim())`,
           ),
-          count > 1 ? ["Previous image", "Next image", "View images"] : ["View images"],
+          videos.length > 1 ? ["Previous video", "Next video", "View images"] : ["View images"],
         );
         await click(`${selector} .exhibit-media-controls button:last-child`);
         await waitFor(

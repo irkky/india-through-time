@@ -89,6 +89,7 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
   const [open, setOpen] = useState(false);
   const [imageChoice, setImageChoice] = useState<number | "video" | null>(null);
   const [lastImage, setLastImage] = useState(0);
+  const [videoIndex, setVideoIndex] = useState(0);
   const panelId = useId();
   const rootRef = useRef<HTMLDivElement>(null);
   const openerRef = useRef<HTMLButtonElement | null>(null);
@@ -174,15 +175,19 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
         : 1;
   const canBrowse = visual.browseImages && !!visual.gallery?.length;
   const multipleImages = (visual.gallery?.length ?? 0) > 1;
-  const inlineVideo = visual.watchVideo
-    ? (record.videos?.find((video) => video.mode === "youtube") ?? record.videos?.[0])
-    : undefined;
+  const videos = visual.watchVideo ? (record.videos ?? []) : [];
+  const inlineVideo = videos[videoIndex];
   const defaultChoice = selected === 2 && inlineVideo ? "video" : imageIndex;
   const displayedChoice = canBrowse && imageChoice !== null ? imageChoice : defaultChoice;
   const showVideo = displayedChoice === "video" && !!inlineVideo;
   const photo = typeof displayedChoice === "number" ? visual.gallery?.[displayedChoice] : undefined;
   const showPhoto = photo && (selected < 2 || (canBrowse && typeof imageChoice === "number"));
-  const browseImage = (direction: number) => {
+  const multipleItems = showVideo ? videos.length > 1 : multipleImages;
+  const browseMedia = (direction: number) => {
+    if (showVideo) {
+      setVideoIndex((index) => (index + direction + videos.length) % videos.length);
+      return;
+    }
     const count = visual.gallery?.length ?? 0;
     if (!count) return;
     const current = showPhoto && typeof displayedChoice === "number" ? displayedChoice : lastImage;
@@ -306,21 +311,25 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
                 <EnlargeImage item={photo} />
               </>
             ) : showVideo ? (
-              <InlineHistoricalVideo video={inlineVideo} />
+              <InlineHistoricalVideo key={inlineVideo.id} video={inlineVideo} />
             ) : showImageSpace ? (
               <ImageNeeds event={record} compact />
             ) : (
               <PrehistoryDiagram kind={visual.diagram} title={visual.title} />
             )}
           </div>
-          {canBrowse && (
-            <div className="exhibit-media-controls" role="group" aria-label="Browse exhibit images">
-              {multipleImages && (
+          {(canBrowse || (showVideo && multipleItems)) && (
+            <div
+              className="exhibit-media-controls"
+              role="group"
+              aria-label={showVideo ? "Browse exhibit videos" : "Browse exhibit images"}
+            >
+              {multipleItems && (
                 <button
                   type="button"
-                  aria-label="Previous image"
+                  aria-label={showVideo ? "Previous video" : "Previous image"}
                   aria-controls={`${panelId}-visual`}
-                  onClick={() => browseImage(-1)}
+                  onClick={() => browseMedia(-1)}
                 >
                   <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="m14 6-6 6 6 6" />
@@ -333,22 +342,24 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
                     ? `Image ${displayedChoice + 1} of ${visual.gallery!.length}`
                     : "Image"
                   : showVideo
-                    ? "Video"
+                    ? videos.length > 1
+                      ? `Video ${videoIndex + 1} of ${videos.length}`
+                      : "Video"
                     : "Diagram"}
               </span>
-              {multipleImages && (
+              {multipleItems && (
                 <button
                   type="button"
-                  aria-label="Next image"
+                  aria-label={showVideo ? "Next video" : "Next image"}
                   aria-controls={`${panelId}-visual`}
-                  onClick={() => browseImage(1)}
+                  onClick={() => browseMedia(1)}
                 >
                   <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="m10 6 6 6-6 6" />
                   </svg>
                 </button>
               )}
-              {inlineVideo && (
+              {canBrowse && inlineVideo && (
                 <button
                   type="button"
                   aria-controls={`${panelId}-visual`}
