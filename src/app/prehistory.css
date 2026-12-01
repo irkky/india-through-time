@@ -743,21 +743,67 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  flex-wrap: wrap;
+  gap: 4px 0;
   flex-shrink: 0;
   padding: 4px 8px;
   border-top: 1px solid #e3cba622;
   font-size: 11px;
 }
 .exhibit-media-controls button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
   min-width: 44px;
   min-height: 44px;
-  padding: 4px 8px;
-  border: 1px solid #e3cba655;
-  border-radius: 8px;
-  color: var(--event-foreground, #fff4dd);
-  background: #102022b3;
+  padding: 4px 12px;
+  border: 1px solid var(--event-accent, #e2bc76);
+  border-radius: 9px;
+  color: #17231f;
+  background: var(--event-accent, #e2bc76);
+  font-weight: 600;
   cursor: pointer;
+}
+.exhibit-media-controls button[aria-label] {
+  width: 44px;
+  padding: 0;
+  border-color: color-mix(in srgb, var(--event-accent) 50%, transparent);
+  color: var(--event-accent, #e2bc76);
+  background: #1b2c27;
+}
+.exhibit-media-controls button:first-child[aria-label] {
+  border-radius: 9px 0 0 9px;
+}
+.exhibit-media-controls span + button[aria-label] {
+  border-radius: 0 9px 9px 0;
+}
+.exhibit-media-controls button + span {
+  display: grid;
+  place-items: center;
+  align-self: stretch;
+  padding-inline: 6px;
+  border-block: 1px solid color-mix(in srgb, var(--event-accent) 50%, transparent);
+  background: #1b2c27;
+}
+.exhibit-media-controls button:not([aria-label]) {
+  margin-inline-start: 8px;
+}
+.exhibit-media-controls svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@media (hover: hover) {
+  .exhibit-media-controls button:hover {
+    filter: brightness(1.15);
+    box-shadow: 0 0 0 1px var(--event-accent, #e2bc76);
+  }
 }
 .exhibit-media-controls button:focus-visible {
   outline: 2px solid var(--event-accent, #e2bc76);
@@ -1570,13 +1616,6 @@ html:has(.reading-dialog[open]) {
 .story-steps .exhibit-point:hover,
 .story-steps .exhibit-point:focus-visible {
   text-decoration: underline;
-}
-.exhibit-media-controls button {
-  background: transparent;
-  box-shadow: none;
-  border-color: transparent;
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 .story-exhibit .exhibit-figure {
   border: 1px solid color-mix(in srgb, var(--event-accent) 52%, transparent);

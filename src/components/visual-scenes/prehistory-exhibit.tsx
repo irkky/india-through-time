@@ -322,7 +322,9 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
                   aria-controls={`${panelId}-visual`}
                   onClick={() => browseImage(-1)}
                 >
-                  ←
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m14 6-6 6 6 6" />
+                  </svg>
                 </button>
               )}
               <span role="status" aria-live="polite">
@@ -341,7 +343,9 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
                   aria-controls={`${panelId}-visual`}
                   onClick={() => browseImage(1)}
                 >
-                  →
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m10 6 6 6-6 6" />
+                  </svg>
                 </button>
               )}
               {inlineVideo && (
@@ -357,6 +361,16 @@ export function PrehistoryExhibit({ event }: { readonly event: TimelineDisplayEv
                     }
                   }}
                 >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    {showPhoto ? (
+                      <path d="m8 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+                    ) : (
+                      <>
+                        <rect x="3" y="4" width="18" height="16" rx="3" />
+                        <path d="m4 17 6-6 4 4 3-3 4 4" />
+                      </>
+                    )}
+                  </svg>
                   {showPhoto ? "Watch video" : "View images"}
                 </button>
               )}
