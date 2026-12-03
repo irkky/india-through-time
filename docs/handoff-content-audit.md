@@ -6,11 +6,11 @@ the current compiled catalogue has no verified gallery image, or when an existin
 provenance/reuse metadata. Do not remove an item until its source, historical context and reuse
 status have been checked.
 
-## C01 — Events without a verified gallery (82)
+## C01 — Events without a verified gallery (81)
 
-### Prehistoric India (2)
+### Prehistoric India (1)
 
-`kayatha-culture`, `inamgaon-settlement`
+`kayatha-culture`
 
 ### Classical & Medieval India (3)
 
@@ -140,3 +140,10 @@ Karamnasa basin. The following research requests remain open.
   Start with [Indian Archaeology 1957–58, Plate XXXII C](https://assets.ctfassets.net/l47hkrce4wip/7hwUnlL30uTG6PjPdE21n0/31f4f2c39cb0078abfe513173e38ba16/013_Indian_Archaeology_A_Review_1957-58.pdf#page=158).
 - `ADD_NAVDATOLI_CROP_SAMPLES` — Obtain a rights-cleared charred crop plate or sample table,
   with taxon, sub-period, sample context and the identification method.
+
+## Section 35 follow-up evidence
+
+- `ADD_INAMGAON_HOUSES_AND_POTTERY` — Obtain phase-labelled excavation plans or photographs
+  and a pottery plate with permission from the rights holder. Record the house number,
+  trench or layer, scale and publication reference. Start with
+  [Deccan College's Early and Late Jorwe house photographs](https://ignca.gov.in/Asi_data/57533.pdf#page=80).

@@ -327,23 +327,47 @@ export const chalcolithicEvents: readonly HistoricalEvent[] = [
     approximateDate: true,
     contentStatus: "researched",
     description:
-      "Excavations at Inamgaon in Maharashtra exposed a substantial Chalcolithic settlement beside the Ghod River. Surviving house plans make it possible to study how its inhabitants organised domestic space.",
+      "On the right bank of the Ghod River, excavators uncovered house floors, hearths, storage features and burials from successive occupations. An Early Jorwe room had a clay hearth in a central depression. A Late Jorwe house yielded jars containing charred grain.",
     significance:
-      "Later regional prehistory continued after the rise of Indus cities elsewhere in the subcontinent.",
+      "House plans and finds show how people used domestic space in a farming settlement of the western Deccan. Inamgaon continued through regional Chalcolithic phases after the great Indus cities had declined.",
     categories: ["settlement", "architecture", "chalcolithic"],
-    regions: ["Maharashtra, India"],
+    regions: ["Ghod River valley, Pune district, Maharashtra"],
     archaeologicalSites: [{ id: "inamgaon", name: "Inamgaon" }],
     people: [],
     relatedEvents: ["balathal-ahar-banas"],
-    sources: [sources.inamgaon],
+    sources: [
+      sources.inamgaon,
+      sources.inamgaonEarlyHouses,
+      sources.inamgaonLateHouses,
+      sources.inamgaonEnamel,
+    ],
     citations: [
       { sourceId: sources.inamgaon.id, locator: "Opening chronology and settlement description" },
+      {
+        sourceId: sources.inamgaonEarlyHouses.id,
+        locator: "Excavation 52: Early Jorwe room complex and pit-silo",
+      },
+      {
+        sourceId: sources.inamgaonLateHouses.id,
+        locator: "Excavation 53: Late Jorwe Houses 129 and 130",
+      },
+      {
+        sourceId: sources.inamgaonEnamel.id,
+        locator: "Section 2.1, Table 3: site chronology; Figures 2 and 3",
+      },
     ],
     interpretationNotes: [
       {
         kind: "uncertainty",
-        text: "The approximate 1600–700 BCE span follows the excavation account's overall chronology. It includes different phases and is not a freshly calibrated model or the age of a single house.",
-        sourceIds: [sources.inamgaon.id],
+        text: "The approximate 1600–700 BCE span covers Malwa (c. 1600–1400 BCE), Early Jorwe (c. 1400–1000 BCE) and Late Jorwe (c. 1000–700 BCE) in the published site sequence. These are phase ranges. Individual houses and finds need their own excavation contexts.",
+        sourceIds: [sources.inamgaon.id, sources.inamgaonEnamel.id],
+      },
+    ],
+    contentNeeds: [
+      {
+        tag: "ADD_INAMGAON_HOUSES_AND_POTTERY",
+        instruction:
+          "Obtain rights-cleared, phase-labelled house plans or excavation photographs and a pottery plate. Start with Deccan College's Early and Late Jorwe photographs in Puratattva No. 7, Plate IX. Record the structure, trench or layer, scale and reuse permission.",
       },
     ],
   },

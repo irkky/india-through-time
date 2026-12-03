@@ -387,5 +387,53 @@
     "reviewedOn": "2026-11-10",
     "sha256": "580901e7b3a152e8aa9ef2856d6e0837014cba76ab3cf999ea8031db3aefebe9",
     "eventIds": ["sandhav-coastal-occupation"]
+  },
+  {
+    "src": "/assets/images/prehistoric_india/researched/inamgaon-early-jorwe-room.png",
+    "title": "Inamgaon · an Early Jorwe room and hearth",
+    "category": "Teaching example",
+    "alt": "Scale diagram of an 8.40 by 5.40 metre room with a 1.65 metre hearth depression in the centre.",
+    "caption": "An original diagram based on measurements from the 1974–75 excavation report. A clay hearth lay in a central depression in the 8.40 by 5.40 metre room. The drawing shows the reported dimensions and the central feature. It leaves out the postholes, walls of adjoining rooms and other details of the excavated complex.",
+    "credit": "India Through Time, from Archaeological Survey of India, Indian Archaeology 1974–75, excavation 52",
+    "sourceUrl": "https://indike.org/pramana/inp.archaeology.iar.1974-75.c4.s9.t5",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "origin": "original",
+    "modifications": "Original scale diagram based on the published room and depression dimensions. No published plan artwork reproduced.",
+    "reviewedOn": "2026-12-03",
+    "sha256": "fc4417d4004e4f9d079a1900100117ff8ecbd1cce48fbd4a33a931d9fad24357",
+    "eventIds": ["inamgaon-settlement"]
+  },
+  {
+    "src": "/assets/images/prehistoric_india/researched/inamgaon-location-map.jpg",
+    "title": "Inamgaon · location in Shirur",
+    "alt": "Map of Pune district highlighting Shirur and marking Inamgaon east of Pune.",
+    "caption": "Figure 3 marks Inamgaon in Shirur, in the eastern part of Pune district. The boundaries are modern. The map locates the site discussed in the study.",
+    "category": "Map",
+    "credit": "Sangeeta Mahajan et al., Data in Brief 40 (2022), 107711",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8717445/",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "downloadUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8717445.1/gr3.jpg",
+    "modifications": "Original publisher figure from the NIH open-access archive. No changes.",
+    "reviewedOn": "2026-12-03",
+    "sha256": "f557b8f54b556f12f5453bf60e19e66bb4ad0c22be47374b78261c0df416e1dd",
+    "eventIds": ["inamgaon-settlement"]
+  },
+  {
+    "src": "/assets/images/prehistoric_india/researched/inamgaon-enamel-isotopes.jpg",
+    "title": "Inamgaon · evidence preserved in tooth enamel",
+    "alt": "Chart with blue carbon-isotope and red oxygen-isotope measurements for fifteen Inamgaon tooth samples.",
+    "caption": "Figure 2 shows carbon and oxygen isotope values for 15 teeth that yielded measurements. These are individual samples across the site sequence. Evaluating diet or drinking water requires context for each sample.",
+    "category": "Illustration",
+    "credit": "Sangeeta Mahajan et al., Data in Brief 40 (2022), 107711",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8717445/",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "downloadUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8717445.1/gr2.jpg",
+    "modifications": "Original publisher figure from the NIH open-access archive. No changes.",
+    "reviewedOn": "2026-12-03",
+    "sha256": "d7a895cc66003b0aedbab6a2a3b7dc184e708cc2690528e4327d2619bc0621db",
+    "eventIds": ["inamgaon-settlement"]
   }
 ]

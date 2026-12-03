@@ -281,7 +281,7 @@ module.exports = async function checkExhibitMedia({
         );
       }
     }
-    assert.equal(galleryCount, 171);
+    assert.equal(galleryCount, 172);
     assert.equal(sourceOnlyVideoCount, 2);
     assert.equal(testedEmbedEras.size, 8);
     console.log(

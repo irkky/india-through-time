@@ -18,6 +18,26 @@ export const prehistorySources = {
     publisher: "Deccan College; archived by IGNCA",
     url: "https://ignca.gov.in/Asi_data/63860.pdf",
   },
+  inamgaonEarlyHouses: {
+    id: "asi-inamgaon-1974-75",
+    title: "Excavation at Inamgaon, District Pune, 1974–75",
+    publisher: "Archaeological Survey of India, Indian Archaeology 1974–75: A Review",
+    url: "https://indike.org/pramana/inp.archaeology.iar.1974-75.c4.s9.t5",
+  },
+  inamgaonLateHouses: {
+    id: "asi-inamgaon-1982-83",
+    title: "Excavation at Inamgaon, District Pune, 1982–83",
+    publisher: "Archaeological Survey of India, Indian Archaeology 1982–83: A Review",
+    url: "https://nmma.nic.in/nmma/NAS1/nmma_doc/IAR/Indian%20Archaeology%201982-83%20A%20Review.pdf#page=72",
+  },
+  inamgaonEnamel: {
+    id: "mahajan-inamgaon-enamel",
+    title: "Human tooth enamel carbon and oxygen stable isotope dataset from Chalcolithic Inamgaon",
+    author: "Sangeeta Mahajan et al.",
+    publisher: "Data in Brief 40, 107711",
+    publicationYear: 2022,
+    url: "https://doi.org/10.1016/j.dib.2021.107711",
+  },
   narmada: {
     id: "patnaik-narmada",
     title:

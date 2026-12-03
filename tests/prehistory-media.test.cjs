@@ -16,7 +16,7 @@ const manifest = require("../docs/prehistory-media-manifest.json");
 test("prehistoric media stays attached to documented sites with intact local originals", () => {
   const events = prehistoricIndiaEra.periods.flatMap((period) => period.events);
   assert.equal(events.length, 24);
-  assert.equal(manifest.length, 25);
+  assert.equal(manifest.length, 28);
   assert.deepEqual(Object.keys(prehistoryGalleries).sort(), [
     "bagor-mesolithic",
     "balathal-ahar-banas",
@@ -27,6 +27,7 @@ test("prehistoric media stays attached to documented sites with intact local ori
     "gufkral-aceramic",
     "harappa-kot-diji-phase",
     "harappa-ravi-phase",
+    "inamgaon-settlement",
     "jwalapuram-rockshelter",
     "jwalapuram-toba",
     "kayatha-culture",
@@ -133,6 +134,10 @@ test("prehistoric media stays attached to documented sites with intact local ori
     ],
   );
   assert.match(navdatoli[2].caption, /1300 BCE.*later.*1700–1500 BCE/);
+  assert.deepEqual(
+    prehistoryGalleries["inamgaon-settlement"].map((image) => image.src.split("/").at(-1)),
+    ["inamgaon-early-jorwe-room.png", "inamgaon-location-map.jpg", "inamgaon-enamel-isotopes.jpg"],
+  );
 });
 
 test("prehistoric records expose sourced evidence notes and only unresolved image requests", () => {
@@ -168,4 +173,7 @@ test("prehistoric records expose sourced evidence notes and only unresolved imag
     navdatoli.contentNeeds.map((need) => need.tag),
     ["ADD_NAVDATOLI_EXCAVATION_PLATE", "ADD_NAVDATOLI_CROP_SAMPLES"],
   );
+  const inamgaon = events.find((event) => event.id === "inamgaon-settlement");
+  assert.deepEqual(inamgaon.imageNeeds, []);
+  assert.ok(inamgaon.contentNeeds.some((need) => need.tag === "ADD_INAMGAON_HOUSES_AND_POTTERY"));
 });

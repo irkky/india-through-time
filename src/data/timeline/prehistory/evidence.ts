@@ -95,8 +95,7 @@ export const prehistoryEvidence: Readonly<Record<string, readonly [string, strin
     "The Mound 4 excavators recorded at least eight floor levels. In two instances, round huts replaced oblong structures at lower levels, so the footprints should not be read as one village plan. The report distinguishes four sub-periods using changes in pottery and floor construction. Charred grains document crops, while bones of domestic animals and wild deer point to herding and hunting alongside cultivation. These finds cannot establish how large the harvest was or how much each activity contributed to the diet. The goblet shown here is catalogued to around 1300 BCE, later than the timeline interval.",
   ],
   "inamgaon-settlement": [
-    "Inamgaon includes several occupation phases. House plans, burials and craft evidence must keep their phase labels so that changes within the settlement are visible rather than compressed into one timeless village reconstruction.",
-    "Add a permitted Deccan College excavation plan and pottery plate from Inamgaon, distinguishing Malwa, Early Jorwe and Late Jorwe contexts. Include scale, figure number and reuse permission.",
+    "Excavators recorded five large postholes in the Early Jorwe room with the central hearth. In the upper Late Jorwe levels, they found a large rectangular house and a small circular hut nearby. House shape varied within the settlement, so a round or rectangular footprint alone cannot establish when a household lived there or how mobile its occupants were. The enamel study reports measurements from 15 tooth samples. Those measurements provide a separate line of evidence for investigating diet and drinking water.",
   ],
 };
 

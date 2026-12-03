@@ -39,6 +39,12 @@ const publications = {
     "CC BY 4.0",
     by,
   ],
+  inamgaonStudy: [
+    "Sangeeta Mahajan et al., Data in Brief 40 (2022), 107711",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8717445/",
+    "CC BY 4.0",
+    by,
+  ],
   mehrgarh: [
     "Mutin et al. (2025), Scientific Reports",
     "https://www.nature.com/articles/s41598-025-92621-5",
@@ -152,6 +158,36 @@ const navdatoliGoblet = {
 
 /** Published evidence and labelled teaching visuals. Shared assets retain their date scope. */
 export const prehistoryGalleries: Readonly<Record<string, readonly PrehistoryGalleryImage[]>> = {
+  "inamgaon-settlement": [
+    {
+      src: root + "inamgaon-early-jorwe-room.png",
+      title: "Inamgaon · an Early Jorwe room and hearth",
+      category: "Teaching example",
+      alt: "Scale diagram of an 8.40 by 5.40 metre room with a 1.65 metre hearth depression in the centre.",
+      caption:
+        "An original diagram based on measurements from the 1974–75 excavation report. A clay hearth lay in a central depression in the 8.40 by 5.40 metre room. The drawing shows the reported dimensions and the central feature. It leaves out the postholes, walls of adjoining rooms and other details of the excavated complex.",
+      credit:
+        "India Through Time, from Archaeological Survey of India, Indian Archaeology 1974–75, excavation 52",
+      sourceUrl: "https://indike.org/pramana/inp.archaeology.iar.1974-75.c4.s9.t5",
+      license: "CC0 1.0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    },
+    plate(
+      "inamgaon-location-map.jpg",
+      "inamgaonStudy",
+      "Inamgaon · location in Shirur",
+      "Map of Pune district highlighting Shirur and marking Inamgaon east of Pune.",
+      "Figure 3 marks Inamgaon in Shirur, in the eastern part of Pune district. The boundaries are modern. The map locates the site discussed in the study.",
+      "Map",
+    ),
+    plate(
+      "inamgaon-enamel-isotopes.jpg",
+      "inamgaonStudy",
+      "Inamgaon · evidence preserved in tooth enamel",
+      "Chart with blue carbon-isotope and red oxygen-isotope measurements for fifteen Inamgaon tooth samples.",
+      "Figure 2 shows carbon and oxygen isotope values for 15 teeth that yielded measurements. These are individual samples across the site sequence. Evaluating diet or drinking water requires context for each sample.",
+    ),
+  ],
   "singi-talav-acheulian": [singiTools, singiSection],
   "dhaba-toba-sequence": [
     {
