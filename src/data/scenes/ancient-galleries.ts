@@ -300,12 +300,37 @@ const images: Record<string, PrehistoryGalleryImage> = {
     category: "Artefact",
     alt: "Sanskrit manuscript leaf in Devanagari with marginal annotations",
     caption:
-      "A later written witness: this copy is dated 1865 CE (1922 Vikram Samvat) in the photograph record. Photographed 24 October 2018. It illustrates manuscript transmission, not the date of the ancient work's composition or an identified passage translation.",
-    credit: "Ms Sarah Welch",
+      "A Sanskrit copy dated 1865 CE (1922 Vikram Samvat) in the image record. The record identifies the Lalchand Research Library in Chandigarh as the holding collection. Photographed on 24 October 2018. The seed dialogue is cited separately because the photographed passage has not been identified.",
+    credit: "Ms Sarah Welch, Wikimedia Commons; manuscript held by Lalchand Research Library",
     license: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     sourceUrl:
       "https://commons.wikimedia.org/wiki/File:Chandogya_Upanishad_sample_i%2C_Samaveda%2C_Sanskrit%2C_Devanagari_script%2C_1865_CE_manuscript.jpg",
+  },
+  "chandogya-banyan-fruit.jpg": {
+    src: "/assets/images/ancient_india/researched/chandogya-banyan-fruit.jpg",
+    title: "Banyan fruit: the Chandogya's seed analogy",
+    category: "Site photograph",
+    alt: "Three yellow banyan figs on a branch framed by broad green leaves",
+    caption:
+      "Banyan fruit (Ficus benghalensis) photographed at Buxa Fort, West Bengal, on 27 February 2018. In Chandogya Upanishad 6.12, Uddalaka asks Shvetaketu to open a fruit and then split one of its tiny seeds. The modern photograph shows the fruit used in the analogy. Resized from the original.",
+    credit: "Rohit Naniwadekar, Wikimedia Commons",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Ficus_benghalensis_fruits_P1140726_01.jpg",
+  },
+  "brihadaranyaka-manuscript-1865.jpg": {
+    src: "/assets/images/ancient_india/researched/brihadaranyaka-manuscript-1865.jpg",
+    title: "Brihadaranyaka Upanishad: an 1865 CE copy",
+    category: "Artefact",
+    alt: "Devanagari text in dark ink between ruled red borders on a tan manuscript leaf",
+    caption:
+      "A Devanagari manuscript leaf from the Lalchand Research Library, Chandigarh, dated 1865 CE in the image record and photographed on 23 October 2018. The record identifies passages 1.3.1–4 and the start of 1.3.5. Maitreyi's dialogue comes later in the work, at 2.4.",
+    credit: "Ms Sarah Welch, Wikimedia Commons; manuscript held by Lalchand Research Library",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Brihadaranyaka_Upanishad_verses_1.3.1_to_1.3.4%2C_Shatapatha_Brahmana%2C_Shukla_Yajurveda%2C_Sanskrit%2C_Devanagari.jpg",
   },
 };
 export const ancientGalleries: Readonly<Record<string, readonly PrehistoryGalleryImage[]>> = {
@@ -640,5 +665,9 @@ export const ancientGalleries: Readonly<Record<string, readonly PrehistoryGaller
     images["aitareya-brahmana-ms-2164.jpg"]!,
     images["panjal-agnicayana-altar-2011.jpg"]!,
   ],
-  "early-upanishads": [images["chandogya-manuscript.jpg"]!],
+  "early-upanishads": [
+    images["chandogya-manuscript.jpg"]!,
+    images["chandogya-banyan-fruit.jpg"]!,
+    images["brihadaranyaka-manuscript-1865.jpg"]!,
+  ],
 };

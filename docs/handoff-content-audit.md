@@ -169,3 +169,10 @@ Karamnasa basin. The following research requests remain open.
   plan or crop-remains plate from a dated northern Indian excavation. Give the site,
   trench or sample, layer, dating basis and publication reference. Describe what the
   evidence can establish about land use without assigning a textual or political identity to the site.
+
+## Section 39 follow-up evidence
+
+- `ADD_UPANISHAD_DIALOGUE_FOLIO` — Locate a rights-cleared manuscript leaf showing
+  Chandogya 6.12 or Brihadaranyaka 2.4. Supply the holding institution, shelfmark,
+  folio number, copy date if known, and a transcription identifying the passage.
+  The event includes the public-domain Max Müller translations of both dialogues.

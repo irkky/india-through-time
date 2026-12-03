@@ -52,8 +52,7 @@ const notes: Record<string, readonly [account: string, imageRequest?: string]> =
     "The Sonkh bowl comes from an archaeological tradition that overlaps the timeline's date range. The Aitareya Brahmana manuscript is a copy from about 1827 CE that shows how ritual texts were preserved in writing. The Panjal photograph shows how one community built an altar in 2011. Each source answers a different question about objects, texts or performance.",
   ],
   "early-upanishads": [
-    "The photographed Chandogya manuscript is a copy dated 1865 CE in its image record, many centuries later than the text's ancient composition. The material object and the philosophical work therefore have different histories. A separate University of Pennsylvania catalogue offers another manuscript witness; neither should be assigned the timeline's 700-500 BCE range as its physical date.",
-    "Add a cited translation of a specific Chandogya or Brihadaranyaka dialogue with section numbers, translator and reuse rights. Identify the photographed folio before associating it with that passage.",
+    "The two manuscript photographs show copies dated 1865 CE in their image records. The University of Pennsylvania catalogue offers another witness to the Chandogya. The banyan photograph gives a close look at the object in the seed analogy. To read the two dialogues, use the cited passages below.",
   ],
   "painted-grey-ware": [
     "Compare the shape of the Sonkh bowl with the painted motifs on the British Museum fragments. Use the map to see where the wares have been reported, then turn to the excavation reports to check how they were found. A shared map location could represent objects from different layers. Only the recorded positions of those finds can show whether they occurred together in a deposit.",
@@ -161,6 +160,20 @@ export function enrichAncientEvent(event: HistoricalEvent): HistoricalEvent {
               title: "Read a royal consecration formula",
               text: "In Shatapatha Brahmana 5.3.3.12, the ritual speaker presents the ruler to the people and adds, “Soma is the king of us Brahmans!” (Julius Eggeling, 1894, p. 72, public-domain translation.) The formula distinguishes the ruler's authority from the ritual standing claimed for Brahmins. It is an instruction for a ceremony.",
               sourceIds: ["eggeling-shatapatha-royal-consecration", "ignca-shatapatha"],
+            },
+          ]
+        : []),
+      ...(event.id === "early-upanishads"
+        ? [
+            {
+              title: "Shvetaketu and the banyan seed",
+              text: "Chandogya Upanishad 6.12.1–3. Shvetaketu splits a tiny seed and says he can see nothing inside. His father asks him to consider “that subtile essence which you do not perceive there” and connects it to the self. F. Max Müller, public-domain translation, 1879, p. 104.",
+              sourceIds: ["muller-chandogya-seed"],
+            },
+            {
+              title: "Maitreyi's question about wealth",
+              text: "Brihadaranyaka Upanishad 2.4.1–5. When Yajnavalkya proposes dividing his property, Maitreyi asks whether wealth could make her immortal: “should I be immortal by it?” He answers that wealth cannot give immortality. She asks to be taught what he knows, and the dialogue turns to the self. F. Max Müller, public-domain translation, 1884, pp. 108–110.",
+              sourceIds: ["muller-brihadaranyaka-maitreyi"],
             },
           ]
         : []),

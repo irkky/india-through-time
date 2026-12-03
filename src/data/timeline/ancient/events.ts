@@ -412,21 +412,25 @@ export const vedicEvents = [
     region: "Northern South Asia; later Vedic intellectual traditions",
     scope: "Approximate range for early prose Upanishads, overlapping the following era.",
     description:
-      "Early Upanishads explore self, ultimate reality, action and knowledge through teaching and debate. The Brihadaranyaka and Chandogya belong to an early group generally placed around 700-500 BCE.",
+      "Early prose Upanishads use dialogue to ask what the self is and what can be known about reality. In the Chandogya, Uddalaka asks his son Shvetaketu to split a tiny banyan seed. In the Brihadaranyaka, Maitreyi asks Yajnavalkya whether wealth could make her immortal.",
     significance:
-      "These works contain multiple voices and arguments rather than one uniform philosophical system. Their enquiries continued alongside ritual traditions and later religious movements.",
+      "The seed exercise uses an everyday object to ask how an unseen essence might underlie what we can see. Maitreyi's question turns a discussion of inheritance into an inquiry about knowledge of the self. These are two approaches within a wider tradition of teaching and debate alongside Vedic ritual.",
     limits:
-      "The texts were composed and transmitted in layers; dialogue characters are not automatically securely dated biographies. The range extends beyond 600 BCE, deliberately showing overlap with Second Urbanization & Empires.",
-    sources: [[s.upanishads, "Section 1, chronology; Sections 2-3, philosophy and self"]],
+      "The timeline's approximate 700–500 BCE range is a guide to the early prose texts. Their layers and the dialogues within them cannot all be dated precisely. The surviving copies shown here document later transmission. The date range overlaps the Second Urbanization & Empires era.",
+    sources: [
+      [s.upanishads, "Section 1, chronology; Sections 2–3, philosophy and self"],
+      [s.earlyUpanishadsEdition, "Introduction and critical editions of both early prose texts"],
+      [s.chandogyaSeed, "6.12.1–3, the banyan seed (Müller, p. 104)"],
+      [
+        s.brihadaranyakaMaitreyi,
+        "2.4.1–5, wealth, immortality and knowledge of the self (Müller, pp. 108–110)",
+      ],
+    ],
     related: ["rigvedic-oral-traditions", "later-vedic-societies", "mahajanapadas"],
     needs: [
       [
-        "ADD_TRANSLATION",
-        "Add a rights-cleared excerpt from Brihadaranyaka or Chandogya with precise passage and translator.",
-      ],
-      [
-        "OPTIONAL_MANUSCRIPT",
-        "A manuscript image must carry its actual later date, holding institution and licence.",
+        "ADD_UPANISHAD_DIALOGUE_FOLIO",
+        "Add a rights-cleared manuscript image showing Chandogya 6.12 or Brihadaranyaka 2.4, with the exact folio, shelfmark, holding institution and a transcription identifying the passage.",
       ],
     ],
   }),

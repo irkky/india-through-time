@@ -23,7 +23,7 @@ modern national boundaries are not projected into ancient history.
 | Rigveda                       | MS 2097, Devī Sūkta folio and a 2014 photograph of Vedic chanting        | Permission-cleared embedded recitation with performer, verse and translation |
 | Painted Grey Ware             | Sonkh bowl, British Museum sherds and a pottery findspot map             | Rights-cleared excavation plate or measured section with layer and scale     |
 | Later Vedic societies         | Sonkh bowl, Aitareya Brahmana MS 2164 and Panjal altar construction      | Rights-cleared settlement plan or crop-remains plate with dated context      |
-| Early Upanishads              | Chandogya manuscript copy dated 1865 CE                                  | Identified passage and rights-cleared translation tied to a specific folio   |
+| Early Upanishads              | Chandogya and Brihadaranyaka manuscript leaves; banyan fruit              | Rights-cleared folio showing either cited dialogue                          |
 
 Where a record has a visual placeholder, its `IMAGE_<EVENT_ID>` tag gives the requirements
 in the evidence viewer and reading mode. Collection checklists retain more specialised requests.

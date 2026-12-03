@@ -9,7 +9,7 @@ const { ancientExhibitPresentations } = require("../src/data/scenes/ancient-exhi
 const manifest = require("../docs/ancient-media-manifest.json");
 
 test("ancient galleries retain authentic assets, attribution and valid scroll stages", () => {
-  assert.equal(manifest.length, 22);
+  assert.equal(manifest.length, 24);
   assert.equal(Object.keys(ancientGalleries).length, 15);
   for (const item of manifest) {
     const bytes = fs.readFileSync(`public${item.src}`);
@@ -77,6 +77,9 @@ test("all fifteen ancient records retain sourced notes and precise remaining evi
       assert.ok(
         event.contentNeeds.some((need) => need.tag === "ADD_LATER_VEDIC_SETTLEMENT_EVIDENCE"),
       );
+    } else if (event.id === "early-upanishads") {
+      assert.equal(event.imageNeeds, undefined);
+      assert.ok(event.contentNeeds.some((need) => need.tag === "ADD_UPANISHAD_DIALOGUE_FOLIO"));
     } else {
       assert.ok(event.imageNeeds[0].instruction.length > 80);
     }
