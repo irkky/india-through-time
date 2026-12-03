@@ -1,7 +1,7 @@
 # Second Urbanization & Empires: media and evidence
 
 Research and integration began **28 October 2026**. The chapter retains its **17 records** and
-chronology, with **26 distinct local images**, including **19 additions**, and **64 detailed
+chronology, with **28 distinct local images**, including **21 additions**, and **66 detailed
 reading sections**. Every record now has a relevant gallery. Several photographs deliberately
 serve more than one theme; their captions keep the scope of that comparison explicit.
 
@@ -16,7 +16,7 @@ resolve missing stratigraphy, dates, translations or measurements.
 | Cities, fields and workshops | Sonkh sherd, Rajghat site photograph and pottery findspot map            | Rights-cleared excavation plate with layer, scale and dating basis      |
 | Magadha                      | Rajgir wall, Waddell plan, Bulandi Bagh timbers and Kumrahar pillar      | Rights-cleared plan locating dated pre-Mauryan deposits                 |
 | Mahavira and Jain traditions | Preaching scene, marble tirthankara and complete Kalpa Sutra palm leaf    | Acaranga I.4.1 folio with a transcription matched to the translation      |
-| Taxila                       | Bhir Mound photograph, December 2008                                    | Measured Bhir plan and building phases; not Sirkap                      |
+| Taxila                       | Bhir Mound photograph, archival excavation view and coin-hoard plate    | Rights-cleared Bhir plan with separately identified building phases      |
 | Buddha and early sangha      | Met eleventh-century sermon sculpture; SN 56.11 reading                 | Secure early Buddhist archaeological sequence                           |
 | Punch-marked money           | Existing teaching specimen and Gandhara bent-bar museum photograph      | Accession, mass, both sides and date for a securely catalogued specimen |
 | Alexander at Taxila          | Bhir landscape, not a battle reconstruction                             | Scholarly itinerary distinguishing visits, battles and uncertain routes |
@@ -30,7 +30,7 @@ resolve missing stratigraphy, dates, translations or measurements.
 | Lumbini                      | Existing pillar view and inscription close-up                           | Full inscription record with aligned transcription                      |
 | After the Mauryas            | Sanchi reused to illustrate continued building activity                 | Separately dated regional maps and successor evidence                   |
 
-The tags document what remains to add. Sections 40–43 have follow-ups in the content audit.
+The tags document what remains to add. Sections 40–44 have follow-ups in the content audit.
 Fulfilled requests were revised to specify what is still missing. The new interior photo shows
 Sudama's surface finish, not its full spatial arrangement. Lumbini's curved inscription photo
 does not show every line in full.
@@ -38,7 +38,7 @@ does not show every line in full.
 ## Research sources and interpretation
 
 - [Taxila, UNESCO](https://whc.unesco.org/en/list/139/) and the
-  [Bhir protected-site record](https://doam.gov.pk/public/sites/9752) distinguish the earlier
+  [Bhir protected-site record](https://doam.gov.pk/public/heritage-sites/714) distinguish the earlier
   Bhir settlement from later Sirkap. No university building is identified from the photograph.
 - [Kumhrar, Government of Bihar](https://tourism.bihar.gov.in/en/destinations/patna/kumrahar-puratav-park)
   describes the pillared hall separately from the later monastery-hospital. Its differing

@@ -123,18 +123,18 @@ export const empireEntries: readonly Entry[] = [
     end: 300,
     region: "Taxila, present-day Pakistan",
     description:
-      "Bhir Mound preserves an early historic settlement at Taxila with house foundations and irregular streets. UNESCO places its probable beginnings in the sixth century BCE, in an Achaemenid setting.",
+      "Bhir Mound preserves Taxila's earliest known historic city, with stone house foundations and irregular lanes. UNESCO places its probable beginnings around the sixth century BCE and associates them with the Achaemenid period.",
     significance:
-      "The northwest connected the subcontinent with Iranian and Central Asian worlds. Taxila is a succession of settlements rather than one unchanged city.",
+      "Taxila linked the northwestern subcontinent with regions beyond the Indus. Storage jars, beads and metalwork show activity within the settlement. Coins of different origins found together at Bhir Mound show that money circulated across regions.",
     limits:
-      "The later grid-plan city of Sirkap must not illustrate sixth-century Bhir as if they were contemporary. The Achaemenid founding attribution remains qualified.",
-    scope: "Early historic Bhir phase; not the whole chronology of Taxila.",
+      "Bhir Mound contains several building phases, and its founders cannot be identified from the visible walls. Sirkap's regular street plan belongs to a later city at a separate site.",
+    scope: "This entry focuses on early historic Bhir Mound. Occupation continued after 300 BCE.",
     source: "taxila",
     locator: "Outstanding Universal Value: Bhir and Sirkap",
     related: ["alexander-taxila", "early-punchmarked-money"],
     diagram: "network",
     visualTitle: "Connections across the northwest",
-    need: "ADD_BHIR_PLAN: licensed Bhir Mound plan or photograph, explicitly distinguished from Sirkap.",
+    need: "ADD_BHIR_PHASE_PLAN: Add a rights-cleared measured plan of Bhir Mound showing street and house identifiers, scale, north arrow, and which structures or trenches belong to each documented phase.",
   },
   {
     id: "buddha-early-sangha",

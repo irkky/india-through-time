@@ -29,6 +29,27 @@ export const empireSources = {
     publisher: "Department of Archaeology and Museums, Pakistan",
     url: "https://doam.gov.pk/public/sites/9752",
   },
+  bhirHeritage: {
+    id: "doam-bhir-heritage",
+    title: "Bhir Mound: settlement layout and recovered objects",
+    publisher: "Department of Archaeology and Museums, Pakistan",
+    url: "https://doam.gov.pk/public/heritage-sites/714",
+  },
+  bhirExcavations: {
+    id: "marshall-taxila-excavations-1930-34",
+    title: "Exploration at Taxila, 1930–34",
+    author: "John Marshall",
+    publisher: "Archaeological Survey of India, Annual Report 1930–31 to 1933–34",
+    url: "https://indike.org/pramana/inp.archaeology.asi-ar.1930-34.c14",
+  },
+  bhirHoard: {
+    id: "walsh-taxila-bhir-hoards",
+    title: "Punch-Marked Coins from Taxila",
+    author: "E. H. C. Walsh",
+    publicationYear: 1939,
+    publisher: "Archaeological Survey of India, Memoirs 59",
+    url: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Memoirs_of_the_archaeological_survey_of_India_no.59.pdf#page=12",
+  },
   coin: {
     id: "bm-punchmark-48",
     title: "Silver punch-marked coin, 1869,1203.48",

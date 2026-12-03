@@ -11,7 +11,7 @@ const notes: Readonly<Record<string, string>> = {
   "mahavira-jain-traditions":
     "The three works show how later Jain communities pictured preaching, meditation and monastic care for living beings. The painted assembly represents Mahavira. The marble figure is identified as probably Mahavira. The Patan palm leaf recounts his birth in its text and depicts the Jain monk Gautama in its illustration. Each object dates centuries after the period on the timeline.",
   "taxila-northwest":
-    "The photograph identifies Bhir Mound rather than Sirkap. Low walls and irregular spaces reveal an excavated settlement; their present appearance also reflects exposure and conservation. UNESCO's sequence distinguishes Bhir from the later planned city. The photograph is not evidence that a particular room was a classroom or a university building.",
+    "The modern and archival views both show Bhir Mound. Compare the foundations and irregular spaces, keeping excavation, exposure and conservation in mind. The separate coin plate documents a buried group of objects. The architecture and coins can answer different questions about the settlement and its connections.",
   "buddha-early-sangha":
     "The sculpture was made in Bihar, probably Nalanda, in the eleventh century CE, while its subject is the first sermon at Sarnath. The museum identifies the teaching gesture and records the sculptor Vijaka in the base inscription. Production place, depicted place and the period of the Buddha's teaching must remain distinct.",
   "early-punchmarked-money":
@@ -102,10 +102,6 @@ const resources: Readonly<
 };
 
 const pending: Readonly<Record<string, readonly [string, string]>> = {
-  "taxila-northwest": [
-    "ADD_BHIR_PHASE_PLAN",
-    "Bhir's photograph is included. Add a measured plan with street and house identifiers, phase boundaries, north arrow, scale and excavation-report reference; do not substitute the later Sirkap plan.",
-  ],
   "buddha-early-sangha": [
     "ADD_EARLY_BUDDHIST_SITE_SEQUENCE",
     "A later sermon sculpture and SN 56.11 reading link are included. Add a securely dated early Buddhist site sequence with excavation context, phase labels and scale; keep later images separate from lifetime evidence.",

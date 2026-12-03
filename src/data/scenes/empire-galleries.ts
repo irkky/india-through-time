@@ -112,6 +112,33 @@ const images: Record<string, PrehistoryGalleryImage> = {
     licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:BhirMound.JPG",
   },
+  "bhir-mound-excavations-east-1924-25.jpg": {
+    src: "/assets/images/empires/researched/bhir-mound-excavations-east-1924-25.jpg",
+    title: "Bhir Mound excavations, looking east",
+    category: "Site photograph",
+    alt: "Archival east-facing view of exposed low stone walls and irregular rooms with hills beyond",
+    caption:
+      "Bhir Mound, Taxila, in the Archaeological Survey of India's 1924–25 annual report, published in 1927. The photograph documents the remains exposed during excavation. Visible walls may belong to different building phases.",
+    credit:
+      "Archaeological Survey of India, annual report edited by J. F. Blakiston, via Wikimedia Commons",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Bhir_Mound_excavations_(looking_east).jpg",
+  },
+  "bhir-mound-1924-coin-hoard-plate.jpg": {
+    src: "/assets/images/empires/researched/bhir-mound-1924-coin-hoard-plate.jpg",
+    title: "Coins from the Bhir Mound hoard found in 1924",
+    category: "Artefact",
+    alt: "Archival plate of round coins, irregular punch-marked pieces and elongated silver bars",
+    caption:
+      "Selected coins from the hoard discovered at Bhir Mound in 1924, illustrated in the Archaeological Survey of India's 1924–25 annual report. The find included local punch-marked pieces and coins of Persian and Macedonian types. Coins buried together can have different minting dates. The latest identifiable issue gives the earliest possible date for burial.",
+    credit:
+      "Archaeological Survey of India, annual report edited by J. F. Blakiston, via Wikimedia Commons",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Bhir_Mound_coin_hoard_sample._Persian,_Greek_and_Indian_coinage.jpg",
+  },
   "nbpw-sonkh.jpg": {
     src: "/assets/images/empires/researched/nbpw-sonkh.jpg",
     title: "Northern Black Polished Ware from Sonkh",
@@ -359,7 +386,12 @@ export const empireGalleries: Readonly<Record<string, readonly PrehistoryGallery
     images["jain-tirthankara-meditation-met.jpg"]!,
     images["jain-gautama-palm-leaf-1279.jpg"]!,
   ],
-  "taxila-northwest": [...(legacyGalleries["taxila-northwest"] ?? []), images["bhir-mound.jpg"]!],
+  "taxila-northwest": [
+    ...(legacyGalleries["taxila-northwest"] ?? []),
+    images["bhir-mound.jpg"]!,
+    images["bhir-mound-excavations-east-1924-25.jpg"]!,
+    images["bhir-mound-1924-coin-hoard-plate.jpg"]!,
+  ],
   "buddha-early-sangha": [
     ...(legacyGalleries["buddha-early-sangha"] ?? []),
     images["buddha-sermon.jpg"]!,

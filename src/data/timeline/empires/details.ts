@@ -125,14 +125,26 @@ export const empireDetails: Readonly<Record<string, readonly Detail[]>> = {
     note(
       "Read a town through everyday remains",
       "Bhir's exposed houses are separated by irregular streets and lanes. The protected-site inventory records storage jars, pottery, terracotta toys, beads, metal objects and other domestic material. These finds make household activity visible alongside the better-known stories of rulers and armies.",
-      s.bhir,
+      s.bhirHeritage,
       "Description; recovered objects",
     ),
     note(
       "Keep the settlement phases separate",
-      "Bhir, Sirkap and Sirsukh are distinct settlement components of Taxila. An attractive photograph of Sirkap's planned streets cannot substitute for Bhir's earlier settlement. Images should name the mound and the feature shown, with a modern capture date and an independently sourced ancient phase.",
+      "Bhir's irregular lanes belong to the earlier historic settlement. UNESCO places the establishment of the fortified, grid-plan city of Sirkap in the second century BCE and identifies Sirsukh as a later Kushan city. The World Heritage property includes all three sites as well as the earlier mound at Saraikala.",
       s.taxila,
       "Outstanding Universal Value: settlement sequence",
+    ),
+    note(
+      "Read the excavations in layers",
+      "Marshall's account describes four successive layers at Bhir Mound. The deepest was especially difficult to date. Features such as soak-wells recur across layers, so the form of a single feature cannot date it by itself. The archival and modern photographs show the excavated settlement from two points in its modern history.",
+      s.bhirExcavations,
+      "Bhir Mound: age of the superimposed settlements",
+    ),
+    note(
+      "What the coin hoard can date",
+      "The 1924 find included local punch-marked coins and silver bars alongside coins of more distant origins. The youngest coin provides an earliest possible burial date. The coins may have circulated for different lengths of time, so the deposit cannot date the founding of Bhir Mound or identify the route a particular coin took.",
+      s.bhirHoard,
+      "Part I, the hoard found at Bhir Mound in 1924",
     ),
   ],
   "buddha-early-sangha": [

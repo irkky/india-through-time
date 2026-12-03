@@ -48,6 +48,38 @@
     "modifications": "No local edits; original or publisher/Commons-provided derivative as downloaded."
   },
   {
+    "src": "/assets/images/empires/researched/bhir-mound-excavations-east-1924-25.jpg",
+    "title": "Bhir Mound excavations, looking east",
+    "category": "Site photograph",
+    "alt": "Archival east-facing view of exposed low stone walls and irregular rooms with hills beyond",
+    "caption": "Bhir Mound, Taxila, in the Archaeological Survey of India's 1924–25 annual report, published in 1927. The photograph documents the remains exposed during excavation. Visible walls may belong to different building phases.",
+    "credit": "Archaeological Survey of India, annual report edited by J. F. Blakiston, via Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhir_Mound_excavations_(looking_east).jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bhir_Mound_excavations_%28looking_east%29.jpg",
+    "sha256": "6e997829a13604b3a93d7a2981986d42e8216b21666f477dd1b178a3ecf8605b",
+    "eventIds": ["taxila-northwest"],
+    "retrieved": "2026-12-03",
+    "modifications": "None; original archival scan via Wikimedia Commons."
+  },
+  {
+    "src": "/assets/images/empires/researched/bhir-mound-1924-coin-hoard-plate.jpg",
+    "title": "Coins from the Bhir Mound hoard found in 1924",
+    "category": "Artefact",
+    "alt": "Archival plate of round coins, irregular punch-marked pieces and elongated silver bars",
+    "caption": "Selected coins from the hoard discovered at Bhir Mound in 1924, illustrated in the Archaeological Survey of India's 1924–25 annual report. The find included local punch-marked pieces and coins of Persian and Macedonian types. Coins buried together can have different minting dates. The latest identifiable issue gives the earliest possible date for burial.",
+    "credit": "Archaeological Survey of India, annual report edited by J. F. Blakiston, via Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhir_Mound_coin_hoard_sample._Persian,_Greek_and_Indian_coinage.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Bhir_Mound_coin_hoard_sample._Persian%2C_Greek_and_Indian_coinage.jpg",
+    "sha256": "e6ea9f891197b7c55ed2317c279993007e6ad1b86874905420dacb15b0c0b265",
+    "eventIds": ["taxila-northwest"],
+    "retrieved": "2026-12-03",
+    "modifications": "Re-encoded as JPEG at original dimensions without cropping; the complete scanned plate and original caption are retained."
+  },
+  {
     "src": "/assets/images/empires/researched/nbpw-sonkh.jpg",
     "title": "Northern Black Polished Ware from Sonkh",
     "category": "Artefact",

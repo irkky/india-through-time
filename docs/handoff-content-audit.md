@@ -213,3 +213,11 @@ Karamnasa basin. The following research requests remain open.
   and a transcription aligned with the [public-domain Jacobi translation](https://original.sacred-texts.com/jai/sbe22/sbe2220.htm).
   The [British Library catalogue](https://searcharchives.bl.uk/catalog/032-003720368)
   provides a manuscript lead. The displayed Patan palm leaf contains the _Kalpa Sutra_.
+
+## Section 44 follow-up evidence
+
+- `ADD_BHIR_PHASE_PLAN` — Obtain a rights-cleared measured plan of Bhir Mound identifying
+  street and house numbers, a scale, north arrow and the documented phases of individual
+  features. Start with the [excavation plan in Marshall's 1936 guide, Plate XXV](https://ignca.gov.in/Asi_data/22847.pdf#page=199)
+  and the [published discussion of the mound's strata](https://indike.org/pramana/inp.archaeology.asi-ar.1930-34.c14).
+  Confirm the reuse status of the edition and link the plan to its phase descriptions before publication.

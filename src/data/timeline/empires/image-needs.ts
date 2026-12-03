@@ -1,10 +1,5 @@
 /** Explicit editorial image slots; a diagram is never silently treated as a photograph. */
 export const empireImageNeeds: Readonly<Record<string, { tag: string; instruction: string }>> = {
-  "taxila-northwest": {
-    tag: "ADD_BHIR_MOUND_PHOTO",
-    instruction:
-      "An identified Bhir Mound street or house photograph with photographer and phase reference. Do not substitute Sirkap.",
-  },
   "buddha-early-sangha": {
     tag: "ADD_EARLY_BUDDHIST_CONTEXT",
     instruction:
