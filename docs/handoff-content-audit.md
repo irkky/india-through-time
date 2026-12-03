@@ -126,3 +126,9 @@ Karamnasa basin. The following research requests remain open.
   Record the trench or feature, layer, scale, source and licence. Start with Tewari's Figures 5 and 6.
 - `ADD_DATING_TABLE` — Verify sample IDs, calibrated ranges and their association with deposits
   against the corrected edition identified by the [Antiquity correction notice](https://www.antiquity.ac.uk/projgall/tewari/).
+
+## Section 33 follow-up evidence
+
+- `ADD_MAHAGARA_SETTLEMENT_PLAN` — Obtain a rights-cleared measured plan of the excavated
+  huts and the enclosure interpreted as a cattle pen. Include trench, scale, phase and plate
+  number. Start with [Excavations at Mahagara, 1977–1978](https://ehrafarchaeology.yale.edu/traditions/aq50/documents/005).

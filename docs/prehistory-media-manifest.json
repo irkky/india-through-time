@@ -139,6 +139,38 @@
     "eventIds": ["lahuradewa-rice-use", "chopani-mando-late-phase", "mahagara-neolithic"]
   },
   {
+    "src": "/assets/images/prehistoric_india/researched/mahagara-rice-spikelet.png",
+    "title": "Mahagara · a domesticated-type rice spikelet base",
+    "alt": "Scanning electron micrograph of a rice spikelet base from Mahagara with a 500 micrometre scale.",
+    "caption": "Panel D of Figure 2, cropped to the Mahagara specimen with the original scale retained. The researchers identified it as a domesticated type. The specimen comes from Late Neolithic Mahagara and does not date the first cultivation of rice in the Belan Valley.",
+    "category": "Illustration",
+    "credit": "Dorian Q. Fuller (SEM image), Fuller, Weisskopf & Castillo (2016), Figure 2D",
+    "sourceUrl": "https://discovery.ucl.ac.uk/id/eprint/1566534/",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "downloadUrl": "https://journals.uclpress.co.uk/ai/article/2018/galley/12551/view/#page=3",
+    "reviewedOn": "2026-12-03",
+    "modifications": "Extracted from the publisher PDF and cropped to panel D, with its 500 micrometre scale and panel label retained.",
+    "sha256": "fb9f601389988cd441e318c9e909ae7ca79acdd3b3339de2a4a3bac391b82916",
+    "eventIds": ["mahagara-neolithic"]
+  },
+  {
+    "src": "/assets/images/prehistoric_india/researched/mahagara-phytolith-comparison.png",
+    "title": "Mahagara and Koldihwa · evidence for drier rice fields",
+    "alt": "Comparative chart with low red bars for Mahagara and Koldihwa, showing ratios of water-sensitive to fixed grass phytoliths.",
+    "caption": "Figure 5 compares microscopic silica traces from grasses at sites across Asia. The low ratios at Mahagara and Koldihwa were interpreted as consistent with drier, rainfed cultivation. The ratios are an indirect indicator of growing conditions.",
+    "category": "Illustration",
+    "credit": "Alison R. Weisskopf (analysis) and Dorian Q. Fuller (chart), Fuller et al. (2016), Figure 5",
+    "sourceUrl": "https://discovery.ucl.ac.uk/id/eprint/1566534/",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "downloadUrl": "https://journals.uclpress.co.uk/ai/article/2018/galley/12551/view/#page=8",
+    "reviewedOn": "2026-12-03",
+    "modifications": "Extracted the complete Figure 5 chart from the publisher PDF. No crop or relabelling.",
+    "sha256": "1884739f1336fbf0794792ff0960130cb0103f97088f424adf78b7dc1dc5cc1a",
+    "eventIds": ["mahagara-neolithic"]
+  },
+  {
     "src": "/assets/images/prehistoric_india/researched/mehrgarh-figure-4.png",
     "title": "Mehrgarh · sampled burial locations",
     "alt": "Area plan and enlarged cemetery grid with sampled burials highlighted and listed.",

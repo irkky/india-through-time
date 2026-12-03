@@ -74,6 +74,7 @@ function record(
   source: HistoricalSource,
   locator: string,
   note: string,
+  additionalSources: readonly [HistoricalSource, string][] = [],
 ): Entry {
   return {
     periodId,
@@ -82,8 +83,14 @@ function record(
       contentStatus: "researched",
       approximateDate: true,
       people: [],
-      sources: [source],
-      citations: [{ sourceId: source.id, locator }],
+      sources: [source, ...additionalSources.map(([entry]) => entry)],
+      citations: [
+        { sourceId: source.id, locator },
+        ...additionalSources.map(([entry, reference]) => ({
+          sourceId: entry.id,
+          locator: reference,
+        })),
+      ],
       interpretationNotes: [{ kind: "uncertainty", text: note, sourceIds: [source.id] }],
     },
   };
@@ -209,16 +216,46 @@ export const regionalExpansion: readonly Entry[] = [
       dateStart: bce(1770),
       dateEnd: bce(1375),
       description:
-        "Mahagara belongs to the Vindhyan Neolithic record discussed in the IGNOU synthesis. Rice cultivation forms part of this regional account of food production.",
+        "At Mahagara, on the right bank of the Belan River, excavators documented circular huts, pottery and ground stone tools. Later sampling recovered evidence of rice, other cereals and pulses.",
       significance:
-        "Its second-millennium dates should not be replaced by the much earlier, disputed rice claims associated with nearby Koldihwa.",
-      regions: ["Uttar Pradesh, India"],
+        "Rice spikelet bases and microscopic silica traces answer different questions. The shape of a spikelet base can indicate domestication, while silica traces from grasses help researchers infer how wet or dry the fields were.",
+      regions: ["Belan Valley, Prayagraj district, Uttar Pradesh"],
       categories: ["farming", "neolithic"],
       relatedEvents: ["chopani-mando-late-phase", "lahuradewa-rice-use"],
+      contentNeeds: [
+        {
+          tag: "ADD_MAHAGARA_SETTLEMENT_PLAN",
+          instruction:
+            "Obtain a rights-cleared measured Mahagara excavation plan showing the huts and the enclosure interpreted as a cattle pen. Include trench, phase, scale and publication figure number.",
+        },
+      ],
     },
     regionalSources.agriculture,
     "Belan Valley chronology, p. 12",
-    "1770–1375 BC is the reported range in this synthesis, not a newly calibrated model. Sample associations and calibration need the original report; dates from neighbouring sites cannot be transferred here.",
+    "The displayed 1770–1375 BCE range follows the IGNOU synthesis. Establishing a calibrated site chronology requires the original sample contexts and dates. The disputed early rice claims at nearby Koldihwa cannot be used to date Mahagara's finds.",
+    [
+      [
+        {
+          id: "harvey-vindhyan-agriculture",
+          title: "Early Agriculture of the Neolithic Vindhyas (North-Central India)",
+          author: "Emma L. Harvey, Dorian Q. Fuller, J. N. Pal and M. C. Gupta",
+          publisher: "German Archaeological Institute",
+          url: "https://doi.org/10.34780/mvc3-3u6b",
+        },
+        "Site description and archaeobotanical sampling, pp. 329–334",
+      ],
+      [
+        {
+          id: "fuller-rice-diversification-2016",
+          title: "Pathways of Rice Diversification across Asia",
+          author: "Dorian Q. Fuller, Alison R. Weisskopf and Cristina Cobo Castillo",
+          publicationYear: 2016,
+          publisher: "Archaeology International",
+          url: "https://doi.org/10.5334/ai.1915",
+        },
+        "Figures 2D and 5; discussion, pp. 86–91",
+      ],
+    ],
   ),
   record(
     "chalcolithic",

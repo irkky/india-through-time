@@ -16,7 +16,7 @@ const manifest = require("../docs/prehistory-media-manifest.json");
 test("prehistoric media stays attached to documented sites with intact local originals", () => {
   const events = prehistoricIndiaEra.periods.flatMap((period) => period.events);
   assert.equal(events.length, 24);
-  assert.equal(manifest.length, 21);
+  assert.equal(manifest.length, 23);
   assert.deepEqual(Object.keys(prehistoryGalleries).sort(), [
     "bagor-mesolithic",
     "balathal-ahar-banas",
@@ -116,6 +116,10 @@ test("prehistoric media stays attached to documented sites with intact local ori
     sandhav.map((image) => image.src.split("/").at(-1)),
     ["sandhav-stone-tools.png", "sandhav-excavation.jpg", "sandhav-location-map.png"],
   );
+  assert.deepEqual(
+    prehistoryGalleries["mahagara-neolithic"].map((image) => image.src.split("/").at(-1)),
+    ["rice-sites.webp", "mahagara-rice-spikelet.png", "mahagara-phytolith-comparison.png"],
+  );
 });
 
 test("prehistoric records expose sourced evidence notes and only unresolved image requests", () => {
@@ -142,4 +146,7 @@ test("prehistoric records expose sourced evidence notes and only unresolved imag
   assert.ok(
     overview.sources.some((source) => source.url === "https://nptel.ac.in/courses/109104102"),
   );
+  const mahagara = events.find((event) => event.id === "mahagara-neolithic");
+  assert.deepEqual(mahagara.imageNeeds, []);
+  assert.ok(mahagara.contentNeeds.some((need) => need.tag === "ADD_MAHAGARA_SETTLEMENT_PLAN"));
 });

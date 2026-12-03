@@ -89,8 +89,7 @@ export const prehistoryEvidence: Readonly<Record<string, readonly [string, strin
     "Add a licensed Kayatha pottery, copper-object or bead plate with site, phase, scale and museum or excavation catalogue number.",
   ],
   "mahagara-neolithic": [
-    "Mahagara's location is shown within a regional review of plant evidence. The map is geographical context; claims about cultivation or domestication must be checked against the site's botanical remains and their identification.",
-    "Add a licensed Mahagara excavation plan or archaeobotanical plate with sample context and scale. Identify which evidence supports cultivation, domestication or animal management separately.",
+    "The Mahagara rice micrograph illustrates a spikelet base of the domesticated type, which is associated with reduced natural seed shedding. The researchers recovered only about a dozen bases in their re-examination, so the evidence is limited. Separately, the low phytolith ratios at Mahagara and Koldihwa are consistent with drier, rainfed fields. The settlement report identifies an enclosure as a cattle pen. That interpretation rests on excavation evidence separate from the plant remains.",
   ],
   "malwa-villages": [
     "The displayed village range should be illustrated by phase-matched finds. An object labelled simply Navdatoli may belong to a different occupation; its catalogue date matters as much as its site name.",

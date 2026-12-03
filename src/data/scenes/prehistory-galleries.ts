@@ -27,6 +27,18 @@ const publications = {
     "CC BY 4.0",
     by,
   ],
+  mahagaraSpikelet: [
+    "Dorian Q. Fuller (SEM image), Fuller, Weisskopf & Castillo (2016), Figure 2D",
+    "https://discovery.ucl.ac.uk/id/eprint/1566534/",
+    "CC BY 4.0",
+    by,
+  ],
+  mahagaraPhytoliths: [
+    "Alison R. Weisskopf (analysis) and Dorian Q. Fuller (chart), Fuller et al. (2016), Figure 5",
+    "https://discovery.ucl.ac.uk/id/eprint/1566534/",
+    "CC BY 4.0",
+    by,
+  ],
   mehrgarh: [
     "Mutin et al. (2025), Scientific Reports",
     "https://www.nature.com/articles/s41598-025-92621-5",
@@ -315,7 +327,23 @@ export const prehistoryGalleries: Readonly<Record<string, readonly PrehistoryGal
       sourceUrl: "https://www.harappa.com/slide/terra-cotta-beads",
     },
   ],
-  "mahagara-neolithic": [riceMap("Mahagara", 17)],
+  "mahagara-neolithic": [
+    riceMap("Mahagara", 17),
+    plate(
+      "mahagara-rice-spikelet.png",
+      "mahagaraSpikelet",
+      "Mahagara · a domesticated-type rice spikelet base",
+      "Scanning electron micrograph of a rice spikelet base from Mahagara with a 500 micrometre scale.",
+      "Panel D of Figure 2, cropped to the Mahagara specimen with the original scale retained. The researchers identified it as a domesticated type. The specimen comes from Late Neolithic Mahagara and does not date the first cultivation of rice in the Belan Valley.",
+    ),
+    plate(
+      "mahagara-phytolith-comparison.png",
+      "mahagaraPhytoliths",
+      "Mahagara and Koldihwa · evidence for drier rice fields",
+      "Comparative chart with low red bars for Mahagara and Koldihwa, showing ratios of water-sensitive to fixed grass phytoliths.",
+      "Figure 5 compares microscopic silica traces from grasses at sites across Asia. The low ratios at Mahagara and Koldihwa were interpreted as consistent with drier, rainfed cultivation. The ratios are an indirect indicator of growing conditions.",
+    ),
+  ],
   "kayatha-culture": [
     {
       src: "/assets/images/ancient_india/researched/malwa-painted-goblet-navdatoli.jpg",
