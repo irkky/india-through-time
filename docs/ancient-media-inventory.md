@@ -20,7 +20,7 @@ modern national boundaries are not projected into ancient history.
 | Lothal                        | Basin photograph, 2016                                                   | Measured plan, water connections and phase-specific exchange evidence        |
 | Late Harappan transformations | Cemetery H pottery from Harappa                                          | Comparable settlement data and stratigraphic sequences                       |
 | Early iron                    | Labelled explanatory furnace diagram; correction notice                  | Licensed excavated furnace/tuyere/slag photo and corrected dating table      |
-| Rigveda                       | MS 2097, early nineteenth-century copy                                   | Permission-cleared embedded recitation with performer, verse and translation |
+| Rigveda                       | MS 2097, Devī Sūkta folio and a 2014 photograph of Vedic chanting        | Permission-cleared embedded recitation with performer, verse and translation |
 | Painted Grey Ware             | Sonkh vessel, museum date 1000–600 BCE                                   | Excavated pottery plate with layer and scale; comparative site sequences     |
 | Later Vedic societies         | Sonkh vessel as a chronological comparison, not an ethnic identification | Translated Brahmana passage with edition and paragraph references            |
 | Early Upanishads              | Chandogya manuscript copy dated 1865 CE                                  | Identified passage and rights-cleared translation tied to a specific folio   |

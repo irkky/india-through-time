@@ -181,6 +181,32 @@ const images: Record<string, PrehistoryGalleryImage> = {
     licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Rigveda_MS2097.jpg",
   },
+  "rigveda-devi-sukta-folio.jpg": {
+    src: "/assets/images/ancient_india/researched/rigveda-devi-sukta-folio.jpg",
+    title: "The Devī Sūkta · a later written witness",
+    category: "Artefact",
+    alt: "Devanagari manuscript folio with a blue annotation marking the first two verses of Rigveda hymn 10.125.",
+    caption:
+      "This folio from the Lalchand Research Library shows Rigveda 10.125.1–2 alongside commentary. Wikimedia's image record dates the copy to 1735 CE. The blue arrow and label were added to the photograph to help readers locate the verses.",
+    credit: "Ms Sarah Welch / Wikimedia Commons; manuscript held by the Lalchand Research Library",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:1500-1200_BCE,_Devi_sukta,_Rigveda_10.125.1-2,_Sanskrit,_Devanagari,_manuscript_page_1735_CE_(1792_VS).jpg",
+  },
+  "vedic-chanting-belur-math.jpg": {
+    src: "/assets/images/ancient_india/researched/vedic-chanting-belur-math.jpg",
+    title: "Vedic chanting at the 2014 annual meeting",
+    category: "Site photograph",
+    alt: "Brahmacharins in white robes gathered at a lectern with microphones during a Vedic chanting performance.",
+    caption:
+      "Brahmacharins chanting at the Ramakrishna Math and Ramakrishna Mission annual general meeting on 21 December 2014. The photograph documents a modern performance. The image record identifies it as Vedic chanting and leaves the text and recitation school unspecified.",
+    credit: "Ramakrishna Math and Ramakrishna Mission, Belur Math / Wikimedia Commons",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Vedic_Chanting_by_Brahmacharins_(15885243999).jpg",
+  },
   "crop-sites.gif": {
     src: "/assets/images/ancient_india/researched/crop-sites.gif",
     title: "A regional window on Indus farming",
@@ -548,7 +574,11 @@ export const ancientGalleries: Readonly<Record<string, readonly PrehistoryGaller
     images["bhagatrav-ceramic-profiles.png"]!,
     images["bhagatrav-trench-dy9.png"]!,
   ],
-  "rigvedic-oral-traditions": [images["rigveda-manuscript.jpg"]!],
+  "rigvedic-oral-traditions": [
+    images["rigveda-manuscript.jpg"]!,
+    images["rigveda-devi-sukta-folio.jpg"]!,
+    images["vedic-chanting-belur-math.jpg"]!,
+  ],
   "painted-grey-ware": [images["pgw-sonkh.jpg"]!],
   "later-vedic-societies": [images["pgw-sonkh.jpg"]!],
   "early-upanishads": [images["chandogya-manuscript.jpg"]!],

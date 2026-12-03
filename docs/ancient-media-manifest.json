@@ -197,6 +197,38 @@
     "modifications": "None; downloaded original or Commons-provided resized image."
   },
   {
+    "src": "/assets/images/ancient_india/researched/rigveda-devi-sukta-folio.jpg",
+    "title": "The Devī Sūkta · a later written witness",
+    "category": "Artefact",
+    "alt": "Devanagari manuscript folio with a blue annotation marking the first two verses of Rigveda hymn 10.125.",
+    "caption": "This folio from the Lalchand Research Library shows Rigveda 10.125.1–2 alongside commentary. Wikimedia's image record dates the copy to 1735 CE. The blue arrow and label were added to the photograph to help readers locate the verses.",
+    "credit": "Ms Sarah Welch / Wikimedia Commons; manuscript held by the Lalchand Research Library",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1500-1200_BCE,_Devi_sukta,_Rigveda_10.125.1-2,_Sanskrit,_Devanagari,_manuscript_page_1735_CE_(1792_VS).jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/1500-1200_BCE%2C_Devi_sukta%2C_Rigveda_10.125.1-2%2C_Sanskrit%2C_Devanagari%2C_manuscript_page_1735_CE_%281792_VS%29.jpg",
+    "sha256": "2d9fbd2cfc158798df844a777d4c5ea014827cc9dac6350370d068a66485757e",
+    "eventIds": ["rigvedic-oral-traditions"],
+    "retrieved": "2026-12-03",
+    "modifications": "Unchanged Commons file. The source photograph already contains the blue arrow and caption."
+  },
+  {
+    "src": "/assets/images/ancient_india/researched/vedic-chanting-belur-math.jpg",
+    "title": "Vedic chanting at the 2014 annual meeting",
+    "category": "Site photograph",
+    "alt": "Brahmacharins in white robes gathered at a lectern with microphones during a Vedic chanting performance.",
+    "caption": "Brahmacharins chanting at the Ramakrishna Math and Ramakrishna Mission annual general meeting on 21 December 2014. The photograph documents a modern performance. The image record identifies it as Vedic chanting and leaves the text and recitation school unspecified.",
+    "credit": "Ramakrishna Math and Ramakrishna Mission, Belur Math / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vedic_Chanting_by_Brahmacharins_(15885243999).jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Vedic_Chanting_by_Brahmacharins_%2815885243999%29.jpg",
+    "sha256": "d22ba702450f0f0864d62e8a444703ca98a5035c5d561224ce9584ee4d20a39f",
+    "eventIds": ["rigvedic-oral-traditions"],
+    "retrieved": "2026-12-03",
+    "modifications": "Resized to 1800 pixels wide and re-encoded as JPEG. No crop."
+  },
+  {
     "src": "/assets/images/ancient_india/researched/crop-sites.gif",
     "title": "A regional window on Indus farming",
     "category": "Map",

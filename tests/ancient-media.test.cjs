@@ -9,7 +9,7 @@ const { ancientExhibitPresentations } = require("../src/data/scenes/ancient-exhi
 const manifest = require("../docs/ancient-media-manifest.json");
 
 test("ancient galleries retain authentic assets, attribution and valid scroll stages", () => {
-  assert.equal(manifest.length, 16);
+  assert.equal(manifest.length, 18);
   assert.equal(Object.keys(ancientGalleries).length, 15);
   for (const item of manifest) {
     const bytes = fs.readFileSync(`public${item.src}`);
@@ -58,6 +58,9 @@ test("all fifteen ancient records retain sourced notes and precise remaining evi
       assert.equal(event.imageNeeds, undefined);
       assert.ok(event.contentNeeds.some((need) => need.tag === "ADD_FURNACE_PHOTO"));
       assert.ok(event.contentNeeds.some((need) => need.tag === "ADD_DATING_TABLE"));
+    } else if (event.id === "rigvedic-oral-traditions") {
+      assert.equal(event.imageNeeds, undefined);
+      assert.ok(event.contentNeeds.some((need) => need.tag === "ADD_AUDIO"));
     } else {
       assert.ok(event.imageNeeds[0].instruction.length > 80);
     }

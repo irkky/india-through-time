@@ -147,3 +147,10 @@ Karamnasa basin. The following research requests remain open.
   and a pottery plate with permission from the rights holder. Record the house number,
   trench or layer, scale and publication reference. Start with
   [Deccan College's Early and Late Jorwe house photographs](https://ignca.gov.in/Asi_data/57533.pdf#page=80).
+
+## Section 36 follow-up evidence
+
+- `ADD_AUDIO` — Obtain a rights-cleared Rigveda recitation for in-site playback with performer,
+  school, hymn and verse, recitation method, recording date, transcript and cited translation.
+  The [IGNCA Maharashtra Shakala Samhita resource](https://vedicheritage.gov.in/samhitas/rigveda/shakala-samhita/maharashtra-tradition/)
+  provides identified recitations to consult at the source.

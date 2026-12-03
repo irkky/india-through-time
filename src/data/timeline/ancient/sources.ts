@@ -134,6 +134,18 @@ export const ancientSources = {
     publisher: "UNESCO Intangible Cultural Heritage",
     url: "https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062",
   },
+  rigvedaRecitationMethods: {
+    id: "rigveda-oral-recitation-methods",
+    title: "Oral Tradition of the Vedic Literature (Ṛgveda)",
+    publisher: "IGNCA Vedic Heritage Portal",
+    url: "https://vedicheritage.gov.in/pdf/Sruti_Dharmadhikari.pdf#page=2",
+  },
+  rigvedaManuscriptRegister: {
+    id: "unesco-rigveda-manuscript-register",
+    title: "Rigveda manuscripts, Memory of the World nomination",
+    publisher: "Bhandarkar Oriental Research Institute / UNESCO",
+    url: "https://media.unesco.org/sites/default/files/webform/mow001/india_rigveda.pdf",
+  },
   upanishads: {
     id: "iep-upanishads",
     title: "Upanisads",

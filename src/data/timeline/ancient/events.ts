@@ -355,20 +355,25 @@ export const vedicEvents = [
     region: "Northwestern subcontinent; Punjab and adjoining regions",
     scope: "Conventional early Vedic composition framework; not manuscript dates.",
     description:
-      "The Rigveda preserves hymns in Vedic Sanskrit transmitted orally. Its poetry offers evidence about ritual, deities, cattle, patronage and social relationships in the world of its composers.",
+      "The Rigveda is a collection of hymns in Vedic Sanskrit, arranged in ten books and transmitted through recitation. Its poetry offers evidence about ritual, deities, cattle, patronage and social relationships in the world of its composers.",
     significance:
-      "Oral transmission makes voice part of the historical evidence. UNESCO describes techniques of recitation designed to preserve wording, pronunciation and accent across generations.",
+      "Reciters preserved wording, pronunciation and tonal accent. Saṃhitā-pāṭha recites the text continuously, pada-pāṭha separates the words, and krama-pāṭha links successive words in overlapping pairs.",
     limits:
       "About 1500-1000 BCE is a broad scholarly teaching range, not a date for every hymn. Surviving manuscripts and present-day recordings are much later witnesses. Religious poetry is not a complete census of society.",
     sources: [
       [s.vedic, "Chronological strata; Rig Vedic Age"],
       [s.chanting, "Description of oral preservation techniques"],
+      [s.rigvedaRecitationMethods, "Continuous, word-by-word and paired recitation, p. 2"],
+      [
+        s.rigvedaManuscriptRegister,
+        "Section 3.2 and Annexure 1: manuscripts, scripts and accentuation",
+      ],
     ],
     related: ["later-vedic-societies", "early-upanishads"],
     needs: [
       [
         "ADD_AUDIO",
-        "Add a permission-cleared recitation with school/tradition, performer, verse reference, recording date and a cited translation. Never label a modern recording ancient audio.",
+        "Add a rights-cleared Rigveda recitation for in-site playback. Record the performer, school, hymn and verse, recitation method and recording date, and include a transcript and cited translation.",
       ],
     ],
   }),
