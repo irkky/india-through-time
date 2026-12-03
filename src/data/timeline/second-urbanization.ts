@@ -62,9 +62,9 @@ export const empireGaps = [
   },
   {
     periodId: "after-mauryas",
-    topic: "The following chapter",
+    topic: "Regional geography after the Mauryas",
     missing: [
-      "ADD_REGIONAL_SUCCESSORS: develop Shunga, Indo-Greek and Satavahana histories with separate chronologies, rather than portraying them as one unified successor empire.",
+      "ADD_POST_MAURYAN_REGIONAL_MAP: add separately dated regional views with documented sites and uncertain frontiers.",
     ],
   },
 ] as const;

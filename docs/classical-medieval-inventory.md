@@ -1,10 +1,10 @@
 # Classical & Medieval India: evidence and media inventory
 
-Reviewed **29 October 2026**. **22 entries, 79 detailed reading sections, 25 local images across 19 galleries, nine external video guides and one museum audio/transcript link.** The original two museum photographs are retained; 23 images were added.
+Reviewed **29 October 2026**, with Sections 56, 57, 59 and 60 updated **3 December 2026**. **22 entries, 83 detailed reading sections, 40 local images across 19 galleries, nine external video guides and one museum audio/transcript link.** The original two museum photographs are retained. The researched manifest contains 38 additions.
 
 ## How to contribute
 
-Every entry retains a specific `ADD_...` request below. These requests describe remaining evidence, even when a gallery is already present. Aryabhata, Brahmagupta and Ibn Battuta retain manuscript/route placeholders rather than fabricated historical images. Existing map requests remain separate.
+The requests below describe remaining evidence, including items for entries that already have galleries. Aryabhata, Brahmagupta and Ibn Battuta retain manuscript or route placeholders. Map requests are listed separately.
 
 - Add the requested file with creator, source URL, reuse licence, object/monument date and photograph/copy date.
 - Register additions in `docs/classical-researched-media-manifest.json`; `src/data/scenes/classical-galleries.ts` builds the galleries from it. Keep SHA-256 values in sync with the files.
@@ -33,32 +33,33 @@ Every entry retains a specific `ADD_...` request below. These requests describe 
 
 - ID: `indo-greek-india`
 - Timeline: 200 BCE–1 BCE (approximate topic window).
-- Gallery: [Apollodotus I: bilingual coin](../public/assets/images/classical/researched/apollodotus-coin.jpg)
-- **ADD_APOLLODOTUS_CATALOGUE_AND_LEGEND**: Add the exact specimen's catalogue or auction identifier, weight, mint attribution and a checked transcription of both legends. Preserve both faces and identify any uncertain reading.
-- **MAP_PLACEHOLDER_INDO_GREEK_INDIA**: Add a sourced location map of Northwestern Indian subcontinent, with modern orientation labels and a legend; do not imply fixed historical borders.
+- Gallery order: [Apollodotus I, round issue](../public/assets/images/classical/researched/apollodotus-coin.jpg), [Apollodotus I, square issue](../public/assets/images/classical/researched/apollodotus-square-bilingual.jpg), [Menander I drachm](../public/assets/images/classical/researched/menander-drachm-pas-922867.jpg), [Antialkidas tetradrachm](../public/assets/images/classical/researched/antialkidas-tetradrachm-triton-582.jpg).
+- The Portable Antiquities Scheme record (FindID 922867) and CNG catalogue (Triton XXV, lot 582) identify the Menander and Antialkidas specimens. The readings of the Apollodotus titles are at issue-type level. The image records leave the exact weights, mints and archaeological findspots of those two specimens unresolved.
+- **MAP_PLACEHOLDER_INDO_GREEK_INDIA**: Add a sourced orientation map marking the Hindu Kush, Taxila and documented hoard locations such as Siranwali, with modern place labels. Distinguish findspots from proposed mints and avoid fixed kingdom borders.
 
 ### Ajanta: Buddhist caves, paintings and patronage
 
 - ID: `ajanta-caves`
 - Timeline: 200 BCE–600 CE (approximate topic window).
-- Gallery: [Padmapani, Cave 1 at Ajanta](../public/assets/images/classical/researched/ajanta-padmapani.jpg)
-- **ADD_AJANTA_PHASE_PLAN**: Add a licensed cave-number plan distinguishing the early and later phases, plus a dated view of Cave 9 or 10. Include scale, publication and conservation context.
-- **MAP_PLACEHOLDER_AJANTA_CAVES**: Add a sourced location map of Ajanta, Maharashtra, with modern orientation labels and a legend; do not imply fixed historical borders.
+- Gallery order: [Cave 10 worship hall](../public/assets/images/classical/researched/ajanta-cave-10-chaitya.jpg), [Cave 26 worship hall](../public/assets/images/classical/researched/ajanta-cave-26-chaitya.jpg), [Padmapani in Cave 1](../public/assets/images/classical/researched/ajanta-padmapani.jpg), [Cave 16 elephant gateway](../public/assets/images/classical/researched/ajanta-cave-16-elephants.jpg), [historic numbered cave plan](../public/assets/images/classical/researched/ajanta-historic-cave-plan.jpg).
+- The dated Cave 10 photograph and Burgess plan reproduced by Griffiths are included. The plan has no scale bar. The companion reading identifies the phases using the [Archaeological Survey of India](https://asi.nic.in/pages/WorldHeritageAjantaCaves), and Cave 16's patronage is supported by the [DHARMA inscription edition](https://dharmalekha.info/texts/INSSiddham00178).
+- **MAP_PLACEHOLDER_AJANTA_CAVES**: Add a sourced regional locator showing Ajanta and the Waghora gorge in present-day Maharashtra.
 - [Watch: Ajanta Caves](https://whc.unesco.org/en/list/242/video/)
 
 ### Kushans: Central Asia meets South Asia
 
 - ID: `kushan-connections`
 - Timeline: 100 CE–300 CE (approximate topic window).
-- Gallery: [Mathura: seated Buddha, 200s CE](../public/assets/images/classical/researched/mathura-buddha.jpg)
-- **ADD_GANDHARA_COMPARISON_OBJECT**: Add a securely catalogued Gandharan sculpture for comparison, with object date, material, accession, findspot if known, photograph credit and reuse licence. Keep modern country labels distinct from ancient regions.
+- Gallery order: [Mathura seated Buddha](../public/assets/images/classical/researched/mathura-buddha.jpg), [Gandharan standing Buddha](../public/assets/images/classical/researched/kushan-gandhara-standing-buddha.jpg), [inscribed Kanishka statue from Mat](../public/assets/images/classical/researched/kushan-kanishka-mat-statue.jpg), [Ahin Posh coin plate](../public/assets/images/classical/researched/kushan-ahin-posh-kanishka-coin.jpg), [Begram ivory panel](../public/assets/images/classical/researched/kushan-begram-ivory-panel.jpg).
+- The two Cleveland Buddha catalogue records give artistic regions. Neither identifies an excavated findspot. The [Rabatak study](https://edspace.american.edu/silkroadjournal/wp-content/uploads/sites/984/2017/09/SilkRoad_10_2012_simswilliams.pdf) and [Ahin Posh hoard record](https://chre.ashmus.ox.ac.uk/hoard/18816) provide separate evidence for royal chronology and coin deposition.
 
 ### Gupta courts and regional cultural worlds
 
 - ID: `gupta-world`
 - Timeline: 320 CE–550 CE (approximate topic window).
-- Gallery: [Samudragupta: lyrist-type gold coin](../public/assets/images/classical/researched/samudragupta-coin.jpg)
-- **ADD_GUPTA_INSCRIPTION_EDITION**: Add a licensed image of the Prayaga/Allahabad pillar's Gupta inscription with the relevant lines, edition and translation. Distinguish Samudragupta's panegyric from the pillar's earlier and later inscriptions.
+- Gallery order: [Samudragupta's lyrist-type gold coin](../public/assets/images/classical/researched/samudragupta-coin.jpg), [Prayaga pillar impression](../public/assets/images/classical/researched/gupta-prayaga-prashasti-facsimile.jpg), [Varaha relief at Udayagiri](../public/assets/images/classical/researched/gupta-udayagiri-varaha.jpg), [Pune plates of Prabhavatigupta](../public/assets/images/classical/researched/gupta-prabhavatigupta-pune-plates.jpg), [Sarnath standing Buddha](../public/assets/images/classical/researched/gupta-sarnath-standing-buddha.jpg).
+- Compare the kinds of power claimed in lines 19–23 with the [digital edition](https://dharmalekha.info/texts/INSSiddham00001) and [Fleet's translation](https://indike.org/pramana/inp.epigraphy.north.gupta.allahabad-posthumous-stone-pillar-inscription-of%2Asircar1965). The [Siddham object record](https://siddham.network/object/ob00001/) identifies the other inscription campaigns on the same pillar.
+- The [Pune charter](https://dharmalekha.info/texts/INSSiddham00156) documents a Vakataka grant by a queen of Gupta descent. The [dated Udayagiri inscription](https://dharmalekha.info/texts/INSSiddham00009) is in Cave 6, beside the separate Cave 5 relief. The [Cleveland catalogue](https://www.clevelandart.org/art/1943.278) dates the Sarnath Buddha to the fifth century.
 
 ### Nalanda: a residential world of learning
 

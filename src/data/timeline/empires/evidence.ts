@@ -25,17 +25,17 @@ const notes: Readonly<Record<string, string>> = {
   "ashoka-rule":
     "Compare the lion capital, the surviving shaft and the numbered impression from Sarnath. The capital was the sculpted top of the monument. The shaft carried the royal inscription and later writing. The Delhi–Topra impressions record a different set of messages on another pillar. Use the named transcriptions to distinguish surviving letters from what editors restore.",
   "kalinga-war":
-    "The Girnar plate specifically reproduces Major Rock Edict XIII in Brahmi, while the existing Dhauli photograph shows a different edict site. The facsimile's broken areas and line numbers belong to an editorial record. Compare versions and translations rather than treating every Ashokan inscription as a copy of the Kalinga-war passage.",
+    "Compare Girnar line 1 with Kalsi line 35 in Hultzsch's 1925 edition. Dots mark lost text and square brackets mark damaged or uncertain characters. The plates record separate copies of the same account of conquest. The Dhauli photograph and the Jaugada impression document the Separate Edicts of Kalinga, a different set of instructions to local officials.",
   "ashoka-dhamma":
-    "Shahbazgarhi's published plate identifies Edicts VII and XII in Kharosthi; Lumbini provides a photographed Brahmi comparison. These are different texts as well as different scripts. Their visual contrast cannot be used as a line-for-line translation exercise. Greek and Aramaic examples remain a separate, explicitly tagged research need.",
+    "Start with the Kharosthi plate from Shahbazgarhi and the Brahmi pillar photograph from Lumbini. The Girnar plate adds a second Brahmi example tied to the actual welfare text. Kandahar's modern transcription shows Greek and Aramaic on the same monument. Compare wording within the bilingual text and use the named editions to read the other inscriptions on their own terms.",
   "barabar-ajivikas":
-    "The archival exterior and modern interior detail show different aspects of Sudama. The close-up reveals worked curved surfaces but cannot establish the dimensions of the rectangular and circular chambers. Surface scratches are not automatically ancient writing; identify the dedicatory inscription separately before drawing conclusions about patrons and beneficiaries.",
+    "Use the archival exterior to locate the entrance, then compare the wide hall view and surface detail with Figure II of Cunningham's measured plate. The dedication is on the east wall of the entrance recess. Hultzsch's facsimile records the two lines there and his edition identifies the damaged readings. The images and plan document the cave and its gift, with separate evidence needed for acoustics or daily use.",
   "sanchi-mauryan-core":
-    "The site photograph and UNESCO film show an accumulated monument. Distinguish the early brick stupa and pillar from the enlarged stone-covered structure and later carved gateways. Present-day footage is useful for orientation, but a phase drawing is still needed to assign individual features to their construction periods.",
+    "Compare the materials labelled in the historic cross-section with the present-day view. The shaft dates to the Ashokan phase, the stone casing and paths reflect enlargement, and the South Gateway inscription records later patronage. The drawing and the conservation account provide complementary evidence for the buried brick core.",
   "ashoka-lumbini":
-    "The whole pillar and close-up now complement one another. The photograph shows part of the inscription on a curved surface, so not every line is fully visible. In the cited translation the royal visit is dated by twenty years since consecration; that reference must remain separate from disputed dates for the Buddha's birth.",
+    "The photographs show the pillar and its curved writing surface. For all five lines, open the ink impression in the gallery and follow the numbered reading notes. The short fifth line sits by itself at the bottom. The visit's regnal date anchors Ashoka's commemoration, while the Buddha's birth year remains disputed.",
   "mauryan-successors":
-    "Sanchi provides a visual bridge into the next chapter: its enlarged stupa and gateways demonstrate a longer building history than the Mauryan dynasty. This is continuity at a specific religious site, not evidence for a single successor kingdom or uniform political conditions across the subcontinent in 185 BCE.",
+    "Read each image against its own date and place. Sanchi and Bharhut show continued Buddhist patronage in central India. Besnagar records an envoy from Taxila, while the Naneghat inscription records Satavahana royal ritual. Together these sources reveal contacts and local institutions across different generations. Their findspots alone cannot define the borders of the kingdoms involved.",
 };
 
 const resources: Readonly<
@@ -114,25 +114,6 @@ const resources: Readonly<
   ],
 };
 
-const pending: Readonly<Record<string, readonly [string, string]>> = {
-  "kalinga-war": [
-    "ADD_EDICT_XIII_VERSION_COMPARISON",
-    "The Girnar Edict XIII facsimile is included. Add a line-aligned transcription and scholarly comparison with another identified version, retaining damaged readings and identifying the translator and edition.",
-  ],
-  "ashoka-dhamma": [
-    "ADD_GREEK_ARAMAIC_EDICT_EVIDENCE",
-    "Brahmi and Kharosthi examples are included. Add securely sourced, rights-cleared Greek and Aramaic examples with their actual site, text, edition and translation; do not imply they reproduce the same passage.",
-  ],
-  "barabar-ajivikas": [
-    "ADD_SUDAMA_MEASURED_PLAN",
-    "Sudama's exterior and an interior surface detail are included. Add a measured two-chamber plan, dimensions and dedication location, with publication reference and scale; identify later alterations separately.",
-  ],
-  "ashoka-lumbini": [
-    "ADD_LUMBINI_LINE_ALIGNMENT",
-    "The overall pillar and inscription detail are included. Add a complete line-by-line transcription aligned to an uncropped record, including regnal dating and uncertain readings; do not infer missing edges from this photograph.",
-  ],
-};
-
 export function enrichEmpireEvent(event: HistoricalEvent): HistoricalEvent {
   const gallery = empireGalleries[event.id] ?? [];
   const visualSources: HistoricalSource[] = Array.from(
@@ -144,7 +125,6 @@ export function enrichEmpireEvent(event: HistoricalEvent): HistoricalEvent {
   }));
   const reading = resources[event.id] ?? [];
   const sources = [...event.sources, ...visualSources, ...reading.map((item) => item.source)];
-  const request = pending[event.id];
   return {
     ...event,
     sources,
@@ -167,8 +147,6 @@ export function enrichEmpireEvent(event: HistoricalEvent): HistoricalEvent {
       ...(event.citations ?? []),
       ...reading.map((item) => ({ sourceId: item.source.id, locator: item.locator })),
     ],
-    imageNeeds: request ? [{ tag: request[0], instruction: request[1] }] : event.imageNeeds,
-    contentNeeds: request ? [{ tag: request[0], instruction: request[1] }] : event.contentNeeds,
     media: gallery.map((image, index) => ({
       id: `${event.id}-gallery-${index + 1}`,
       kind: image.category === "Illustration" ? ("illustration" as const) : ("image" as const),

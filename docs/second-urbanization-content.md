@@ -1,7 +1,7 @@
 # Second Urbanization & Empires
 
-Expanded from 28 October 2026: **88 detailed reading sections** across the existing 17 records,
-**43 distinct local images** (36 researched additions), and specific remaining evidence requests.
+Expanded from 28 October 2026: **119 detailed reading sections** across the existing 17 records,
+**59 distinct local images** (52 researched additions), and specific remaining evidence requests.
 All 17 entries now have a relevant gallery; shared images are explicitly used as regional
 or chronological comparisons. Read the [media inventory](empires-media-inventory.md) for
 coverage, rights, sources and the exact material still needed.
@@ -114,9 +114,13 @@ The following Classical & Medieval chapter is populated; preserve cross-chapter 
 | Chandragupta and the Mauryan Empire           |              4 | `ADD_MAURYAN_PHASE_MAP`             |
 | A carved ring stone: evidence in miniature    |              4 | `OPTIONAL_OBJECT_CONTEXT`           |
 | Ashoka: kingship in his own inscriptions      |              4 | —                                   |
-| Kalinga: conquest and its human cost          |              2 | `ADD_EDICT_XIII_VERSION_COMPARISON` |
-| Dhamma: welfare, restraint and communication  |              2 | `ADD_GREEK_ARAMAIC_EDICT_EVIDENCE`  |
-| Barabar: stone shelters for ascetics          |              2 | `ADD_SUDAMA_MEASURED_PLAN`          |
-| Sanchi: an early core, centuries of additions |              1 | `ADD_SANCHI_CONSTRUCTION_PHASES`    |
-| Lumbini: a visit recorded in stone            |              2 | `ADD_LUMBINI_LINE_ALIGNMENT`        |
-| After Ashoka: a changing political landscape  |              1 | `ADD_POST_MAURYAN_REGIONAL_MAP`     |
+| Kalinga: conquest and its human cost          |              4 | —                                   |
+| Dhamma: welfare, restraint and communication  |              4 | —                                   |
+| Barabar: stone shelters for ascetics          |              5 | —                                   |
+| Sanchi: an early core, centuries of additions |              4 | `OPTIONAL_SANCHI_MODERN_PHASE_SURVEY` |
+| Lumbini: a visit recorded in stone            |              5 | —                                  |
+| After Ashoka: a changing political landscape  |              4 | `ADD_POST_MAURYAN_REGIONAL_MAP`     |
+
+`OPTIONAL_SANCHI_MODERN_PHASE_SURVEY` — Add a reusable modern survey of Stupa 1 with a scale and
+explicitly dated features or conservation interventions. The historical cross-section and named
+archaeological sources already document the main sequence.

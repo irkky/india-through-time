@@ -36,21 +36,21 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     region: "Northwestern Indian subcontinent",
     theme: "States",
     diagram: "coin",
-    people: ["Apollodotus I"],
+    people: ["Apollodotus I", "Menander I", "Antialkidas"],
     description:
-      "Indo-Greek rulers governed territories south of the Hindu Kush in the second and first centuries BCE. Their coinage connects this history directly to the northwestern subcontinent.",
+      "In the second and first centuries BCE, Indo-Greek rulers governed parts of the northwestern subcontinent south of the Hindu Kush. Surviving coins of Apollodotus I, Menander I and Antialkidas show how rulers presented their names and titles in Greek and in Prakrit written in Kharoshthi.",
     background:
-      "Coins often pair Greek legends with Prakrit written in Kharoshthi. Weight standards and imagery changed for different audiences.",
+      "Compare the round and square issues of Apollodotus I. Both pair an elephant with a humped bull, but their shapes and the layout of their legends differ. One square silver series used a local weight standard of about 2.45 grams per drachm. This is a standard for a class of coins, not a measured weight for either Apollodotus specimen shown here.",
     consequence:
-      "Coin sequences help reconstruct rulers and relationships where surviving written narratives are limited.",
+      "With few surviving narratives, researchers compare coin hoards, monograms and overstrikes to work out the order of rulers and issues. Osmund Bopearachchi reports coins of Apollodotus I and Menander I in the Siranwali hoards near present-day Sialkot, Pakistan. Finds like these help trace circulation, and the dispersal of hoards through the market can leave their original contents uncertain.",
     significance: "Money provides evidence for political authority and multilingual exchange.",
     limits:
       "This broad window is not one continuous empire or a precise reign list. Coin finds alone cannot establish permanent borders.",
-    sources: ["indogreek"],
+    sources: ["indogreek", "indogreekCoinStandards", "indogreekCoinHoards"],
     related: ["mauryan-successors", "kushan-connections"],
     image:
       "Add a licensed, dated photograph or catalogue plate for Indo-Greek kingdoms; include the site or findspot, accession if applicable, photographer, source URL and licence.",
-    map: "Add a sourced location map of Northwestern Indian subcontinent, with modern orientation labels and a legend; do not imply fixed historical borders.",
+    map: "Add a sourced orientation map marking the Hindu Kush, Taxila and documented coin-hoard locations such as Siranwali. Label modern places and distinguish findspots from proposed mints. Avoid drawing fixed kingdom borders.",
   },
   {
     id: "ajanta-caves",
@@ -61,22 +61,22 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     region: "Ajanta, Maharashtra",
     theme: "Art",
     diagram: "stupa",
-    people: [],
+    people: ["Varahadeva", "Harishena"],
     description:
-      "Ajanta preserves Buddhist caves from two major periods: the second to first centuries BCE and a later expansion in the fifth to sixth centuries CE.",
+      "Buddhist communities cut worship halls and monasteries into the cliff above the Waghora River. Ajanta's early excavations date broadly to the second and first centuries BCE. Work resumed centuries later, chiefly in the fifth and sixth centuries CE, with new sculpture and extensive mural painting.",
     background:
-      "Rock-cut spaces brought worship, monastic life, painting and sculpture together in a cliff-side setting.",
+      "A chaitya is a worship hall, often centred on a stupa. Caves 9 and 10 belong to the early group of worship halls. A vihara housed monks, often with cells opening off a communal hall. Many later viharas, including Cave 1, also had a shrine with an image of the Buddha.",
     consequence:
-      "The later decorated caves made Ajanta a major surviving record of Indian Buddhist visual culture.",
+      "Varahadeva, a minister of the Vakataka king Harishena, dedicated Cave 16 to the Buddhist monastic community. Its inscription describes the excavation and decoration and associates the gift with merit for his parents. The Archaeological Survey of India identifies a different patron for Cave 17, a subordinate ruler in Harishena's sphere.",
     significance:
       "Different building phases reveal renewal rather than a single uninterrupted construction project.",
     limits:
-      "The range includes a long interval between phases. The term Gupta period in an art chronology does not by itself establish Gupta political control.",
-    sources: ["ajanta"],
+      "The dates cover two main phases separated by centuries. A cave's first excavation, later paintings and subsequent use can have different dates. Gupta-period art chronology alone cannot establish Gupta political control or patronage at Ajanta.",
+    sources: ["ajanta", "ajantaAsi", "ajantaCaveSurvey", "ajantaVarahadeva"],
     related: ["sanchi-mauryan-core", "ellora-caves"],
     image:
       "Add a licensed, dated photograph or catalogue plate for Ajanta; include the site or findspot, accession if applicable, photographer, source URL and licence.",
-    map: "Add a sourced location map of Ajanta, Maharashtra, with modern orientation labels and a legend; do not imply fixed historical borders.",
+    map: "Add a sourced regional locator showing Ajanta and the Waghora gorge in present-day Maharashtra. The gallery already includes a historic plan of the caves themselves.",
   },
   {
     id: "kushan-connections",
@@ -85,20 +85,20 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     end: 300,
     civilization: "Kushan",
     region: "Bactria, Gandhara and northern India",
-    people: ["Kanishka"],
+    people: ["Kanishka", "Kujula Kadphises"],
     theme: "Religion",
     diagram: "stupa",
     description:
-      "Kushan power connected Central and South Asian centres. Buddhist communities and artistic workshops participated in these wider networks.",
+      "The Kushans ruled across Bactria, Gandhara and parts of northern India. Trade and travel linked these regions, and Buddhist communities carried texts and images toward Central Asia and China.",
     background:
-      "The dynasty emerged from a history of migration and political consolidation. Its first–third-century CE empire should not be conflated with earlier Yuezhi movements.",
+      "Earlier Yuezhi migrations brought groups into Bactria. The Kushan dynasty consolidated power there later, with Kujula Kadphises among its earliest rulers. Under Kanishka I, a Bactrian inscription at Rabatak in present-day Afghanistan named his predecessors, recorded a sanctuary and laid claim to cities in northern India. The inscription's account is a royal claim and leaves the degree of control in individual cities open.",
     consequence:
-      "Patronage and travel aided the transmission of Buddhist texts and images toward Central Asia and China. Gandhara and Mathura developed distinctive visual traditions.",
+      "Carved ivories associated with Begram in present-day Afghanistan illustrate how objects linked South Asian workshops with other regions. Finds at Begram also include Chinese lacquer and Roman glass. Researchers disagree over how the deposit was assembled and what it was used for. Buddhist monasteries and travelling communities formed another network, through which texts and images reached Central Asia and China.",
     significance:
       "Political connections supported religious movement without producing a single uniform culture.",
     limits:
-      "This is a broad imperial window, not Kanishka's exact reign. Chronological debates and regional differences require object-specific dating.",
-    sources: ["kushan", "kushanDates"],
+      "100–300 CE is a broad teaching window. The Rabatak inscription refers to Kanishka's 'year one', commonly placed around 127–128 CE. The objects in the gallery have individual dates, and the findspot of an object does not establish a political border or a trade route.",
+    sources: ["kushan", "kushanDates", "kushanRabatak", "kushanBegram"],
     related: ["mauryan-successors", "buddha-early-sangha", "gupta-world"],
     image: "A dated Gandharan or Mathura sculpture with findspot and museum provenance.",
   },
@@ -108,23 +108,38 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     start: 320,
     end: 550,
     civilization: "Gupta",
-    region: "Northern India",
-    people: ["Chandragupta I", "Samudragupta", "Faxian"],
+    region: "The Ganga valley, central India and the Deccan",
+    people: [
+      "Chandragupta I",
+      "Samudragupta",
+      "Harishena",
+      "Chandragupta II",
+      "Prabhavatigupta",
+      "Faxian",
+    ],
     theme: "Culture",
     diagram: "coin",
     description:
-      "Gupta rulers expanded through warfare and alliances. Patronage supported influential developments in sculpture, religious practice and literary culture.",
+      "Gupta rulers expanded through warfare and alliances. Inscriptions, grants and sculptures from Prayagraj, Udayagiri, the Deccan and Sarnath show how courts and workshops shaped distinct regional cultures.",
     background:
-      "The dynasty rose from a regional base. Inscriptions, coins and travellers' accounts illuminate different aspects of rule and must be read for their purposes and audiences.",
+      "Harishena's Sanskrit praise inscription names Samudragupta as the son of Chandragupta I and Kumaradevi, and emphasises his Licchavi ancestry through his mother. It presents warfare and tribute through the court's eyes. The Pune copper plates show another use of Sanskrit: Prabhavatigupta, daughter of Chandragupta II and Kuberanaga and queen of the Vakataka ruler Rudrasena II, issued a village grant in her own name. The Vakatakas remained a distinct dynasty linked to the Guptas by marriage.",
     consequence:
-      "Gupta-period Buddhist sculpture influenced art beyond India. Political fragmentation and pressures from the northwest did not erase these cultural traditions.",
+      "Udayagiri's Varaha relief shows one setting for Vishnu worship in central India. At Sarnath, Buddhist sculptors used thin robes and smooth sandstone contours in a style that travelled beyond India through portable images. These traditions outlasted the dynasty's weakening under political fragmentation and pressure from the northwest.",
     significance: "Cultural influence could outlast the political reach of a dynasty.",
     limits:
-      "320–550 CE is approximate. The phrase 'golden age' describes selected achievements, not evidence of equal prosperity or freedom for everyone.",
-    sources: ["gupta"],
+      "The years 320–550 CE give an approximate window. Court praise, coin imagery and religious monuments document selected achievements and claims. They give limited evidence about how ordinary people lived or how uniformly the court governed.",
+    sources: [
+      "gupta",
+      "guptaPrashasti",
+      "guptaPrashastiTranslation",
+      "guptaPillar",
+      "guptaUdayagiri",
+      "guptaUdayagiriStudy",
+      "guptaPune",
+      "guptaSarnath",
+    ],
     related: ["kushan-connections", "nalanda-learning", "aryabhata-499"],
-    image:
-      "A Gupta coin with readable legend, ruler attribution and accession; no invented imperial boundary.",
+    image: "A royal coin, two inscription impressions, the Udayagiri relief and a Sarnath Buddha.",
   },
   {
     id: "nalanda-learning",

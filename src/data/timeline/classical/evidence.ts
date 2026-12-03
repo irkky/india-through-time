@@ -2,27 +2,19 @@ import type { HistoricalSource } from "@/types/history";
 
 /** Object-specific reading guidance, separate from political chronology. */
 export const classicalEvidence: Readonly<
-  Record<string, { text: string; tag: string; need: string }>
+  Record<string, { text: string } & ({ tag: string; need: string } | { tag?: never; need?: never })>
 > = {
   "indo-greek-india": {
-    text: "The paired coin faces make multilingual kingship visible: compare the elephant and Greek legend with the bull and Kharoshthi legend. This is an Apollodotus I issue, not a portrait of Alexander. Attribution follows the linked photographic record; exact mint and archaeological findspot remain unverified. A coin's circulation is not the same thing as a ruler's permanent territorial control.",
-    tag: "ADD_APOLLODOTUS_CATALOGUE_AND_LEGEND",
-    need: "Add the exact specimen's catalogue or auction identifier, weight, mint attribution and a checked transcription of both legends. Preserve both faces and identify any uncertain reading.",
+    text: "Each image shows both faces. Compare the Apollodotus coins' animals with Menander's Athena and Antialkidas's Zeus holding Nike. The Welsh find record and the Antialkidas auction catalogue give measurements for those exact coins. The two Apollodotus photographs document the designs, but their records still leave specimen weights, mints and archaeological findspots unverified. Approximate catalogue dates may differ between scholars.",
   },
   "ajanta-caves": {
-    text: "Padmapani belongs to the later painted caves, not the early BCE phase. UNESCO distinguishes the earlier excavations from renewed work under Vakataka-era patrons. The photograph preserves a damaged painted surface rather than a digitally completed reconstruction. Compare the mural with the cave's worship space before treating a detached detail as the entire decorative programme.",
-    tag: "ADD_AJANTA_PHASE_PLAN",
-    need: "Add a licensed cave-number plan distinguishing the early and later phases, plus a dated view of Cave 9 or 10. Include scale, publication and conservation context.",
+    text: "Compare the plain stupa in Cave 10 with the seated Buddha carved on the front of Cave 26's stupa. Both worship halls have a rounded end and an aisle beside the columns. Cave 10 also received later paintings, so the hall's early date cannot date everything visible inside it. Padmapani belongs to the later Cave 1 murals. The photograph preserves losses in the painted surface and shows one detail of a larger programme.",
   },
   "kushan-connections": {
-    text: "Cleveland's sandstone Buddha is catalogued to Mathura in the 200s CE. Its missing head and incomplete arms are retained in the photograph. The robe's treatment offers a specific example of Mathura sculpture; one object cannot represent every Gandharan workshop or establish Kanishka's exact reign. The museum's regional attribution is not an excavation findspot.",
-    tag: "ADD_GANDHARA_COMPARISON_OBJECT",
-    need: "Add a securely catalogued Gandharan sculpture for comparison, with object date, material, accession, findspot if known, photograph credit and reuse licence. Keep modern country labels distinct from ancient regions.",
+    text: "Compare the deeply cut robe folds and surviving halo of Cleveland's standing Buddha from Gandhara with the sandstone, seated posture and surviving robe folds of its Mathura Buddha. The museum dates the Gandharan figure to 150–200 CE and the Mathura figure to the 200s CE. These are two workshop examples, and neither museum attribution identifies a specific excavation findspot.",
   },
   "gupta-world": {
-    text: "The lyrist-type coin combines a musical royal image with a seated deity on its reverse. Such imagery is evidence for the representation of kingship, not proof that every subject shared courtly prosperity. The photographed specimen comes from CNG via Commons; measurements and accession numbers of similar museum coins must not be transferred to it.",
-    tag: "ADD_GUPTA_INSCRIPTION_EDITION",
-    need: "Add a licensed image of the Prayaga/Allahabad pillar's Gupta inscription with the relevant lines, edition and translation. Distinguish Samudragupta's panegyric from the pillar's earlier and later inscriptions.",
+    text: "The lyrist coin depicts a royal musician with a seated deity on the reverse. It shows how kingship was presented on a specific CNG specimen. The pillar impression reproduces Harishena's fourth-century praise inscription. The same pillar also bears older inscriptions of Ashoka and later inscriptions, including one of Jahangir. The Pune charter records the terms of a grant, while the two sculptures show different religious settings. The Udayagiri date of Gupta year 82 comes from Cave 6. The pictured Varaha relief is in Cave 5.",
   },
   "nalanda-learning": {
     text: "The paired photographs connect Temple 3's brick mass with a surviving decorated niche. Nalanda's institutional history and the dates of particular walls are different questions: rebuilding accumulated over centuries. The temple is not a classroom plan. UNESCO's nomination dossier provides the appropriate starting point for relating excavated monasteries, shrines and construction phases.",
@@ -117,6 +109,34 @@ export const classicalEvidence: Readonly<
 };
 
 export const classicalAdditionalSources: Readonly<Record<string, readonly HistoricalSource[]>> = {
+  "kushan-connections": [
+    {
+      id: "classical-kushan-mat-inscription",
+      title: "Portrait Sculpture Inscription of Kanishka",
+      url: "https://bharatshri.asi.gov.in/gallery?lang=en",
+      publisher: "Archaeological Survey of India, Bharat SHRI",
+    },
+    {
+      id: "classical-kushan-ahin-posh-hoard",
+      title: "Ahinposh: coin deposit from a Buddhist stupa",
+      url: "https://chre.ashmus.ox.ac.uk/hoard/18816",
+      publisher: "Ashmolean Museum, Coin Hoards of the Roman Empire",
+    },
+    {
+      id: "classical-kushan-coin-oesho",
+      title: "The Art of Gandhara: gold coin of Kanishka with Oesho",
+      url: "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_Gandhara_in_The_Metropolitan_Museum_of_Art.pdf#page=44",
+      publisher: "The Metropolitan Museum of Art, catalogue no. 30, accession 99.35.3024",
+    },
+  ],
+  "indo-greek-india": [
+    {
+      id: "classical-indogreek-antialkidas-lot",
+      title: "Antialkidas silver tetradrachm, Triton XXV, lot 582",
+      url: "https://www.cngcoins.com/Lot.aspx?BACK_URL=%2FLots.aspx%3FCONTAINER_TYPE_ID%3D3%26IS_ADVANCED%3D1%26MAX_COUNT%3D10000%26PAGE_NUM%3D200%26SEARCH_IN_CONTAINER_TYPE_ID_1%3D1%26SEARCH_IN_CONTAINER_TYPE_ID_3%3D1%26SEARCH_IN_ITEM_ADD_DATE%3D1%26TABS_TYPE%3D3%26VIEW_TYPE%3D0%26dd_ITEM_ADD_DATE%3D6%26mm_ITEM_ADD_DATE%3D1%26yyyy_ITEM_ADD_DATE%3D2025&LOT_ID=53095",
+      publisher: "Classical Numismatic Group",
+    },
+  ],
   "chola-temples": [
     {
       id: "classical-nataraja-audio",
@@ -239,6 +259,22 @@ export const classicalVideoGuides: Readonly<
 };
 
 export const classicalReadingNotes: Readonly<Record<string, { title: string; text: string }>> = {
+  "gupta-world": {
+    title: "Read the pillar's claims and compare the copper-plate grant",
+    text: "Read lines 19–23 in the digital edition alongside Fleet's translation. Harishena says that southern rulers such as Vishnugopa of Kanchi were captured and released (lines 19–20), that rulers of Aryavarta were uprooted (line 21), and that frontier rulers including those of Samatata and Kamarupa paid tribute and did homage (lines 22–23). These claims distinguish several kinds of power and leave the extent of direct administration uncertain. On Prabhavatigupta's plates, compare her genealogy (lines 1–10) with the village grant and its privileges (lines 11–18) and the date in year 13 (line 22). The charter records what she granted. How those privileges worked in practice remains uncertain.",
+  },
+  "kushan-connections": {
+    title: "Read royal titles and divine names",
+    text: "The headless king from Mat near Mathura is identified by its Brahmi inscription, which calls Kanishka Great King, King of Kings and Son of the Gods. On the Ahin Posh coin, the reverse labels the standing Buddha BODDO, a Bactrian word written in Greek-derived letters. Other issues show other deities, including a coin in The Met's catalogue with Oesho on the reverse. The Ahin Posh stupa deposit near Jalalabad also contained Roman gold coins. The association documents objects brought together at a Buddhist site, while their individual routes remain unknown.",
+  },
+  "ajanta-caves": {
+    title: "Find the two phases on the cliff plan",
+    text: "Cave numbers follow position along the cliff rather than the order of excavation. In the historic plan, look for Cave 10 near the right side of the bend, Cave 16 near the top, and Cave 26 on the left. The Archaeological Survey of India groups Caves 9 and 10 and the monasteries 8, 12, 13 and 15A with the earlier phase. Caves 1, 16 and 26 belong to later work. The nineteenth-century plan has no reliable scale or phase key in this reproduction. Use the modern archaeological descriptions for the phase assignments.",
+  },
+  "indo-greek-india": {
+    title: "Read the king's title on both faces",
+    text: "On the Apollodotus issues, look for the Greek words basileōs and sōtēros around the elephant. The corresponding words on the bull side are maharajasa and tratarasa in Prakrit, written in Kharoshthi. The two sides identify Apollodotus as king and saviour. Menander's portrait coin uses the saviour title too, with Athena on the reverse. Antialkidas instead uses a victory title, nikephorou in Greek and jayadharasa in Prakrit, with Zeus holding Nike. Read the Greek from left to right and Kharoshthi from right to left, bearing in mind that the words wrap around the coin or run along its edges.",
+  },
   "chola-temples": {
     title: "Listen and look: the Nataraja's gestures",
     text: "The museum's object page includes an audio guide and transcript for this Nataraja. Compare the drum, flame, raised foot and gesture of reassurance with the photograph. This is modern curatorial interpretation of the sculpture's religious imagery, not a surviving Chola-period recording. The image's open-access licence does not automatically cover the audio.",

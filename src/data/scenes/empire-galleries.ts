@@ -100,6 +100,45 @@ const legacyGalleries: Readonly<Record<string, readonly PrehistoryGalleryImage[]
 };
 
 const images: Record<string, PrehistoryGalleryImage> = {
+  "sanchi-stupa-1-historic-section.jpg": {
+    src: "/assets/images/empires/researched/sanchi-stupa-1-historic-section.jpg",
+    title: "Great Stupa: brick core and stone facing in section",
+    category: "Illustration",
+    alt: "Historic cross-section of Stupa 1 labelled with a brick core, loose stone, dressed stone facing and a scale in feet",
+    caption:
+      "Figure 7 in James Fergusson's 1855 handbook, based on J. D. Cunningham's 1847 account. It distinguishes brick laid in mud from loose stone and dressed facing. Archaeological research identifies the brick core as Mauryan and the stone enlargement as later. This extract retains the scale and breach marker.",
+    credit: "J. D. Cunningham, reproduced by James Fergusson (1855), via Wikimedia Commons",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:The_Illustrated_handbook_of_architecture_Vol_01_Fergusson.pdf",
+  },
+  "sanchi-ashokan-pillar-shaft.jpg": {
+    src: "/assets/images/empires/researched/sanchi-ashokan-pillar-shaft.jpg",
+    title: "Sanchi: the surviving Ashokan pillar shaft",
+    category: "Site photograph",
+    alt: "Broken cylindrical shaft in front of the stone railing and dome of the Great Stupa",
+    caption:
+      "The surviving lower shaft of Ashoka's pillar stands beside the South Gateway of Stupa 1. The stupa's stone casing and balustrade in the background belong to later work. Photograph taken 21 February 2013.",
+    credit: "Biswarup Ganguly / Wikimedia Commons",
+    license: "CC BY 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Ashokan_Pillar_-_Stupa_1_-_Sanchi_Hill_2013-02-21_4361.JPG",
+  },
+  "sanchi-south-gateway-ananda-inscription.jpg": {
+    src: "/assets/images/empires/researched/sanchi-south-gateway-ananda-inscription.jpg",
+    title: "South Gateway: the gift of Ananda",
+    category: "Site photograph",
+    alt: "Brahmi letters on the carved dome in a stone gateway relief flanked by figures with joined hands",
+    caption:
+      "A detail from the back of the South Gateway's top crossbeam, photographed in 2017. The inscription on the miniature stupa names Ananda, son of Vasithi, whom John Marshall identifies as a foreman of King Siri Satakarni's artisans. The gift belongs to a later period of patronage than the original brick stupa.",
+    credit: "Photo Dharma / Wikimedia Commons",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Siri-Satakani_inscription_Sanchi_Stupa_1_Southern_Gateway_Rear_of_top_architrave.jpg",
+  },
   "ringstone-met-38080-carved-band.jpg": {
     src: "/assets/images/empires/researched/ringstone-met-38080-carved-band.jpg",
     title: "On the same fragment: the carved inner band",
@@ -306,6 +345,44 @@ const images: Record<string, PrehistoryGalleryImage> = {
     sourceUrl:
       "https://commons.wikimedia.org/wiki/File:Sudama_Cave_Interiors_-_Babar_Hill_Caves_(4).jpg",
   },
+  "sudama-hall-sarkar.jpg": {
+    src: "/assets/images/empires/researched/sudama-hall-sarkar.jpg",
+    title: "Sudama: inside the vaulted outer hall",
+    category: "Site photograph",
+    alt: "Wide interior view of Sudama's barrel-vaulted granite hall, with daylight entering through a narrow doorway",
+    caption:
+      "Photograph by Devajyoti Sarkar showing the outer hall and the light entering from the side near one end. Use the measured plan to follow the connection to the adjoining chamber. The photograph is reproduced unchanged.",
+    credit: "Devajyoti Sarkar, via Flickr and Wikimedia Commons",
+    license: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Barabar_caves_Sudama_inside.jpg",
+  },
+  "barabar-cave-plans-cunningham.jpg": {
+    src: "/assets/images/empires/researched/barabar-cave-plans-cunningham.jpg",
+    title: "Barabar and Nagarjuni: measured plans and sections",
+    category: "Illustration",
+    alt: "Cunningham's survey plate, with Sudama labelled II at centre left and a feet scale along the bottom",
+    caption:
+      "Alexander Cunningham's 1871 survey, Plate XIX. Figure II at centre left shows Sudama's rectangular hall, nearly circular inner chamber, passage and entrance. The section below shows the roof profiles. The original scale in feet is retained. This survey records the caves as documented in the nineteenth century.",
+    credit:
+      "Alexander Cunningham, Archaeological Survey of India (1871), via Internet Archive and Wikimedia Commons",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl:
+      "https://upload.wikimedia.org/wikipedia/commons/5/50/Archaeological_Survey_of_India_Reports_..._-_v.1-11%2C_1862-1865%3B_1871-1878_%28IA_archaeologicalsu01arch%29.pdf#page=144",
+  },
+  "sudama-dedication-hultzsch.jpg": {
+    src: "/assets/images/empires/researched/sudama-dedication-hultzsch.jpg",
+    title: "Sudama: Ashoka's two-line dedication",
+    category: "Illustration",
+    alt: "Published facsimile of Sudama's two lines of Brahmi lettering, with damaged patches obscuring some characters",
+    caption:
+      "This facsimile isolates Sudama's dedication from Hultzsch's 1925 plate. The Prakrit text names King Priyadarshin and dates the gift to twelve years after consecration. Hultzsch restores damaged letters in his reading of the grant of the Banyan Cave to the Ajivikas.",
+    credit: "Eugen Hultzsch, Inscriptions of Asoka (1925), via Wikimedia Commons",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Inscription_of_Sudama_cave.jpg",
+  },
   "sarnath-capital.jpg": {
     src: "/assets/images/empires/researched/sarnath-capital.jpg",
     title: "Sarnath: the lion capital",
@@ -367,6 +444,84 @@ const images: Record<string, PrehistoryGalleryImage> = {
     sourceUrl:
       "https://commons.wikimedia.org/wiki/File:Lumbini_-_Pillar_Edict_in_Brahmi_Script%2C_Lumbini_(9241396121).jpg",
   },
+  "lumbini-pillar-impression-hultzsch.jpg": {
+    src: "/assets/images/empires/researched/lumbini-pillar-impression-hultzsch.jpg",
+    title: "Lumbini pillar inscription: all five lines",
+    category: "Illustration",
+    alt: "Five lines of Brahmi on a printed ink impression, with a short fifth line and small line numbers in the margins",
+    caption:
+      "A printed copy of an ink impression taken directly from the stone for the Archaeological Survey of India. Hultzsch published it in 1925. Read the rows from top to bottom alongside the five numbered notes in this record. The plate marks lines 2 and 4 in both margins.",
+    credit: "Archaeological Survey of India; published by Eugen Hultzsch, via Theosis Library",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl: "https://theosislibrary.com/library/verified-ashoka-edicts-rummindei",
+  },
+  "lumbini-pillar-asi-1896.jpg": {
+    src: "/assets/images/empires/researched/lumbini-pillar-asi-1896.jpg",
+    title: "Lumbini pillar from the northwest, 1896–97",
+    category: "Site photograph",
+    alt: "Black-and-white photograph of the Lumbini pillar beside two people and exposed ground",
+    caption:
+      "This Archaeological Survey of India photograph shows the exposed base of the pillar. The British Library dates the photograph to 1896–97, around the time digging at the site brought the inscribed part of the shaft to light.",
+    credit:
+      "Archaeological Survey of India, British Library (Photo 1007/3(633)), via Wikimedia Commons",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Rummindei_pillar_of_Ashoka.jpg",
+  },
+  "lumbini-maya-devi-temple-shadow-ayush.jpg": {
+    src: "/assets/images/empires/researched/lumbini-maya-devi-temple-shadow-ayush.jpg",
+    title: "The pillar and the Maya Devi Temple",
+    category: "Site photograph",
+    alt: "Ashoka's fenced pillar beside the white Maya Devi Temple building, with low brick remains in the foreground",
+    caption:
+      "Photographed on 11 September 2019. The white building protects archaeological remains from several phases. The pillar and the low brick remains in the foreground help place the inscription within the wider pilgrimage site.",
+    credit: "Shadow Ayush, via Wikimedia Commons",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Maya_Devi_Temple_and_Ashoka_Pillar,_Lumbini,_Rupandehi,_Nepal.jpg",
+  },
+  "bharhut-east-gateway-ganguly.jpg": {
+    src: "/assets/images/empires/researched/bharhut-east-gateway-ganguly.jpg",
+    title: "Bharhut: a gateway and railings in red sandstone",
+    alt: "Carved red sandstone gateway with three horizontal beams, flanked by railings with round reliefs",
+    category: "Artefact",
+    caption:
+      "Photographed on 14 February 2014 at the Indian Museum, Kolkata. The gateway and railings came from Bharhut in present-day Madhya Pradesh. The museum catalogues them to the Shunga period. The gateway dedication names Dhanabhuti, and the photograph shows the museum installation.",
+    credit: "Biswarup Ganguly, via Wikimedia Commons",
+    license: "CC BY 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:East_Gateway_and_Railings_Bharhut_Stupa.jpg",
+  },
+  "besnagar-heliodorus-pillar.jpg": {
+    src: "/assets/images/empires/researched/besnagar-heliodorus-pillar.jpg",
+    title: "Besnagar: the pillar of Heliodorus",
+    alt: "Tall stone pillar with a fluted upper section and a carved capital against green trees",
+    category: "Site photograph",
+    caption:
+      "Photographed on 4 August 2026 at Besnagar near Vidisha, Madhya Pradesh. The late second-century BCE dedication describes a Garuda standard for Vasudeva and identifies Heliodorus as an envoy from the court of Antialkidas. The original crowning element is missing.",
+    credit: "StonesThatRemember, via Wikimedia Commons",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Heliodorus_Pillar,_Besnagar,_Vidisha,_Madhya_Pradesh.jpg",
+  },
+  "naneghat-inscription-burgess.jpg": {
+    src: "/assets/images/empires/researched/naneghat-inscription-burgess.jpg",
+    title: "Naneghat: part of the Satavahana royal inscription",
+    alt: "Rows of pale Brahmi letters on a dark ground interrupted by large areas of loss",
+    category: "Illustration",
+    caption:
+      "Detail from the 1883 survey publication, showing part of the damaged Prakrit inscription in Brahmi. The record from Naneghat in the Western Ghats is associated with Queen Naganika and King Satakarni. The linked edition dates the inscription to around 100–50 BCE and records gifts associated with royal sacrifices.",
+    credit:
+      "Archaeological Survey of Western India, published by James Burgess (1883), via Wikimedia Commons",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:2nd_century_BCE_Hindu_Sanskrit_inscription_Nanaghat_cave,_I-2b.jpg",
+  },
   "girnar-edict-xiii.jpg": {
     src: "/assets/images/empires/researched/girnar-edict-xiii.jpg",
     title: "Girnar: Major Rock Edict XIII",
@@ -379,6 +534,32 @@ const images: Record<string, PrehistoryGalleryImage> = {
     licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Girnar_Major_Rock_Edict_No13.jpg",
   },
+  "kalsi-edict-xiii-hultzsch.jpg": {
+    src: "/assets/images/empires/researched/kalsi-edict-xiii-hultzsch.jpg",
+    title: "Kalsi: the opening of Major Rock Edict XIII",
+    category: "Illustration",
+    alt: "Inked impression of the base of the Kalsi rock's east face with Brahmi lettering, numbered rows and XIII in the left margin",
+    caption:
+      "The numeral XIII marks the start of the Kalsi version in line 35. The opening dates the conquest and gives the court's figures for deportations and deaths. Hultzsch's 1925 collotype plate reproduces an inked impression of the rock. The preceding lines of Edict XII are also visible above XIII.",
+    credit:
+      "Archaeological Survey of India impression, published by E. Hultzsch (1925), via Theosis Library",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl: "https://theosislibrary.com/library/verified-ashoka-edicts-kalsi",
+  },
+  "jaugada-separate-edict-i-hultzsch.jpg": {
+    src: "/assets/images/empires/researched/jaugada-separate-edict-i-hultzsch.jpg",
+    title: "Jaugada: First Separate Rock Edict",
+    category: "Illustration",
+    alt: "Inked impression of twelve rows of Brahmi writing with numbered margins and Sep. ed. I printed at the upper left",
+    caption:
+      "The lower portion of the third column at Jaugada carries Ashoka's instructions to the city judges at Samapa, including a call for impartial treatment. This is the First Separate Rock Edict, distinct from the conquest account in Major Rock Edict XIII. Hultzsch published the inked impression in 1925.",
+    credit:
+      "Archaeological Survey of India impression, published by E. Hultzsch (1925), via Theosis Library",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl: "https://theosislibrary.com/library/verified-ashoka-edicts-jaugada",
+  },
   "shahbazgarhi-edicts.jpg": {
     src: "/assets/images/empires/researched/shahbazgarhi-edicts.jpg",
     title: "Shahbazgarhi: Edicts VII and XII",
@@ -390,6 +571,32 @@ const images: Record<string, PrehistoryGalleryImage> = {
     license: "Public domain",
     licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Shahbazgarhi_Edicts_7_and_12.jpg",
+  },
+  "girnar-edict-ii-hultzsch.jpg": {
+    src: "/assets/images/empires/researched/girnar-edict-ii-hultzsch.jpg",
+    title: "Girnar: Major Rock Edict II on welfare",
+    category: "Illustration",
+    alt: "Eight lines of Brahmi writing in an inked impression, with the numeral II and line numbers in the margins",
+    caption:
+      "This inked impression records Major Rock Edict II at Girnar, Gujarat. The text claims that Ashoka made medical provision for people and animals and had wells dug and trees planted along roads. The physical inscription records the court's claims. Fulfilment would require separate evidence.",
+    credit:
+      "Archaeological Survey of India impression, published by E. Hultzsch (1925), via Theosis Library",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl: "https://theosislibrary.com/library/verified-ashoka-edicts-girnar",
+  },
+  "kandahar-bilingual-transcription.png": {
+    src: "/assets/images/empires/researched/kandahar-bilingual-transcription.png",
+    title: "Kandahar: Greek and Aramaic in one inscription",
+    category: "Illustration",
+    alt: "Modern transcription of the Kandahar rock inscription with Greek capitals above eight lines of Aramaic script",
+    caption:
+      "Modern transcription of the third-century BCE bilingual inscription from Chehel Zina near Old Kandahar, Afghanistan. Greek appears at the top and Aramaic below. The two versions share themes such as restraint toward living beings, but their wording differs. Reproduced unchanged.",
+    credit: "पाटलिपुत्र (Pataliputra!), Wikimedia Commons",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Kandahar_Bilingual_Rock_Inscription_(transcription).png",
   },
   "gandhara-bentbar.jpg": {
     src: "/assets/images/empires/researched/gandhara-bentbar.jpg",
@@ -533,7 +740,12 @@ export const empireGalleries: Readonly<Record<string, readonly PrehistoryGallery
     },
     ...legacyGalleries["magadha-rise"]!,
   ],
-  "mauryan-successors": legacyGalleries["sanchi-mauryan-core"]!,
+  "mauryan-successors": [
+    ...legacyGalleries["sanchi-mauryan-core"]!,
+    images["bharhut-east-gateway-ganguly.jpg"]!,
+    images["besnagar-heliodorus-pillar.jpg"]!,
+    images["naneghat-inscription-burgess.jpg"]!,
+  ],
   "ganga-urban-life": [
     ...(legacyGalleries["ganga-urban-life"] ?? []),
     images["nbpw-sonkh.jpg"]!,
@@ -621,18 +833,37 @@ export const empireGalleries: Readonly<Record<string, readonly PrehistoryGallery
     images["sarnath-ashoka-pillar-shaft.jpg"]!,
     images["delhi-topra-pillar-edicts-hultzsch.jpg"]!,
   ],
-  "kalinga-war": [...(legacyGalleries["kalinga-war"] ?? []), images["girnar-edict-xiii.jpg"]!],
+  "kalinga-war": [
+    ...(legacyGalleries["kalinga-war"] ?? []),
+    images["girnar-edict-xiii.jpg"]!,
+    images["kalsi-edict-xiii-hultzsch.jpg"]!,
+    images["jaugada-separate-edict-i-hultzsch.jpg"]!,
+  ],
   "ashoka-dhamma": [
     ...(legacyGalleries["ashoka-dhamma"] ?? []),
     images["shahbazgarhi-edicts.jpg"]!,
     images["lumbini-inscription.jpg"]!,
+    images["girnar-edict-ii-hultzsch.jpg"]!,
+    images["kandahar-bilingual-transcription.png"]!,
   ],
   "barabar-ajivikas": [
     ...(legacyGalleries["barabar-ajivikas"] ?? []),
     images["sudama-interior.jpg"]!,
+    images["sudama-hall-sarkar.jpg"]!,
+    images["barabar-cave-plans-cunningham.jpg"]!,
+    images["sudama-dedication-hultzsch.jpg"]!,
+  ],
+  "sanchi-mauryan-core": [
+    ...(legacyGalleries["sanchi-mauryan-core"] ?? []),
+    images["sanchi-stupa-1-historic-section.jpg"]!,
+    images["sanchi-ashokan-pillar-shaft.jpg"]!,
+    images["sanchi-south-gateway-ananda-inscription.jpg"]!,
   ],
   "ashoka-lumbini": [
     ...(legacyGalleries["ashoka-lumbini"] ?? []),
     images["lumbini-inscription.jpg"]!,
+    images["lumbini-pillar-impression-hultzsch.jpg"]!,
+    images["lumbini-pillar-asi-1896.jpg"]!,
+    images["lumbini-maya-devi-temple-shadow-ayush.jpg"]!,
   ],
 };

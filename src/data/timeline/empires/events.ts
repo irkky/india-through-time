@@ -4,7 +4,6 @@ import type { HistoricalEvent } from "@/types/history";
 import type { PrehistoryDiagram } from "@/types/prehistory-exhibit";
 import { empireSources as s } from "./sources";
 import { empireDetails } from "./details";
-import { empireImageNeeds } from "./image-needs";
 import { enrichEmpireEvent } from "./evidence";
 
 export type EmpirePeriodId =
@@ -268,18 +267,17 @@ export const empireEntries: readonly Entry[] = [
     start: 261,
     region: "Kalinga, eastern coast",
     description:
-      "Major Rock Edict XIII dates Kalinga's conquest to Ashoka's eighth regnal year. It reports 150,000 people deported, 100,000 killed and many further deaths, then describes the ruler's remorse.",
+      "Major Rock Edict XIII dates Kalinga's conquest to eight years after Ashoka's consecration. At Kalsi the inscription reports 150,000 people deported, 100,000 killed and many further deaths, then describes the ruler's remorse.",
     significance:
       "The inscription foregrounds suffering and separation alongside victory. Read its figures as claims made by the royal text, not independently verified casualty counts.",
     limits:
       "About 261 BCE is a conventional conversion of the regnal date. The edict is not an eyewitness census or proof of a single overnight religious conversion.",
     scope: "Approximate absolute date of the campaign, not the date every copy was carved.",
-    source: "kalinga",
-    locator: "Edict XIII, Greek text and translation",
+    source: "kalsiEdictXIII",
+    locator: "Major Rock Edict XIII, east face, lines 35–36, passages A–F",
     related: ["ashoka-rule", "ashoka-dhamma"],
     diagram: "pillar",
     visualTitle: "Read the claim; examine its limits",
-    need: "ADD_EDICT_COMPARISON: licensed photographs and scholarly translations of identified versions of Edict XIII.",
   },
   {
     id: "ashoka-dhamma",
@@ -293,7 +291,7 @@ export const empireEntries: readonly Entry[] = [
     significance:
       "Public inscriptions link moral language to government. Their different locations and audiences invite comparison rather than treatment as one uniform document.",
     limits:
-      "Dhamma is not simply a name for imposing Buddhist doctrine. Statements about welfare and restraint are royal claims; punishments and unequal social relations persisted.",
+      "Ashoka's public dhamma addresses several religious traditions. Welfare and restraint appear as royal claims and instructions, alongside references to punishments and social hierarchies. The inscriptions alone cannot establish how widely the policies were carried out.",
     scope:
       "Broad inscriptional programme during Ashoka's reign, not an exact beginning for every measure.",
     source: "edicts",
@@ -301,7 +299,6 @@ export const empireEntries: readonly Entry[] = [
     related: ["kalinga-war", "barabar-ajivikas", "ashoka-lumbini"],
     diagram: "pillar",
     visualTitle: "Messages across a diverse realm",
-    need: "ADD_SCRIPT_PANEL: verified Brahmi, Kharosthi, Greek and Aramaic examples, each tied to its actual inscription and translation.",
   },
   {
     id: "barabar-ajivikas",
@@ -311,7 +308,7 @@ export const empireEntries: readonly Entry[] = [
     end: 200,
     region: "Barabar and Nagarjuni hills, Bihar",
     description:
-      "Polished rock-cut chambers preserve Mauryan patronage of ascetic communities. The Sudama dedication records Ashoka's twelfth year; inscriptions also connect Dasaratha with the Ajivikas at Nagarjuni.",
+      "Polished rock-cut chambers preserve Mauryan patronage of ascetic communities. At Sudama, a two-line dedication dates Ashoka's gift to twelve years after consecration. Separate inscriptions name Dasaratha as the donor of caves to the Ajivikas at Nagarjuni.",
     significance:
       "Royal religious patronage extended beyond Buddhist establishments. Architecture and dedicatory inscriptions together identify patrons and intended beneficiaries.",
     limits:
@@ -319,11 +316,10 @@ export const empireEntries: readonly Entry[] = [
     scope:
       "Selected dedications from around 257 BCE into the later third century; individual caves differ.",
     source: "caves",
-    locator: "Section 3.3, history; Sudama dedication",
+    locator: "Chapter III, sections 3.3–3.4, including the Sudama dedication",
     related: ["ashoka-dhamma", "mauryan-successors"],
     diagram: "cave",
     visualTitle: "A chamber cut from living rock",
-    need: "ADD_CAVE_PLAN: a licensed measured plan and interior photograph naming the cave, dedication and scale.",
   },
   {
     id: "sanchi-mauryan-core",
@@ -337,14 +333,13 @@ export const empireEntries: readonly Entry[] = [
     significance:
       "A monument can preserve many periods at once. The stupa's growth connects Mauryan patronage to subsequent communities and donors.",
     limits:
-      "This broad third-century window is not an exact construction date. The great stupa's present appearance includes post-Mauryan work; its famous gateways must not be shown as entirely Ashokan.",
+      "The timeline dates the early monumental phase approximately. The carved gateways belong to later phases, and twentieth-century conservation also shaped the view visitors see today.",
     scope: "Approximate early monumental phase; later phases remain labelled as later.",
     source: "sanchi",
     locator: "Outstanding Universal Value: synthesis and architectural phases",
     related: ["buddha-early-sangha", "mauryan-successors"],
     diagram: "stupa",
     visualTitle: "Core and later envelope",
-    need: "ADD_SANCHI_PHASES: the site photograph is included; add a published phase plan identifying the early core and later construction.",
   },
   {
     id: "ashoka-lumbini",
@@ -353,7 +348,7 @@ export const empireEntries: readonly Entry[] = [
     start: 249,
     region: "Lumbini, Nepal",
     description:
-      "Ashoka's pillar at Lumbini records his visit to the place honoured as the Buddha's birthplace. UNESCO dates the commemorative pillar to 249 BCE.",
+      "A five-line Brahmi inscription records Ashoka's visit to Lumbini, which he honoured as the Buddha's birthplace. The text dates the visit to twenty years after his consecration. UNESCO dates the pillar to 249 BCE.",
     significance:
       "A surviving inscription provides a third-century BCE anchor for royal pilgrimage and the recognition of a sacred place.",
     limits:
@@ -364,7 +359,6 @@ export const empireEntries: readonly Entry[] = [
     related: ["buddha-early-sangha", "ashoka-rule"],
     diagram: "pillar",
     visualTitle: "Place, memory and a dated visit",
-    need: "ADD_LUMBINI_RECORD: the pillar photograph is included; add a scholarly line-by-line translation with regnal dating.",
   },
   {
     id: "mauryan-successors",
@@ -373,18 +367,19 @@ export const empireEntries: readonly Entry[] = [
     start: 185,
     region: "Former Mauryan territories",
     description:
-      "Mauryan rule continued after Ashoka, ending conventionally around 185 BCE. Political authority became more regional, while sites such as Sanchi continued to develop under later patrons.",
+      "Mauryan rule outlasted Ashoka by several decades. Around 185 BCE, Pushyamitra Shunga replaced Brihadratha, traditionally the last Mauryan ruler. Over the following generations, Shunga, Indo-Greek and Satavahana rulers held power in different regions, while patrons continued to build at places such as Sanchi.",
     significance:
-      "The next chapter can follow regional kingdoms and expanding artistic and trading connections without treating the end of a dynasty as the end of urban life.",
+      "The evidence shows several kinds of continuity through political change. Donors commissioned Buddhist stonework, an envoy from Taxila dedicated a pillar at Besnagar, and the Satavahana court recorded its ritual gifts in the western Deccan.",
     limits:
       "There is no single adequately demonstrated cause of imperial decline. Do not turn later stories of dynastic replacement into a simultaneous collapse across the subcontinent.",
-    scope: "Conventional dynastic endpoint; the transition unfolded over preceding decades.",
-    source: "maurya",
-    locator: "Dynastic chronology in title and opening",
-    related: ["mauryan-empire", "sanchi-mauryan-core", "mauryan-ringstone"],
+    scope:
+      "Approximate end of Mauryan rule. The associated monuments and inscriptions record later developments on their own timelines.",
+    source: "postMauryanDynasties",
+    locator: "Unit 10, sections 10.3–10.6, on the Shungas, Kanvas and Satavahanas",
+    related: ["mauryan-empire", "sanchi-mauryan-core", "mauryan-ringstone", "indo-greek-india"],
     diagram: "network",
     visualTitle: "From imperial rule to regional histories",
-    need: "ADD_NEXT_CHAPTER: dated evidence for Shunga, Indo-Greek, Satavahana and other regional histories; map each on its own chronology.",
+    need: "ADD_POST_MAURYAN_REGIONAL_MAP: Add a rights-cleared map with separate dated views of the Gangetic heartland, the northwest and the western Deccan. Plot documented sites and mark any proposed or disputed frontiers with the sources for each phase.",
   },
 ];
 
@@ -417,7 +412,7 @@ export const empireEvents: readonly HistoricalEvent[] = empireEntries.map((entry
       text: d.text,
       sourceIds: [d.source.id],
     })),
-    imageNeeds: empireImageNeeds[entry.id] ? [empireImageNeeds[entry.id]!] : [],
+    imageNeeds: [],
     citations: [
       { sourceId: s[entry.source].id, locator: entry.locator },
       ...(empireDetails[entry.id] ?? []).map((d) => ({

@@ -1,7 +1,7 @@
 # Second Urbanization & Empires: media and evidence
 
 Research and integration began **28 October 2026**. The chapter retains its **17 records** and
-chronology, with **43 distinct local images**, including **36 additions**, and **88 detailed
+chronology, with **59 distinct local images**, including **52 additions**, and **119 detailed
 reading sections**. Every record now has a relevant gallery. Several photographs deliberately
 serve more than one theme; their captions keep the scope of that comparison explicit.
 
@@ -23,19 +23,33 @@ resolve missing stratigraphy, dates, translations or measurements.
 | Mauryan Empire               | Kumrahar pillar, archival excavation view and measured plan, plus the Bulandi Bagh capital | Evidence-based maps of imperial reach by reign                         |
 | Ring stone                   | Met 1987.142.391 and a carved-band detail, plus two intact ring stone comparisons | Findspot, scaled alternate view or object-specific use evidence          |
 | Ashoka's rule                | Sarnath lion capital, shaft photo and Schism Edict impression, plus the Delhi–Topra impressions | — |
-| Kalinga                      | Existing Dhauli context plus Girnar Edict XIII facsimile                | Version comparison with aligned text and damaged readings               |
-| Dhamma                       | Shahbazgarhi VII/XII plate in Kharosthi; Lumbini Brahmi detail          | Verified Greek/Aramaic examples; separate translations for each text    |
-| Barabar                      | Archival Sudama exterior and modern interior surface detail             | Measured two-chamber plan and dedication location                       |
-| Sanchi                       | Existing multi-period site photograph and UNESCO/NHK film link          | Published construction-phase drawing                                    |
-| Lumbini                      | Existing pillar view and inscription close-up                           | Full inscription record with aligned transcription                      |
-| After the Mauryas            | Sanchi reused to illustrate continued building activity                 | Separately dated regional maps and successor evidence                   |
+| Kalinga                      | Dhauli site photograph, Girnar and Kalsi Edict XIII impressions, and Jaugada's First Separate Rock Edict | — |
+| Dhamma                       | Shahbazgarhi VII/XII and Girnar II impressions, Lumbini photograph, and bilingual Kandahar transcription | — |
+| Barabar                      | Archival Sudama exterior, two interior views, Cunningham's scaled survey plate, and Hultzsch's dedication facsimile | — |
+| Sanchi                       | Stupa 1 site photograph, historic cross-section, Ashokan shaft, South Gateway inscription and UNESCO/NHK film | Optional modern measured phase survey with independently dated features |
+| Lumbini                      | Pillar view, inscription close-up, complete ink impression, 1896–97 survey photograph and Maya Devi Temple context | — |
+| After the Mauryas            | Sanchi view, Bharhut's gateway, the Heliodorus pillar and a Naneghat inscription detail | Separately dated regional map with documented sites and uncertain frontiers |
 
 The tags document what remains to add. Sections 40–49 have follow-ups in the content audit.
-Fulfilled requests were revised to specify what is still missing. The new interior photo shows
-Sudama's surface finish, not its full spatial arrangement. Lumbini's curved inscription photo
-does not show every line in full.
+Fulfilled requests were revised to specify what is still missing. Cunningham's scale and drawings
+show how Sudama's two chambers fit together. The Lumbini ink impression shows all five lines,
+including those parts that curve away from view in the photograph.
 
 ## Research sources and interpretation
+
+- Section 58 follows the change of dynasty in the Gangetic heartland and compares Buddhist
+  patronage at [Bharhut](https://museumsofindia.gov.in/repository/record/im_kol-Bharhut-Gateway-10360),
+  diplomatic and devotional evidence at [Besnagar](https://doi.org/10.1086/702256), and Satavahana
+  royal ritual at [Naneghat](https://indike.org/pramana/inp.epigraphy.deccan.satavahana.the-naneghat-inscription).
+  The objects have separate dates and contexts. The Bharhut photograph shows the museum installation,
+  and the Naneghat image reproduces only part of the inscription.
+
+- Section 55 aligns all five lines of the [1925 Hultzsch edition](https://theosislibrary.com/library/verified-ashoka-edicts-rummindei)
+  with its printed ink impression. [Milligan's epigraphic study](https://www.mdpi.com/2077-1444/10/1/4)
+  discusses the disputed stone feature and the possible meanings of the one-eighth share.
+  The [British Library survey photograph record](https://searcharchives.bl.uk/catalog/041-003144254)
+  and [Coningham and colleagues' excavation report](https://www.cambridge.org/core/journals/antiquity/article/earliest-buddhist-shrine-excavating-the-birthplace-of-the-buddha-lumbini-nepal/90338647E132E7B20420CCC9C847E237)
+  give separate context for the modern exposure of the inscription and building phases at the site.
 
 - [Taxila, UNESCO](https://whc.unesco.org/en/list/139/) and the
   [Bhir protected-site record](https://doam.gov.pk/public/heritage-sites/714) distinguish the earlier
@@ -81,6 +95,17 @@ does not show every line in full.
 - [The Edicts of King Asoka, S. Dhammika](https://accesstoinsight.org/lib/authors/dhammika/wheel386.html)
   remains a named translation, with interpretive differences acknowledged. Girnar XIII,
   Shahbazgarhi VII/XII, Lumbini and Dhauli are not interchangeable copies of one inscription.
+- Hultzsch's 1925 edition supports the comparison of the opening lines at [Kalsi](https://theosislibrary.com/library/verified-ashoka-edicts-kalsi)
+  and [Girnar](https://theosislibrary.com/library/verified-ashoka-edicts-girnar). The separate
+  [Jaugada inscription](https://theosislibrary.com/library/verified-ashoka-edicts-jaugada) records
+  orders to local officials.
+- Section 52 compares the welfare measures claimed in [Girnar Edict II](https://theosislibrary.com/library/verified-ashoka-edicts-girnar)
+  with the ethical vocabulary of the [Greek–Aramaic Kandahar inscription](https://edizionicafoscari.unive.it/it/edizioni4/riviste/annali-di-ca-foscari-serie-orientale/2018/1/a-new-interpretation-of-the-edicts-of-asoka-from-k/).
+  The Kandahar image is a modern transcription linked to the published inscription.
+- Section 53 pairs [Cunningham's measured drawings](https://upload.wikimedia.org/wikipedia/commons/5/50/Archaeological_Survey_of_India_Reports_..._-_v.1-11%2C_1862-1865%3B_1871-1878_%28IA_archaeologicalsu01arch%29.pdf#page=144)
+  with Hultzsch's [facsimile of the Sudama inscription](https://commons.wikimedia.org/wiki/File:Inscription_of_Sudama_cave.jpg).
+  [Timothy Lubin's study](https://heiup.uni-heidelberg.de/catalog/view/331/454/80415#page=8)
+  compares the Barabar and Nagarjuni grants.
 - [Sanchi, UNESCO](https://whc.unesco.org/en/list/524/) supports the distinction between
   the early foundation and subsequent additions. Reusing its photograph at the dynastic
   transition illustrates continued patronage at that site, not one unified successor empire.

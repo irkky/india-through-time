@@ -1,6 +1,6 @@
 # Classical & Medieval India
 
-This expandable chapter covers selected Indian histories from c. 200 BCE to 1500 CE. Its 22 India-focused entries now contain **79 detailed reading sections, 25 local images across 19 galleries, 25 selected videos (24 on-demand players and one external tour), nine retained publisher references and one museum audio/transcript link**. Indo-Greek rulers, Kushan connections and travellers are included for their direct relationship to the subcontinent, whose historical geography is not limited to modern national borders.
+This expandable chapter covers selected Indian histories from c. 200 BCE to 1500 CE. Its 22 India-focused entries now contain **83 detailed reading sections, 40 local images across 19 galleries, 25 selected videos (24 on-demand players and one external tour), nine retained publisher references and one museum audio/transcript link**. Indo-Greek rulers, Kushan connections and travellers are included for their direct relationship to the subcontinent, whose historical geography is not limited to modern national borders.
 
 ## Chronology and interpretation
 
@@ -12,7 +12,7 @@ Scroll distance gives readers time to examine content; it is not proportional to
 
 - Edit historical text, dates, people, regional labels and source keys in `src/data/timeline/classical/records.ts`.
 - Add references in `src/data/timeline/classical/sources.ts`; the event builder attaches them to evidence sections.
-- The original two Met photos remain in `public/assets/images/classical/`, with provenance in `docs/classical-media-manifest.json`. The 23 new files are in its `researched/` subfolder, registered in `docs/classical-researched-media-manifest.json` with captions, dates, credits, licences, download URLs and SHA-256 hashes.
+- The original two Met photos remain in `public/assets/images/classical/`, with provenance in `docs/classical-media-manifest.json`. The 38 researched files are in its `researched/` subfolder, registered in `docs/classical-researched-media-manifest.json` with captions, dates, credits, licences, download URLs and SHA-256 hashes.
 - `src/data/scenes/classical-galleries.ts` combines the original and researched images. Two-image scenes alternate evidence across the first two scroll stages; additional images remain accessible in the gallery. The final stage retains the interpretation diagram.
 - Add evidence notes, viewing guidance and specific remaining requests in `src/data/timeline/classical/evidence.ts`. The [inventory](classical-medieval-inventory.md) lists every current image/map tag. Adding a photograph does not automatically satisfy a request for a measured plan, inscription or catalogue record.
 - Add further regional research through the tagged gaps in `src/data/timeline/classical-medieval.ts`. Shunga, Satavahana, Harsha, Pala, Pratihara, Rashtrakuta, northeastern kingdoms, regional Sultanates and early Sikh histories still need separate sourced entries. Everyday life and regional literature also need deeper coverage.

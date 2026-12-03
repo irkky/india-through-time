@@ -103,7 +103,8 @@ export const classicalEvents: readonly HistoricalEvent[] = classicalRecords.map(
         entry.locator ??
         "Historical overview and chronology; see the linked catalogue separately for pictured objects.",
     })),
-    imageNeeds: [{ tag: evidence.tag, instruction: evidence.need }],
+    imageNeeds:
+      evidence.tag !== undefined ? [{ tag: evidence.tag, instruction: evidence.need }] : [],
     contentNeeds: entry.map
       ? [
           {
