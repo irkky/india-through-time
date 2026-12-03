@@ -154,3 +154,11 @@ Karamnasa basin. The following research requests remain open.
   school, hymn and verse, recitation method, recording date, transcript and cited translation.
   The [IGNCA Maharashtra Shakala Samhita resource](https://vedicheritage.gov.in/samhitas/rigveda/shakala-samhita/maharashtra-tradition/)
   provides identified recitations to consult at the source.
+
+## Section 37 follow-up evidence
+
+- `ADD_PGW_EXCAVATION_PLATE` — Obtain permission to reproduce a scaled pottery plate
+  or measured trench section for Bhagwanpura Sub-period IB or Hastinapura Period II.
+  Record the trench, layer, figure number and any specimen catalogue numbers. Start with
+  the [Hastinapura HST 2 excavation section](https://ignca.gov.in/Asi_data/87815.pdf#page=59)
+  or the [Bhagwanpura excavation report](https://asi.nic.in/admin/publications/ePublicationReportsDetails/download/30).

@@ -109,6 +109,30 @@ export const ancientSources = {
     publisher: "INFLIBNET",
     url: "https://ebooks.inflibnet.ac.in/icp02/chapter/iron-age-antiquity-of-iron-in-india/",
   },
+  hastinapura: {
+    id: "lal-hastinapura-1954-55",
+    title:
+      "Excavation at Hastinapura and Other Explorations in the Upper Ganga and Sutlej Basins, 1950–52",
+    author: "B. B. Lal",
+    publisher: "Archaeological Survey of India, Ancient India 10–11 (1954–55)",
+    url: "https://ignca.gov.in/Asi_data/87815.pdf#page=23",
+  },
+  bhagwanpura: {
+    id: "joshi-bhagwanpura-1993",
+    title: "Excavation at Bhagwanpura, 1975–76",
+    author: "Jagat Pati Joshi",
+    publicationYear: 1993,
+    publisher: "Archaeological Survey of India, Memoirs 89",
+    url: "https://ignca.gov.in/Asi_data/80282.pdf#page=48",
+  },
+  paintedGreyWareMathura: {
+    id: "gupta-mani-painted-grey-ware-2017",
+    title: "Painted Grey Ware Culture: Changing Perspectives",
+    author: "Vinay Kumar Gupta and B. R. Mani",
+    publicationYear: 2017,
+    publisher: "Heritage: Journal of Multidisciplinary Studies in Archaeology 5, 370–379",
+    url: "https://brajarchaeology.com/assets/docs/field/painted-grey-ware-changing-perspectives.pdf",
+  },
   ironMalhar: {
     id: "asi-malhar-1998-99",
     title: "Excavation at Malhar, District Chandauli",

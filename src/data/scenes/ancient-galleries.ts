@@ -169,6 +169,31 @@ const images: Record<string, PrehistoryGalleryImage> = {
     sourceUrl:
       "https://commons.wikimedia.org/wiki/File:Painted_Grey_Ware_-_Sonkh_-_1000-600_BCE_-_Showcase_6-15_-_Prehistory_and_Terracotta_Gallery_-_Government_Museum_-_Mathura_2013-02-24_6461.JPG",
   },
+  "pgw-british-museum-sherds.jpg": {
+    src: "/assets/images/ancient_india/researched/pgw-british-museum-sherds.jpg",
+    title: "Painted Grey Ware: patterns on pottery fragments",
+    category: "Artefact",
+    alt: "Eight grey pottery fragments with dark painted dots, curved lines and parallel bands",
+    caption:
+      "British Museum display photographed on 9 March 2020. The image record dates the group to about 1000 BCE and lists finds from Hastinapura, Radha Kund, Panipat and Tilpat (1986,1018.2000–2007). The photograph does not match each sherd to an individual site or excavation layer. Resized from the original.",
+    credit: "Zunkir, Wikimedia Commons",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:PGW_fragments_BM.jpg",
+  },
+  "pgw-black-and-red-ware-sites.webp": {
+    src: "/assets/images/ancient_india/researched/pgw-black-and-red-ware-sites.webp",
+    title: "Painted Grey Ware and Black-and-Red Ware findspots",
+    category: "Map",
+    alt: "Relief map of northern India with grey crosses for selected Painted Grey Ware sites and red circles for selected Black-and-Red Ware sites",
+    caption:
+      "Merikanto's 2025 map compares selected pottery findspots. Grey crosses mark Painted Grey Ware and red circles mark Black-and-Red Ware. Where symbols coincide, check the excavation report to see whether the wares came from the same layer. Converted to WebP with a white background.",
+    credit: "Merikanto, Wikimedia Commons",
+    license: "CC BY 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Painted_Grey_Ware_and_Black_and_Red_Ware_sites_1.png",
+  },
   "rigveda-manuscript.jpg": {
     src: "/assets/images/ancient_india/researched/rigveda-manuscript.jpg",
     title: "Rigveda: an early 19th-century copy",
@@ -579,7 +604,11 @@ export const ancientGalleries: Readonly<Record<string, readonly PrehistoryGaller
     images["rigveda-devi-sukta-folio.jpg"]!,
     images["vedic-chanting-belur-math.jpg"]!,
   ],
-  "painted-grey-ware": [images["pgw-sonkh.jpg"]!],
+  "painted-grey-ware": [
+    images["pgw-sonkh.jpg"]!,
+    images["pgw-british-museum-sherds.jpg"]!,
+    images["pgw-black-and-red-ware-sites.webp"]!,
+  ],
   "later-vedic-societies": [images["pgw-sonkh.jpg"]!],
   "early-upanishads": [images["chandogya-manuscript.jpg"]!],
 };

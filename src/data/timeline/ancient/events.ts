@@ -436,21 +436,22 @@ export const ironAgeEvents = [
     region: "Indo-Ganga divide, Sutlej basin and upper Ganga plain",
     scope: "Review framework; some regional chronologies begin earlier or end later.",
     description:
-      "Painted Grey Ware names a pottery tradition found in settlements including Hastinapura, Ahichchhatra and Bhagwanpura. Associated deposits provide evidence of houses, subsistence and iron objects.",
+      "At settlements such as Hastinapura, Ahichchhatra and Bhagwanpura, archaeologists find fine grey pottery decorated with dark lines, bands and dots. It often occurs alongside other wares and, in some deposits, remains of houses, food and iron objects.",
     significance:
-      "Stratigraphy is varied: some sites show overlap with Late Harappan material, others a break. Pottery helps compare these sequences without assuming that every region followed the same path.",
+      "At Bhagwanpura, the excavation report describes a Late Harappan phase followed by layers where Late Harappan red ware and Painted Grey Ware occur together. At Hastinapura, the original report records a break between the earlier Ochre-Coloured Pottery deposits and the Painted Grey Ware occupation.",
     limits:
-      "The cited review gives roughly 1100 to 500/400 BCE; this display uses 500 BCE as a rounded endpoint. PGW is not a direct ethnic label or proof of a precisely dated Mahabharata war.",
-    sources: [[s.ironReview, "Section 4.2.1, Painted Grey Ware culture"]],
+      "The timeline uses about 1100–500 BCE as a broad comparison range. Local chronologies vary. Pottery and settlement layers can help establish what came before or after at a site. They cannot establish the language or identity of its residents or date a war described in the Mahabharata.",
+    sources: [
+      [s.ironReview, "Section 4.2.1, regional distribution, associated finds and chronology"],
+      [s.hastinapura, "Table I and the HST 1–2 excavation sequence, Periods I–II"],
+      [s.bhagwanpura, "Chapter IV, chronology and the Late Harappan–PGW overlap"],
+      [s.paintedGreyWareMathura, "Ceramic characteristics and regional chronology"],
+    ],
     related: ["late-harappan-regionalisation", "later-vedic-societies"],
     needs: [
       [
-        "ADD_POTTERY_PLATE",
-        "Add a licensed PGW vessel/sherd image with site, layer, catalogue number and scale.",
-      ],
-      [
-        "ADD_SEQUENCE",
-        "Add a cited stratigraphic comparison for Bhagwanpura and Hastinapura; retain differences between sites.",
+        "ADD_PGW_EXCAVATION_PLATE",
+        "Add a rights-cleared, scale-bearing excavation plate or measured trench section from Bhagwanpura Sub-period IB or Hastinapura Period II. Record the trench, layer, figure reference and any specimen catalogue numbers.",
       ],
     ],
   }),

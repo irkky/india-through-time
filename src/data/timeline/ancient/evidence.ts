@@ -57,8 +57,7 @@ const notes: Record<string, readonly [account: string, imageRequest?: string]> =
     "Add a cited translation of a specific Chandogya or Brihadaranyaka dialogue with section numbers, translator and reuse rights. Identify the photographed folio before associating it with that passage.",
   ],
   "painted-grey-ware": [
-    "The Sonkh bowl supplies an identifiable example of Painted Grey Ware from the Government Museum at Mathura. Its display date, 1000-600 BCE, is narrower than this chapter's broad PGW framework. A museum object illustrates a ceramic tradition; a dated excavated sequence is needed to compare its local beginning, overlap and end with other sites.",
-    "Add a scale-bearing excavated PGW plate with trench, layer and catalogue number, plus cited Bhagwanpura and Hastinapura sequences. Preserve differences in their overlaps and gaps.",
+    "Compare the shape of the Sonkh bowl with the painted motifs on the British Museum fragments. Use the map to see where the wares have been reported, then turn to the excavation reports to check how they were found. A shared map location could represent objects from different layers. Only the recorded positions of those finds can show whether they occurred together in a deposit.",
   ],
 };
 
