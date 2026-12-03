@@ -185,3 +185,13 @@ Karamnasa basin. The following research requests remain open.
   [ASI Patna Circle monument entry](https://asipatnacircle.gov.in/index.php/monuments-details)
   to distinguish the later defences from finds that date back to the sixth century BCE.
   The gallery's locational map cites [Irfan and Faiz Habib's historical geography](https://www.jstor.org/stable/44158590).
+
+## Section 41 follow-up evidence
+
+- `ADD_NBPW_STRATIGRAPHIC_PLATE` — Obtain a rights-cleared plate or measured drawing from
+  a dated excavation deposit. Include the site, trench, layer, specimen number if recorded,
+  scale and the evidence used to date the layer. Start with the
+  [Ramnagar excavation report](https://ignca.gov.in/Asi_data/88670.pdf#page=99).
+- `ADD_RAJDHANI_CROP_PLATE` — If reuse is cleared, add the
+  [Rajdhani carbonised plant-remains plate](https://www.bsip.res.in/storage/annual_reports/english/BSIP%20Annual%20Report%20%282014-15%29%20%20English.pdf#page=56)
+  with its specimen identifications, sample context and scale.

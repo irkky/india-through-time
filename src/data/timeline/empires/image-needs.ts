@@ -1,10 +1,5 @@
 /** Explicit editorial image slots; a diagram is never silently treated as a photograph. */
 export const empireImageNeeds: Readonly<Record<string, { tag: string; instruction: string }>> = {
-  "ganga-urban-life": {
-    tag: "ADD_NBPW_EXCAVATION_IMAGE",
-    instruction:
-      "A Northern Black Polished Ware vessel or sherd plate with excavation site, layer, scale and catalogue date.",
-  },
   "magadha-rise": {
     tag: "ADD_PATALIPUTRA_PHASE_PLAN",
     instruction:

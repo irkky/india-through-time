@@ -60,17 +60,18 @@ export const empireEntries: readonly Entry[] = [
     end: 300,
     region: "Ganga valley and neighbouring regions",
     description:
-      "Towns grew alongside agricultural production and craft activity. Northern Black Polished Ware is one archaeological indicator associated with early historic settlements.",
+      "Early cities such as Varanasi grew alongside farming settlements and workshops in the Ganga valley. At nearby Ramnagar, excavators found evidence that led them to propose local production of Northern Black Polished Ware.",
     significance:
-      "Urban life depended on cultivators, labourers, traders and artisans as well as rulers.",
-    limits: "One pottery type does not identify a people or establish a city's founding year.",
+      "Towns depended on cultivators, labourers, artisans and traders. Charred crops show part of the food supply, while pottery and craft debris help distinguish places where goods may have been made from places where people used them.",
+    limits:
+      "A sherd or a dot on a distribution map cannot establish when a city was founded, where a specific vessel was made or how it travelled. Those questions require dated layers and evidence from the places where goods were produced.",
     scope: "A broad urbanisation window, not a synchronous change everywhere.",
     source: "states",
     locator: "Sections 2 and 6",
     related: ["painted-grey-ware", "early-punchmarked-money"],
     diagram: "town",
     visualTitle: "A city and its hinterland",
-    need: "ADD_EXCAVATION_PLATE: a licensed NBPW vessel photograph with site, layer, scale and date.",
+    need: "ADD_NBPW_STRATIGRAPHIC_PLATE: Add a rights-cleared excavation plate of Northern Black Polished Ware, with site, trench, layer, scale, identification and dating basis. Retain accession numbers when recorded.",
   },
   {
     id: "magadha-rise",

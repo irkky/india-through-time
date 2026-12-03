@@ -50,6 +50,18 @@ export const empireDetails: Readonly<Record<string, readonly Detail[]>> = {
       s.pottery,
       "Scope note: distribution",
     ),
+    note(
+      "A city and a possible workshop settlement",
+      "At Rajghat, archaeologists traced a long sequence of occupation. Across the Ganga, the Ramnagar team proposed that workshops supplied fine pottery to nearby settlements, including Varanasi. Stone chips and finished and unfinished beads collected on the surface at Oriyaghat also point to possible bead making. A dated excavated workshop would provide stronger evidence for that activity.",
+      s.ramnagarExcavation,
+      "Puratattva 36, pp. 85–92, especially the introduction and concluding remarks on p. 89",
+    ),
+    note(
+      "What charred crops tell us",
+      "At Rajdhani in present-day Maharajganj, Uttar Pradesh, researchers identified charred rice, hulled barley, lentils and several other pulses in Early Historic deposits. The finds show a range of plants used at one settlement. They cannot establish what share of the harvest a city received or how much each crop contributed to people's diets.",
+      s.rajdhaniPlantRemains,
+      "Project 11.1, pp. 43–44, Early Historic Rajdhani plant remains and photograph plate",
+    ),
   ],
   "magadha-rise": [
     note(

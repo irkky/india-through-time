@@ -7,6 +7,22 @@ export const empireSources = {
     publisher: "British Museum",
     url: "https://www.britishmuseum.org/collection/term/x72914",
   },
+  ramnagarExcavation: {
+    id: "jayaswal-kumar-ramnagar-excavation",
+    title: "Excavations at Ramnagar: Discovery of a Supporting Settlement of Ancient Varanasi",
+    author: "Vidula Jayaswal and Manoj Kumar",
+    publicationYear: 2006,
+    publisher: "Indian Archaeological Society, Puratattva 36",
+    url: "https://ignca.gov.in/Asi_data/88670.pdf#page=99",
+  },
+  rajdhaniPlantRemains: {
+    id: "bsip-rajdhani-plant-remains",
+    title: "Carbonised plant remains from Early Historic Rajdhani",
+    author: "Chanchala Srivastava and Anil K. Pokharia",
+    publicationYear: 2015,
+    publisher: "Birbal Sahni Institute of Palaeobotany, Annual Report 2014–2015",
+    url: "https://www.bsip.res.in/storage/annual_reports/english/BSIP%20Annual%20Report%20%282014-15%29%20%20English.pdf#page=56",
+  },
   bhir: {
     id: "doam-bhir",
     title: "Bhir Mound: protected site record",

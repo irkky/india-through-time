@@ -5,7 +5,7 @@ const notes: Readonly<Record<string, string>> = {
   mahajanapadas:
     "Use the map to locate the political centres, then compare the photographs of Rajgir and Vaishali. Shading on the map shows estimated regions. The surviving masonry belongs to sites with long histories, so the views alone cannot date the walls or show how decisions were made.",
   "ganga-urban-life":
-    "The Sonkh fragment makes the glossy ceramic surface visible. Its museum-photo date of 500-100 BCE spans more than this entry's 600-300 BCE framework. The modern supports are display equipment. Without a trench, layer and associated finds, this particular object cannot establish the beginning of urban life at Sonkh.",
+    "The Sonkh sherd shows the polished surface, while the Rajghat photograph places an excavated city in its river setting. The findspot map brings together discoveries from several centuries, including phases outside this record's date range. Use the local excavation reports to check which finds occurred together and which activities they can document.",
   "magadha-rise":
     "The Rajgir landscape and Kumrahar pillar belong to different kinds of evidence. The latter provides a later Mauryan comparison for Pataliputra, not a structure dated to Bimbisara's reign. Photographs connect places discussed in the account while excavation phases are still needed to reconstruct the transfer and growth of political centres.",
   "mahavira-jain-traditions":
@@ -102,10 +102,6 @@ const resources: Readonly<
 };
 
 const pending: Readonly<Record<string, readonly [string, string]>> = {
-  "ganga-urban-life": [
-    "ADD_NBPW_STRATIGRAPHIC_PLATE",
-    "The Sonkh museum photograph is included. Add a scale-bearing excavation plate with trench, layer, accession and independently dated context; the display's broad range is not stratigraphy.",
-  ],
   "mahavira-jain-traditions": [
     "ADD_JAIN_FOLIO_TRANSCRIPTION",
     "The fifteenth-century painted detail and an identified Acaranga passage are included. Add a complete folio with legible text, catalogue reference, transcription and a rights-cleared translation tied to that same folio.",

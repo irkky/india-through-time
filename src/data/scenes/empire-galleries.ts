@@ -125,6 +125,31 @@ const images: Record<string, PrehistoryGalleryImage> = {
     sourceUrl:
       "https://commons.wikimedia.org/wiki/File:Fragment_-_Northern_Black_Polished_Ware_-_500-100_BCE_-_Sonkh_-_Showcase_6-15_-_Prehistory_and_Terracotta_Gallery_-_Government_Museum_-_Mathura_2013-02-24_6458.JPG",
   },
+  "rajghat-varanasi-archaeological-site.jpg": {
+    src: "/assets/images/empires/researched/rajghat-varanasi-archaeological-site.jpg",
+    title: "Rajghat: excavated remains at Varanasi",
+    category: "Site photograph",
+    alt: "Low brick foundations and grassy excavation grounds with trees and the Ganga beyond",
+    caption:
+      "Rajghat, Varanasi, photographed on 29 April 2018. The excavators report a long occupation sequence at the site. This modern view gives a sense of the settlement's setting, while individual visible foundations require phase records for dating. Resized from the original.",
+    credit: "Seomelono, Wikimedia Commons",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Rajghat_Archaeological_Site.jpg",
+  },
+  "nbpw-findspots-map.jpg": {
+    src: "/assets/images/empires/researched/nbpw-findspots-map.jpg",
+    title: "Northern Black Polished Ware: reported findspots",
+    category: "Map",
+    alt: "Relief map of South Asia labelling pottery findspots including Kaushambi, Varanasi, Vaishali and Taxila",
+    caption:
+      "A modern map of selected Northern Black Polished Ware findspots. Its approximate 700–200 BCE span is wider than this timeline entry. Sites can belong to different phases within that span. Shading summarises distribution, while individual layers and trade routes require separate evidence. Converted to JPEG.",
+    credit: "Avantiputra7, Wikimedia Commons",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Northern_Polished_Black_Ware_Culture_(700-200_BCE).png",
+  },
   "kumrahar-pillar.jpg": {
     src: "/assets/images/empires/researched/kumrahar-pillar.jpg",
     title: "Kumrahar: a surviving hall pillar",
@@ -267,7 +292,12 @@ export const empireGalleries: Readonly<Record<string, readonly PrehistoryGallery
     ...legacyGalleries["magadha-rise"]!,
   ],
   "mauryan-successors": legacyGalleries["sanchi-mauryan-core"]!,
-  "ganga-urban-life": [...(legacyGalleries["ganga-urban-life"] ?? []), images["nbpw-sonkh.jpg"]!],
+  "ganga-urban-life": [
+    ...(legacyGalleries["ganga-urban-life"] ?? []),
+    images["nbpw-sonkh.jpg"]!,
+    images["rajghat-varanasi-archaeological-site.jpg"]!,
+    images["nbpw-findspots-map.jpg"]!,
+  ],
   "magadha-rise": [...(legacyGalleries["magadha-rise"] ?? []), images["kumrahar-pillar.jpg"]!],
   "mahavira-jain-traditions": [
     ...(legacyGalleries["mahavira-jain-traditions"] ?? []),
