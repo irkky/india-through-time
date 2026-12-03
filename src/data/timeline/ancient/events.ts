@@ -385,17 +385,22 @@ export const vedicEvents = [
     region: "Upper Ganga-Yamuna region and areas farther east",
     scope: "Conventional later Vedic framework; textual layers are not precisely dated events.",
     description:
-      "Later Vedic texts reflect expanding agrarian settings, larger political formations and increasingly elaborate royal rituals. Kuru and Panchala are important to this northern geographical setting.",
+      "Later Vedic texts place Kuru and Panchala at the centre of a northern world of farming, cattle keeping and royal ritual. The Shatapatha Brahmana describes ploughing the ground for a fire altar and offering rice, millet and barley during a royal consecration.",
     significance:
-      "Ideas about authority, social ordering and ritual changed alongside settlement. This provides context for the territorial states encountered in the next timeline era.",
+      "The Rajasuya consecration shows how ritual specialists expressed a ruler's authority. The text invokes divine support for rule, cattle and law. These ideas help explain how authority was presented before the rise of the larger territorial states in the next era.",
     limits:
-      "Textual prescriptions about varna describe ideals and claims, not a uniform account of every community. Archaeological pottery, a language and a political identity cannot simply be equated.",
-    sources: [[s.vedic, "Later Vedic Age; polity; society"]],
+      "Ritual instructions describe ideals and claims about kingship and varna, the social ranks described by the texts. They cannot tell us how every village was governed, who owned its land or how often a rite was performed. A pottery style alone cannot identify a language or political community.",
+    sources: [
+      [s.vedic, "Later Vedic Age; economy, polity and society"],
+      [s.kuruState, "Agrarian production, Kuru and Panchala, and royal ritual"],
+      [s.shatapathaConsecration, "5.3.3.2–12 (Eggeling, pp. 69–72)"],
+      [s.shatapathaPloughing, "7.2.2.2–15, on ploughing the ground for the fire altar"],
+    ],
     related: ["rigvedic-oral-traditions", "painted-grey-ware", "mahajanapadas"],
     needs: [
       [
-        "ADD_TEXT_PASSAGE",
-        "Add a short cited translation with text, section/verse and translator; identify whether it is a prescription, narrative or ritual instruction.",
+        "ADD_LATER_VEDIC_SETTLEMENT_EVIDENCE",
+        "Add a rights-cleared settlement plan or crop-remains plate from a dated northern Indian excavation. Record the site, layer, scale and dating basis. Explain what the finds show about farming or settlement.",
       ],
     ],
   }),

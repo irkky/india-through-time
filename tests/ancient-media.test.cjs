@@ -9,7 +9,7 @@ const { ancientExhibitPresentations } = require("../src/data/scenes/ancient-exhi
 const manifest = require("../docs/ancient-media-manifest.json");
 
 test("ancient galleries retain authentic assets, attribution and valid scroll stages", () => {
-  assert.equal(manifest.length, 20);
+  assert.equal(manifest.length, 22);
   assert.equal(Object.keys(ancientGalleries).length, 15);
   for (const item of manifest) {
     const bytes = fs.readFileSync(`public${item.src}`);
@@ -47,6 +47,10 @@ test("ancient galleries retain authentic assets, attribution and valid scroll st
     ancientGalleries["painted-grey-ware"].map((image) => image.src.split("/").at(-1)),
     ["pgw-sonkh.jpg", "pgw-british-museum-sherds.jpg", "pgw-black-and-red-ware-sites.webp"],
   );
+  assert.deepEqual(
+    ancientGalleries["later-vedic-societies"].map((image) => image.src.split("/").at(-1)),
+    ["pgw-sonkh.jpg", "aitareya-brahmana-ms-2164.jpg", "panjal-agnicayana-altar-2011.jpg"],
+  );
 });
 
 test("all fifteen ancient records retain sourced notes and precise remaining evidence requests", () => {
@@ -68,6 +72,11 @@ test("all fifteen ancient records retain sourced notes and precise remaining evi
     } else if (event.id === "painted-grey-ware") {
       assert.equal(event.imageNeeds, undefined);
       assert.ok(event.contentNeeds.some((need) => need.tag === "ADD_PGW_EXCAVATION_PLATE"));
+    } else if (event.id === "later-vedic-societies") {
+      assert.equal(event.imageNeeds, undefined);
+      assert.ok(
+        event.contentNeeds.some((need) => need.tag === "ADD_LATER_VEDIC_SETTLEMENT_EVIDENCE"),
+      );
     } else {
       assert.ok(event.imageNeeds[0].instruction.length > 80);
     }

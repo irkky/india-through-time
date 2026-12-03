@@ -162,3 +162,10 @@ Karamnasa basin. The following research requests remain open.
   Record the trench, layer, figure number and any specimen catalogue numbers. Start with
   the [Hastinapura HST 2 excavation section](https://ignca.gov.in/Asi_data/87815.pdf#page=59)
   or the [Bhagwanpura excavation report](https://asi.nic.in/admin/publications/ePublicationReportsDetails/download/30).
+
+## Section 38 follow-up evidence
+
+- `ADD_LATER_VEDIC_SETTLEMENT_EVIDENCE` — Obtain a rights-cleared, scaled settlement
+  plan or crop-remains plate from a dated northern Indian excavation. Give the site,
+  trench or sample, layer, dating basis and publication reference. Describe what the
+  evidence can establish about land use without assigning a textual or political identity to the site.

@@ -49,8 +49,7 @@ const notes: Record<string, readonly [account: string, imageRequest?: string]> =
     "The early nineteenth-century Schøyen manuscript records Vedic accents and corrections in red. The Devī Sūkta folio places verses 10.125.1–2 alongside commentary, showing another way the hymns were preserved in writing. Both folios are later copies of an older text. Modern recordings let us hear documented living recitation traditions. The date of a recording or manuscript tells us when that witness was made.",
   ],
   "later-vedic-societies": [
-    "The Sonkh vessel is dated 1000-600 BCE in its museum photograph record, allowing a material comparison with this broad textual period. Chronological overlap does not identify its makers as a particular Vedic community. Read ritual prescriptions as claims about social order, and compare them with archaeology without equating pottery, language and political identity.",
-    "Add a rights-cleared Brahmana passage with book, chapter and paragraph, translator and edition, explaining whether it describes a ritual ideal, a narrative or an observable practice.",
+    "The Sonkh bowl comes from an archaeological tradition that overlaps the timeline's date range. The Aitareya Brahmana manuscript is a copy from about 1827 CE that shows how ritual texts were preserved in writing. The Panjal photograph shows how one community built an altar in 2011. Each source answers a different question about objects, texts or performance.",
   ],
   "early-upanishads": [
     "The photographed Chandogya manuscript is a copy dated 1865 CE in its image record, many centuries later than the text's ancient composition. The material object and the philosophical work therefore have different histories. A separate University of Pennsylvania catalogue offers another manuscript witness; neither should be assigned the timeline's 700-500 BCE range as its physical date.",
@@ -96,6 +95,19 @@ const supplements: Record<string, readonly HistoricalSource[]> = {
       title: "Read: Shatapatha Brahmana, texts and editions",
       publisher: "IGNCA Vedic Heritage Portal",
       url: "https://vedicheritage.gov.in/brahmanas/shatapatha-brahmana/",
+    },
+    {
+      id: "schoyen-2164",
+      title: "Aitareya Brahmana, MS 2164: manuscript catalogue",
+      publisher: "The Schøyen Collection",
+      url: "https://www.schoyencollection.com/23-religions/living-religions/23-16-hinduism/brahmanas/aitereya-brahmana-ms-2164",
+    },
+    {
+      id: "witzel-panjal-2011",
+      title: "Report on the Atiratra ritual held in Kerala in April 2011",
+      author: "Michael Witzel",
+      publisher: "Harvard University, South Asia Initiative",
+      url: "https://mittalsouthasiainstitute.harvard.edu/wp-content/uploads/2012/08/KERALA-report-Witzel.pdf",
     },
   ],
   "early-upanishads": [
@@ -146,9 +158,9 @@ export function enrichAncientEvent(event: HistoricalEvent): HistoricalEvent {
       ...(event.id === "later-vedic-societies"
         ? [
             {
-              title: "Read the textual tradition",
-              text: "The IGNCA portal supplies access to Shatapatha Brahmana texts and editions. Use a named edition and passage number when comparing ritual descriptions with the material evidence shown here.",
-              sourceIds: ["ignca-shatapatha"],
+              title: "Read a royal consecration formula",
+              text: "In Shatapatha Brahmana 5.3.3.12, the ritual speaker presents the ruler to the people and adds, “Soma is the king of us Brahmans!” (Julius Eggeling, 1894, p. 72, public-domain translation.) The formula distinguishes the ruler's authority from the ritual standing claimed for Brahmins. It is an instruction for a ceremony.",
+              sourceIds: ["eggeling-shatapatha-royal-consecration", "ignca-shatapatha"],
             },
           ]
         : []),

@@ -194,6 +194,32 @@ const images: Record<string, PrehistoryGalleryImage> = {
     sourceUrl:
       "https://commons.wikimedia.org/wiki/File:Painted_Grey_Ware_and_Black_and_Red_Ware_sites_1.png",
   },
+  "aitareya-brahmana-ms-2164.jpg": {
+    src: "/assets/images/ancient_india/researched/aitareya-brahmana-ms-2164.jpg",
+    title: "Aitareya Brahmana: a manuscript from about 1827 CE",
+    category: "Artefact",
+    alt: "Paper manuscript leaf densely written in Devanagari with red marks in the margins",
+    caption:
+      "Schøyen Collection MS 2164, a paper copy made in India around 1827 CE and photographed in 2019. The Aitareya Brahmana explains rituals associated with the Rigveda. This leaf is a later witness to that text. The separately cited royal consecration passage is from the Shatapatha Brahmana.",
+    credit: "Ms Sarah Welch, Wikimedia Commons; manuscript held by The Schøyen Collection",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:1827_CE_manuscript_copy,_Vedic_era_Aitareya_Brahmana,_Schoyen_Collection_Norway.jpg",
+  },
+  "panjal-agnicayana-altar-2011.jpg": {
+    src: "/assets/images/ancient_india/researched/panjal-agnicayana-altar-2011.jpg",
+    title: "Building the fire altar at Panjal, 2011",
+    category: "Site photograph",
+    alt: "People assemble a low red-brick altar under a thatched shelter with spectators behind them",
+    caption:
+      "The falcon-shaped brick altar under construction at the 2011 Atiratra Agnicayana in Panjal, Kerala. This photograph documents a modern performance of a fire-altar tradition. The Rajasuya royal consecration was a different rite.",
+    credit: "Arayilpdas, Malayalam Wikipedia via Wikimedia Commons",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:%E0%B4%B6%E0%B5%8D%E0%B4%AF%E0%B5%87%E0%B4%A8-%E0%B4%9A%E0%B4%BF%E0%B4%A4%E0%B4%BF%E2%80%8C-%E0%B4%A8%E0%B4%BF%E0%B5%BC%E0%B4%AE%E0%B5%8D%E0%B4%AE%E0%B4%BE%E0%B4%A3%E0%B4%82.jpg",
+  },
   "rigveda-manuscript.jpg": {
     src: "/assets/images/ancient_india/researched/rigveda-manuscript.jpg",
     title: "Rigveda: an early 19th-century copy",
@@ -609,6 +635,10 @@ export const ancientGalleries: Readonly<Record<string, readonly PrehistoryGaller
     images["pgw-british-museum-sherds.jpg"]!,
     images["pgw-black-and-red-ware-sites.webp"]!,
   ],
-  "later-vedic-societies": [images["pgw-sonkh.jpg"]!],
+  "later-vedic-societies": [
+    images["pgw-sonkh.jpg"]!,
+    images["aitareya-brahmana-ms-2164.jpg"]!,
+    images["panjal-agnicayana-altar-2011.jpg"]!,
+  ],
   "early-upanishads": [images["chandogya-manuscript.jpg"]!],
 };

@@ -22,7 +22,7 @@ modern national boundaries are not projected into ancient history.
 | Early iron                    | Labelled explanatory furnace diagram; correction notice                  | Licensed excavated furnace/tuyere/slag photo and corrected dating table      |
 | Rigveda                       | MS 2097, Devī Sūkta folio and a 2014 photograph of Vedic chanting        | Permission-cleared embedded recitation with performer, verse and translation |
 | Painted Grey Ware             | Sonkh bowl, British Museum sherds and a pottery findspot map             | Rights-cleared excavation plate or measured section with layer and scale     |
-| Later Vedic societies         | Sonkh vessel as a chronological comparison, not an ethnic identification | Translated Brahmana passage with edition and paragraph references            |
+| Later Vedic societies         | Sonkh bowl, Aitareya Brahmana MS 2164 and Panjal altar construction      | Rights-cleared settlement plan or crop-remains plate with dated context      |
 | Early Upanishads              | Chandogya manuscript copy dated 1865 CE                                  | Identified passage and rights-cleared translation tied to a specific folio   |
 
 Where a record has a visual placeholder, its `IMAGE_<EVENT_ID>` tag gives the requirements
