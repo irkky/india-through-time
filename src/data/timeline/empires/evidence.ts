@@ -3,7 +3,7 @@ import { empireGalleries } from "@/data/scenes/empire-galleries";
 
 const notes: Readonly<Record<string, string>> = {
   mahajanapadas:
-    "Rajgir illustrates one political centre within the wider landscape of states. Its surviving wall is landscape evidence, not a map of all sixteen states or a secure construction date for a named king. Read the changing textual lists alongside separate local settlement histories.",
+    "Use the map to locate the political centres, then compare the photographs of Rajgir and Vaishali. Shading on the map shows estimated regions. The surviving masonry belongs to sites with long histories, so the views alone cannot date the walls or show how decisions were made.",
   "ganga-urban-life":
     "The Sonkh fragment makes the glossy ceramic surface visible. Its museum-photo date of 500-100 BCE spans more than this entry's 600-300 BCE framework. The modern supports are display equipment. Without a trench, layer and associated finds, this particular object cannot establish the beginning of urban life at Sonkh.",
   "magadha-rise":

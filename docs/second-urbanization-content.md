@@ -1,7 +1,7 @@
 # Second Urbanization & Empires
 
-Expanded 28 October 2026: **55 detailed reading sections** across the existing 17 records,
-**18 distinct local images** (11 new additions), and specific remaining evidence requests.
+Expanded from 28 October 2026: **57 detailed reading sections** across the existing 17 records,
+**20 distinct local images** (13 researched additions), and specific remaining evidence requests.
 All 17 entries now have a relevant gallery; shared images are explicitly used as regional
 or chronological comparisons. Read the [media inventory](empires-media-inventory.md) for
 coverage, rights, sources and the exact material still needed.
@@ -85,7 +85,8 @@ cinematic sequence chronologically. Run `npm run check` and the browser smoke ch
 | `sudama-peppe-1870.jpg`         | [Sudama cave](https://commons.wikimedia.org/wiki/File:Sudama_cave.jpg), Thomas Fraser Peppe, 1870, British Library via Commons                                  | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
 
 Photographs are fitted without cropping and credited in the gallery. Rajgir uses Wikimedia's
-smaller preview to reduce transfer size; other downloaded files are unchanged.
+smaller preview. The [media manifest](empires-media-manifest.json) records the new
+Mahajanapada map and Vaishali photograph, including their individual licences and file changes.
 The Wikimedia images retain their individual share-alike licences. Their presence does not
 relicense unrelated project code. Modern photographs are explicitly distinguished from ancient
 reconstructions. Six new original SVG types explain networks, pillars, coin punching, caves,
@@ -102,7 +103,7 @@ The following Classical & Medieval chapter is populated; preserve cross-chapter 
 
 | Record                                        | Gallery images | Remaining tag                       |
 | --------------------------------------------- | -------------: | ----------------------------------- |
-| Mahajanapadas: a landscape of states          |              1 | `ADD_MAHAJANAPADA_MAP`              |
+| Mahajanapadas: a landscape of states          |              3 | `ADD_VAISHALI_PHASE_PLAN`           |
 | Cities, fields and workshops                  |              1 | `ADD_NBPW_STRATIGRAPHIC_PLATE`      |
 | Magadha: toward a larger kingdom              |              2 | `ADD_PATALIPUTRA_PHASE_PLAN`        |
 | Mahavira and Jain paths of liberation         |              1 | `ADD_JAIN_FOLIO_TRANSCRIPTION`      |

@@ -239,7 +239,33 @@ const images: Record<string, PrehistoryGalleryImage> = {
 };
 export const empireGalleries: Readonly<Record<string, readonly PrehistoryGalleryImage[]>> = {
   ...legacyGalleries,
-  mahajanapadas: legacyGalleries["magadha-rise"]!,
+  mahajanapadas: [
+    {
+      src: "/assets/images/empires/researched/mahajanapadas-circa-500-bce.jpg",
+      title: "Mahajanapadas and neighbouring regions, c. 500 BCE",
+      category: "Map",
+      alt: "Relief map from Gandhara in the northwest to Anga in the east and Ashmaka near the Godavari, with rivers, settlements and shaded regions",
+      caption:
+        "A modern reconstruction of approximate locations around 500 BCE. Soft shading indicates approximate regions. The map also labels neighbouring peoples and places outside the list of sixteen. The cartographer cites Irfan and Faiz Habib among the sources. Converted to JPEG.",
+      credit: "Avantiputra7, Wikimedia Commons",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Mahajanapadas_(c._500_BCE).png",
+    },
+    {
+      src: "/assets/images/empires/researched/vaishali-raja-vishal-ka-garh.jpg",
+      title: "Vaishali: remains at Raja Vishal ka Garh",
+      category: "Site photograph",
+      alt: "Low brick walls and a circular masonry feature among grassy excavated remains at Vaishali",
+      caption:
+        "Raja Vishal ka Garh at Vaishali, Bihar, photographed on 6 March 2021. Vaishali is associated with the Licchavis of Vajji. The Archaeological Survey of India records several later phases of the defences. The photograph shows the site today and cannot identify an ancient assembly hall. Resized from the original.",
+      credit: "AmlanTheTramp, Wikimedia Commons",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Raja_Vishal_ka_Garh.jpg",
+    },
+    ...legacyGalleries["magadha-rise"]!,
+  ],
   "mauryan-successors": legacyGalleries["sanchi-mauryan-core"]!,
   "ganga-urban-life": [...(legacyGalleries["ganga-urban-life"] ?? []), images["nbpw-sonkh.jpg"]!],
   "magadha-rise": [...(legacyGalleries["magadha-rise"] ?? []), images["kumrahar-pillar.jpg"]!],

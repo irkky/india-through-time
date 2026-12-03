@@ -176,3 +176,12 @@ Karamnasa basin. The following research requests remain open.
   Chandogya 6.12 or Brihadaranyaka 2.4. Supply the holding institution, shelfmark,
   folio number, copy date if known, and a transcription identifying the passage.
   The event includes the public-domain Max Müller translations of both dialogues.
+
+## Section 40 follow-up evidence
+
+- `ADD_VAISHALI_PHASE_PLAN` — Obtain a rights-cleared, measured plan or rampart
+  section of Raja Vishal ka Garh. Include the excavation trench, scale, publication
+  reference and dated construction phases. Use the
+  [ASI Patna Circle monument entry](https://asipatnacircle.gov.in/index.php/monuments-details)
+  to distinguish the later defences from finds that date back to the sixth century BCE.
+  The gallery's locational map cites [Irfan and Faiz Habib's historical geography](https://www.jstor.org/stable/44158590).

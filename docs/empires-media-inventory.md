@@ -1,7 +1,7 @@
 # Second Urbanization & Empires: media and evidence
 
-Research and integration: **28 October 2026**. The chapter retains its **17 records** and
-chronology, with **18 distinct local images**, including **11 additions**, and **55 detailed
+Research and integration began **28 October 2026**. The chapter retains its **17 records** and
+chronology, with **20 distinct local images**, including **13 additions**, and **57 detailed
 reading sections**. Every record now has a relevant gallery. Several photographs deliberately
 serve more than one theme; their captions keep the scope of that comparison explicit.
 
@@ -12,7 +12,7 @@ resolve missing stratigraphy, dates, translations or measurements.
 
 | Entry                        | Included material                                                       | What remains to add                                                     |
 | ---------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| Mahajanapadas                | Rajgir landscape as one centre, not a territorial map                   | A dated scholarly state map with uncertain boundaries                   |
+| Mahajanapadas                | Approximate c. 500 BCE map; Vaishali remains and Rajgir wall             | Rights-cleared Vaishali rampart section or phase plan                    |
 | Cities, fields and workshops | Sonkh Northern Black Polished Ware, museum photo dated 2013             | Excavated plate with layer, accession and scale                         |
 | Magadha                      | Existing Rajgir wall and later Kumrahar pillar comparison               | Phase-specific capital plans                                            |
 | Mahavira and Jain traditions | Met fifteenth-century Kalpasutra painted detail; Acaranga I.4.1 reading | Complete folio, transcription and matching translation                  |
@@ -30,7 +30,7 @@ resolve missing stratigraphy, dates, translations or measurements.
 | Lumbini                      | Existing pillar view and inscription close-up                           | Full inscription record with aligned transcription                      |
 | After the Mauryas            | Sanchi reused to illustrate continued building activity                 | Separately dated regional maps and successor evidence                   |
 
-Each row corresponds to a visible, actionable tag in the evidence dialog and the reading view.
+The tags document what remains to add. Section 40's follow-up is in the content audit.
 Fulfilled requests were revised to specify what is still missing. The new interior photo shows
 Sudama's surface finish, not its full spatial arrangement. Lumbini's curved inscription photo
 does not show every line in full.

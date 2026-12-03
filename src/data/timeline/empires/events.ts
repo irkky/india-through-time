@@ -39,17 +39,18 @@ export const empireEntries: readonly Entry[] = [
     end: 400,
     region: "Northern subcontinent",
     description:
-      "Buddhist and Jain texts name sixteen major states, though their lists differ. Monarchies coexisted with ganas or sanghas in which power belonged to groups of elite men.",
+      "From about the sixth century BCE, kingdoms such as Magadha and Kosala coexisted with ganas or sanghas such as Vajji, where leading lineages shared power. Buddhist and Jain traditions preserve different lists of major states.",
     significance:
-      "Fortified capitals, armies and officials depended on resources collected from surrounding communities.",
-    limits: "These oligarchies were not modern democracies. Boundaries and lists changed.",
+      "Fortified centres drew on surrounding farming communities to support rulers, armies and officials. Cities such as Rajagriha and Vaishali anchor the comparison between kingship and government by an assembly of elites.",
+    limits:
+      "The lists preserve names, while modern maps estimate where those states lay. Territorial reach changed over time, and the texts give only partial evidence of who could take part in an assembly.",
     scope: "Broad sixth–fourth-century BCE political setting.",
     source: "states",
     locator: "Section 2.1",
     related: ["later-vedic-societies", "magadha-rise"],
     diagram: "network",
     visualTitle: "Many centres of power",
-    need: "ADD_STATE_MAP: a dated, cited map distinguishing approximate areas from firm borders.",
+    need: "ADD_VAISHALI_PHASE_PLAN: Add a rights-cleared measured excavation plan or rampart section for Raja Vishal ka Garh, with trench, scale, documented construction phases and publication reference.",
   },
   {
     id: "ganga-urban-life",

@@ -14,15 +14,27 @@ export const empireDetails: Readonly<Record<string, readonly Detail[]>> = {
   mahajanapadas: [
     note(
       "Sixteen names, changing political worlds",
-      "A commonly taught list comprises Anga, Magadha, Kashi, Kosala, Vajji, Malla, Chedi, Vatsa, Kuru, Panchala, Matsya, Shurasena, Ashmaka, Avanti, Gandhara and Kamboja. These lists are not a census. Ashmaka extends the discussion beyond the Ganga plain.",
-      s.states,
-      "Section 2.1 and Map 1",
+      "A common reading of the Buddhist list gives Anga, Magadha, Kashi, Kosala, Vajji, Malla, Chedi, Vatsa, Kuru, Panchala, Matsya, Shurasena, Ashmaka, Avanti, Gandhara and Kamboja. The linked translation uses Vaccha for Vatsa and Persia for Kamboja. The discourse uses sovereignty over sixteen countries as a comparison for religious observance.",
+      s.sixteenCountries,
+      "AN 8.42, the comparison between ruling sixteen countries and observing the sabbath",
+    ),
+    note(
+      "Compare the Jain list",
+      "The Bhagavati Sutra list includes Malaya and Vanga and omits Gandhara and Kamboja. Vanga also appears in some readings of the Buddhist list in place of Vatsa. The number sixteen therefore does not identify a single agreed set of states.",
+      s.bhagavatiStates,
+      "Political conditions; the list of janapadas attributed to the Bhagavati Sutra",
     ),
     note(
       "What an assembly tells us",
-      "Shared authority among an elite did not mean equal rights for everyone. Ask who could participate in an assembly.",
-      s.states,
-      "Section 2.1: ganas and sanghas",
+      "The Mahaparinibbana Sutta opens with the Magadhan ruler Ajatashatru considering an attack on the Vajjis. The discourse presents frequent meetings and collective decisions as strengths of Vajji. It offers evidence for how assemblies were remembered, while leaving many questions about participation and actual procedure unanswered.",
+      s.vajjiAssemblies,
+      "DN 16, opening sections on Ajatashatru and the conditions for Vajji's welfare",
+    ),
+    note(
+      "Read the Vaishali site in phases",
+      "Excavation across the ramparts at Raja Vishal ka Garh revealed successive defence walls attributed to the Shunga, Kushana and early Gupta periods. Finds at the site extend back to the sixth century BCE. Use the photograph to locate the remains and the excavation record to distinguish their dates.",
+      s.vaishaliRampart,
+      "Protected monument no. 70, excavated defence-wall phases",
     ),
   ],
   "ganga-urban-life": [

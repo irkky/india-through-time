@@ -1,10 +1,5 @@
 /** Explicit editorial image slots; a diagram is never silently treated as a photograph. */
 export const empireImageNeeds: Readonly<Record<string, { tag: string; instruction: string }>> = {
-  mahajanapadas: {
-    tag: "ADD_MAHAJANAPADA_MAP",
-    instruction:
-      "A sourced sixth–fourth-century BCE map with state names, rivers, a date legend and uncertain borders.",
-  },
   "ganga-urban-life": {
     tag: "ADD_NBPW_EXCAVATION_IMAGE",
     instruction:
