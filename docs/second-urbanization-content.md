@@ -1,7 +1,7 @@
 # Second Urbanization & Empires
 
-Expanded from 28 October 2026: **66 detailed reading sections** across the existing 17 records,
-**28 distinct local images** (21 researched additions), and specific remaining evidence requests.
+Expanded from 28 October 2026: **88 detailed reading sections** across the existing 17 records,
+**43 distinct local images** (36 researched additions), and specific remaining evidence requests.
 All 17 entries now have a relevant gallery; shared images are explicitly used as regional
 or chronological comparisons. Read the [media inventory](empires-media-inventory.md) for
 coverage, rights, sources and the exact material still needed.
@@ -108,12 +108,12 @@ The following Classical & Medieval chapter is populated; preserve cross-chapter 
 | Magadha: toward a larger kingdom              |              4 | `ADD_EARLY_PATALIPUTRA_PHASE_PLAN`  |
 | Mahavira and Jain paths of liberation         |              3 | `ADD_JAIN_FOLIO_TRANSCRIPTION`      |
 | Taxila: a northwestern crossroads             |              3 | `ADD_BHIR_PHASE_PLAN`               |
-| The Buddha and the early sangha               |              1 | `ADD_EARLY_BUDDHIST_SITE_SEQUENCE`  |
-| Silver, weight and punched marks              |              2 | `ADD_CATALOGUED_COIN_PLATE`         |
-| 326 BCE: Alexander at Taxila                  |              1 | `ADD_TAXILA_ENCOUNTER_MAP`          |
-| Chandragupta and the Mauryan Empire           |              1 | `ADD_MAURYAN_PHASE_MAP`             |
-| A carved ring stone: evidence in miniature    |              1 | `ADD_RINGSTONE_DETAIL_VIEW`         |
-| Ashoka: kingship in his own inscriptions      |              1 | `ADD_SARNATH_PILLAR_RECORD`         |
+| The Buddha and the early sangha               |              3 | `ADD_EARLY_BUDDHIST_SITE_SEQUENCE`  |
+| Silver, weight and punched marks              |              4 | `ADD_CATALOGUED_COIN_PLATE`         |
+| 326 BCE: Alexander at Taxila                  |              3 | `ADD_TAXILA_ENCOUNTER_MAP`          |
+| Chandragupta and the Mauryan Empire           |              4 | `ADD_MAURYAN_PHASE_MAP`             |
+| A carved ring stone: evidence in miniature    |              4 | `OPTIONAL_OBJECT_CONTEXT`           |
+| Ashoka: kingship in his own inscriptions      |              4 | —                                   |
 | Kalinga: conquest and its human cost          |              2 | `ADD_EDICT_XIII_VERSION_COMPARISON` |
 | Dhamma: welfare, restraint and communication  |              2 | `ADD_GREEK_ARAMAIC_EDICT_EVIDENCE`  |
 | Barabar: stone shelters for ascetics          |              2 | `ADD_SUDAMA_MEASURED_PLAN`          |

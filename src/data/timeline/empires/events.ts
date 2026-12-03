@@ -26,7 +26,7 @@ type Entry = {
   related: string[];
   diagram: PrehistoryDiagram;
   visualTitle: string;
-  need: string;
+  need?: string;
 };
 
 /** Dates locate evidence or a historical process, never an invented precise biography. */
@@ -155,7 +155,7 @@ export const empireEntries: readonly Entry[] = [
     related: ["early-upanishads", "ashoka-lumbini", "sanchi-mauryan-core"],
     diagram: "oral",
     visualTitle: "An oral teaching community",
-    need: "ADD_BUDDHIST_PASSAGE: a cited early discourse and licensed translation; distinguish a later Buddha statue from a contemporary portrait.",
+    need: "ADD_EARLY_BUDDHIST_SITE_SEQUENCE: Add a rights-cleared excavation plan or stratigraphic plate for Sarnath with trench labels, scale and published dates that distinguish pre-Mauryan deposits from later monastic phases.",
   },
   {
     id: "early-punchmarked-money",
@@ -176,7 +176,7 @@ export const empireEntries: readonly Entry[] = [
     related: ["ganga-urban-life", "mauryan-empire"],
     diagram: "coin",
     visualTitle: "Metal → weight → separate punches",
-    need: "ADD_COIN_PHOTO: licensed obverse/reverse images with accession number, weight, dimensions and catalogue date.",
+    need: "ADD_CATALOGUED_COIN_PLATE: Add a rights-cleared museum plate of both faces of one early coin, linked to its accession, measured mass, dimensions and catalogue date. Include the excavation or hoard reference if known.",
   },
   {
     id: "alexander-taxila",
@@ -185,9 +185,9 @@ export const empireEntries: readonly Entry[] = [
     start: 326,
     region: "Northwestern subcontinent",
     description:
-      "UNESCO associates Bhir Mound with Alexander's entry into Taxila in 326 BCE. This anchors a northwestern encounter within the city's longer history.",
+      "In 326 BCE, Alexander crossed the Indus and was received at Taxila by its ruler Ambhi, called Taxiles by Arrian. UNESCO associates the visit with Bhir Mound, the earlier settlement at Taxila.",
     significance:
-      "The episode belongs to the changing political connections that preceded Mauryan expansion.",
+      "Taxila's cooperation and Porus's later resistance at the Jhelum show how local rulers responded differently to the same campaign. The encounter preceded Mauryan expansion in the northwest.",
     limits:
       "This date is an event anchor, not the founding date of Taxila. It does not imply conquest of the whole subcontinent.",
     scope: "Recorded historical encounter in 326 BCE.",
@@ -196,7 +196,7 @@ export const empireEntries: readonly Entry[] = [
     related: ["taxila-northwest", "mauryan-empire"],
     diagram: "network",
     visualTitle: "An encounter in a connected region",
-    need: "ADD_CAMPAIGN_MAP: a scholarly route map with dated stops and uncertainty; avoid modern national borders as ancient boundaries.",
+    need: "ADD_TAXILA_ENCOUNTER_MAP: Add a modern, rights-cleared scholarly itinerary that marks the 326 BCE visit to Taxila and the Hydaspes battle separately, cites its geography and labels proposed crossings and uncertain sites.",
   },
   {
     id: "mauryan-empire",
@@ -206,7 +206,7 @@ export const empireEntries: readonly Entry[] = [
     end: 185,
     region: "Pataliputra and the wider subcontinent",
     description:
-      "Chandragupta established Mauryan power around 321 BCE. Expansion connected the Ganga heartland with the northwest; his successor Bindusara extended rule into central and parts of southern India.",
+      "Chandragupta replaced Nanda rule in Magadha in the late fourth century BCE. From Pataliputra, Mauryan power expanded from the Ganga heartland into the northwest. Under his successor Bindusara, it extended into central and parts of southern India. Ashoka ruled in the next generation.",
     significance:
       "Pataliputra became an imperial centre. Greek diplomatic accounts, archaeology and later inscriptions provide different perspectives on this larger political world.",
     limits:
@@ -217,7 +217,7 @@ export const empireEntries: readonly Entry[] = [
     related: ["magadha-rise", "ashoka-rule", "mauryan-successors"],
     diagram: "network",
     visualTitle: "An empire with many regional centres",
-    need: "ADD_PHASED_EMPIRE_MAP: separate Chandragupta, Bindusara and Ashoka layers with evidence and uncertain frontier zones.",
+    need: "ADD_MAURYAN_PHASE_MAP: Add a rights-cleared map that distinguishes the evidence for Chandragupta, Bindusara and Ashoka. Cite the basis for each regional attribution and show uncertain frontiers and areas of uneven control.",
   },
   {
     id: "mauryan-ringstone",
@@ -239,7 +239,7 @@ export const empireEntries: readonly Entry[] = [
     related: ["mauryan-empire", "mauryan-successors"],
     diagram: "ringstone",
     visualTitle: "Look closely at the surviving fragment",
-    need: "OPTIONAL_OBJECT_CONTEXT: add a published findspot or functional study if securely linked to this accession; do not infer one from appearance.",
+    need: "OPTIONAL_OBJECT_CONTEXT: Add a published findspot, scaled alternate view, or study of use traces securely tied to The Met 1987.142.391.",
   },
   {
     id: "ashoka-rule",
@@ -260,7 +260,6 @@ export const empireEntries: readonly Entry[] = [
     related: ["kalinga-war", "ashoka-dhamma"],
     diagram: "pillar",
     visualTitle: "A royal message made durable",
-    need: "ADD_INSCRIPTION_PHOTO: a licensed, located pillar or rock inscription with script, edict number and transcription reference.",
   },
   {
     id: "kalinga-war",
@@ -430,9 +429,14 @@ export const empireEvents: readonly HistoricalEvent[] = empireEntries.map((entry
       { kind: "uncertainty", text: entry.limits, sourceIds: [s[entry.source].id] },
     ],
     visualReference: { id: `exhibit-${entry.id}`, kind: "svg" },
-    contentNeeds: [
-      { tag: entry.need.split(": ")[0]!, instruction: entry.need.split(": ").slice(1).join(": ") },
-    ],
+    contentNeeds: entry.need
+      ? [
+          {
+            tag: entry.need.split(": ")[0]!,
+            instruction: entry.need.split(": ").slice(1).join(": "),
+          },
+        ]
+      : [],
   }),
 );
 

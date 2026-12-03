@@ -101,14 +101,12 @@ repository if it contains private correspondence.
 - `gufkral-neolithic-pits.png`
 - `gufkral-aceramic-bone-tools.png`
 
-### Public-domain or open-access objects missing a licence URL field (3)
+### Public-domain or open-access objects missing a licence URL field (2)
 
 - `indus-seal-met-49-40-1.jpg` — The record identifies The Met Open Access/Public Domain, but the
   gallery item still needs the relevant terms URL recorded.
 - `punchmarked-world-imaging.jpg` — The record states that the photographer released the image to
   the public domain, but the gallery item does not carry a dedicated reuse-terms URL.
-- `ringstone-met-38080.jpg` — The record identifies The Met Open Access/Public Domain, but the
-  gallery item still needs the relevant terms URL recorded.
 
 ## Required evidence when completing an item
 
@@ -221,3 +219,49 @@ Karamnasa basin. The following research requests remain open.
   features. Start with the [excavation plan in Marshall's 1936 guide, Plate XXV](https://ignca.gov.in/Asi_data/22847.pdf#page=199)
   and the [published discussion of the mound's strata](https://indike.org/pramana/inp.archaeology.asi-ar.1930-34.c14).
   Confirm the reuse status of the edition and link the plan to its phase descriptions before publication.
+
+## Section 45 follow-up evidence
+
+- `ADD_EARLY_BUDDHIST_SITE_SEQUENCE` — Obtain a rights-cleared measured excavation plan
+  or stratigraphic plate for Sarnath with trench identifiers, scale and a key to published dates.
+  Use the [ICOMOS site evaluation](https://whc.unesco.org/document/226090#page=101)
+  to locate the account of recent excavations and distinguish early deposits from later
+  monastic construction. The new Sarnath photograph shows standing and exposed remains.
+
+## Section 46 follow-up evidence
+
+- `ADD_CATALOGUED_COIN_PLATE` — Obtain a rights-cleared museum plate that identifies both
+  faces of one early punch-marked coin alongside its accession, measured mass, dimensions
+  and catalogue date. Include the findspot or hoard reference if known.
+  [British Museum 1869,1203.48](https://www.britishmuseum.org/collection/object/C_1869-1203-48)
+  is a later measured comparison already cited in the section.
+
+## Section 47 follow-up evidence
+
+- `ADD_TAXILA_ENCOUNTER_MAP` — Obtain a rights-cleared modern itinerary with distinct
+  symbols for the visit to Taxila and the later battle at the Hydaspes. Mark proposed
+  crossings and disputed locations as approximate. Start with [Arrian, Book V](https://indike.org/pramana/inf.gr.roman.arrian.anabasis.5)
+  and compare the [historical Cunningham map](https://en.wikisource.org/wiki/Page:The_Ancient_Geography_of_India.djvu/82).
+
+## Section 48 follow-up evidence
+
+- `ADD_MAURYAN_PHASE_MAP` — Obtain a rights-cleared map with separate layers for
+  Chandragupta, Bindusara and Ashoka. Give the basis for each regional attribution and
+  show uncertain frontiers. Use [Jansari's analysis](https://uclpress.co.uk/book/chandragupta-maurya/)
+  for the limits of the evidence about Chandragupta's northwest and
+  [Ashoka's inscriptions](https://accesstoinsight.org/lib/authors/dhammika/wheel386.html)
+  for later evidence of imperial activity. Section 48 now includes a measured plan of
+  the Mauryan level at Kumrahar.
+
+## Section 49 follow-up evidence
+
+- `OPTIONAL_OBJECT_CONTEXT` — Look for a published findspot, a scaled alternate photograph,
+  or a study of use traces tied specifically to [The Met 1987.142.391](https://www.metmuseum.org/art/collection/search/38080).
+  The same-object detail in the gallery is cropped from the main image. Its two intact
+  comparisons have separate accession numbers.
+
+## Section 50 evidence completed
+
+- The Sarnath record now distinguishes the capital, surviving shaft, and Ashokan text.
+  The public-domain [numbered impression](https://commons.wikimedia.org/wiki/File:Sarnath_pillar_inscription.jpg)
+  is paired with the [Sarnath-specific transcription and translation](https://indike.org/pramana/inp.epigraphy.asoka.mpe.schism*sarnath).

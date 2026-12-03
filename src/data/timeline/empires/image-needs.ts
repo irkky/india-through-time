@@ -1,35 +1,5 @@
 /** Explicit editorial image slots; a diagram is never silently treated as a photograph. */
 export const empireImageNeeds: Readonly<Record<string, { tag: string; instruction: string }>> = {
-  "buddha-early-sangha": {
-    tag: "ADD_EARLY_BUDDHIST_CONTEXT",
-    instruction:
-      "A securely identified early Buddhist site plan, or a later narrative relief with its actual date and scene identification; no invented contemporary portrait.",
-  },
-  "early-punchmarked-money": {
-    tag: "ADD_CATALOGUED_COIN_PLATE",
-    instruction:
-      "A museum or excavation coin plate with both sides, accession, weight, scale and catalogue date. The included teaching specimen has no secure catalogue attribution.",
-  },
-  "alexander-taxila": {
-    tag: "ADD_TAXILA_ENCOUNTER_MAP",
-    instruction:
-      "A scholarly 326 BCE itinerary map marking Taxila and distinguishing visits, battles and uncertain routes.",
-  },
-  "mauryan-empire": {
-    tag: "ADD_MAURYAN_PHASE_MAP",
-    instruction:
-      "Dated maps for Chandragupta, Bindusara and Ashoka, marking major centres and uncertain limits rather than uniform control.",
-  },
-  "mauryan-ringstone": {
-    tag: "ADD_RINGSTONE_DETAIL_VIEW",
-    instruction:
-      "An additional permission-cleared close-up of Met 1987.142.391 with scale or museum-supplied view. Do not use a different ring stone as the reverse of this fragment.",
-  },
-  "ashoka-rule": {
-    tag: "ADD_IDENTIFIED_ASHOKAN_PILLAR",
-    instruction:
-      "A located Ashokan pillar or capital photograph, with monument name, surviving inscription and modern conservation context.",
-  },
   "kalinga-war": {
     tag: "ADD_ROCK_EDICT_XIII_PLATE",
     instruction:

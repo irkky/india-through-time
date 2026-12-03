@@ -13,17 +13,17 @@ const notes: Readonly<Record<string, string>> = {
   "taxila-northwest":
     "The modern and archival views both show Bhir Mound. Compare the foundations and irregular spaces, keeping excavation, exposure and conservation in mind. The separate coin plate documents a buried group of objects. The architecture and coins can answer different questions about the settlement and its connections.",
   "buddha-early-sangha":
-    "The sculpture was made in Bihar, probably Nalanda, in the eleventh century CE, while its subject is the first sermon at Sarnath. The museum identifies the teaching gesture and records the sculptor Vijaka in the base inscription. Production place, depicted place and the period of the Buddha's teaching must remain distinct.",
+    "Compare three kinds of evidence. The sculpture is an eleventh-century interpretation of the sermon made in Bihar, probably Nalanda. The Met identifies the teaching gesture and records the sculptor Vijaka in the base inscription. The Sarnath photograph shows the later building history of the place associated with the sermon. The Gandhara fragments show Buddhist literature copied in another region and language, centuries after the timeline event.",
   "early-punchmarked-money":
-    "The bent-bar specimen adds a Gandhara type comparison from the INHCRF Coin Museum. It is neither the existing irregular teaching coin nor British Museum 1869,1203.48. The photograph documents visible punches, but its record supplies no accession, measured mass or secure specimen date. Regional forms should not be collapsed into one imperial currency.",
+    "Compare the Gandhara bent bar's overall shape with the clipped outline of the Cleveland coin and the two faces of the photographed Magadha karshapana. The Cleveland catalogue gives dimensions for its own object. The 3.51-gram measurement cited in this section belongs to a separate British Museum coin. Catalogue attributions, photographs and documented hoard associations answer different questions about early money.",
   "alexander-taxila":
-    "Bhir's modern photograph places the encounter within an existing settlement landscape. It neither identifies Alexander's route through these particular remains nor demonstrates a battlefield. The 326 BCE anchor belongs to the documented visit; the archaeological settlement has a longer sequence.",
+    "Use the Bhir photograph for the setting of the visit, Cunningham's map for a historical proposal about the route, and the medallion for imagery associated with the later campaign at the Hydaspes. None gives an eyewitness view of the meeting. The Taxila visit, the proposed Indus crossing and the battle at the Jhelum should be located separately.",
   "mauryan-empire":
-    "Kumrahar's excavated pillared hall provides architectural evidence for ancient Pataliputra. The displayed broken pillar is a surviving component, not a complete palace reconstruction. Modern official descriptions offer different functional interpretations, so the photograph is not treated as proof of a particular use. Its later monastery-hospital should not be assigned to the Mauryan phase.",
+    "Compare the displayed shaft with the archival excavation view and the measured plan of Kumrahar. The plan maps the early excavation's interpretation of the column positions, while the purpose of the hall is still debated. The carved capital comes from a separate findspot at Bulandi Bagh. The monastery-hospital at Kumrahar belongs to a later phase.",
   "mauryan-ringstone":
-    "The surviving fragment remains the primary visual evidence here. Its central opening, carving and broken edge can be inspected directly, while missing portions are not reconstructed. The third-second-century BCE museum date overlaps dynastic change: the fragment cannot by itself identify a Mauryan owner, a Shunga patron or a particular ritual.",
+    "Start with the complete photograph of the fragment, then inspect the cropped view of the same carved band. The two intact ring stones have separate accession numbers and show how other makers arranged similar forms. The third–second-century BCE date overlaps dynastic change. The object's findspot, workshop and function remain uncertain.",
   "ashoka-rule":
-    "The Sarnath lion capital gives a material counterpart to the account of royal communication. It is the sculpted upper element of a pillar, not an inscribed text panel. Keep the capital, surviving shaft and any associated inscription separately identified before comparing their evidence with the ruler's proclamations.",
+    "Compare the lion capital, the surviving shaft and the numbered impression from Sarnath. The capital was the sculpted top of the monument. The shaft carried the royal inscription and later writing. The Delhi–Topra impressions record a different set of messages on another pillar. Use the named transcriptions to distinguish surviving letters from what editors restore.",
   "kalinga-war":
     "The Girnar plate specifically reproduces Major Rock Edict XIII in Brahmi, while the existing Dhauli photograph shows a different edict site. The facsimile's broken areas and line numbers belong to an editorial record. Compare versions and translations rather than treating every Ashokan inscription as a copy of the Kalinga-war passage.",
   "ashoka-dhamma":
@@ -72,6 +72,19 @@ const resources: Readonly<
       text: "This discourse situates the teaching at the Deer Park near Varanasi and sets out the middle way and Four Noble Truths. Open the named translation to read its sequence in context. It is a transmitted canonical account, not a contemporary recording; the eleventh-century sculpture is a separate visual interpretation of the sermon.",
       locator: "Samyutta Nikaya 56.11; opening setting, middle way and four truths",
     },
+    {
+      source: {
+        id: "sn5611-sujato",
+        title: "SN 56.11: Rolling Forth the Wheel of Dhamma",
+        author: "Bhikkhu Sujato (translator)",
+        publisher: "SuttaCentral",
+        url: "https://suttacentral.net/sn56.11/en/sujato?lang=en",
+      },
+      title: "Compare the middle way in translation",
+      text: "In Bhikkhu Sujato's English translation, the discourse identifies the middle way with the noble eightfold path. Read the opening alongside Thanissaro Bhikkhu's rendering and look for differences in how the translators name the eight practices. Sujato's Linked Discourses edition is released under CC0 1.0.",
+      locator:
+        "SN 56.11, opening paragraphs and the eightfold path; Sujato's Linked Discourses edition",
+    },
   ],
   "mauryan-empire": [
     {
@@ -102,14 +115,6 @@ const resources: Readonly<
 };
 
 const pending: Readonly<Record<string, readonly [string, string]>> = {
-  "buddha-early-sangha": [
-    "ADD_EARLY_BUDDHIST_SITE_SEQUENCE",
-    "A later sermon sculpture and SN 56.11 reading link are included. Add a securely dated early Buddhist site sequence with excavation context, phase labels and scale; keep later images separate from lifetime evidence.",
-  ],
-  "ashoka-rule": [
-    "ADD_SARNATH_PILLAR_RECORD",
-    "The lion capital is included. Add a located photograph or estampage of the surviving Sarnath pillar inscription, with script identification, transcription and an explicit distinction between capital and shaft.",
-  ],
   "kalinga-war": [
     "ADD_EDICT_XIII_VERSION_COMPARISON",
     "The Girnar Edict XIII facsimile is included. Add a line-aligned transcription and scholarly comparison with another identified version, retaining damaged readings and identifying the translator and edition.",

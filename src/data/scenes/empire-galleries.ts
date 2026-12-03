@@ -8,7 +8,8 @@ export const ringstoneImage: PrehistoryGalleryImage = {
     "The Met, 1987.142.391. Stone, third–second century BCE; catalogued diameter 8.1 cm. The broad object date crosses the Mauryan dynastic boundary; its specific use is not established here.",
   credit:
     "The Metropolitan Museum of Art, Samuel Eilenberg Collection, Gift of Samuel Eilenberg, 1987",
-  license: "Public Domain / The Met Open Access",
+  license: "CC0 1.0 / The Met Open Access",
+  licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
   sourceUrl: "https://www.metmuseum.org/art/collection/search/38080",
 };
 
@@ -68,7 +69,6 @@ const legacyGalleries: Readonly<Record<string, readonly PrehistoryGalleryImage[]
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Sudama_cave.jpg",
     },
   ],
-  "mauryan-ringstone": [ringstoneImage],
   "sanchi-mauryan-core": [
     {
       src: "/assets/images/empires/sanchi-aditya-maurya.jpg",
@@ -100,6 +100,44 @@ const legacyGalleries: Readonly<Record<string, readonly PrehistoryGalleryImage[]
 };
 
 const images: Record<string, PrehistoryGalleryImage> = {
+  "ringstone-met-38080-carved-band.jpg": {
+    src: "/assets/images/empires/researched/ringstone-met-38080-carved-band.jpg",
+    title: "On the same fragment: the carved inner band",
+    category: "Artefact",
+    alt: "Close view of the fragment's inner curve with worn figures, repeating shapes and narrow rope-like borders",
+    caption:
+      "Detail cropped from The Met's photograph of 1987.142.391. Look for the carved figures on the sloping inner band and the cross-and-reel pattern between rope-like borders. The catalogue's 8.1 cm diameter applies to the object, while this crop has no scale bar.",
+    credit:
+      "The Metropolitan Museum of Art, Samuel Eilenberg Collection, Gift of Samuel Eilenberg, 1987",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://www.metmuseum.org/art/collection/search/38080",
+  },
+  "ringstone-met-38084-aquatic-plants.jpg": {
+    src: "/assets/images/empires/researched/ringstone-met-38084-aquatic-plants.jpg",
+    title: "Complete comparison: goddesses and aquatic plants",
+    category: "Artefact",
+    alt: "Reddish ring stone with an intact central opening, carved figures and plants, and a band of repeating geometric shapes",
+    caption:
+      "The Met, 2000.284.10. Steatite, northern India, third to late second century BCE, diameter 5.9 cm. This separate object preserves a complete ring, with repeating figures and plant forms around the opening. Resized from the museum photograph.",
+    credit:
+      "The Metropolitan Museum of Art, Samuel Eilenberg Collection, Bequest of Samuel Eilenberg, 1998",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://www.metmuseum.org/art/collection/search/38084",
+  },
+  "ringstone-cma-1977-36.jpg": {
+    src: "/assets/images/empires/researched/ringstone-cma-1977-36.jpg",
+    title: "Complete comparison: people, palms and animals",
+    category: "Artefact",
+    alt: "Dark stone ring with concentric bands of figures, running animals, and pointed geometric motifs around a round opening",
+    caption:
+      "Cleveland Museum of Art, 1977.36. Steatite, India, dated by the museum to the 200s BCE, diameter 10.2 cm. This separate ring stone combines people and palms with an animal frieze and geometric borders. Resized from the museum photograph.",
+    credit: "The Cleveland Museum of Art, Purchase from the J. H. Wade Fund",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://www.clevelandart.org/art/1977.36",
+  },
   "bhir-mound.jpg": {
     src: "/assets/images/empires/researched/bhir-mound.jpg",
     title: "Bhir Mound: the earlier Taxila",
@@ -111,6 +149,32 @@ const images: Record<string, PrehistoryGalleryImage> = {
     license: "Public domain",
     licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:BhirMound.JPG",
+  },
+  "taxila-cunningham-map-1871.jpg": {
+    src: "/assets/images/empires/researched/taxila-cunningham-map-1871.jpg",
+    title: "Gandhara and Taxila in Cunningham's 1871 survey",
+    category: "Map",
+    alt: "Two map panels, with a red route across Gandhara above and Bhir, Sirkap and Sirsukh marked near Taxila below",
+    caption:
+      "Map IV from Alexander Cunningham's The Ancient Geography of India (1871). The red line is Cunningham's proposed route through Gandhara. The lower panel locates several settlements from different phases of Taxila's history. Exact crossings and disputed sites such as Aornos require separate evidence. Converted to JPEG.",
+    credit: "Alexander Cunningham, The Ancient Geography of India, Map IV, via Wikimedia Commons",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:The_Ancient_Geography_of_India_-_Map_IV.png",
+  },
+  "hydaspes-elephant-medallion.jpg": {
+    src: "/assets/images/empires/researched/hydaspes-elephant-medallion.jpg",
+    title: "The Hydaspes campaign in silver",
+    category: "Artefact",
+    alt: "Two faces of a silver medallion showing a standing figure with a flying figure above and a horseman confronting riders on an elephant",
+    caption:
+      "This silver medallion belongs to a late-fourth-century BCE series commonly associated with the Hydaspes campaign. The rider is often identified as Alexander, while the elephant rider may represent Porus or an unnamed Indian warrior. The mint is uncertain. The imagery concerns the campaign beyond Taxila.",
+    credit: "PHGCOM, photographed at the British Museum, via Wikimedia Commons",
+    license: "Public domain, released by the photographer",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Alexander_victory_coin_Babylon_silver_c_322_BCE.jpg",
   },
   "bhir-mound-excavations-east-1924-25.jpg": {
     src: "/assets/images/empires/researched/bhir-mound-excavations-east-1924-25.jpg",
@@ -189,6 +253,46 @@ const images: Record<string, PrehistoryGalleryImage> = {
     licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Mauryan_Hall_pillar.jpg",
   },
+  "kumrahar-excavation-1912-13.jpg": {
+    src: "/assets/images/empires/researched/kumrahar-excavation-1912-13.jpg",
+    title: "Kumrahar: the pillared hall during excavation",
+    category: "Site photograph",
+    alt: "Black-and-white excavation photograph with stepped trenches and rows of raised earth around scattered stone fragments",
+    caption:
+      "Archival view credited to the Archaeological Survey of India's Eastern Circle, 1912–13 excavation season. The trenches and exposed remains show how excavators recorded the building's traces. The measured plan helps locate the features that were interpreted as column positions.",
+    credit: "Archaeological Survey of India, Eastern Circle, via Wikimedia Commons",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Mauryan_ruins_of_pillared_hall_at_Kumrahar_site_of_Pataliputra_ASIEC_1912-13.jpg",
+  },
+  "kumrahar-mauryan-level-plate-xli.jpg": {
+    src: "/assets/images/empires/researched/kumrahar-mauryan-level-plate-xli.jpg",
+    title: "Kumrahar: measured plan of the Mauryan level",
+    category: "Map",
+    alt: "Excavation plan showing rows of circular column positions, features to the south, a north arrow and a scale in feet",
+    caption:
+      "Plate XLI of the Archaeological Survey of India's 1912–13 annual report. It records the excavated area, the grid of interpreted column positions and features to the south. The plate retains its scale in feet and north arrow. It records an early season of work at Kumrahar.",
+    credit:
+      "Archaeological Survey of India, excavation report by D. B. Spooner, via Internet Archive",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl:
+      "https://archive.org/download/archaeologicalsurveyofindiaannualreports191213_594_g/Archaeological%20Survey%20of%20India%20-%20Annual%20Reports%20%20%201912-13.pdf#page=158",
+  },
+  "pataliputra-bulandi-bagh-capital.jpg": {
+    src: "/assets/images/empires/researched/pataliputra-bulandi-bagh-capital.jpg",
+    title: "Bulandi Bagh: the Pataliputra pillar capital",
+    category: "Artefact",
+    alt: "Carved rectangular stone capital with a row of rosettes, curling volutes and a large central leaf motif",
+    caption:
+      "The Bihar Museum records this capital as a find from Bulandi Bagh in 1895 and dates it to the third century BCE, around Ashoka's reign or shortly after. The findspot is separate from the hall at Kumrahar. The carving offers a later example of monumental architecture at Pataliputra. Photograph resized from the original.",
+    credit: "Nalanda001, Wikimedia Commons",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Capital_from_Kumrahar,_site_of_excavations_generally_identified_as_ancient_Pataliputra,three-quarter_view.jpg",
+  },
   "sudama-interior.jpg": {
     src: "/assets/images/empires/researched/sudama-interior.jpg",
     title: "Sudama: the worked stone surface",
@@ -213,6 +317,42 @@ const images: Record<string, PrehistoryGalleryImage> = {
     license: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Sarnath_capital.jpg",
+  },
+  "sarnath-schism-edict-hultzsch.jpg": {
+    src: "/assets/images/empires/researched/sarnath-schism-edict-hultzsch.jpg",
+    title: "Sarnath shaft: the Minor Pillar Edict",
+    category: "Artefact",
+    alt: "Historic impression of a damaged inscription with light Brahmi letters on dark fields and line numbers in the margins",
+    caption:
+      "Eugen Hultzsch, Inscriptions of Asoka (1925), plate facing p. 162. This impression records the damaged Prakrit Schism Edict in Brahmi from the Sarnath shaft. Its numbered lines can be compared with the edition's transcription. The edict addresses unity in the Buddhist monastic community.",
+    credit: "Eugen Hultzsch, Inscriptions of Asoka, via Wikimedia Commons",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Sarnath_pillar_inscription.jpg",
+  },
+  "sarnath-ashoka-pillar-shaft.jpg": {
+    src: "/assets/images/empires/researched/sarnath-ashoka-pillar-shaft.jpg",
+    title: "Sarnath: surviving sections of the pillar shaft",
+    category: "Site photograph",
+    alt: "Broken cylindrical stone sections behind protective glazing, with brick ruins visible beyond",
+    caption:
+      "Sarnath near Varanasi, photographed on 19 February 2022. The surviving shaft sections are shown in their modern protective enclosure. Use the separate 1925 impression to read the edict. Wikimedia Commons preview, reproduced unchanged.",
+    credit: "Dr Umesh Prasad, Wikimedia Commons",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Ashoka_Pillar_Sarnath.jpg",
+  },
+  "delhi-topra-pillar-edicts-hultzsch.jpg": {
+    src: "/assets/images/empires/researched/delhi-topra-pillar-edicts-hultzsch.jpg",
+    title: "Delhi–Topra: the Major Pillar Edicts",
+    category: "Artefact",
+    alt: "Four numbered inscription panels labeled east, north, west and south, with a long horizontal band beneath",
+    caption:
+      "Impressions from Hultzsch's 1925 edition record Prakrit in Brahmi on the Delhi–Topra pillar. The four labeled faces show the Major Pillar Edicts. Edict VII starts on the east face and continues around the shaft in the lower band. The pillar was moved from Topra to Delhi in the fourteenth century. Resized without cropping.",
+    credit: "Eugen Hultzsch, Inscriptions of Asoka, via Wikimedia Commons",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Delhi-Topra_pillar_Ashoka_inscriptions.jpg",
   },
   "lumbini-inscription.jpg": {
     src: "/assets/images/empires/researched/lumbini-inscription.jpg",
@@ -264,6 +404,31 @@ const images: Record<string, PrehistoryGalleryImage> = {
     sourceUrl:
       "https://commons.wikimedia.org/wiki/File:Bentbar_type_Punch-marked_Coin%2C_Gandhara_Mahajanpad%2C_INHCRF_Coin_Museum%2C_Nashik%2C_Maharashtra.jpg",
   },
+  "magadha-karshapana-cng.jpg": {
+    src: "/assets/images/empires/researched/magadha-karshapana-cng.jpg",
+    title: "Magadha karshapana: both faces of the same coin",
+    category: "Artefact",
+    alt: "Two faces of a long, irregular silver coin with circular, animal-shaped and geometric punch marks",
+    caption:
+      "Classical Numismatic Group's photograph shows both faces. The image record attributes the silver karshapana to Magadha, c. 430 BCE to the 320s BCE. The two faces carry different marks. The record gives no findspot, authenticated mass or named issuer for this particular coin. Reproduced unchanged.",
+    credit: "Classical Numismatic Group, Inc. (cngcoins.com), via Wikimedia Commons",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Magadha_kingdom_Circa_430-320s_BC_AR_Karshapana.jpg",
+  },
+  "rajasthan-punch-marked-coin-cma.jpg": {
+    src: "/assets/images/empires/researched/rajasthan-punch-marked-coin-cma.jpg",
+    title: "Rajasthan: separate punches on a silver coin",
+    category: "Artefact",
+    alt: "Rectangular silver coin with an uneven edge and overlapping radiating, geometric and animal-shaped marks",
+    caption:
+      "Cleveland Museum of Art, 1967.242.a. The museum catalogues this silver coin under Rajasthan and dates it to 400–300 BCE. It measures 1.4 × 1.2 cm. The close view shows marks running into one another and into the edge of the blank. Cropped from the museum photograph.",
+    credit: "The Cleveland Museum of Art, Gift of Sri B. D. Dwivedi",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://www.clevelandart.org/art/1967.242.a",
+  },
   "mahavira-folio.jpg": {
     src: "/assets/images/empires/researched/mahavira-folio.jpg",
     title: "Mahavira: a 15th-century painted witness",
@@ -311,6 +476,32 @@ const images: Record<string, PrehistoryGalleryImage> = {
     license: "Public domain",
     licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
     sourceUrl: "https://www.metmuseum.org/art/collection/search/38123",
+  },
+  "sarnath-dhamek-monastic-ruins.jpg": {
+    src: "/assets/images/empires/researched/sarnath-dhamek-monastic-ruins.jpg",
+    title: "Sarnath: Dhamek Stupa and the monastic remains",
+    category: "Site photograph",
+    alt: "Low brick foundations and paths in a grassy enclosure, with the cylindrical Dhamek Stupa beyond",
+    caption:
+      "Sarnath, near Varanasi, photographed on 9 November 2023. Buddhist tradition places the first sermon at the Deer Park here. The stupa and brick remains show a sacred site built up over centuries after the period of the teaching. Resized from the original.",
+    credit: "SM7, Wikimedia Commons",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Dhamekh_Stupa_and_Bauddh_Vihars_at_Sarnath.jpg",
+  },
+  "gandhara-scroll-recto.jpg": {
+    src: "/assets/images/empires/researched/gandhara-scroll-recto.jpg",
+    title: "Gandhara: a Buddhist text on birch bark",
+    category: "Artefact",
+    alt: "Irregular fragments of pale birch bark bearing narrow lines of dark script on a black background",
+    caption:
+      "Library of Congress, 2018305008, recto of the main fragments, c. 1st century BCE–1st century CE. The text, known as the Many Buddhas Sutra, is written in Gandhari Prakrit in Kharoshthi script. It records a different teaching from the Deer Park discourse and shows how Buddhist literature circulated in the northwest centuries after the Buddha.",
+    credit: "Library of Congress, Asian Division",
+    license: "Public domain (Library of Congress rights advisory)",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    sourceUrl:
+      "https://blogs.loc.gov/international-collections/2019/07/2000-year-old-buddhist-scroll-from-ancient-gandhara-digitized-by-library-of-congress/image-1a-scroll-recto/",
   },
 };
 export const empireGalleries: Readonly<Record<string, readonly PrehistoryGalleryImage[]>> = {
@@ -395,14 +586,41 @@ export const empireGalleries: Readonly<Record<string, readonly PrehistoryGallery
   "buddha-early-sangha": [
     ...(legacyGalleries["buddha-early-sangha"] ?? []),
     images["buddha-sermon.jpg"]!,
+    images["sarnath-dhamek-monastic-ruins.jpg"]!,
+    images["gandhara-scroll-recto.jpg"]!,
   ],
   "early-punchmarked-money": [
     ...(legacyGalleries["early-punchmarked-money"] ?? []),
     images["gandhara-bentbar.jpg"]!,
+    images["magadha-karshapana-cng.jpg"]!,
+    images["rajasthan-punch-marked-coin-cma.jpg"]!,
   ],
-  "alexander-taxila": [...(legacyGalleries["alexander-taxila"] ?? []), images["bhir-mound.jpg"]!],
-  "mauryan-empire": [...(legacyGalleries["mauryan-empire"] ?? []), images["kumrahar-pillar.jpg"]!],
-  "ashoka-rule": [...(legacyGalleries["ashoka-rule"] ?? []), images["sarnath-capital.jpg"]!],
+  "alexander-taxila": [
+    ...(legacyGalleries["alexander-taxila"] ?? []),
+    images["bhir-mound.jpg"]!,
+    images["taxila-cunningham-map-1871.jpg"]!,
+    images["hydaspes-elephant-medallion.jpg"]!,
+  ],
+  "mauryan-empire": [
+    ...(legacyGalleries["mauryan-empire"] ?? []),
+    images["kumrahar-pillar.jpg"]!,
+    images["kumrahar-excavation-1912-13.jpg"]!,
+    images["kumrahar-mauryan-level-plate-xli.jpg"]!,
+    images["pataliputra-bulandi-bagh-capital.jpg"]!,
+  ],
+  "mauryan-ringstone": [
+    ringstoneImage,
+    images["ringstone-met-38080-carved-band.jpg"]!,
+    images["ringstone-met-38084-aquatic-plants.jpg"]!,
+    images["ringstone-cma-1977-36.jpg"]!,
+  ],
+  "ashoka-rule": [
+    ...(legacyGalleries["ashoka-rule"] ?? []),
+    images["sarnath-capital.jpg"]!,
+    images["sarnath-schism-edict-hultzsch.jpg"]!,
+    images["sarnath-ashoka-pillar-shaft.jpg"]!,
+    images["delhi-topra-pillar-edicts-hultzsch.jpg"]!,
+  ],
   "kalinga-war": [...(legacyGalleries["kalinga-war"] ?? []), images["girnar-edict-xiii.jpg"]!],
   "ashoka-dhamma": [
     ...(legacyGalleries["ashoka-dhamma"] ?? []),
