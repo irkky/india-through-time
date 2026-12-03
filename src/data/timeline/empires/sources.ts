@@ -70,6 +70,30 @@ export const empireSources = {
     publisher: "SuttaCentral",
     url: "https://suttacentral.net/dn16/en/sujato",
   },
+  pataligamaFort: {
+    id: "dn16-pataligama-fort",
+    title: "Digha Nikaya 16: the fortification at Pataligama",
+    author: "Sister Vajira and Francis Story (translators)",
+    publisher: "Buddhist Publication Society / Access to Insight",
+    url: "https://accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html",
+  },
+  pataliputraExcavation: {
+    id: "sinha-narain-pataliputra-excavation",
+    title: "Pataliputra Excavation, 1955–56",
+    author: "B. P. Sinha and L. A. Narain",
+    publicationYear: 1970,
+    publisher: "Directorate of Archaeology and Museums, Bihar",
+    url: "https://ignca.gov.in/Asi_data/49311.pdf#page=15",
+  },
+  pataliputraResearch: {
+    id: "rajani-singh-pataliputra-2026",
+    title:
+      "Tracing ancient Pataliputra: Integrating evidence from texts, archaeology, and remote sensing",
+    author: "M. B. Rajani and Upinder Singh",
+    publicationYear: 2026,
+    publisher: "South Asian Studies / National Institute of Advanced Studies publication record",
+    url: "https://cms.nias.res.in/index.php/publications/tracing-ancient-pataliputra-integrating-evidence-from-texts-archaeology-and-remote",
+  },
   vaishaliRampart: {
     id: "asi-patna-vaishali-rampart",
     title: "Mound known as Raja Vishal ka Garh, Vaishali",

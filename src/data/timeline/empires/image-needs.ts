@@ -1,10 +1,5 @@
 /** Explicit editorial image slots; a diagram is never silently treated as a photograph. */
 export const empireImageNeeds: Readonly<Record<string, { tag: string; instruction: string }>> = {
-  "magadha-rise": {
-    tag: "ADD_PATALIPUTRA_PHASE_PLAN",
-    instruction:
-      "A published Rajgir–Pataliputra location or excavation plan. The Rajgir wall photograph is already included; date individual construction phases separately.",
-  },
   "mahavira-jain-traditions": {
     tag: "ADD_JAIN_CONTEXT_IMAGE",
     instruction:

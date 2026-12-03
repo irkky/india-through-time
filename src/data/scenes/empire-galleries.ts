@@ -298,7 +298,37 @@ export const empireGalleries: Readonly<Record<string, readonly PrehistoryGallery
     images["rajghat-varanasi-archaeological-site.jpg"]!,
     images["nbpw-findspots-map.jpg"]!,
   ],
-  "magadha-rise": [...(legacyGalleries["magadha-rise"] ?? []), images["kumrahar-pillar.jpg"]!],
+  "magadha-rise": [
+    ...legacyGalleries["magadha-rise"]!,
+    {
+      src: "/assets/images/empires/researched/pataliputra-waddell-plan-1903.jpg",
+      title: "Pataliputra: Waddell's plan of the ruins, 1903",
+      category: "Map",
+      alt: "Black-and-white survey plan of Patna with numbered ruins, a scale bar, north arrow and a legend",
+      caption:
+        "Published by L. A. Waddell in 1903 as the plate facing p. 28 of his excavation report. The numbered labels record features and identifications from an early survey. The plan helps locate discoveries in Patna, but its labels do not establish their construction dates or the boundary of the pre-Mauryan city.",
+      credit:
+        "L. A. Waddell, Report on the Excavations at Pataliputra (Patna), via Wikimedia Commons",
+      license: "Public domain",
+      licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+      sourceUrl:
+        "https://commons.wikimedia.org/wiki/File:Map_of_1895_excavations_at_Pataliputra.jpg",
+    },
+    {
+      src: "/assets/images/empires/researched/pataliputra-bulandi-bagh-timbers-1927.jpg",
+      title: "Bulandi Bagh: excavated timber structure",
+      category: "Site photograph",
+      alt: "Black-and-white excavation photograph of upright posts flanking parallel timbers on a trench floor",
+      caption:
+        "Archaeological Survey of India photograph from the 1926–27 excavation at Bulandi Bagh, Patna. The rows of upright posts and crosswise timbers have been interpreted as part of Pataliputra's wooden defences. Their exact construction date is uncertain, and the photograph cannot connect them to the fortification described under Ajatashatru.",
+      credit: "Archaeological Survey of India, 1926–27, via Wikimedia Commons",
+      license: "Public domain",
+      licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+      sourceUrl:
+        "https://commons.wikimedia.org/wiki/File:Mauryan_remains_of_a_wooden_palissade_at_Bulandi_Bagh_site_of_Pataliputra_ASI_1926-27.jpg",
+    },
+    images["kumrahar-pillar.jpg"]!,
+  ],
   "mahavira-jain-traditions": [
     ...(legacyGalleries["mahavira-jain-traditions"] ?? []),
     images["mahavira-folio.jpg"]!,

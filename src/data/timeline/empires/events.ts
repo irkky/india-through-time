@@ -81,16 +81,18 @@ export const empireEntries: readonly Entry[] = [
     end: 321,
     region: "Bihar and the middle Ganga valley",
     description:
-      "Magadha expanded between the sixth and fourth centuries BCE. Traditions associate its rise with Bimbisara, Ajatashatru and the Nandas. Its capital shifted from Rajagriha to Pataliputra.",
-    significance: "River routes and agricultural resources helped support political expansion.",
-    limits: "Exact reign dates and dynastic narratives require caution.",
+      "Between the sixth and fourth centuries BCE, Magadha grew from a kingdom centred on hill-ringed Rajagriha. Buddhist and Jain traditions associate its expansion with Bimbisara, Ajatashatru and the Nandas. The seat of power eventually shifted to Pataliputra on the Ganga.",
+    significance:
+      "Pataliputra's river connections gave rulers access to movement and supplies along the Ganga. Agricultural resources, access to iron-bearing areas and the decisions of kings and ministers all helped shape Magadha's expansion before the Mauryan succession.",
+    limits:
+      "The texts preserve traditions about rulers and the capital shift, while excavations reveal structures from several periods. Neither the visible wall at Rajgir nor the timber and pillar remains at Patna can establish the exact year the capital moved.",
     scope: "Regional rise ending near the Mauryan succession.",
     source: "states",
     locator: "Section 2.2",
     related: ["mahajanapadas", "mauryan-empire"],
     diagram: "network",
     visualTitle: "From regional to imperial centres",
-    need: "ADD_CAPITAL_PLAN: a published Rajgir or Pataliputra plan identifying excavation phases.",
+    need: "ADD_EARLY_PATALIPUTRA_PHASE_PLAN: Add a rights-cleared excavation plan or trench section distinguishing securely dated pre-Mauryan deposits from later construction, with site, layer, scale and a publication reference.",
   },
   {
     id: "mahavira-jain-traditions",

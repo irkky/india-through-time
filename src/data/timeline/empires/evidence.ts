@@ -7,7 +7,7 @@ const notes: Readonly<Record<string, string>> = {
   "ganga-urban-life":
     "The Sonkh sherd shows the polished surface, while the Rajghat photograph places an excavated city in its river setting. The findspot map brings together discoveries from several centuries, including phases outside this record's date range. Use the local excavation reports to check which finds occurred together and which activities they can document.",
   "magadha-rise":
-    "The Rajgir landscape and Kumrahar pillar belong to different kinds of evidence. The latter provides a later Mauryan comparison for Pataliputra, not a structure dated to Bimbisara's reign. Photographs connect places discussed in the account while excavation phases are still needed to reconstruct the transfer and growth of political centres.",
+    "Begin with Rajgir's hill setting, then use the early survey to locate remains in Patna. Compare the excavated timbers at Bulandi Bagh with the later Mauryan pillar at Kumrahar. These finds document structures at separate locations. The date and sequence of the pre-Mauryan capital still depend on stratigraphy and a comparison with textual accounts.",
   "mahavira-jain-traditions":
     "The Gujarat painting represents Mahavira at the centre of a samavasarana, a preaching assembly in Jain tradition. Its fifteenth-century date is part of its meaning: the folio documents later devotion and manuscript culture. It does not supply a contemporary portrait or settle the historical dates of Mahavira's life.",
   "taxila-northwest":

@@ -76,6 +76,24 @@ export const empireDetails: Readonly<Record<string, readonly Detail[]>> = {
       s.states,
       "Sections 2.2 and 8: interpreting evidence",
     ),
+    note(
+      "An early account of Pataligama",
+      "In the Mahaparinibbana Sutta, Magadha's ministers Sunidha and Vassakara fortify Pataligama against the Vajjis. The narrative connects the settlement to rivalry across the Ganga and anticipates its importance for trade. It does not give a construction date or say when the court formally transferred there.",
+      s.pataligamaFort,
+      "DN 16, Chapter 1, paragraphs 26–28",
+    ),
+    note(
+      "Timber and stone from different contexts",
+      "At Bulandi Bagh the 1926–27 excavators exposed two rows of upright timbers. Other excavations found remains at several locations beneath modern Patna. The existing Kumrahar pillar photograph provides a later Mauryan comparison. Read the wooden structure and the pillared hall as separate archaeological contexts.",
+      s.pataliputraExcavation,
+      "Introduction: earlier excavations and the Bulandi Bagh timber structure",
+    ),
+    note(
+      "How archaeologists revisit the city plan",
+      "Waddell's 1903 plan records where early investigators reported ruins. Later research combines excavation records with satellite imagery and evidence of former river channels. Rajani and Singh propose a revised location for the main fortified area; their reconstruction shows why a single survey cannot settle the city's extent.",
+      s.pataliputraResearch,
+      "Publication summary: archaeology, geospatial analysis and former river channels",
+    ),
   ],
   "mahavira-jain-traditions": [
     note(

@@ -195,3 +195,13 @@ Karamnasa basin. The following research requests remain open.
 - `ADD_RAJDHANI_CROP_PLATE` — If reuse is cleared, add the
   [Rajdhani carbonised plant-remains plate](https://www.bsip.res.in/storage/annual_reports/english/BSIP%20Annual%20Report%20%282014-15%29%20%20English.pdf#page=56)
   with its specimen identifications, sample context and scale.
+
+## Section 42 follow-up evidence
+
+- `ADD_EARLY_PATALIPUTRA_PHASE_PLAN` — Obtain a rights-cleared excavation plan or measured
+  section that identifies dated pre-Mauryan deposits at Pataliputra and distinguishes them
+  from later construction. Include the site, trench, layer, scale, dating basis and
+  publication reference. Waddell's survey and the Bulandi Bagh photograph are already
+  in the gallery; neither provides this phase attribution. Start with the
+  [Pataliputra excavation report](https://ignca.gov.in/Asi_data/49311.pdf#page=15)
+  and the [modern reassessment of the city layout](https://doi.org/10.1080/02666030.2026.2744447).
