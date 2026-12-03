@@ -293,10 +293,10 @@ export const transitionEvents = [
     title: "After the cities: regional continuities",
     start: 1900,
     end: 1300,
-    region: "Harappa and the wider northwestern subcontinent",
+    region: "Harappa, Gujarat and the wider northwestern subcontinent",
     scope: "Approximate Late Harappan framework; regional trajectories differ.",
     description:
-      "After the Mature Harappan phase, settlement and material traditions changed unevenly. Harappa's sequence includes transitional and Late Harappan occupations rather than an instant disappearance of its inhabitants.",
+      "After the Mature Harappan phase, settlement and material traditions changed unevenly. Harappa preserves transitional and Late Harappan occupations, including the Cemetery H assemblage. In southern Gujarat, pottery from Bhagatrav shows a different regional sequence, with Sorath and Late Sorath Harappan forms.",
     significance:
       "Research on rivers and monsoons links environmental change with altered farming and settlement opportunities. The transition involved regional adaptation as well as the decline of large urban centres.",
     limits:
@@ -304,12 +304,13 @@ export const transitionEvents = [
     sources: [
       [s.harappa, "Table 1, Periods 4-5"],
       [s.climate, "Abstract; Discussion"],
+      [s.bhagatrav, "Section 3, Figures 2 and 5; Conclusion"],
     ],
     related: ["indus-valley-civilization", "painted-grey-ware"],
     needs: [
       [
         "ADD_SETTLEMENT_COMPARISON",
-        "Add dated maps comparing Mature and Late Harappan settlement datasets, including survey coverage and uncertainty.",
+        "Add dated settlement maps or counts for matched survey areas across the Mature and Late Harappan phases, with explicit survey coverage, phase definitions and sampling limits.",
       ],
     ],
   }),
@@ -321,16 +322,15 @@ export const transitionEvents = [
     region: "Central Ganga plain and eastern Vindhyas, Uttar Pradesh",
     scope: "Range of iron-associated layers reported in a study; not a universal Iron Age start.",
     description:
-      "Rakesh Tewari reported iron objects, furnaces, tuyeres and slag from layers dated between about 1800 and 1000 BCE. Together these categories allow researchers to investigate production as well as use.",
+      "Rakesh Tewari reported iron-associated layers dated to about 1800–1000 BCE across the central Ganga plain and eastern Vindhyas. At Malhar, excavators found iron objects in Early Iron Age deposits and investigated a nearby mound containing iron slag.",
     significance:
-      "A tuyere directs air into a furnace; slag is waste from working ores and metals. Their archaeological context matters more than the appearance of an isolated iron object.",
+      "An iron object shows that people used the metal. Slag, furnace remains and tuyeres, which carry air into a furnace, help archaeologists investigate where and how it was worked.",
     limits:
       "Early dates require careful association between the dated sample and metalworking evidence. The study has a publisher correction notice. This entry does not claim a settled earliest date for all India or infer the language of the metalworkers.",
     sources: [
-      [
-        s.iron,
-        "Abstract; pp. 536-544; corrected version notice at antiquity.ac.uk/projgall/tewari298",
-      ],
+      [s.iron, "Abstract and site accounts, pp. 536–544"],
+      [s.ironMalhar, "Uttar Pradesh, entry 71, p. 176 onward"],
+      [s.ironJhusi, "Jhusi excavation and pre-Northern Black Polished Ware deposits"],
     ],
     related: ["painted-grey-ware", "later-vedic-societies"],
     needs: [
@@ -340,7 +340,7 @@ export const transitionEvents = [
       ],
       [
         "ADD_FURNACE_PHOTO",
-        "Add a licensed excavated furnace/tuyere photograph with trench, layer and scale.",
+        "Add a rights-cleared photograph of the excavated Malhar furnace, a tuyere or iron slag, with the trench or feature number, layer and scale. Start with Tewari's Figures 5 and 6 and confirm reuse rights with the publisher or excavation archive.",
       ],
     ],
   }),

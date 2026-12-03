@@ -9,22 +9,19 @@ const { ancientExhibitPresentations } = require("../src/data/scenes/ancient-exhi
 const manifest = require("../docs/ancient-media-manifest.json");
 
 test("ancient galleries retain authentic assets, attribution and valid scroll stages", () => {
-  assert.equal(manifest.length, 12);
-  assert.equal(Object.keys(ancientGalleries).length, 14);
+  assert.equal(manifest.length, 16);
+  assert.equal(Object.keys(ancientGalleries).length, 15);
   for (const item of manifest) {
     const bytes = fs.readFileSync(`public${item.src}`);
     assert.equal(crypto.createHash("sha256").update(bytes).digest("hex"), item.sha256);
     assert.ok(bytes.length > 10000);
-    for (const field of [
-      "credit",
-      "license",
-      "licenseUrl",
-      "sourceUrl",
-      "downloadUrl",
-      "alt",
-      "caption",
-    ])
+    for (const field of ["credit", "license", "licenseUrl", "sourceUrl", "alt", "caption"])
       assert.ok(item[field], `${item.src}: missing ${field}`);
+    if (item.origin === "original") {
+      assert.ok(item.coordinateSources.length > 0, `${item.src}: missing coordinate sources`);
+    } else {
+      assert.ok(item.downloadUrl, `${item.src}: missing downloadUrl`);
+    }
     assert.deepEqual(
       item.eventIds.sort(),
       Object.entries(ancientGalleries)
@@ -42,7 +39,10 @@ test("ancient galleries retain authentic assets, attribution and valid scroll st
   assert.match(ancientGalleries["early-upanishads"][0].caption, /1865 CE/);
   assert.match(ancientGalleries["mohenjo-daro-urban-life"][0].caption, /second century CE/);
   assert.match(ancientGalleries["harappan-weights"][0].caption, /different objects/);
-  assert.equal(ancientGalleries["early-iron-ganga-vindhyas"], undefined);
+  assert.deepEqual(
+    ancientGalleries["early-iron-ganga-vindhyas"].map((image) => image.src.split("/").at(-1)),
+    ["early-iron-uttar-pradesh-sites.png", "devdari-karamnasa-basin.jpg"],
+  );
 });
 
 test("all fifteen ancient records retain sourced notes and precise remaining evidence requests", () => {
@@ -51,7 +51,16 @@ test("all fifteen ancient records retain sourced notes and precise remaining evi
   for (const event of events) {
     assert.ok(event.dateScope);
     assert.ok(event.details.length);
-    assert.ok(event.imageNeeds[0].instruction.length > 80);
+    if (event.id === "late-harappan-regionalisation") {
+      assert.equal(event.imageNeeds, undefined);
+      assert.ok(event.contentNeeds.some((need) => need.tag === "ADD_SETTLEMENT_COMPARISON"));
+    } else if (event.id === "early-iron-ganga-vindhyas") {
+      assert.equal(event.imageNeeds, undefined);
+      assert.ok(event.contentNeeds.some((need) => need.tag === "ADD_FURNACE_PHOTO"));
+      assert.ok(event.contentNeeds.some((need) => need.tag === "ADD_DATING_TABLE"));
+    } else {
+      assert.ok(event.imageNeeds[0].instruction.length > 80);
+    }
     for (const detail of event.details) {
       assert.ok(detail.sourceIds.length);
       for (const id of detail.sourceIds)

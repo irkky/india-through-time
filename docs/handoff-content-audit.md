@@ -6,15 +6,11 @@ the current compiled catalogue has no verified gallery image, or when an existin
 provenance/reuse metadata. Do not remove an item until its source, historical context and reuse
 status have been checked.
 
-## C01 — Events without a verified gallery (84)
+## C01 — Events without a verified gallery (83)
 
 ### Prehistoric India (3)
 
 `kayatha-culture`, `malwa-villages`, `inamgaon-settlement`
-
-### Ancient India & Early Transitions (1)
-
-`early-iron-ganga-vindhyas`
 
 ### Classical & Medieval India (3)
 
@@ -120,3 +116,13 @@ For a gallery asset, supply the local filename, event ID, descriptive title, fac
 caption that distinguishes what the image directly shows from interpretation, creator/credit,
 original object or publication URL, reuse licence or written permission basis, and licence URL when
 one exists. A generic search-result page or copied social-media image is not sufficient.
+
+## Section 32 follow-up evidence
+
+The gallery for `early-iron-ganga-vindhyas` includes a locator and a modern photograph of the
+Karamnasa basin. The following research requests remain open.
+
+- `ADD_FURNACE_PHOTO` — Find a rights-cleared photograph of the Malhar furnace, a tuyere or slag.
+  Record the trench or feature, layer, scale, source and licence. Start with Tewari's Figures 5 and 6.
+- `ADD_DATING_TABLE` — Verify sample IDs, calibrated ranges and their association with deposits
+  against the corrected edition identified by the [Antiquity correction notice](https://www.antiquity.ac.uk/projgall/tewari/).

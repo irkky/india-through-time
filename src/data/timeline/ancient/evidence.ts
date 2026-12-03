@@ -2,7 +2,7 @@ import type { HistoricalEvent, HistoricalSource } from "@/types/history";
 import { ancientGalleries } from "@/data/scenes/ancient-galleries";
 
 /** Evidence notes distinguish archaeological context, comparison and later witnesses. */
-const notes: Record<string, readonly [string, string]> = {
+const notes: Record<string, readonly [account: string, imageRequest?: string]> = {
   "dholavira-water-city": [
     "Dholavira's reservoirs and channels belong to a city adapted to seasonal water supplies on Khadir island. The photograph makes the stone construction visible; a phase-labelled plan is still needed to connect particular reservoirs to successive building episodes. The city's long occupation range cannot date every wall.",
     "Add a measured reservoir and city plan with excavation phase, north arrow, scale and publication figure number; distinguish restored masonry from excavated fabric.",
@@ -40,12 +40,10 @@ const notes: Record<string, readonly [string, string]> = {
     "Add a licensed measured basin plan with inlet and outlet evidence, dated phases and reconstructed shoreline clearly separated from measured remains.",
   ],
   "late-harappan-regionalisation": [
-    "Cemetery H vessels at Harappa illustrate one later regional assemblage, about 1900-1300 BCE. They should not be substituted for Mature Harappan burial pottery elsewhere. Changes in decorated ceramics can be compared with settlement and environmental evidence, but one assemblage cannot explain all regional transformations or establish a single migration event.",
-    "Add comparable settlement counts or stratigraphic sequences before and after 1900 BCE, naming survey area, phase definitions and sampling limits rather than implying a simultaneous collapse everywhere.",
+    "The painted Cemetery H vessels document a burial assemblage at Harappa. In Gujarat, the Bhagatrav pottery plate compares profiles assigned to Sorath and Late Sorath Harappan traditions. The trench drawing shows the Sorath Harappan deposit below mixed and medieval layers, illustrating why the context of a find matters. Vessel shapes help archaeologists compare assemblages across sites. They cannot track the movement of individual people.",
   ],
   "early-iron-ganga-vindhyas": [
-    "Iron objects, slag and furnace remains answer different questions about use and production. Their dates depend on association with sampled deposits. Antiquity explicitly corrected the September 2003 Tewari paper in December 2003; future tables should be checked against that corrected version before presenting laboratory dates or an earliest-iron claim.",
-    "Add a licensed furnace, tuyere or slag photograph from a site in the cited study, with feature number, stratigraphic association and corrected radiocarbon sample table. Do not substitute the much later Delhi Iron Pillar.",
+    "At Raja Nala-ka-tila, slag and iron objects were reported in Period II deposits below the Northern Black Polished Ware horizon. At Jhusi, excavators distinguished two parts of the pre-Northern Black Polished Ware deposits by the presence or absence of iron. A radiocarbon date normally measures an associated organic sample, such as charcoal. The date applies to ironworking only if the deposit and its association are secure. Antiquity issued a correction in December 2003.",
   ],
   "rigvedic-oral-traditions": [
     "Schøyen Collection MS 2097 is an early nineteenth-century paper copy in Devanagari, with red accents and corrections and yellow deletions. It is a tangible witness to later transmission, not an object from the early Vedic composition period. Compare its written accent marks with the documented living practice of recitation without claiming an ancient recording survives.",
@@ -157,9 +155,9 @@ export function enrichAncientEvent(event: HistoricalEvent): HistoricalEvent {
           ]
         : []),
     ],
-    imageNeeds: [
-      { tag: `IMAGE_${event.id.replaceAll("-", "_").toUpperCase()}`, instruction: note[1] },
-    ],
+    imageNeeds: note[1]
+      ? [{ tag: `IMAGE_${event.id.replaceAll("-", "_").toUpperCase()}`, instruction: note[1] }]
+      : undefined,
     contentNeeds: event.contentNeeds
       ?.filter(
         (need) => !["ADD_SITE_PHOTO", "ADD_WEIGHT_PHOTO", "OPTIONAL_MANUSCRIPT"].includes(need.tag),

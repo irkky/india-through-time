@@ -76,6 +76,15 @@ export const ancientSources = {
     publisher: "UNESCO World Heritage Centre, Tentative Lists",
     url: "https://whc.unesco.org/en/tentativelists/5918/",
   },
+  bhagatrav: {
+    id: "kanungo-bhagatrav-2025",
+    title:
+      "Luminescence and radiocarbon chronology of Bhagatrav: A Sorath Harappan camp site in South Gujarat",
+    author: "Alok Kumar Kanungo et al.",
+    publicationYear: 2025,
+    publisher: "Radiocarbon 67 (1), 53–73",
+    url: "https://doi.org/10.1017/RDC.2024.119",
+  },
   climate: {
     id: "giosan-2012",
     title: "Fluvial landscapes of the Harappan civilization",
@@ -99,6 +108,18 @@ export const ancientSources = {
     author: "Ravi Korisettar and Smitha S Kumar",
     publisher: "INFLIBNET",
     url: "https://ebooks.inflibnet.ac.in/icp02/chapter/iron-age-antiquity-of-iron-in-india/",
+  },
+  ironMalhar: {
+    id: "asi-malhar-1998-99",
+    title: "Excavation at Malhar, District Chandauli",
+    publisher: "Archaeological Survey of India, Indian Archaeology 1998–99: A Review",
+    url: "https://nmma.nic.in/nmma/NAS1/nmma_doc/IAR/Indian%20Archaeology%201998-99%20A%20Review.pdf#page=182",
+  },
+  ironJhusi: {
+    id: "asi-jhusi-1998-99",
+    title: "Excavation at Jhusi, District Allahabad",
+    publisher: "Archaeological Survey of India, Indian Archaeology 1998–99: A Review",
+    url: "https://nmma.nic.in/nmma/NAS1/nmma_doc/IAR/Indian%20Archaeology%201998-99%20A%20Review.pdf#page=173",
   },
   vedic: {
     id: "inflibnet-vedic",
