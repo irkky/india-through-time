@@ -102,18 +102,18 @@ export const empireEntries: readonly Entry[] = [
     end: 400,
     region: "Eastern Ganga plain",
     description:
-      "Jain tradition honours Mahavira as the twenty-fourth tirthankara of the present age. Discipline, non-violence and freedom from karmic bondage are central to the tradition.",
+      "Jain tradition honours Mahavira as the twenty-fourth tirthankara, a liberated teacher who shows others how to cross beyond rebirth. His teachings place non-violence, self-restraint and freedom from karmic bondage at the centre of practice.",
     significance:
-      "Ascetics and householders participated in a religious world that questioned attachment and the causes of rebirth. Jain accounts understand the teaching as eternal, not newly invented by Mahavira.",
+      "Monks, nuns and householders followed commitments of different degrees of strictness. Their practices linked everyday conduct to liberation. Jain tradition understands the teaching as enduring and renewed by successive tirthankaras.",
     limits:
-      "The sixth–fifth-century setting is approximate. Traditional birth and death chronologies are not secure modern historical dates; later Jain philosophical formulations should not all be assigned to one teacher.",
+      "The timeline gives a broad setting for early Jain traditions. Mahavira's birth and death dates vary across accounts. Later manuscripts, devotional images and philosophical works document the tradition's transmission and development.",
     scope: "Historical setting of early Jain traditions, not Mahavira's lifespan.",
     source: "jain",
     locator: "Introduction; Metaphysics; Ethics",
     related: ["buddha-early-sangha", "mahajanapadas"],
     diagram: "oral",
     visualTitle: "Teaching, discipline, community",
-    need: "ADD_JAIN_PASSAGE: a short permission-cleared translation with text, section, translator and edition; label later manuscript images by their actual date.",
+    need: "ADD_JAIN_FOLIO_TRANSCRIPTION: Add a rights-cleared Acaranga Sutra folio showing Book I, Lecture 4, Lesson 1, with the manuscript's shelfmark, copy date if known, folio number and a transcription aligned with the cited translation.",
   },
   {
     id: "taxila-northwest",

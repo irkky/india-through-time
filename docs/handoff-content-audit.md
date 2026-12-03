@@ -205,3 +205,11 @@ Karamnasa basin. The following research requests remain open.
   in the gallery; neither provides this phase attribution. Start with the
   [Pataliputra excavation report](https://ignca.gov.in/Asi_data/49311.pdf#page=15)
   and the [modern reassessment of the city layout](https://doi.org/10.1080/02666030.2026.2744447).
+
+## Section 43 follow-up evidence
+
+- `ADD_JAIN_FOLIO_TRANSCRIPTION` — Locate a rights-cleared _Acaranga Sutra_ leaf containing
+  Book I, Lecture 4, Lesson 1. Supply the shelfmark, folio number, copy date if known
+  and a transcription aligned with the [public-domain Jacobi translation](https://original.sacred-texts.com/jai/sbe22/sbe2220.htm).
+  The [British Library catalogue](https://searcharchives.bl.uk/catalog/032-003720368)
+  provides a manuscript lead. The displayed Patan palm leaf contains the _Kalpa Sutra_.

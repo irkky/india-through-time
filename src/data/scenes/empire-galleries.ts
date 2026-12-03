@@ -249,6 +249,30 @@ const images: Record<string, PrehistoryGalleryImage> = {
     licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
     sourceUrl: "https://www.metmuseum.org/art/collection/search/74993",
   },
+  "jain-tirthankara-meditation-met.jpg": {
+    src: "/assets/images/empires/researched/jain-tirthankara-meditation-met.jpg",
+    title: "A Svetambara tirthankara in meditation",
+    category: "Artefact",
+    alt: "Marble figure seated cross-legged on a cushion with both hands resting in its lap",
+    caption:
+      "The Met, 1992.131. Marble from Gujarat or Rajasthan, first half of the 11th century CE. The museum identifies the tirthankara as probably Mahavira. The sculpture shows how later Jain artists represented meditation and the ideal of a liberated teacher.",
+    credit: "The Metropolitan Museum of Art, Purchase, Florence and Herbert Irving Gift, 1992",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://www.metmuseum.org/art/collection/search/38574",
+  },
+  "jain-gautama-palm-leaf-1279.jpg": {
+    src: "/assets/images/empires/researched/jain-gautama-palm-leaf-1279.jpg",
+    title: "A Kalpa Sutra palm leaf from Patan, 1279 CE",
+    category: "Artefact",
+    alt: "Long palm-leaf folio with dark script, a binding hole and a red-framed painting of a seated monk",
+    caption:
+      "Cleveland Museum of Art, 1971.123.a, folio 2 recto, Patan, Gujarat, 1279 CE. The text recounts Mahavira's birth. The painting shows the Jain monk Gautama with a broom used to avoid harming small creatures. The Acaranga Sutra passage in this section comes from a different work.",
+    credit: "Cleveland Museum of Art, Purchase from the J. H. Wade Fund",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://www.clevelandart.org/art/1971.123.a",
+  },
   "buddha-sermon.jpg": {
     src: "/assets/images/empires/researched/buddha-sermon.jpg",
     title: "The first sermon: an 11th-century interpretation",
@@ -332,6 +356,8 @@ export const empireGalleries: Readonly<Record<string, readonly PrehistoryGallery
   "mahavira-jain-traditions": [
     ...(legacyGalleries["mahavira-jain-traditions"] ?? []),
     images["mahavira-folio.jpg"]!,
+    images["jain-tirthankara-meditation-met.jpg"]!,
+    images["jain-gautama-palm-leaf-1279.jpg"]!,
   ],
   "taxila-northwest": [...(legacyGalleries["taxila-northwest"] ?? []), images["bhir-mound.jpg"]!],
   "buddha-early-sangha": [

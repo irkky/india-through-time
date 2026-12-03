@@ -98,15 +98,27 @@ export const empireDetails: Readonly<Record<string, readonly Detail[]>> = {
   "mahavira-jain-traditions": [
     note(
       "Five vows and different commitments",
-      "Jain ascetic discipline includes non-harming, truthfulness, not taking what is not given, chastity and non-attachment. Renunciants follow stricter obligations than householders. Non-violence concerns living beings broadly, not only relations between humans.",
-      s.jain,
-      "Ethics",
+      "The five vows concern non-violence, truthfulness, not taking what has not been given, chastity and non-possession. Monks and nuns undertake the stricter great vows, or mahavratas. Householders may take limited vows, or anuvratas, adapted to life outside the monastic community.",
+      s.jainVows,
+      "The five great vows and their limited forms for householders",
     ),
     note(
       "Liberation and the living soul",
-      "Jain thought distinguishes living souls, or jivas, from non-living reality. Karma binds the soul, while discipline and release from attachment are directed toward liberation. This differs from Buddhist critiques of a permanent self: the two traditions should not be merged into a single doctrine merely because both value restraint.",
+      "Jain thought distinguishes living souls, or jivas, from non-living reality. It understands karma as a subtle material that binds to the soul. Restraint helps stop new karmic bondage, while disciplined practice sheds accumulated karma. Liberation, or moksha, means release from karmic bondage and rebirth.",
       s.jain,
       "Metaphysics; Ethics",
+    ),
+    note(
+      "Mahavira in a Buddhist source",
+      "Buddhist discourses refer to Mahavira as Nigantha Nataputta. Samyutta Nikaya 41.8 depicts him arriving with Jain ascetics and speaking with the householder Citta and his companions. The account shows how a Buddhist tradition remembered Jain teachers and their interactions with lay people.",
+      s.buddhistAccountOfMahavira,
+      "SN 41.8, opening encounter with Citta",
+    ),
+    note(
+      "A later account of the path",
+      "The opening of the later Tattvartha Sutra brings together right view, right knowledge and right conduct as the path to liberation. The work gives a systematic account of Jain teaching and is recognized by both Digambara and Svetambara traditions.",
+      s.tattvarthaSutra,
+      "Verse 1.1 and the discussion of the two traditions",
     ),
   ],
   "taxila-northwest": [

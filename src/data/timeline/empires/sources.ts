@@ -112,6 +112,27 @@ export const empireSources = {
     publisher: "Internet Encyclopedia of Philosophy",
     url: "https://iep.utm.edu/jain/",
   },
+  jainVows: {
+    id: "balbir-jain-fundamental-vows",
+    title: "Five fundamental vows",
+    author: "Nalini Balbir",
+    publisher: "Jainpedia, Institute of Jainology",
+    url: "https://jainpedia.org/article/themes/principles/jain-beliefs/vows/five-fundamental-vows/",
+  },
+  buddhistAccountOfMahavira: {
+    id: "sn418-nigantha-nataputta",
+    title: "Samyutta Nikaya 41.8: the Jain ascetic of the Natika clan",
+    author: "Bhikkhu Sujato (translator)",
+    publisher: "SuttaCentral",
+    url: "https://suttacentral.net/sn41.8/en/sujato",
+  },
+  tattvarthaSutra: {
+    id: "umasvati-tattvartha-sutra",
+    title: "Tattvartha Sutra: the path to liberation",
+    author: "Umasvati",
+    publisher: "Jainpedia, Institute of Jainology",
+    url: "https://jainpedia.org/article/themes/principles/sacred-writings/tattvartha-sutra/",
+  },
   taxila: {
     id: "unesco-taxila",
     title: "Taxila",

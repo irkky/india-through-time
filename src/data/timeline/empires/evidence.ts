@@ -9,7 +9,7 @@ const notes: Readonly<Record<string, string>> = {
   "magadha-rise":
     "Begin with Rajgir's hill setting, then use the early survey to locate remains in Patna. Compare the excavated timbers at Bulandi Bagh with the later Mauryan pillar at Kumrahar. These finds document structures at separate locations. The date and sequence of the pre-Mauryan capital still depend on stratigraphy and a comparison with textual accounts.",
   "mahavira-jain-traditions":
-    "The Gujarat painting represents Mahavira at the centre of a samavasarana, a preaching assembly in Jain tradition. Its fifteenth-century date is part of its meaning: the folio documents later devotion and manuscript culture. It does not supply a contemporary portrait or settle the historical dates of Mahavira's life.",
+    "The three works show how later Jain communities pictured preaching, meditation and monastic care for living beings. The painted assembly represents Mahavira. The marble figure is identified as probably Mahavira. The Patan palm leaf recounts his birth in its text and depicts the Jain monk Gautama in its illustration. Each object dates centuries after the period on the timeline.",
   "taxila-northwest":
     "The photograph identifies Bhir Mound rather than Sirkap. Low walls and irregular spaces reveal an excavated settlement; their present appearance also reflects exposure and conservation. UNESCO's sequence distinguishes Bhir from the later planned city. The photograph is not evidence that a particular room was a classroom or a university building.",
   "buddha-early-sangha":
@@ -55,7 +55,7 @@ const resources: Readonly<
         url: "https://original.sacred-texts.com/jai/sbe22/sbe2220.htm",
       },
       title: "Read a passage: restraint toward living beings",
-      text: "Acaranga Sutra I.4.1, paragraphs 1-3, presents restraint toward living beings as a religious obligation. The linked Jacobi translation was published in 1884; its English wording and editorial notes are modern scholarship, not a verbatim transcript of Mahavira. Compare the rule with the distinction between ascetic and householder commitments.",
+      text: "The Acaranga Sutra says that “all breathing, existing, living, sentient creatures should not be slain, nor treated with violence” (Book I, Lecture 4, Lesson 1, paragraph 1, p. 36, Hermann Jacobi's public-domain 1884 translation). The passage states a principle of non-violence. Compare it with how monastic and lay vows put restraint into practice.",
       locator: "Book I, lecture 4, lesson 1, paragraphs 1-3; pp. 36-37",
     },
   ],
@@ -102,10 +102,6 @@ const resources: Readonly<
 };
 
 const pending: Readonly<Record<string, readonly [string, string]>> = {
-  "mahavira-jain-traditions": [
-    "ADD_JAIN_FOLIO_TRANSCRIPTION",
-    "The fifteenth-century painted detail and an identified Acaranga passage are included. Add a complete folio with legible text, catalogue reference, transcription and a rights-cleared translation tied to that same folio.",
-  ],
   "taxila-northwest": [
     "ADD_BHIR_PHASE_PLAN",
     "Bhir's photograph is included. Add a measured plan with street and house identifiers, phase boundaries, north arrow, scale and excavation-report reference; do not substitute the later Sirkap plan.",

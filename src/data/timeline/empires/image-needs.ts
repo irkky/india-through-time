@@ -1,10 +1,5 @@
 /** Explicit editorial image slots; a diagram is never silently treated as a photograph. */
 export const empireImageNeeds: Readonly<Record<string, { tag: string; instruction: string }>> = {
-  "mahavira-jain-traditions": {
-    tag: "ADD_JAIN_CONTEXT_IMAGE",
-    instruction:
-      "A licensed Jain manuscript folio or Mahavira sculpture with accession and actual creation date. Clearly identify it as later reception, not a lifetime portrait.",
-  },
   "taxila-northwest": {
     tag: "ADD_BHIR_MOUND_PHOTO",
     instruction:

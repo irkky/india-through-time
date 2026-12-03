@@ -1,7 +1,7 @@
 # Second Urbanization & Empires
 
-Expanded from 28 October 2026: **62 detailed reading sections** across the existing 17 records,
-**24 distinct local images** (17 researched additions), and specific remaining evidence requests.
+Expanded from 28 October 2026: **64 detailed reading sections** across the existing 17 records,
+**26 distinct local images** (19 researched additions), and specific remaining evidence requests.
 All 17 entries now have a relevant gallery; shared images are explicitly used as regional
 or chronological comparisons. Read the [media inventory](empires-media-inventory.md) for
 coverage, rights, sources and the exact material still needed.
@@ -106,7 +106,7 @@ The following Classical & Medieval chapter is populated; preserve cross-chapter 
 | Mahajanapadas: a landscape of states          |              3 | `ADD_VAISHALI_PHASE_PLAN`           |
 | Cities, fields and workshops                  |              3 | `ADD_NBPW_STRATIGRAPHIC_PLATE`      |
 | Magadha: toward a larger kingdom              |              4 | `ADD_EARLY_PATALIPUTRA_PHASE_PLAN`  |
-| Mahavira and Jain paths of liberation         |              1 | `ADD_JAIN_FOLIO_TRANSCRIPTION`      |
+| Mahavira and Jain paths of liberation         |              3 | `ADD_JAIN_FOLIO_TRANSCRIPTION`      |
 | Taxila: a northwestern crossroads             |              1 | `ADD_BHIR_PHASE_PLAN`               |
 | The Buddha and the early sangha               |              1 | `ADD_EARLY_BUDDHIST_SITE_SEQUENCE`  |
 | Silver, weight and punched marks              |              2 | `ADD_CATALOGUED_COIN_PLATE`         |
