@@ -92,8 +92,7 @@ export const prehistoryEvidence: Readonly<Record<string, readonly [string, strin
     "The Mahagara rice micrograph illustrates a spikelet base of the domesticated type, which is associated with reduced natural seed shedding. The researchers recovered only about a dozen bases in their re-examination, so the evidence is limited. Separately, the low phytolith ratios at Mahagara and Koldihwa are consistent with drier, rainfed fields. The settlement report identifies an enclosure as a cattle pen. That interpretation rests on excavation evidence separate from the plant remains.",
   ],
   "malwa-villages": [
-    "The displayed village range should be illustrated by phase-matched finds. An object labelled simply Navdatoli may belong to a different occupation; its catalogue date matters as much as its site name.",
-    "Add a licensed Navdatoli or other Malwa settlement plan or pottery plate securely associated with the displayed phase. The Commons goblet labelled 1300 BCE is outside this entry's 1700–1500 BCE range.",
+    "The Mound 4 excavators recorded at least eight floor levels. In two instances, round huts replaced oblong structures at lower levels, so the footprints should not be read as one village plan. The report distinguishes four sub-periods using changes in pottery and floor construction. Charred grains document crops, while bones of domestic animals and wild deer point to herding and hunting alongside cultivation. These finds cannot establish how large the harvest was or how much each activity contributed to the diet. The goblet shown here is catalogued to around 1300 BCE, later than the timeline interval.",
   ],
   "inamgaon-settlement": [
     "Inamgaon includes several occupation phases. House plans, burials and craft evidence must keep their phase labels so that changes within the settlement are visible rather than compressed into one timeless village reconstruction.",

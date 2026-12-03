@@ -139,7 +139,18 @@ const riceMap = (site: string, number: number) =>
     "Map",
   );
 
-/** Full published figures, not reconstructions. Shared plates keep their complete date scope. */
+const navdatoliGoblet = {
+  src: "/assets/images/ancient_india/researched/malwa-painted-goblet-navdatoli.jpg",
+  title: "Navdatoli · painted Malwa goblet",
+  category: "Artefact",
+  alt: "Tall painted pottery goblet from Navdatoli in central India, with a rounded bowl and long pedestal base.",
+  credit: "PHGCOM / Wikimedia Commons",
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:NavdatoliGoblet1300BCE.jpg",
+  license: "CC BY-SA 4.0",
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+} as const;
+
+/** Published evidence and labelled teaching visuals. Shared assets retain their date scope. */
 export const prehistoryGalleries: Readonly<Record<string, readonly PrehistoryGalleryImage[]>> = {
   "singi-talav-acheulian": [singiTools, singiSection],
   "dhaba-toba-sequence": [
@@ -346,16 +357,9 @@ export const prehistoryGalleries: Readonly<Record<string, readonly PrehistoryGal
   ],
   "kayatha-culture": [
     {
-      src: "/assets/images/ancient_india/researched/malwa-painted-goblet-navdatoli.jpg",
-      title: "Navdatoli · painted Malwa goblet",
-      category: "Artefact",
-      alt: "Tall painted pottery goblet from Navdatoli in central India, with a rounded bowl and long pedestal base.",
+      ...navdatoliGoblet,
       caption:
         "This painted goblet is catalogued to Navdatoli around 1300 BCE. It illustrates a later Malwa Chalcolithic pottery tradition and is shown as a regional comparison; it is neither a Kayatha find nor evidence for the scene's approximately 2000 BCE date.",
-      credit: "PHGCOM / Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:NavdatoliGoblet1300BCE.jpg",
-      license: "CC BY-SA 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     },
     {
       src: "/assets/images/ancient_india/researched/malwa-chalcolithic-copper-tools.jpg",
@@ -367,6 +371,40 @@ export const prehistoryGalleries: Readonly<Record<string, readonly PrehistoryGal
       credit: "Trustees of the British Museum; reproduced by Impart",
       sourceUrl: "https://imp-art.org/articles/copper-hoard-culture/",
       license: "Used with permission",
+    },
+  ],
+  "malwa-villages": [
+    {
+      src: root + "navdatoli-house-footprints.png",
+      title: "Navdatoli · comparing house footprints",
+      category: "Teaching example",
+      alt: "Two circles and an oblong footprint at a common scale, labelled with the house dimensions reported for Navdatoli Mound 4.",
+      caption:
+        "An original comparison based on the 1957–58 excavation report. The smallest and largest recorded round huts measured 7 and 11 feet across. The largest reported oblong house measured about 15 by 10 feet. The shapes show relative size. Their placement here is schematic.",
+      credit:
+        "India Through Time, based on Archaeological Survey of India, Indian Archaeology 1957–58, p. 30",
+      sourceUrl:
+        "https://nmma.nic.in/nmma/NAS1/nmma_doc/IAR/Indian%20Archaeology%201957-58%20A%20Review.pdf#page=39",
+      license: "CC0 1.0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    },
+    {
+      src: root + "navdatoli-narmada-setting.jpg",
+      title: "The Narmada at Maheshwar",
+      category: "Site photograph",
+      alt: "The Narmada River and the far bank seen through three arches at Maheshwar Fort.",
+      caption:
+        "A 2016 photograph looking across the Narmada from Maheshwar Fort. Navdatoli lies on the opposite bank. This view shows the modern river setting, with the excavated houses documented separately in the field report.",
+      credit: "Sumit Surai / Wikimedia Commons",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:River_Narmada_from_Maheshwar_Fort.jpg",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    },
+    {
+      ...navdatoliGoblet,
+      title: "Navdatoli · a later painted goblet",
+      caption:
+        "A painted pedestal goblet catalogued to Navdatoli around 1300 BCE. It illustrates pottery from a later part of the site's history, beyond the approximate 1700–1500 BCE interval shown for this entry.",
     },
   ],
   "mehrgarh-aceramic-cemetery": [

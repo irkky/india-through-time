@@ -283,16 +283,57 @@ export const regionalExpansion: readonly Entry[] = [
       dateStart: bce(1700),
       dateEnd: bce(1500),
       description:
-        "Navdatoli preserves round and rectangular wattle-and-daub houses associated with the Malwa tradition. Farming, animal husbandry and hunting contributed to subsistence.",
+        "At Navdatoli on the Narmada, excavators found round, square and oblong house floors with narrow passages between some buildings. Burnt clay preserved impressions of the wooden or bamboo framework used in mud-plastered walls.",
       significance:
-        "Domestic archaeology connects pottery-based cultural labels with everyday work and food preparation.",
-      regions: ["Madhya Pradesh, India"],
+        "Charred wheat was reported in all four excavated sub-periods at Mound 4. The 1957–58 report records rice and several pulses in the later sub-periods. Changes in floor levels help archaeologists see how households rebuilt over time.",
+      regions: ["Narmada Valley, Khargone district, Madhya Pradesh"],
       categories: ["settlement", "farming", "pottery"],
       relatedEvents: ["kayatha-culture", "inamgaon-settlement"],
+      contentNeeds: [
+        {
+          tag: "ADD_NAVDATOLI_EXCAVATION_PLATE",
+          instruction:
+            "Obtain reuse permission for the measured house plans or the early circular-house photograph from Mound 4. Start with Plate XXXII C of Indian Archaeology 1957–58, and record the floor level, scale and publication credit.",
+        },
+        {
+          tag: "ADD_NAVDATOLI_CROP_SAMPLES",
+          instruction:
+            "Add a rights-cleared photograph or table of the charred crop samples with taxon, sub-period, sample context and identification method.",
+        },
+      ],
     },
     prehistorySources.chalcolithic,
     "Sections 2 and 6: Malwa Culture",
-    "1700–1500 BCE follows this teaching module's Malwa framework. Regional and site-specific chronologies differ; it is not a precise lifespan for one Navdatoli house.",
+    "The approximate 1700–1500 BCE timeline range follows the teaching module's Malwa framework. The floors and charred crops belong to a longer site sequence. The excavators could not establish the form of the roofs.",
+    [
+      [
+        {
+          id: "asi-navdatoli-1957-58",
+          title: "Excavation at Navdatoli, District Nimar",
+          publisher: "Archaeological Survey of India, Indian Archaeology 1957–58: A Review",
+          url: "https://nmma.nic.in/nmma/NAS1/nmma_doc/IAR/Indian%20Archaeology%201957-58%20A%20Review.pdf",
+        },
+        "Excavation 16, pp. 30–33 and Plates XXXII–XXXVII",
+      ],
+      [
+        {
+          id: "deccan-navdatoli-1952-53",
+          title: "Excavations at Maheshwar and Navdatoli, 1952–53",
+          publisher: "Deccan College Virasat archive",
+          url: "https://virasat.dcpune.ac.in/jspui/handle/123456789/35810",
+        },
+        "Excavation monograph and site context",
+      ],
+      [
+        {
+          id: "navdatoli-faunal-remains",
+          title: "Wild and Domestic Animals in Prehistoric and Early Historic India",
+          publisher: "Indira Gandhi National Centre for the Arts, digitised edition",
+          url: "https://ignca.gov.in/Asi_data/65403.pdf#page=20",
+        },
+        "Navdatoli faunal account, pp. 11–12",
+      ],
+    ],
   ),
 ];
 

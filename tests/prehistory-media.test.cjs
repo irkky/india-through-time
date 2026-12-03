@@ -16,7 +16,7 @@ const manifest = require("../docs/prehistory-media-manifest.json");
 test("prehistoric media stays attached to documented sites with intact local originals", () => {
   const events = prehistoricIndiaEra.periods.flatMap((period) => period.events);
   assert.equal(events.length, 24);
-  assert.equal(manifest.length, 23);
+  assert.equal(manifest.length, 25);
   assert.deepEqual(Object.keys(prehistoryGalleries).sort(), [
     "bagor-mesolithic",
     "balathal-ahar-banas",
@@ -32,6 +32,7 @@ test("prehistoric media stays attached to documented sites with intact local ori
     "kayatha-culture",
     "lahuradewa-rice-use",
     "mahagara-neolithic",
+    "malwa-villages",
     "mehrgarh-aceramic-cemetery",
     "mehtakheri-microblades",
     "mesolithic-regional-overview",
@@ -58,6 +59,8 @@ test("prehistoric media stays attached to documented sites with intact local ori
       assert.equal(item.license, "Used with permission");
       assert.equal(item.licenseUrl, null);
       assert.ok(item.rightsNote, `${item.src}: missing permission note`);
+    } else if (item.origin === "original") {
+      assert.ok(item.license && item.licenseUrl && item.modifications);
     } else {
       assert.ok(item.license && item.licenseUrl && item.downloadUrl);
     }
@@ -120,6 +123,16 @@ test("prehistoric media stays attached to documented sites with intact local ori
     prehistoryGalleries["mahagara-neolithic"].map((image) => image.src.split("/").at(-1)),
     ["rice-sites.webp", "mahagara-rice-spikelet.png", "mahagara-phytolith-comparison.png"],
   );
+  const navdatoli = prehistoryGalleries["malwa-villages"];
+  assert.deepEqual(
+    navdatoli.map((image) => image.src.split("/").at(-1)),
+    [
+      "navdatoli-house-footprints.png",
+      "navdatoli-narmada-setting.jpg",
+      "malwa-painted-goblet-navdatoli.jpg",
+    ],
+  );
+  assert.match(navdatoli[2].caption, /1300 BCE.*later.*1700–1500 BCE/);
 });
 
 test("prehistoric records expose sourced evidence notes and only unresolved image requests", () => {
@@ -149,4 +162,10 @@ test("prehistoric records expose sourced evidence notes and only unresolved imag
   const mahagara = events.find((event) => event.id === "mahagara-neolithic");
   assert.deepEqual(mahagara.imageNeeds, []);
   assert.ok(mahagara.contentNeeds.some((need) => need.tag === "ADD_MAHAGARA_SETTLEMENT_PLAN"));
+  const navdatoli = events.find((event) => event.id === "malwa-villages");
+  assert.deepEqual(navdatoli.imageNeeds, []);
+  assert.deepEqual(
+    navdatoli.contentNeeds.map((need) => need.tag),
+    ["ADD_NAVDATOLI_EXCAVATION_PLATE", "ADD_NAVDATOLI_CROP_SAMPLES"],
+  );
 });

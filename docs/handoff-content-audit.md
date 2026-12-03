@@ -6,11 +6,11 @@ the current compiled catalogue has no verified gallery image, or when an existin
 provenance/reuse metadata. Do not remove an item until its source, historical context and reuse
 status have been checked.
 
-## C01 — Events without a verified gallery (83)
+## C01 — Events without a verified gallery (82)
 
-### Prehistoric India (3)
+### Prehistoric India (2)
 
-`kayatha-culture`, `malwa-villages`, `inamgaon-settlement`
+`kayatha-culture`, `inamgaon-settlement`
 
 ### Classical & Medieval India (3)
 
@@ -132,3 +132,11 @@ Karamnasa basin. The following research requests remain open.
 - `ADD_MAHAGARA_SETTLEMENT_PLAN` — Obtain a rights-cleared measured plan of the excavated
   huts and the enclosure interpreted as a cattle pen. Include trench, scale, phase and plate
   number. Start with [Excavations at Mahagara, 1977–1978](https://ehrafarchaeology.yale.edu/traditions/aq50/documents/005).
+
+## Section 34 follow-up evidence
+
+- `ADD_NAVDATOLI_EXCAVATION_PLATE` — Obtain reuse permission for measured Mound 4 house plans
+  or the early circular-house photograph. Identify the floor level, scale and publication credit.
+  Start with [Indian Archaeology 1957–58, Plate XXXII C](https://assets.ctfassets.net/l47hkrce4wip/7hwUnlL30uTG6PjPdE21n0/31f4f2c39cb0078abfe513173e38ba16/013_Indian_Archaeology_A_Review_1957-58.pdf#page=158).
+- `ADD_NAVDATOLI_CROP_SAMPLES` — Obtain a rights-cleared charred crop plate or sample table,
+  with taxon, sub-period, sample context and the identification method.
