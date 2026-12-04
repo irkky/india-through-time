@@ -1,6 +1,6 @@
 # Early Modern India: content and media inventory
 
-Reviewed **29 October 2026**, with the Calicut and Deccan courts entries updated **4 December 2026**. The chapter has **54 entries**, **220 evidence sections**, **34 illustrated galleries**, **40 distinct local images** (35 researched images and five original Met images), and **four external UNESCO film guides**. Twenty entries still need their first image. Fifty-two entries retain an additional image request.
+Reviewed **29 October 2026**, with the Calicut, Deccan courts, devotional poetry, Krishnadevaraya, Goa, Kartarpur, First Panipat, Humayun restoration, Sher Shah currency, Akbar consolidation, Goa printing and Second Panipat entries updated **4 December 2026**. The chapter has **54 entries**, **220 evidence sections**, **39 illustrated galleries**, **72 distinct local images** (67 researched images and five original Met images), and **four external UNESCO film guides**. Fifteen entries still need their first image. Forty-two entries retain an additional image request.
 
 See the [authoring guide](early-modern-india-content.md), [new media manifest](early-modern-researched-media-manifest.json) and [original Met manifest](early-modern-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
 
@@ -14,16 +14,16 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | -------------------------------------------------------------------------------------------- | ------------------- | -----: | ------ |
 | [Calicut: a new arrival in an established trading world](#calicut-1498)                      | 1498                |      4 | —      |
 | [Deccan courts: regional power and artistic exchange](#deccan-sultanate-cultures)            | 1500–1687 (approx.) |      4 | —      |
-| [Devotional poetry in regional languages](#vernacular-devotion)                              | 1500–1700 (approx.) |      0 | —      |
-| [Krishnadevaraya: Vijayanagara’s sixteenth-century expansion](#vijayanagara-krishnadevaraya) | 1509–1529           |      2 | —      |
-| [Goa: Portuguese conquest and a coastal colonial base](#goa-1510)                            | 1510                |      1 | UNESCO |
-| [Guru Nanak: community, work and devotion at Kartarpur](#nanak-kartarpur)                    | 1520–1539 (approx.) |      1 | —      |
-| [First Panipat: the beginning of Mughal rule](#panipat-1526)                                 | 1526                |      0 | —      |
-| [Humayun: defeat, exile and restoration](#humayun-restoration)                               | 1530–1555 (approx.) |      1 | —      |
-| [Sher Shah: the rupee and a monetary legacy](#sur-currency)                                  | 1540–1545           |      0 | —      |
-| [Akbar: expansion, alliances and imperial consolidation](#akbar-consolidation)               | 1556–1605           |      1 | —      |
-| [Goa, 1556: a printing press enters a manuscript world](#goa-printing)                       | 1556                |      0 | —      |
-| [Second Panipat: Hemu and the contested succession](#panipat-1556)                           | 1556                |      0 | —      |
+| [Devotional poetry in regional languages](#vernacular-devotion)                              | 1500–1700 (approx.) |      4 | —      |
+| [Krishnadevaraya: Vijayanagara’s sixteenth-century expansion](#vijayanagara-krishnadevaraya) | 1509–1529           |      5 | —      |
+| [Goa: Portuguese conquest and a coastal colonial base](#goa-1510)                            | 1510                |      4 | UNESCO |
+| [Guru Nanak: community, work and devotion at Kartarpur](#nanak-kartarpur)                    | 1520–1539 (approx.) |      3 | —      |
+| [First Panipat: the beginning of Mughal rule](#panipat-1526)                                 | 1526                |      4 | —      |
+| [Humayun: defeat, exile and restoration](#humayun-restoration)                               | 1530–1555 (approx.) |      4 | —      |
+| [Sher Shah: the rupee and a monetary legacy](#sur-currency)                                  | 1540–1545           |      4 | —      |
+| [Akbar: expansion, alliances and imperial consolidation](#akbar-consolidation)               | 1556–1605           |      4 | —      |
+| [Goa, 1556: a printing press enters a manuscript world](#goa-printing)                       | 1556                |      3 | —      |
+| [Second Panipat: Hemu and the contested succession](#panipat-1556)                           | 1556                |      3 | —      |
 | [Garha Katanga: Rani Durgavati resists Mughal conquest](#durgavati-1564)                     | 1564                |      0 | —      |
 | [Talikota: defeat and the relocation of Vijayanagara power](#talikota-1565)                  | 1565                |      1 | —      |
 | [Humayun’s tomb: a garden and a dynastic memorial](#humayun-garden-tomb)                     | 1570 (approx.)      |      1 | UNESCO |
@@ -121,19 +121,23 @@ Historical context and chronology draw on Richard M. Eaton's catalogue essay and
 
 - ID: `vernacular-devotion`
 - Dates: 1500–1700 CE (approximate topic window)
-- Region: North India, Maharashtra and Assam
-- Date note: Approximate topic window; not an exact date for every development. 1500–1700 groups overlapping traditions, not one unified movement. Later life stories should not be treated as precise contemporary biographies.
+- Region: Rajasthan and northern India, Maharashtra, and Assam
+- Date note: 1500–1700 is the approximate window for the traditions discussed. The gallery dates each work or performance individually as evidence of later transmission.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. Mirabai and Girdharji (Krishna) in an illustrated copy of the *Prem Ambodh Pothi* attributed to the eighteenth century. Public domain. [Image record](https://commons.wikimedia.org/wiki/File:Painting_of_Bhagat_Mirabai_and_Girdharji_(Krishna),_from_a_folio_within_an_illustrated_manuscript_of_the_Prem_Ambodh_Pothi.jpg)
+2. Jānak De's 1824–25 Awadhi copy of the *Ramcharitmanas*. Penn Libraries, Ms. Coll. 390 Item 2615, No Copyright – United States. [Catalogue](https://colenda.library.upenn.edu/catalog/81431-p3959c81j)
+3. Tukaram's Marathi *abhangs*, vol. II, p. 1, 1873 according to the scanned title page. Public domain. [Digitised volume](https://archive.org/details/tukaramabavacyaa02tuka/page/n8/mode/1up)
+4. Gayan-bayan in Majuli, photographed by Dhrubazaan Photography in 2014. CC BY-SA 4.0. [Image record](https://commons.wikimedia.org/wiki/File:Gayan_Bayan_in_Majuli.jpg)
 
 ### Still to add
 
-- `ADD_VERNACULAR_DEVOTION_EVIDENCE`: Add dated manuscript folios or performance documentation with attribution, language and recording permissions.
-- `RESEARCH_PLACEHOLDER_VERNACULAR_DEVOTION`: Add independently sourced entries for individual poets and regional institutions, distinguishing textual history from devotional tradition.
+- `RESEARCH_PLACEHOLDER_VERNACULAR_DEVOTION` requests a verified early textual witness for a song attributed to Mirabai or Shankaradeva, with repository, shelfmark, folio, language, transcription, translation and reuse terms. A credited recording of that same song could accompany the text.
 
-**Reading guidance:** Separate the attributed composition of a poem from the date of a surviving manuscript and from a modern performance. A permitted recording should credit the performer, language, text and translation rather than using an anonymous devotional soundtrack.
+Compare how the gallery presents verse through a painted retelling, a handwritten copy, a printed collection and a photograph of living performance.
 
-**Sources:** [Devotional Paths to the Divine](https://ncert.nic.in/textbook/pdf/gess106.pdf)
+The entry draws on regional studies of oral performance, manuscript circulation and devotional communities. [NCERT](https://www.ncert.nic.in/textbook/pdf/gess106.pdf) · [Hawley and Mann](https://giss.org/mann/mirabai_in_the_pothi_prem_ambodh.pdf) · [Lutgendorf](https://www.ucpress.edu/books/the-life-of-a-text/hardcover) · [UCLA](https://southasia.ucla.edu/religions/gurus-saints/tukaram/) · [Sangeet Natak Akademi](https://www.sangeetnatak.gov.in/public/uploads/reports/164093189415902.pdf#page=40)
 
 <a id="vijayanagara-krishnadevaraya"></a>
 
@@ -141,25 +145,24 @@ Historical context and chronology draw on Richard M. Eaton's catalogue essay and
 
 - ID: `vijayanagara-krishnadevaraya`
 - Dates: 1509–1529 CE
-- Region: Southern India; Krishna–Tungabhadra region
-- Date note: Calendar date or conventional political span. 1509–1529 is the reign, not the empire’s full duration. Courtly prosperity did not mean equal conditions for every inhabitant.
+- Region: Hampi and the Raichur Doab, Karnataka, and campaign sites in present-day Andhra Pradesh
+- Date note: 1509–1529 is Krishnadevaraya’s reign. The entry distinguishes the beginning of the Udayagiri campaign in 1513, the fort’s capture in 1514, the dedication in 1515 and the taking of Raichur in 1520.
 
-### Available images
+### Gallery order
 
-- [Krishna temple: rear of the shrine, Hampi](https://commons.wikimedia.org/wiki/File:Hampi_-_Krishna_Temple_-_Shrine_Back_Part.jpg) — `/assets/images/early-modern/researched/krishna-temple.jpg`
-  - The temple belongs to Krishnadevaraya's patronage. Modern descriptions often use 1513, while an epigraphic discussion published by Government Museum Chennai distinguishes the campaign from installation in 1515. Keep those dates separate rather than dating every surviving stone to one year. Photograph: 2023-01-26 12:17:33. Reproduced without further cropping.
-  - Credit: Ingo Mehling / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
-- [Stepped tank near the Krishna temple, Hampi](https://commons.wikimedia.org/wiki/File:Krishna_Pushkarani_-_Hampi_Ruins.jpg) — `/assets/images/early-modern/researched/krishna-tank.jpg`
-  - A modern view of the stepped tank associated with the Krishna temple landscape. It supports comparison of sacred architecture and water management, not a measured reconstruction of the entire capital. Photograph: 2012-12-20 07:14:15. Reproduced without further cropping.
-  - Credit: Dey.sandip / Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+1. Rear of the Krishna temple shrine, Hampi. Ingo Mehling, 2023, CC BY-SA 4.0. [Image record](https://commons.wikimedia.org/wiki/File:Hampi_-_Krishna_Temple_-_Shrine_Back_Part.jpg)
+2. Stepped tank near the Krishna temple, Hampi. Dey.sandip, 2012, CC BY-SA 3.0. [Image record](https://commons.wikimedia.org/wiki/File:Krishna_Pushkarani_-_Hampi_Ruins.jpg)
+3. Freestanding dedicatory slab at the Krishna temple. Dineshkannambadi, 2012, CC BY-SA 3.0. The image record uses 1513 in its filename. The epigraphic studies date the dedication to 16 February 1515. [Image record](https://commons.wikimedia.org/wiki/File:Kannada_inscription_of_Krishnadeva_Raya_(1513_AD)_at_the_Krishna_temple_in_Hampi.JPG) · [Published inscription](https://archive.org/details/south-indian-inscriptions-vol-04/page/n68/mode/1up) · [Government Museum Chennai](https://govtmuseumchennai.org/uploads/topics/16702340773243.pdf#page=160)
+4. Raichur Fort above the boulder slope. Madhu B M, 2015, CC BY-SA 4.0. [Image record](https://commons.wikimedia.org/wiki/File:Raichur_Fort_2.jpg)
+5. Domingos Paes on merchants and irrigation near Nagalapur, p. 244 of Sewell’s 1900 translation. Public domain. [Digitised edition](https://rarebooksocietyofindia.org/book_archive/196174216674_10153802168841675.pdf#page=285)
 
 ### Still to add
 
-- `ADD_VIJAYANAGARA_KRISHNADEVARAYA_EVIDENCE`: Add an identified Krishna temple inscription photograph with estampage or checked transcription, publication page and translation distinguishing the campaign and installation dates.
+- `RESEARCH_PLACEHOLDER_VIJAYANAGARA_KRISHNADEVARAYA` requests a complete checked English translation of the slab, with damaged or uncertain readings marked. The photo and published Kannada-script text are linked above.
 
-**Reading guidance:** Move from the carved shrine to the stepped tank. The paired views connect royal patronage with a larger temple landscape. The campaign date, installation date and dates of later repairs must be established separately; a modern photograph cannot settle the inscription's reading.
+Compare the shrine and slab for evidence of royal patronage after the eastern campaign. The stepped tank at Hampi shows the temple landscape. Paes describes a different reservoir near Nagalapur, and the Raichur photograph locates the fort captured in 1520.
 
-**Sources:** [An Imperial Capital: Vijayanagara](https://ncert.nic.in/textbook/pdf/lehs203.pdf) · [Krishna temple: rear of the shrine, Hampi: image record and provenance](https://commons.wikimedia.org/wiki/File:Hampi_-_Krishna_Temple_-_Shrine_Back_Part.jpg) · [Stepped tank near the Krishna temple, Hampi: image record and provenance](https://commons.wikimedia.org/wiki/File:Krishna_Pushkarani_-_Hampi_Ruins.jpg) · [Holistic dating: Krishna image and inscription discussion](https://govtmuseumchennai.org/uploads/topics/16702340773243.pdf) · [Krishna Temple Complex, Hampi Archaeological Site](https://www.wmf.org/projects/krishna-temple-complex-hampi-archaeological-site)
+Additional reading covers the reign, endowments, fort campaign and temple conservation. [NCERT](https://www.ncert.nic.in/textbook/pdf/lehs203.pdf#page=4) · [Anila Verghese](https://www.academia.edu/87707905/Krishnadevarayas_Grants_and_Donations_during_the_Kalinga_War_with_Special_Reference_to_Krishna_temple) · [Richard M. Eaton](https://doi.org/10.1017/S0026749X07003289) · [World Monuments Fund](https://www.wmf.org/projects/krishna-temple-complex-hampi-archaeological-site)
 
 <a id="goa-1510"></a>
 
@@ -167,25 +170,25 @@ Historical context and chronology draw on Richard M. Eaton's catalogue essay and
 
 - ID: `goa-1510`
 - Dates: 1510 CE
-- Region: Goa, western Indian coast
-- Date note: Calendar date or conventional political span. The date marks conquest, not the founding of Goa or the beginning of its maritime activity.
+- Region: Old Goa and Tiswadi Island, Mandovi River, western India
+- Date note: Bijapur recovered Goa after the first Portuguese occupation. Albuquerque took the city again on 25 November 1510. The entry distinguishes the city's conquest from subsequent territorial expansion and its development as a capital.
 
-### Available images
+### Gallery order
 
-- [Basilica of Bom Jesus, Old Goa](https://commons.wikimedia.org/wiki/File:Front_Elevation_of_Basilica_of_Bom_Jesus.jpg) — `/assets/images/early-modern/researched/bom-jesus.jpg`
-  - A later monument of Portuguese Goa, built long after the conquest of 1510. This church illustrates the colonial religious landscape, not the landing, conquest or the first printing press. Modern photograph: 2024-08-11 10:34:36. Reproduced without further cropping.
-  - Credit: iMahesh / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+1. Albuquerque's report to Manuel I, dated 22 December 1510. First page of Carta VIII, p. 26 of the 1884 edition. Public domain. [Printed edition](https://archive.org/details/cartasdeaffonso00albugoog/page/n55/mode/1up)
+2. Gold *meio manuel* struck in Goa under Manuel I. Hispalois photographed the coin at the Museu do Dinheiro in 2017. CC BY-SA 4.0. [Image record](https://commons.wikimedia.org/wiki/File:1505-21_medio_Manuel_Goa.jpg)
+3. Linschoten's 1596 bird's-eye view of Old Goa and the Mandovi harbour, engraved by Baptista van Doetecum. National Library Board Singapore, B26055930H, CC0. [Image record](https://commons.wikimedia.org/wiki/File:B26055930H_-_A_ilha_e_cidade_de_Goa_metropolitana_da_India_e_partes_orientais_que_esta_en_15_graos_da_banda_do_norte.jpg)
+4. Basilica of Bom Jesus, begun in 1594 and consecrated in 1605. Photograph by iMahesh, 2024, CC BY-SA 4.0. [Image record](https://commons.wikimedia.org/wiki/File:Front_Elevation_of_Basilica_of_Bom_Jesus.jpg) · [Government of Goa](https://www.goa.gov.in/places/basilica-church-for-churches/)
 
 **[Watch the film](https://whc.unesco.org/en/list/234/video/)** — Compare the later churches with the conquest date of 1510. Watch for the scale and ornament of religious buildings; this is modern heritage footage, not a reconstruction of the conquest. An on-demand publisher player is now available in the video guide; this reference link remains available. No video file is redistributed.
 
 ### Still to add
 
-- `ADD_GOA_1510_EVIDENCE`: Add a dated historical plan of Old Goa with harbour, churches and fortifications identified; explain later additions and provide repository, shelfmark and reproduction licence.
-- `RESEARCH_PLACEHOLDER_GOA_1510`: Add separately sourced accounts of Goan communities, conversion, coercion and resistance; do not infer social experience from architecture alone.
+- `RESEARCH_PLACEHOLDER_GOA_1510` requests a documented account from or about an identified Goan community facing conversion or displacement. Include the archive reference, date, translation and historical context.
 
-**Reading guidance:** The church makes a later colonial religious landscape visible. Compare it with the opening account of conquest, keeping the elapsed decades in mind. A site plan and an identified early printed page would explain two different aspects of Portuguese Goa.
+Read the governor's account alongside evidence of the colonial mint, the Mandovi harbour and the churches. The 1596 engraving depicts the later port. The chapter's separate printing entry covers the press.
 
-**Sources:** [Interwoven Globe: India chronology](https://www.metmuseum.org/exhibitions/listings/2013/interwoven-globe) · [Basilica of Bom Jesus, Old Goa: image record and provenance](https://commons.wikimedia.org/wiki/File:Front_Elevation_of_Basilica_of_Bom_Jesus.jpg) · [Watch: Churches and Convents of Goa](https://whc.unesco.org/en/list/234/video/)
+Additional reading covers the campaign, the development of Old Goa, the mint and local responses to colonial rule. [Goa University](https://irgu.unigoa.ac.in/drs/bitstream/handle/unigoa/3898/phaldesai_p_r_2001.pdf?isAllowed=y&sequence=1#page=369) · [Heritage of Portuguese Influence](https://hpip.org/en/Heritage/Details/1977) · [Pedro Puntoni](https://revistas.usp.br/revhistoria/en/article/view/215975) · [Axelrod and Fuerch](https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/flight-of-the-deities-hindu-resistance-in-portuguese-goa/FC375FC6905C07727E26A1C9F2659322) · [UNESCO](https://whc.unesco.org/en/list/234/)
 
 <a id="nanak-kartarpur"></a>
 
@@ -194,21 +197,25 @@ Historical context and chronology draw on Richard M. Eaton's catalogue essay and
 - ID: `nanak-kartarpur`
 - Dates: 1520–1539 CE (approximate topic window)
 - Region: Kartarpur, Punjab (now Pakistan)
-- Date note: Approximate topic window; not an exact date for every development. 1520 is a rounded entry point: accounts place settlement around 1521–1522. This is not a precise founding year for Sikhism.
+- Date note: 1520 is a rounded starting point for the Kartarpur years. Accounts differ on when Guru Nanak settled there in relation to his journeys. He died in 1539.
 
 ### Available images
 
 - [Darbar Sahib at Kartarpur today](https://commons.wikimedia.org/wiki/File:Gurdwara_Darbar_Sahib_Kartarpur_b.jpg) — `/assets/images/early-modern/researched/kartarpur.jpg`
   - A modern view of the sacred site associated with Guru Nanak's final community. The present complex is not a sixteenth-century building. Kartarpur lies in present-day Pakistan; it appears here for its direct place in the history of Punjab and Sikh traditions, not as a claim about modern borders. Photograph: 2021-02-14 14:34:40. Reproduced without further cropping.
   - Credit: Shahzaib Damn Cruze / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [Guru Nanak, Ajita Randhawa and Bhai Mardana](https://commons.wikimedia.org/wiki/File:Ajita_Randhawa,_early_Jat_follower_of_Nanak.jpg) — `/assets/images/early-modern/researched/kartarpur-b40-nanak-ajita-mardana.jpg`
+  - Alam Chand Raj’s painting from the dated 1733 B-40 Janamsakhi, British Library MS Panj B 40. The image was reproduced in Surjit Hans’s `Janamsakhi Guru Baba Nanak Paintings`, p. 106. [Public domain (PD-Art)](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Volunteers preparing langar in Amritsar](https://commons.wikimedia.org/wiki/File:A_group_of_volunteers_and_food_preparation_at_Guru_Ram_Das_Langar_in_Golden_Temple_Amritsar.jpg) — `/assets/images/early-modern/researched/kartarpur-langar-amritsar-2007.jpg`
+  - A photograph of food preparation at the Guru Ram Das Langar, Harmandir Sahib, taken 29 January 2007. Credit: Kulveer Virk / Flickr, via Wikimedia Commons. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
 
 ### Still to add
 
-- `ADD_NANAK_KARTARPUR_EVIDENCE`: Add a securely identified manuscript folio relevant to Guru Nanak with repository permission, shelfmark, copying date and translation; the modern site photograph is already supplied.
+- `RESEARCH_PLACEHOLDER_NANAK_KARTARPUR` calls for an identified passage on the congregation in an early Janamsakhi witness, with repository, folio, copying date, transcription and a permission-cleared translation.
 
-**Reading guidance:** The living sacred site helps locate the narrative, but its present scale and marble surfaces cannot reconstruct Guru Nanak's community. Manuscript, oral tradition and modern pilgrimage evidence require separate dates and provenance.
+**Reading guidance** Compare the living shrine, the later manuscript painting and a documented instance of shared work in a modern langar. The images serve different purposes and each has its own date and origin.
 
-**Sources:** [Sri Guru Nanak Dev Ji](https://new.sgpc.net/ten-guru-sahibs/guru-nanak-sahib/) · [Darbar Sahib at Kartarpur today: image record and provenance](https://commons.wikimedia.org/wiki/File:Gurdwara_Darbar_Sahib_Kartarpur_b.jpg)
+**Sources** [Sri Guru Nanak Dev Ji](https://new.sgpc.net/ten-guru-sahibs/guru-nanak-sahib/) · [Gurinder Singh Mann on Kartarpur](https://punjab.global.ucsb.edu/sites/secure.lsit.ucsb.edu.gisp.d7_sp/files/sitefiles/journals/volume17/JPS_17_nos_1-2_Mann.pdf#page=6) · [Pashaura Singh on the early Sikh Panth](https://academic.oup.com/book/4017/chapter-abstract/145671160) · [B40 manuscript identification](https://www.sikhmuseum.com/words/manuscripts/manuscript3.html)
 
 <a id="panipat-1526"></a>
 
@@ -217,17 +224,22 @@ Historical context and chronology draw on Richard M. Eaton's catalogue essay and
 - ID: `panipat-1526`
 - Dates: 1526 CE
 - Region: Panipat, Haryana; Delhi–Agra region
-- Date note: Calendar date or conventional political span. 1526 was not immediate Mughal control of the whole subcontinent.
+- Date note: Panipat district history gives 21 April 1526. Annette Beveridge renders Babur’s date of Friday, 8 Rajab, as 20 April.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+1. [First Panipat in Akbar’s Baburnama](<https://commons.wikimedia.org/wiki/File:Vaki%27at-i_Baburi_-_The_Battle_of_Panipat_(1526)_by_Deo_Gujarati.jpg>) — `panipat-baburnama-deo-gujarati.jpg`. Painted by Deo Gujarati around 1590. British Library Or. 3714, f. 368r. [Public domain (PD-Art)](https://creativecommons.org/publicdomain/mark/1.0/).
+2. [Babur’s account of the opening of the battle](https://archive.org/download/baburnamainengli02babuuoft/baburnamainengli02babuuoft.pdf#page=38) — `panipat-babur-memoir-beveridge-472.jpg`. Page 472 of Annette Susannah Beveridge’s 1922 translation, digitized from the University of Toronto Libraries copy. [Public domain (PD-scan)](https://creativecommons.org/publicdomain/mark/1.0/).
+3. [Ibrahim Lodi’s tomb at Panipat](https://commons.wikimedia.org/wiki/File:Inside_clear_view_of_tomb.jpg) — `panipat-ibrahim-lodi-tomb-2019.jpg`. Photograph by Chiragb678, 13 May 2019. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+4. [Kabuli Bagh Mosque at Panipat](https://commons.wikimedia.org/wiki/File:Kabuli_Bagh_Mosque.JPG) — `panipat-kabuli-bagh-mosque-2009.jpg`. Photograph by Ramesh Lalwani, 18 December 2009. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
 ### Still to add
 
-- `ADD_PANIPAT_1526_EVIDENCE`: Add a sourced battle plan; label later paintings as retrospective rather than eyewitness images.
+- `MAP_PLACEHOLDER_PANIPAT_1526` calls for a sourced and reusable battlefield plan that distinguishes documented landmarks from reconstructed troop positions and marks uncertainty.
 
-**Reading guidance:** A reliable battle map should distinguish documented positions from a modern cartographer's reconstruction. A later Baburnama illustration is evidence of how the victory was remembered and represented; its copying date must remain visible.
+**Reading guidance** Compare Babur’s first-person account with the painting made for Akbar’s court some sixty years after the battle. Read the two present-day site photographs as evidence of the battle’s aftermath and commemoration.
 
-**Sources:** [History: the battles of Panipat](https://panipat.gov.in/history/)
+**Sources** [Panipat District’s account of the first battle](https://panipat.gov.in/first-battle/) · [Babur’s memoir, pp. 471–474](https://archive.org/download/baburnamainengli02babuuoft/baburnamainengli02babuuoft.pdf#page=37) · [Smithsonian study of Babur’s route and the Kabuli Bagh Mosque](https://asia.si.edu/research/essays/vi-from-peshawar-to-panipat/) · [Smithsonian account of Babur in Agra and at Khanwa](https://asia.si.edu/research/essays/vii-south-on-the-jumna-to-agra/) · [Panipat District’s record of Ibrahim Lodi’s tomb](https://panipat.gov.in/tourist-place/ibrahim-lodhis-tomb/)
 
 <a id="humayun-restoration"></a>
 
@@ -236,21 +248,27 @@ Historical context and chronology draw on Richard M. Eaton's catalogue essay and
 - ID: `humayun-restoration`
 - Dates: 1530–1555 CE (approximate topic window)
 - Region: Northern India; Kabul and Persian connections
-- Date note: Approximate topic window; not an exact date for every development. This entry ends with restoration in 1555, not Humayun’s death in 1556. Exile involved several places and changing allies.
+- Date note: The entry runs from Humayun’s accession in 1530 to his recovery of Delhi in 1555. His death followed in 1556.
 
 ### Available images
 
 - [Sher Shah Suri's tomb at Sasaram](https://commons.wikimedia.org/wiki/File:Sher_Shah_Suri_Tomb.jpg) — `/assets/images/early-modern/researched/sher-shah-tomb.jpg`
   - The Sur ruler's mausoleum supplies architectural context for the dynasty that displaced Humayun. It is not an image of Humayun's exile, restoration, or a specimen of Sher Shah's currency. Modern photograph: Taken on 10 June 2012, 16:51:16. Reproduced without further cropping.
   - Credit: Nandanupadhyay / Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+- [Gulbadan Begum on the retreat after Chausa](https://upload.wikimedia.org/wikipedia/commons/6/68/The_history_of_Humayun_%3D_Humayun-nama_%28IA_historyofhumayun00gulbrich%29.pdf#page=164) — `/assets/images/early-modern/researched/humayun-nama-gulbadan-chausa-136.jpg`
+  - Page 136 of Annette S. Beveridge’s 1902 translation, documenting the retreat and the effects on the Mughal household. [Public domain](https://commons.wikimedia.org/wiki/File:The_history_of_Humayun_=_Humayun-nama_(IA_historyofhumayun00gulbrich).pdf).
+- [A Safavid mural remembers Humayun’s reception](https://commons.wikimedia.org/wiki/File:Chehel_Sotoun_photo3.jpg) — `/assets/images/early-modern/researched/humayun-tahmasp-chehel-sotun-detail.jpg`
+  - Detail from Chehel Sotun, Isfahan. The seventeenth-century mural depicts the 1544 encounter with Shah Tahmasp. Photograph by Ali Ahmadzadeh Heravi, 10 September 2016. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Humayun’s return through Lahore](https://commons.wikimedia.org/wiki/File:%27Arrival_of_Humayun_in_the_City_of_Lahore%27%2C_illustrated_folio_from_the_%22third%22_Akbarnama_manuscript%2C_ca.1595%E2%80%931600.jpg) — `/assets/images/early-modern/researched/humayun-lahore-arrival-akbarnama.jpg`
+  - Makra, with portraits by Mukund, c. 1595–1600. An illustrated court account of the 1555 arrival. [Public domain (PD-Art)](https://creativecommons.org/publicdomain/mark/1.0/).
 
 ### Still to add
 
-- `ADD_HUMAYUN_RESTORATION_EVIDENCE`: Add a Humayun-era document or manuscript with provenance; avoid portraying later illustrated histories as contemporary photographs.
+- `MAP_PLACEHOLDER_HUMAYUN_RESTORATION` calls for a sourced route map that distinguishes the retreat, Safavid refuge, recovery of Kandahar and Kabul, and return through Punjab.
 
-**Reading guidance:** Sher Shah's tomb offers a material counterpoint to a story often told only through Mughal succession. It does not depict Humayun. For exile and restoration, a dated document or identified manuscript passage would supply more direct evidence than a generic royal portrait.
+**Reading guidance** Start with the Sur monument and the effects of defeat in Gulbadan Begum’s account. Then compare the later Safavid and Mughal depictions of hospitality and return.
 
-**Sources:** [Growth of Mughal Empire: 1526–1556, Unit 5](https://egyankosh.ac.in/bitstream/123456789/20222/1/Unit-5.pdf) · [Sher Shah Suri's tomb at Sasaram: image record and provenance](https://commons.wikimedia.org/wiki/File:Sher_Shah_Suri_Tomb.jpg)
+**Sources** [IGNOU’s Growth of Mughal Empire, Unit 5](https://egyankosh.ac.in/bitstream/123456789/20222/1/Unit-5.pdf) · [Gulbadan Begum’s memoir](https://upload.wikimedia.org/wikipedia/commons/6/68/The_history_of_Humayun_%3D_Humayun-nama_%28IA_historyofhumayun00gulbrich%29.pdf#page=164) · [Jauhar’s memoir](https://persian.packhum.org/text/011401020/all) · [Chehel Sotun catalogue essay](https://www.iranicaonline.org/articles/cehel-sotun/) · [Persian influences on Indian painting](https://www.iranicaonline.org/articles/india-xx-persian-influences-on-indian-painting/) · [Catalogue entry for the Lahore folio](https://www.asianart.com/exhibitions/aalondon2009/8a.html)
 
 <a id="sur-currency"></a>
 
@@ -259,17 +277,18 @@ Historical context and chronology draw on Richard M. Eaton's catalogue essay and
 - ID: `sur-currency`
 - Dates: 1540–1545 CE
 - Region: Northern India
-- Date note: Calendar date or conventional political span. 1540–1545 dates Sher Shah’s reign. A historical silver rupee should not be equated with a modern rupee’s purchasing power.
+- Date note: 1540–1545 dates Sher Shah’s rule at Delhi. The Sharifabad coin is dated AH 946 (1539–40 CE). The Akbar coin is a later comparison.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
 
-### Still to add
+1. [Sher Shah’s silver rupiya from Sharifabad](https://archive.org/download/cu31924022932499/cu31924022932499.pdf#page=267) — `sher-shah-sharifabad-rupiya-bm-526.jpg`. Both faces of no. 526 from plate VIII of the 1884 British Museum catalogue. Page 106 lists the mint, AH 946 date and specimen weight of 175 grains. Cropped from a [public-domain scan](https://commons.wikimedia.org/wiki/File:The_coins_of_the_sultans_of_Dehl%C3%AD_in_the_British_Museum_(IA_cu31924022932499).pdf).
+2. [Sher Shah’s silver coin from Satgaon](https://commons.wikimedia.org/wiki/File:Silver_Coin_of_Sher_Shah_Suri,_Satgaon_Mint,_circa_950_AH,_INHCRF_Coin_Museum,_Nashik,_Maharashtra.jpg) — `sher-shah-satgaon-silver-nashik.jpg`. Photograph by SpeakingArch at INHCRF Coin Museum, Nashik, of a silver issue from about AH 950. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+3. [Sher Shah’s copper paisa, attributed to Narnul](https://commons.wikimedia.org/wiki/File:Copper_Dam_of_Sher_Shah_Suri,_issued_from_Narnul_mint.jpg) — `sher-shah-narnul-copper-paisa.jpg`. Both faces, photographed by Drnsreedhar1959. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+4. [Akbar’s later silver rupee from Ahmadabad](https://commons.wikimedia.org/wiki/File:Silver_Rupee_struck_in_the_name_of_Mughal_emperor_Jalaluddin_Muhammad_Akbar,_minted_in_Ahmadabad,_Ilahi_Type_coin_with_having_the_Regnal_Year_47,_photographed_from_a_personal_collection,_by_Yogabrata_Chakraborty.jpg) — `akbar-ahmadabad-ilahi-47-rupee.jpg`. Ilahi year 47, photographed by Yogabrata Chakraborty. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
-- `ADD_SUR_CURRENCY_EVIDENCE`: Add both faces of an authenticated Sher Shah rupiya, with mint, date, weight, accession and image licence.
+**Reading guidance** Compare both faces of the numbered Sharifabad specimen with the circular legend on the Satgaon coin, then compare copper with silver and Sur designs with a later Mughal one. The individual catalogue weight and the published monetary standard answer different questions.
 
-**Reading guidance:** Compare both sides of the same authenticated coin before discussing the legend, mint or monetary standard. A privately photographed rupee without a secure catalogue identification was not used to assert an exact weight or mint. Currency reform is not established by calling an isolated coin the first rupee.
-
-**Sources:** [Mughal Coinage](https://systemhealth.rbi.org.in/Scripts/mc_mughal.aspx.html)
+**Sources** [Reserve Bank of India’s Mughal coinage overview](https://www.rbi.org.in/scripts/mc_mughal.aspx) · [British Museum coin catalogue, p. 106](https://archive.org/download/cu31924022932499/cu31924022932499.pdf#page=160) · [Shailendra Bhandare on the origins of the rupee](https://ora.ox.ac.uk/objects/uuid%3A9f3a9484-9adc-4220-8d84-f2489322b218/files/rb8515q10h#page=1) · [State Bank Museum’s Sur coinage overview](https://www.sbp.org.pk/museum/suri-dynasty)
 
 <a id="akbar-consolidation"></a>
 
@@ -278,22 +297,27 @@ Historical context and chronology draw on Richard M. Eaton's catalogue essay and
 - ID: `akbar-consolidation`
 - Dates: 1556–1605 CE
 - Region: Northern and central India; Gujarat and Bengal
-- Date note: Calendar date or conventional political span. 1556–1605 dates the reign. Expansion occurred unevenly and did not erase regional autonomy or resistance.
+- Date note: 1556–1605 dates the reign. Alliances, campaigns and administrative reforms occurred in different phases. Govardhan’s portrait of Akbar dates to about 1630.
 
 ### Available images
 
 - [Panch Mahal at Fatehpur Sikri](https://commons.wikimedia.org/wiki/File:Panch_Mahal-Fatehpur-Fatehpur_Sikri_India0014.JPG) — `/assets/images/early-modern/researched/panch-mahal.jpg`
   - A surviving pavilion in Akbar's planned capital. Its open columned storeys show court architecture; they do not identify the location or participants of a particular religious debate. Modern photograph: 2009-12-04. Reproduced without further cropping.
   - Credit: Diego Delso / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [Raja Man Singh of Amber](https://www.metmuseum.org/art/collection/search/453180) — `/assets/images/early-modern/researched/akbar-alliance-man-singh-met-1982-174.jpg`
+  - Portrait from around 1590 of the Amber ruler who served Akbar and governed Bihar and Bengal. The Met 1982.174. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+- [The Battle of Sarnal in the Akbarnama](https://commons.wikimedia.org/wiki/File:1572-The_Battle_of_Sarnal_Gujarat-Akbarnama.jpg) — `/assets/images/early-modern/researched/akbar-sarnal-akbarnama-va-is2-106-107.jpg`
+  - Double-page illustration made around 1590–95 about the 1572 battle. Composition by La’l, with colouring by Sanwala and Babu Naqqash. V&A IS.2:106 and 107-1896. [Public domain (PD-Art)](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Akbar with Lion and Calf](https://www.metmuseum.org/art/collection/search/451268) — `/assets/images/early-modern/researched/akbar-lion-calf-govardhan-met-55-121-10-22.jpg`
+  - Govardhan’s posthumous portrait of Akbar from the Shah Jahan Album, around 1630. The Met 55.121.10.22. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 ### Still to add
 
-- `ADD_AKBAR_CONSOLIDATION_EVIDENCE`: Add a dated farman or securely catalogued portrait of Akbar with accession, translation or attribution and licence; do not use an ambiguously dated coin as an accession-year anchor.
-- `MAP_PLACEHOLDER_AKBAR_CONSOLIDATION`: Use dated stages of expansion, distinguishing campaigns, annexation and allied rulers.
+- `MAP_PLACEHOLDER_AKBAR_CONSOLIDATION` calls for a sourced, reusable map that distinguishes campaigns, directly administered provinces, and allied rulers. Show continuing resistance in Mewar and mark uncertain boundaries.
 
-**Reading guidance:** Fatehpur Sikri is one place where imperial resources took architectural form. The pavilion does not demonstrate the terms of every alliance. The map still needs dated distinctions between campaigns, tributary relationships and direct administration.
+**Reading guidance** Compare the surviving pavilion, a portrait of a Rajput imperial officer, Akbar’s campaign as remembered by the court, and a later image of ideal kingship. The catalogue record for the 1601 Ujjain farman gives a specific example of a royal decision sent to local officials.
 
-**Sources:** [The Art of the Mughals before 1600](https://www.metmuseum.org/essays/the-art-of-the-mughals-before-1600) · [Panch Mahal at Fatehpur Sikri: image record and provenance](https://commons.wikimedia.org/wiki/File:Panch_Mahal-Fatehpur-Fatehpur_Sikri_India0014.JPG)
+**Sources** [IGNOU on Mughal campaigns and administration](https://egyankosh.ac.in/bitstream/123456789/20219/1/Unit-6.pdf#page=4) · [IGNOU on Rajput alliances and resistance](https://egyankosh.ac.in/bitstream/123456789/20224/1/Unit-11.pdf#page=4) · [The Met on early Mughal art](https://www.metmuseum.org/essays/the-art-of-the-mughals-before-1600) · [National Museum catalogue for the 1601 Ujjain farman](https://museumsofindia.gov.in/repository/record/nat_del-91-58-8614)
 
 <a id="goa-printing"></a>
 
@@ -302,18 +326,21 @@ Historical context and chronology draw on Richard M. Eaton's catalogue essay and
 - ID: `goa-printing`
 - Dates: 1556 CE
 - Region: Old Goa
-- Date note: Calendar date or conventional political span. This is a documented European press in India, not the invention of printing in Asia or the beginning of Indian literacy.
+- Date note: 1556 dates the establishment of the press in Goa. The first printings are documented in correspondence. The gallery shows three later title pages.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+1. [Garcia de Orta’s Colóquios, Goa, 1563](https://commons.wikimedia.org/wiki/File:Garcia-orta-coloquios.png) — `goa-printing-orta-coloquios-1563.jpg`. Portuguese first edition printed by João de Endem. Arquivo Nacional da Torre do Tombo, Digitarq 4614066. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+2. [Thambiran Vanakkam, Kollam, 1578](https://commons.wikimedia.org/wiki/File:Thambiran_Vanakkam_1578.JPG) — `goa-printing-thambiran-vanakkam-kollam-1578.jpg`. Title page with Portuguese and Tamil, reproduced from Ma. Sa. Sambandhan’s `Achchum Padhippum`. Houghton Library copy GEN Typ 100 578. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+3. [Arte da lingoa canarim, Rachol, 1640](https://purl.pt/31524) — `goa-printing-arte-da-lingoa-canarim-rachol-1640.jpg`. Original edition of Thomas Stephens’s grammar of Konkani, written in Portuguese. Biblioteca Nacional de Portugal, RES-408-P. [Public domain](https://purl.pt/resources/public.html).
 
 ### Still to add
 
-- `ADD_GOA_PRINTING_EVIDENCE`: Add a verified early Goan printed page with library shelfmark, language, edition date and reproduction permission.
-- `RESEARCH_PLACEHOLDER_GOA_PRINTING`: Add separately verified early Tamil and Konkani publications; distinguish printing location, script and language when making first-book claims.
+- `RESEARCH_PLACEHOLDER_GOA_PRINTING` calls for a reuse-cleared image of the New York Public Library’s 1561 Goan `Compendio`, with a catalogue identifier and title page or colophon. Priolkar identifies the copy and reproduces an interior page. [Bibliographic account](https://ignca.gov.in/Asi_data/17446.pdf#page=38)
 
-**Reading guidance:** A title page should identify the edition, printer, language and surviving copy. A photograph of a later church or a modern printing press would not show the 1556 press. The missing page is deliberately left as a documented acquisition request.
+**Reading guidance** Compare the Portuguese Goa imprint, the Tamil type used at Kollam, and the Rachol grammar’s Portuguese account of Konkani. Use the catalogued handwritten Kristapurana as a comparison with manuscript copying.
 
-**Sources:** [Juan de Bustamante and the first European Print in India](https://revistes.uab.cat/indialogs/article/view/v6-ojeda)
+**Sources** [Juan de Bustamante and the first European Print in India](https://revistes.uab.cat/indialogs/article/view/v6-ojeda) · [Priolkar’s history of printing in Goa](https://ignca.gov.in/Asi_data/17446.pdf#page=28) · [Study of Jesuit Tamil printing](https://www.cambridge.org/core/journals/itinerario/article/abs/language-and-culture-of-the-jesuit-early-modernity-in-india-during-the-sixteenth-century/4312ACE9116D4025B8988E3046DA8780) · [British Library record of the 1622 Konkani catechism](https://searcharchives.bl.uk/catalog/040-003360062) · [British Library record of the handwritten Kristapurana](https://eap.bl.uk/archive-file/EAP636-3-10)
 
 <a id="panipat-1556"></a>
 
@@ -322,17 +349,21 @@ Historical context and chronology draw on Richard M. Eaton's catalogue essay and
 - ID: `panipat-1556`
 - Dates: 1556 CE
 - Region: Delhi and Panipat, Haryana
-- Date note: Calendar date or conventional political span. The battle did not instantly secure all northern India. Precise troop totals and dramatic last-moment stories are not supplied without corroboration.
+- Date note: The battle took place on 5 November 1556, following Akbar’s accession and Hemu’s seizure of Delhi earlier the same year. The two manuscript illustrations were made decades later.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+1. [The Defeat of Hemu in the Akbarnama](https://commons.wikimedia.org/wiki/File:The_defeat_of_Hemu,_Akbarnama.jpg) — `panipat-1556-defeat-of-hemu-ngv-as24-1976.jpg`. Attributed to Kankar, about 1595–1600. National Gallery of Victoria, AS24-1976. [Public domain (PD-Art)](https://creativecommons.org/publicdomain/mark/1.0/).
+2. [Hemu is captured in the Chester Beatty Akbarnama](https://viewer.cbl.ie/viewer/image/In_03_18/1/LOG_0000/) — `panipat-1556-hemu-capture-chester-beatty-in-03-18.jpg`. Tinted drawing inscribed to Shankar, about 1603–05. Chester Beatty In 03.18, folio 18r. [CC BY 4.0](https://www.europeana.eu/en/item/1100/2919).
+3. [The Kalanaur accession platform in a 1917 publication](https://commons.wikimedia.org/wiki/File:Akbar_the_Great_Mogul,_1542-1605_(1917)_(14586866427).jpg) — `panipat-1556-kalanaur-throne-platform-1917.jpg`. Uncredited site photograph published in Vincent A. Smith’s book. [No known copyright restrictions](https://www.flickr.com/commons/usage/).
 
 ### Still to add
 
-- `ADD_PANIPAT_1556_EVIDENCE`: Add a verified battle-location plan or source extract with translation; label later commemorative images by their production date.
+- `MAP_PLACEHOLDER_PANIPAT_1556` calls for a sourced, reusable map showing Kalanaur, Tughlaqabad, Delhi and Panipat, with uncertain battlefield locations and movements marked as such.
 
-**Reading guidance:** Keep this battle separate from both 1526 and 1761. A coin dated to an accession year would not depict battlefield tactics, and ambiguous numismatic dates should not become an exact visual anchor for the event.
+**Reading guidance** Compare the court’s depictions of the fighting and capture with the translated chronicle and the discussion of conflicting accounts of Hemu’s death. Use the archival photograph to locate the earlier accession.
 
-**Sources:** [Second Battle of Panipat (1556)](https://panipat.gov.in/second-battle/)
+**Sources** [Panipat district’s account](https://panipat.gov.in/second-battle/) · [Abu’l-Fazl’s Akbarnama, vol. II](https://persian.packhum.org/text/000701022) · [Vincent A. Smith on conflicting accounts](https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/xvi-the-death-of-hemu-in-1556-after-the-battle-of-panipat/A950B5AF4F1EFEF8B08D0CDCCF69768A) · [National Gallery of Victoria folio catalogue](https://www.ngv.vic.gov.au/explore/collection/work/53135/) · [British Library record of the Kalanaur site](https://searcharchives.bl.uk/catalog/041-003145453)
 
 <a id="durgavati-1564"></a>
 

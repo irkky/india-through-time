@@ -93,7 +93,7 @@ test("eighteenth-century filtering finds new content without truncating earlier 
 });
 
 test("early modern museum images are local, web-sized and credited", () => {
-  assert.equal(Object.keys(earlyModernGalleries).length, 34);
+  assert.equal(Object.keys(earlyModernGalleries).length, 39);
   for (const images of Object.values(earlyModernGalleries))
     for (const image of images) {
       assert.ok(image.alt && image.credit && image.sourceUrl && image.licenseUrl);

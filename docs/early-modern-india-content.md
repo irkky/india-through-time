@@ -1,6 +1,6 @@
 # Early Modern India: research and authoring guide
 
-The chapter adds 54 India-focused entries, 220 evidence sections, 34 illustrated galleries with 40 distinct local images, and four external UNESCO film guides. It covers 1498–1765 through political history, regional resistance, farming, women's work, devotional communities, trade, printing, textiles, art, architecture and astronomy. It is a substantial expandable selection, not a claim to contain every historical fact.
+The chapter adds 54 India-focused entries, 220 evidence sections, 39 illustrated galleries with 72 distinct local images, and four external UNESCO film guides. It covers 1498–1765 through political history, regional resistance, farming, women's work, devotional communities, trade, printing, textiles, art, architecture and astronomy. It is a substantial expandable selection, not a claim to contain every historical fact.
 
 ## Chronology
 
@@ -24,7 +24,7 @@ The closing sequence is Plassey (1757), Panipat (1761), Buxar (1764) and the Diw
 
 1. Edit dates, historical text, people, regional labels, source keys and image briefs in `src/data/timeline/early-modern/records.ts`.
 2. Add bibliographic references in `src/data/timeline/early-modern/sources.ts`. Cite the relevant page, section or object record in each entry's `locator`.
-3. Put licensed photographs in `public/assets/images/early-modern/` and register them in `src/data/scenes/early-modern-galleries.ts`, keyed by event ID. Include alt text, object/site date, caption, creator or photographer, credit, licence and source URL. The 35 researched assets are registered through `docs/early-modern-researched-media-manifest.json`, including exact event assignments and SHA-256 hashes. A contextual photograph does not automatically fulfil an outstanding manuscript or map request.
+3. Put licensed photographs in `public/assets/images/early-modern/` and register them in `src/data/scenes/early-modern-galleries.ts`, keyed by event ID. Include alt text, object/site date, caption, creator or photographer, credit, licence and source URL. The 67 researched assets are registered through `docs/early-modern-researched-media-manifest.json`, including exact event assignments and SHA-256 hashes. A contextual photograph does not automatically fulfil an outstanding manuscript or map request.
 4. Edit visual reading notes, supplemental sources, video guides and remaining image briefs in `src/data/timeline/early-modern/evidence.ts`. Use the [complete inventory](early-modern-inventory.md) for exact image, map and research tags. Keep tags until the requested evidence is supplied and integrated.
 5. Add new event records through the same schema. Events sort automatically; the phase boundaries in `src/data/timeline/early-modern-india.ts` must also cover their start dates. Update the chapter-count test when intentionally expanding coverage.
 
@@ -46,6 +46,10 @@ The Calicut gallery gained four images on 4 December 2026. The manifest identifi
 
 The Deccan courts gallery gained three museum objects on 4 December 2026. The captions preserve the catalogue attributions and identify their different materials and techniques. [Deccan courts inventory entry](early-modern-inventory.md#deccan-sultanate-cultures)
 
+The devotional poetry gallery gained four images on 4 December 2026. Its captions identify the dates of the manuscript copies, the printed volume and the Majuli photograph so readers can trace how the traditions were preserved. [Devotional poetry inventory entry](early-modern-inventory.md#vernacular-devotion)
+
+The Goa gallery gained Albuquerque's December 1510 letter, a gold coin struck at the Goa mint and a dated engraving of the Mandovi waterfront on 4 December 2026. [Goa inventory entry](early-modern-inventory.md#goa-1510)
+
 Four guided film links lead to UNESCO's pages for [Goa](https://whc.unesco.org/en/list/234/video/), [Humayun's Tomb](https://whc.unesco.org/en/list/232/video/), [Fatehpur Sikri](https://whc.unesco.org/en/list/255/video/) and the [Taj Mahal](https://whc.unesco.org/en/list/252/video/). These original reference links remain alongside the new [video guides](early-modern-videos.md): 32 selected publisher videos with on-demand players and direct watch links. Videos are not downloaded and do not autoplay. Rights remain with the credited producers. Each has a short viewing prompt and is available through the source panel and chapter reader.
 
 ### Dating and relevance decisions
@@ -55,7 +59,7 @@ Four guided film links lead to UNESCO's pages for [Goa](https://whc.unesco.org/e
 - The portrait of Prince Aurangzeb, **c. 1653–55**, precedes the succession war. Its date is retained in the caption.
 - The Coromandel palampore was made for the **Sri Lankan market** in the early eighteenth century. It does not stand for a documented European Company shipment.
 - Kartarpur is identified as being in **present-day Pakistan** and included for its direct relationship to Guru Nanak and Punjab's history. Modern borders are not projected into the sixteenth century.
-- Krishna temple captions distinguish commonly published **1513** dating from a Government Museum Chennai discussion of **1515** installation. The inscription and a checked translation remain requested.
+- Krishna temple captions distinguish the **1513** campaign from the Government Museum Chennai reading of the **1515** installation. The gallery includes the slab and links its published Kannada-script text. A complete checked English translation remains requested. [Krishnadevaraya inventory entry](early-modern-inventory.md#vijayanagara-krishnadevaraya)
 - Modern buildings, conservation, shops and memorials retain their actual context. A present-day ruin is not an eyewitness image of a battle.
 - A museum hawk coin with a problematic dating context, an uncatalogued private rupee photograph, unrelated search results and uncertain historical photograph provenance were not used as exact event evidence.
 

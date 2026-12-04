@@ -99,25 +99,35 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     end: 1529,
     exact: true,
     civilization: "Vijayanagara",
-    region: "Southern India; Krishna–Tungabhadra region",
-    people: ["Krishnadevaraya"],
+    region:
+      "Hampi and the Raichur Doab, Karnataka; eastern campaigns in present-day Andhra Pradesh",
+    people: ["Krishnadevaraya", "Prataparudra Gajapati", "Isma'il Adil Shah", "Domingo Paes"],
     theme: "States",
     diagram: "town",
     description:
-      "Krishnadevaraya’s reign combined military expansion with temple patronage and a flourishing capital.",
+      "Krishnadevaraya of the Tuluva dynasty ruled Vijayanagara from 1509 to 1529. His armies captured Udayagiri and Kondavidu from Gajapati control during the eastern campaigns. In 1520 he defeated Isma’il Adil Shah of Bijapur and took Raichur.",
     background:
-      "Competition with the Deccan sultanates and Odisha concerned fertile land and trade as well as royal authority.",
-    consequence: "His Telugu Amuktamalyada also reflects attention to merchants and governance.",
+      "The Raichur Doab is the tract between the Krishna and Tungabhadra rivers. Its fertile land and forts were long contested. Krishnadevaraya’s Telugu Amuktamalyada links overseas trade to statecraft. It advises rulers to improve harbours and cultivate merchants who supplied horses and other valuable imports.",
+    consequence:
+      "After the capture of Udayagiri, an image of Balakrishna was brought to Vijayanagara. The king installed it in the Krishna temple at Hampi and provided grants for worship and festivals. Government Museum Chennai’s epigraphic study separates the campaign’s beginning in 1513, the capture in 1514 and the installation in 1515.",
     evidence:
-      "Inscriptions, buildings and travellers’ descriptions offer different perspectives on the reign.",
-    significance: "Literature, commerce and warfare belong in the same political history.",
+      "The Krishna temple inscriptions connect the eastern campaign with the dedication and endowment of the temple. The Portuguese visitor Domingo Paes describes merchants and an irrigation tank built near an approach from Goa. His account adds an observer’s perspective on royal building and the movement of goods.",
+    significance:
+      "Conquest, trade and temple patronage reinforced royal authority. Forts helped secure territory, imported horses mattered to armies, and temple grants turned a victory into a lasting commitment to worship.",
     limits:
-      "1509–1529 is the reign, not the empire’s full duration. Courtly prosperity did not mean equal conditions for every inhabitant.",
-    sources: ["vijayanagara"],
-    locator: "Sections 2.1–2.2; Krishnadeva Raya and trade",
-    related: ["vijayanagara-city", "talikota-1565"],
-    image:
-      "Add a dated royal inscription or a monument securely assigned to this reign; distinguish additions from original construction.",
+      "1509–1529 gives the reign. The photographed tank at Hampi and the irrigation works described by Paes represent different sites. The traveller’s impressions and royal inscriptions illuminate particular settings, and neither describes conditions for everyone in the empire.",
+    sources: [
+      "vijayanagara",
+      "krishnaSlab",
+      "krishnaEpigraphy",
+      "vijayanagaraRaichur",
+      "vijayanagaraPaes",
+    ],
+    locator:
+      "NCERT §2.2 and ‘Kings and traders’; South Indian Inscriptions IV, no. 254; Verghese pp. 285–287; Eaton on Raichur; Paes in Sewell p. 244",
+    related: ["vijayanagara-city", "deccan-sultanate-cultures", "goa-1510", "talikota-1565"],
+    research:
+      "Add a complete checked English translation of the freestanding Krishna temple slab. Use the published Kannada-script text in South Indian Inscriptions IV, no. 254, pp. 44–47, and identify any damaged or uncertain readings.",
   },
   {
     id: "goa-1510",
@@ -125,29 +135,44 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     start: 1510,
     exact: true,
     civilization: "Goa and Portuguese Estado da Índia",
-    region: "Goa, western Indian coast",
-    people: ["Afonso de Albuquerque"],
+    region: "Old Goa and Tiswadi Island, Mandovi River, western India",
+    people: ["Afonso de Albuquerque", "Timoja (Timmayya)"],
     theme: "Trade",
     diagram: "network",
     description:
-      "Portuguese forces under Afonso de Albuquerque conquered Goa in 1510. It became a headquarters of the Estado da Índia and an important base in regional maritime commerce.",
+      "With help from the local maritime ally Timoja, Afonso de Albuquerque first occupied the city of Goa early in 1510. Bijapur’s forces retook it in May. Albuquerque returned and captured it on 25 November. His December report to King Manuel I describes the killing of Muslim inhabitants after the assault.",
     background:
-      "Portuguese forts and trading establishments developed along Indian coasts in the early sixteenth century.",
+      "Goa was already a port of the Adil Shahi sultanate of Bijapur. The city stood on Tiswadi Island along the navigable Mandovi. Its waterfront gave access to Indian Ocean shipping and inland markets. One valuable trade brought horses from the Persian Gulf for sale to inland states.",
     consequence:
-      "Military control of a port altered commercial bargaining and local political relationships; it did not give Portugal control over all Indian trade.",
+      "The Portuguese fortified the city and struck coins in Goa. Bijapur continued to contest the occupation and the Portuguese secured Banastarim in 1512. In 1530 Goa replaced Cochin as the capital of the Estado da Índia. Bardez and Salcete came under Portuguese control in 1543.",
     evidence:
-      "Commercial accounts and dated maps can be compared with the surviving coastal built environment.",
+      "Read Albuquerque’s letter as a governor’s account to his king. The gold meio manuel illustrates the new coinage struck in Goa under Manuel I. Linschoten’s 1596 view depicts a later port with ships, streets and defences. The Basilica of Bom Jesus, consecrated in 1605, belongs to a later phase of the colonial city.",
     significance:
-      "Colonial footholds appeared long before Company territorial expansion in Bengal.",
+      "The conquest put an established port under colonial rule, changing who controlled its defences, customs and coinage. This coastal base preceded Company territorial expansion in Bengal by more than two centuries.",
     limits:
-      "The date marks conquest, not the founding of Goa or the beginning of its maritime activity.",
-    sources: ["goaTrade"],
-    locator: "India chronology: 1502–35 and 1510",
-    related: ["calicut-1498", "goa-printing"],
-    image:
-      "Add a licensed map or view of Old Goa, with its actual date and a caption identifying colonial features.",
+      "1510 dates the struggle for the city of Goa. Control of Tiswadi and later mainland acquisitions followed their own chronology. Albuquerque’s letter records the conqueror’s perspective and cannot establish an independent casualty count.",
+    scope:
+      "1510 CE dates the first occupation, Bijapur’s recovery and the Portuguese capture of the city on 25 November. The gallery includes evidence from the later colonial port.",
+    sources: [
+      "goaCampaign",
+      "goaLetter",
+      "goaHarbour",
+      "goaCommerce",
+      "goaTrade",
+      "goaMint",
+      "goaHeritage",
+      "goaLocalResponses",
+    ],
+    locator:
+      "Goa University on the two occupations; Carta VIII, 22 December 1510; HPIP on Tiswadi and the capital; coinage, heritage and local responses",
+    related: [
+      "calicut-1498",
+      "deccan-sultanate-cultures",
+      "vijayanagara-krishnadevaraya",
+      "goa-printing",
+    ],
     research:
-      "Add separately sourced accounts of Goan communities, conversion, coercion and resistance; do not infer social experience from architecture alone.",
+      "Add a documented account from or about an identified Goan community facing conversion or displacement. Give the archive reference, document date, translation and historical context, and distinguish later testimony from evidence about the events of 1510.",
   },
   {
     id: "nanak-kartarpur",
@@ -159,23 +184,25 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     people: ["Guru Nanak", "Guru Angad"],
     theme: "Religion",
     diagram: "oral",
+    scope:
+      "The timeline uses 1520 as a rounded starting point for the Kartarpur years and 1539 for Guru Nanak’s death. Accounts differ on when he settled there in relation to his journeys.",
     description:
-      "In the early 1520s Guru Nanak settled at Kartarpur, where communal worship, daily work and sharing food formed part of an emerging Sikh community.",
+      "In the early sixteenth century, Guru Nanak gathered a community at Kartarpur on the Ravi River. Devotional singing, household work and sharing meals became part of life together.",
     background:
-      "His teaching and journeys preceded this settlement. The community brought religious practice into household and working life.",
+      "Kartarpur was a farming settlement. The sangat, or congregation, gathered for kirtan, the singing of devotional compositions, and listened to explanations of the teachings. In the langar, members prepared and shared a meal, putting the principle of equality into practice.",
     consequence:
-      "Before his death in 1539, Nanak appointed Lehna, known as Guru Angad, as his successor.",
+      "Before his death in 1539, Guru Nanak chose Lehna, known as Guru Angad, as his successor. Subsequent Gurus built on the forms of congregational worship and service that took shape at Kartarpur.",
     evidence:
-      "The SGPC preserves the Sikh community’s account of Kartarpur and succession. Later biographical traditions should be identified as such.",
+      "Guru Nanak’s compositions, preserved in the Guru Granth Sahib, reflect his teachings on work and sharing. Early Sikh writings and later Janamsakhis, or accounts of his life, are also sources for Kartarpur. Scholars compare them to understand what can be established about the settlement.",
     significance:
-      "Sikh history includes institutions and practices as well as individual teachers.",
+      "Kartarpur gave Guru Nanak’s teachings a communal form. Worship, earning a livelihood and sharing food connected spiritual life with everyday responsibilities.",
     limits:
-      "1520 is a rounded entry point: accounts place settlement around 1521–1522. This is not a precise founding year for Sikhism.",
-    sources: ["nanak"],
-    locator: "Kartarpur settlement and succession",
+      "Descriptions of Kartarpur’s daily routine survive in later accounts. Their details need to be read alongside earlier compositions and other evidence. The 1733 painting and the modern photographs belong to later moments in the history of Sikh devotion.",
+    sources: ["nanak", "nanakMann", "nanakPanth", "nanakB40"],
+    locator: "Kartarpur, the early Sikh community, succession and the Janamsakhi tradition",
     related: ["indian-devotional-dialogues", "adi-granth-1604", "khalsa-1699"],
-    image:
-      "Add a manuscript or site photograph with provenance; label modern portraits and later Janamsakhi paintings explicitly.",
+    research:
+      "Add an identified passage on the Kartarpur congregation from an early Janamsakhi witness. Include the repository and folio, copying date, a transcription and a permission-cleared translation, and explain how the witness relates to Guru Nanak’s lifetime.",
   },
   {
     id: "panipat-1526",
@@ -187,18 +214,30 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     people: ["Babur", "Ibrahim Lodi"],
     theme: "States",
     diagram: "network",
+    scope:
+      "The battle was fought in 1526. Panipat district history gives 21 April, while Annette Beveridge renders Babur’s date of Friday, 8 Rajab, as 20 April.",
     description:
-      "Babur defeated Ibrahim Lodi at Panipat on 21 April 1526, opening the way to Mughal control of Delhi and Agra.",
-    background: "The battle followed Babur’s campaigns into northern India.",
-    consequence: "A new dynasty still faced the task of consolidation.",
-    evidence: "The district’s historical overview identifies the date and opposing rulers.",
-    significance: "A battlefield victory began a contested political transformation.",
-    limits: "1526 was not immediate Mughal control of the whole subcontinent.",
-    sources: ["panipat"],
-    locator: "First Battle of Panipat",
+      "In April 1526, Babur defeated Ibrahim Lodi at Panipat. Ibrahim died in the battle, ending Lodi rule and opening the way for Babur to take Delhi and Agra.",
+    background:
+      "Babur advanced from his base at Kabul through Punjab in 1525–26. At Panipat, his army used linked carts to protect its front, field artillery and matchlocks, and mounted units that moved around the flanks. These tactics worked together.",
+    consequence:
+      "Babur secured Delhi and Agra after the battle. His position remained contested. In 1527 he faced a Rajput coalition led by Rana Sanga at Khanwa.",
+    evidence:
+      "Babur’s memoir records the battle from the victor’s perspective. Compare it with the Persian Baburnama illustration made around 1590 under Akbar. The tomb associated with Ibrahim Lodi and the Kabuli Bagh Mosque offer two different ways to trace the battle’s aftermath in Panipat.",
+    significance:
+      "Panipat ended the last dynasty of the Delhi Sultanate and established the Mughal dynasty in northern India. Subsequent campaigns and alliances shaped how far that rule extended.",
+    limits:
+      "Babur’s account reflects his position as commander. Army sizes and casualty totals are uncertain, and the later painting cannot establish exact battlefield positions.",
+    sources: [
+      "firstPanipat",
+      "panipatMemoir",
+      "panipatSmithsonian",
+      "panipatAgra",
+      "panipatMonuments",
+    ],
+    locator: "First Battle of Panipat and the establishment of Mughal rule",
     related: ["delhi-sultanate", "humayun-restoration"],
-    image:
-      "Add a sourced battle plan; label later paintings as retrospective rather than eyewitness images.",
+    map: "Add a sourced and reusable battlefield plan locating Panipat and distinguishing documented landmarks from reconstructed troop positions. Label uncertain locations and keep present-day monuments distinct from the 1526 deployments.",
   },
   {
     id: "humayun-restoration",
@@ -207,25 +246,34 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     end: 1555,
     civilization: "Mughal and Sur states",
     region: "Northern India; Kabul and Persian connections",
-    people: ["Humayun", "Sher Shah Suri"],
+    people: ["Humayun", "Sher Shah Suri", "Shah Tahmasp I", "Kamran Mirza", "Sikandar Shah Sur"],
     theme: "States",
     diagram: "network",
+    scope:
+      "1530–1555 runs from Humayun’s accession to his recovery of Delhi. His death in 1556 followed the restoration.",
     description:
-      "Humayun inherited Babur’s position in 1530 but lost his north Indian dominions to Afghan opposition in 1540. He recovered Delhi and Agra in 1555.",
+      "Humayun succeeded Babur in 1530. Defeats by Sher Shah Suri at Chausa in 1539 and Kannauj in 1540 drove him from his north Indian dominions. He recovered Delhi and Agra in 1555.",
     background:
-      "Rivalries within the ruling family and challenges from Afghan leaders made the succession insecure.",
+      "Humayun sought support in Sindh and then at the Safavid court of Shah Tahmasp I in 1544. With Safavid help he took Kandahar and entered Kabul in 1545. Repeated struggles with his brother Kamran delayed the campaign to recover northern India.",
     consequence:
-      "Sur rule interrupted the Mughal succession. Its administrative experience remained relevant when Mughal authority was restored.",
+      "Rival Sur claimants divided Afghan power after Islam Shah’s death. Humayun advanced from Kabul, reached Lahore in February 1555 and recovered Delhi after Mughal forces defeated Sikandar Shah Sur at Sirhind. Contests over Mughal control continued under Akbar.",
     evidence:
-      "Compare the sequence of conquest, displacement and recovery; maps of a single year cannot represent the entire period.",
-    significance: "Mughal power developed through reversals as well as expansion.",
+      "Humayun’s half-sister Gulbadan Begum records shortages and people missing after Chausa. Jauhar, a servant who accompanied Humayun, also wrote about the years of exile. Both accounts were written later. The two paintings show how the Safavid and Mughal courts remembered the exile and return.",
+    significance:
+      "Humayun’s return depended on support from Safavid Iran, a base in Kabul and divisions among the Sur rulers. The years in exile also brought artists trained at the Safavid court into Mughal service.",
     limits:
-      "This entry ends with restoration in 1555, not Humayun’s death in 1556. Exile involved several places and changing allies.",
-    sources: ["earlyMughals"],
-    locator: "Humayun, Afghan opposition and restoration; summary",
+      "Humayun’s years away from northern India included travel through Sindh and Iran and years of rule contested in Kabul. The two paintings are later court representations, and the restoration of Delhi did not settle every regional contest.",
+    sources: [
+      "earlyMughals",
+      "humayunGulbadan",
+      "humayunJauhar",
+      "humayunSafavid",
+      "humayunPainting",
+      "humayunLahore",
+    ],
+    locator: "Humayun’s defeats, the Safavid refuge, Kabul and the return through Lahore",
     related: ["panipat-1526", "sur-currency", "akbar-consolidation"],
-    image:
-      "Add a Humayun-era document or manuscript with provenance; avoid portraying later illustrated histories as contemporary photographs.",
+    map: "Add a sourced route map that distinguishes the flight after Kannauj, the stay in Safavid Iran, the return to Kandahar and Kabul, and the 1554–55 campaign through Punjab. Mark approximate routes and identify present-day reference points.",
   },
   {
     id: "sur-currency",
@@ -238,22 +286,24 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     people: ["Sher Shah Suri"],
     theme: "Economy",
     diagram: "coin",
+    scope:
+      "1540–1545 marks Sher Shah’s rule at Delhi. The Sharifabad specimen is dated AH 946 (1539–40 CE), and the Akbar coin is included to show the later Mughal legacy.",
     description:
-      "During Sher Shah’s rule, a monetary system based on gold, silver and copper denominations took shape. The silver rupiya became an important predecessor of later rupee coinage.",
+      "Sher Shah Suri’s government issued a silver rupiya and a copper paisa. The silver denomination became a model for later Mughal rupees.",
     background:
-      "The Reserve Bank’s museum attributes much of the Mughal tri-metallic system’s foundation to the Sur period.",
+      "Silver and copper coinage had long circulated in northern India. Sher Shah’s reforms gave the silver rupiya and the copper paisa a central place, alongside much rarer gold issues. The Reserve Bank of India’s museum gives the rupiya’s standard as 178 grains, about 11.53 grams.",
     consequence:
-      "Mughal rulers developed this monetary inheritance rather than creating every component from the beginning.",
+      "The Mughals retained the silver rupee and copper dam. Under Akbar, the use of gold mohurs, silver rupees and copper dams was consolidated across the imperial mints. Coin legends and dating conventions continued to change.",
     evidence:
-      "Legends, metal, weight and mint attribution allow individual coins to be checked against catalogues.",
-    significance: "A short-lived dynasty could leave a durable institutional legacy.",
+      "The British Museum’s 1884 catalogue illustrates both faces of a silver coin from Sharifabad, no. 526. It records a weight of 175 grains for that specimen. Coins from other mints and the later rupee in Akbar’s name let readers compare inscriptions and issuing authorities.",
+    significance:
+      "The silver rupee outlasted the Sur dynasty. A denomination that survived a change of dynasty could be used to price goods and keep accounts across a wider area.",
     limits:
-      "1540–1545 dates Sher Shah’s reign. A historical silver rupee should not be equated with a modern rupee’s purchasing power.",
-    sources: ["coins"],
-    locator: "Origins of Mughal tri-metallic coinage",
+      "A catalogue weight describes one surviving specimen. Its weight can differ from the published standard. The names used for silver issues also vary across catalogues, and the shared name rupee tells us little about modern purchasing power.",
+    sources: ["coins", "surBritishCatalogue", "surBhandare", "surSbpCoins"],
+    locator:
+      "Sur silver and copper denominations, Sharifabad no. 526, and Mughal monetary continuity",
     related: ["humayun-restoration", "mughal-administration"],
-    image:
-      "Add both faces of an authenticated Sher Shah rupiya, with mint, date, weight, accession and image licence.",
   },
   {
     id: "akbar-consolidation",
@@ -263,26 +313,42 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     exact: true,
     civilization: "Mughal",
     region: "Northern and central India; Gujarat and Bengal",
-    people: ["Akbar"],
+    people: [
+      "Akbar",
+      "Bairam Khan",
+      "Raja Bharmal",
+      "Raja Man Singh",
+      "Maharana Pratap",
+      "Todar Mal",
+    ],
     theme: "States",
     diagram: "network",
+    scope:
+      "1556–1605 dates Akbar’s reign. It includes different phases of conquest, alliance and administration. The Shah Jahan Album portrait was painted after Akbar’s death.",
     description:
-      "Akbar’s reign transformed a precarious inheritance into a much larger, more durable empire.",
+      "Akbar succeeded Humayun in 1556. With Bairam Khan as regent, the Mughal victory over Hemu at Second Panipat secured Delhi and Agra. Over the following decades, campaigns and alliances extended Mughal rule.",
     background:
-      "Campaigns and alliances extended authority across northern and central India. Gujarat gave access to wealthy commercial centres and Arabian Sea trade.",
+      "Akbar’s 1562 marriage into Raja Bharmal’s house of Amber helped bring its leading nobles into imperial service. Other Rajput houses resisted. Mughal forces took Chittor in 1568, and Maharana Pratap continued resisting after Haldighati in 1576.",
     consequence:
-      "Administration and artistic patronage helped connect the expanding court to diverse regional elites.",
+      "The Gujarat campaigns of 1572–73 brought Arabian Sea ports under Mughal control. Campaigns in Bengal defeated the Karrani sultanate in 1576, and expansion later reached parts of the Deccan. Provincial governments, ranked service through the mansab system, and revenue assessments helped administer the larger empire.",
     evidence:
-      "Court art and chronicles express imperial ambition and require comparison with regional evidence.",
-    significance: "Consolidation required institutions and negotiation as well as victories.",
+      "The Akbarnama depicts the 1572 battle at Sarnal from the Mughal court’s point of view. The portrait of Man Singh offers another view of who served the empire. Akbar’s 1601 farman granting tax-free land to Sita Ram in Ujjain records how one royal decision was conveyed to local officials.",
+    significance:
+      "Akbar used ranks, offices and negotiated ties to bring regional elites into imperial service. These arrangements helped sustain Mughal authority beyond individual victories.",
     limits:
-      "1556–1605 dates the reign. Expansion occurred unevenly and did not erase regional autonomy or resistance.",
-    sources: ["akbar"],
-    locator: "Akbar’s territorial expansion and patronage",
+      "The terms of allegiance varied by region. Campaigns could leave resistance unresolved, as in Mewar. A court painting or an individual land grant shows a particular perspective or decision.",
+    sources: [
+      "akbar",
+      "akbarPolity",
+      "akbarRajputs",
+      "administration",
+      "akbarSarnal",
+      "akbarUjjainFarman",
+    ],
+    locator:
+      "Accession, campaigns, Rajput alliances, imperial administration and the 1601 Ujjain order",
     related: ["humayun-restoration", "mughal-administration", "akbar-religious-dialogue"],
-    image:
-      "Add an authenticated Akbar portrait or dated farman; identify artist, manuscript and actual production date.",
-    map: "Use dated stages of expansion, distinguishing campaigns, annexation and allied rulers.",
+    map: "Add a sourced, reusable map with dated stages of expansion. Distinguish campaigns, provinces under direct administration, and allied rulers. Mark the continuing resistance in Mewar and avoid drawing precise borders where the sources are uncertain.",
   },
   {
     id: "goa-printing",
@@ -291,27 +357,42 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     exact: true,
     civilization: "Goan print and manuscript communities",
     region: "Old Goa",
-    people: ["João de Bustamante"],
+    people: [
+      "João de Bustamante",
+      "Gaspar de Leão",
+      "Garcia de Orta",
+      "Henrique Henriques",
+      "Thomas Stephens",
+    ],
     theme: "Technology",
     diagram: "oral",
+    scope:
+      "1556 dates the establishment of the press at St Paul’s College in Goa. The surviving pages in the gallery come from later publications in Goa, Kollam and Rachol.",
     description:
-      "A European printing press and the Jesuit printer João de Bustamante reached Goa in 1556. Printing became part of missionary communication in India.",
+      "In 1556 a European movable-type press reached Goa and went into use at the Jesuit College of St Paul. João de Bustamante helped establish printing there with an Indian assistant whose name does not survive in the accounts.",
     background:
-      "The equipment had been intended for another destination; its use in Goa emerged from the circumstances of the journey.",
+      "The press was sent with a mission intended for Ethiopia, but stayed in Goa. In a letter from November 1556, Jesuit Aires Brandão described theses in logic and philosophy being printed for public display. Missionaries also used print for religious instruction.",
     consequence:
-      "Printed texts developed alongside existing manuscript, oral and scribal practices, rather than immediately replacing them.",
+      "Early Goan printing included Gaspar de Leão’s devotional Compendio in 1561 and Garcia de Orta’s Portuguese dialogues on medicine in 1563. Tamil type was used for a catechism printed at Kollam in 1578. At Rachol, Thomas Stephens’s Konkani catechism appeared in 1622 and his grammar of Konkani was printed in 1640.",
     evidence:
-      "The history of the press must be distinguished from the dates, languages and surviving copies of individual publications.",
-    significance: "Technology travelled through institutions, people and local language work.",
+      "Letters document the press’s earliest work. Later surviving title pages name printers, places and dates. A seventeenth-century handwritten copy of Stephens’s Kristapurana, catalogued as Marathi in Latin script, shows that manuscript copying continued in the same period.",
+    significance:
+      "Printers and translators had to make choices about language, script and type. Print gave missionary institutions another way to circulate texts alongside manuscripts and oral teaching.",
     limits:
-      "This is a documented European press in India, not the invention of printing in Asia or the beginning of Indian literacy.",
-    sources: ["printing"],
-    locator: "Bustamante’s arrival and establishment of the Goa press",
+      "The date refers to a European movable-type press in Goa. Print already had a history elsewhere in Asia, and India had long-established manuscript traditions. The 1556 theses are known from correspondence, while the later books are known from surviving copies.",
+    sources: [
+      "printing",
+      "printingPriolkar",
+      "printingTamil",
+      "printingKonkani",
+      "printingKonkaniCatechism",
+      "printingKristapurana",
+    ],
+    locator:
+      "The 1556 correspondence, the first surviving books and later Tamil and Konkani printing",
     related: ["goa-1510", "vernacular-devotion"],
-    image:
-      "Add a verified early Goan printed page with library shelfmark, language, edition date and reproduction permission.",
     research:
-      "Add separately verified early Tamil and Konkani publications; distinguish printing location, script and language when making first-book claims.",
+      "Add a reuse-cleared image of the New York Public Library’s 1561 Goan Compendio, with its catalogue identifier and title page or colophon. Keep the 1556 theses identified as documented in letters unless an authenticated surviving copy is located.",
   },
   {
     id: "talikota-1565",
@@ -558,28 +639,28 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     start: 1500,
     end: 1700,
     civilization: "Regional devotional communities",
-    region: "North India, Maharashtra and Assam",
+    region: "Rajasthan and northern India, Maharashtra, and Assam",
     people: ["Mirabai", "Tulsidas", "Tukaram", "Shankaradeva"],
     theme: "Literature",
     diagram: "oral",
     description:
-      "Regional devotional traditions used song, poetry and performance to express relationships with the divine and address social life.",
+      "Across northern India, Maharashtra and Assam, devotional poetry reached audiences through singing, recitation and theatre. These traditions developed around different languages, places of worship and communities.",
     background:
-      "Mirabai’s Krishna devotion, Tulsidas’s Awadhi writing and Marathi saint poetry belonged to distinct settings. Shankaradeva’s Assamese tradition developed devotional institutions and performance.",
+      "Songs attributed to Mirabai express longing for Krishna and survive in several versions and regional speech forms. Tulsidas retold Rama’s story in the sixteenth-century Awadhi Ramcharitmanas. In seventeenth-century Maharashtra, Tukaram’s Marathi abhangs addressed Vitthal of Pandharpur. In Assam, Shankaradeva and his successors brought Vaishnava devotion into congregational song and theatre, including the borgeet and Ankiya Bhaona traditions.",
     consequence:
-      "Songs travelled through communities and later compilations, sometimes questioning inherited status while also interacting with established institutions.",
+      "Listeners encountered devotional verse through communal singing and storytelling as well as written texts. Poems circulated between communities, and later compilers gathered versions in manuscripts and print. Some verses challenged inherited status or religious pretension. Congregations, pilgrimage and established institutions also shaped what people heard and preserved.",
     evidence:
-      "A poem’s attributed composer, approximate composition period and the date of a surviving manuscript are different kinds of evidence.",
-    significance: "Regional languages broadened the forms and audiences of religious expression.",
+      "Compare the illustrated remembrance of Mirabai with an Awadhi manuscript copy and a printed Marathi collection. The Majuli photograph adds a modern example of how voices, drums and cymbals come together in Assam’s sattra tradition. A manuscript date tells us when that copy was made. Variants and later editions help trace how a work travelled.",
+    significance:
+      "Writing and performing in regional languages gave people ways to encounter devotional poetry in speech they recognised, including in settings where few people read manuscripts themselves.",
     limits:
-      "1500–1700 groups overlapping traditions, not one unified movement. Later life stories should not be treated as precise contemporary biographies.",
-    sources: ["devotion"],
-    locator: "Saints of Maharashtra; new religious developments; regional devotional traditions",
+      "1500–1700 groups overlapping traditions with different origins and histories. Attribution varies across early witnesses, particularly for songs credited to Mirabai. Later stories and depictions show how devotees remembered the poets, and the details they supply need corroboration as biography.",
+    sources: ["devotion", "devotionMira", "devotionManas", "devotionTukaram", "devotionAssam"],
+    locator:
+      "Regional devotional traditions, circulation of Mirabai’s songs, recitation of the Manas, Tukaram’s abhangs and the Sattriya Kendra’s performance reports",
     related: ["tamil-devotion", "nanak-kartarpur", "adi-granth-1604"],
-    image:
-      "Add dated manuscript folios or performance documentation with attribution, language and recording permissions.",
     research:
-      "Add independently sourced entries for individual poets and regional institutions, distinguishing textual history from devotional tradition.",
+      "Add a verified early textual witness for a song attributed to Mirabai or Shankaradeva, with repository, shelfmark, folio, language, transcription, translation and reuse terms. A credited recording of the identified song would help readers compare text and performance.",
   },
   {
     id: "textile-workshops",
@@ -1448,25 +1529,34 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     exact: true,
     civilization: "Mughal and Sur successor powers",
     region: "Delhi and Panipat, Haryana",
-    people: ["Hemu", "Akbar", "Bairam Khan"],
+    people: ["Hemu", "Akbar", "Bairam Khan", "Adil Shah Sur"],
     theme: "States",
     diagram: "network",
+    scope:
+      "The battle was fought on 5 November 1556. Akbar’s accession at Kalanaur and Hemu’s seizure of Delhi took place earlier that year.",
     description:
-      "On 5 November 1556, Mughal forces defeated Hemu at Panipat after his seizure of Delhi and Agra.",
+      "Mughal forces defeated Hemu at Panipat on 5 November 1556, weeks after he took Delhi. Hemu was wounded, captured and executed after the battle.",
     background:
-      "Humayun’s death left the young Akbar’s position vulnerable. Hemu’s rise showed that the restoration of 1555 had not settled the contest for northern India.",
+      "After Humayun died, the young Akbar was enthroned at Kalanaur in Punjab with Bairam Khan as regent. Hemu, a leading commander under Adil Shah Sur, advanced through Agra and defeated the Mughal commander Tardi Beg at Tughlaqabad. With Delhi in his hands, Hemu asserted his own claim to rule.",
     consequence:
-      "The victory secured a crucial opportunity for Akbar’s subsequent consolidation under the early guidance of Bairam Khan.",
+      "The victory restored Mughal control of Delhi and Agra and strengthened Akbar’s position. Other challenges persisted. Mughal forces continued campaigning against Sikandar Shah Sur in Punjab.",
     evidence:
-      "The date and outcome are distinguished from disputed or embellished accounts of Hemu’s capture and death.",
-    significance: "The Mughal succession remained contested even after a ruler’s formal accession.",
+      "Abu’l-Fazl’s Akbarnama describes Hemu fighting from an elephant, being struck by an arrow and then captured. Compare the chronicle with its later illustrations of the battle and capture. Accounts differ over Akbar’s part in Hemu’s execution.",
+    significance:
+      "Hemu’s brief rule in Delhi shows how quickly power could shift after Humayun’s death. Panipat gave Akbar’s regency the political foothold from which the Mughals consolidated their rule.",
     limits:
-      "The battle did not instantly secure all northern India. Precise troop totals and dramatic last-moment stories are not supplied without corroboration.",
-    sources: ["secondPanipat"],
-    locator: "Battle date, background and outcome",
+      "Court accounts favour their patrons, and troop totals are uncertain. The painted folios were made decades afterward and cannot establish exact positions or the details of Hemu’s execution.",
+    sources: [
+      "secondPanipat",
+      "secondPanipatAkbarnama",
+      "secondPanipatSmith",
+      "secondPanipatNgv",
+      "secondPanipatKalanaur",
+    ],
+    locator:
+      "Akbar’s accession, the struggle for Delhi, the battle and competing accounts of Hemu’s death",
     related: ["humayun-restoration", "akbar-consolidation"],
-    image:
-      "Add a verified battle-location plan or source extract with translation; label later commemorative images by their production date.",
+    map: "Add a sourced, reusable map locating Kalanaur, Tughlaqabad, Delhi and Panipat. Distinguish securely identified sites from proposed battlefield locations and mark estimated movements as reconstructions.",
   },
   {
     id: "durgavati-1564",

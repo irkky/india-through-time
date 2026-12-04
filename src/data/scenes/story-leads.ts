@@ -121,7 +121,7 @@ const leads: Readonly<Record<string, string>> = {
   "deccan-sultanate-cultures":
     "Five sultanates emerged from the Bahmani realm and patronised painters, metalworkers, weavers and builders across the Deccan.",
   "goa-1510":
-    "Portuguese forces conquered Goa in 1510 and made it a base for maritime trade and government.",
+    "Bijapur briefly recovered Goa in 1510 before Albuquerque’s forces retook the city on 25 November and began turning its port into a colonial base.",
   "sur-currency":
     "Sher Shah’s monetary system included a silver rupiya, an important predecessor of later rupee coinage.",
   "fatehpur-sikri":

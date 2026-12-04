@@ -7,21 +7,21 @@ export const earlyModernVisualNotes: Readonly<Record<string, string>> = {
   "deccan-sultanate-cultures":
     "Begin with the dome and corner towers of Gol Gumbaz in Bijapur. Then compare the two scripts on the ragamala folio, the overlapping scenes on the painted cotton, and the silver and brass inlay on the Bidar basin. Check the catalogue’s attribution for each object before connecting it to a particular court.",
   "vijayanagara-krishnadevaraya":
-    "Move from the carved shrine to the stepped tank. The paired views connect royal patronage with a larger temple landscape. The campaign date, installation date and dates of later repairs must be established separately; a modern photograph cannot settle the inscription's reading.",
+    "Start with the shrine and its stepped tank, then compare the stone record of the royal dedication with Paes’s account of a different irrigation project. The Raichur photograph shows the rocky setting of the fort captured in 1520. Its visible masonry spans building phases that need separate dating.",
   "goa-1510":
-    "The church makes a later colonial religious landscape visible. Compare it with the opening account of conquest, keeping the elapsed decades in mind. A site plan and an identified early printed page would explain two different aspects of Portuguese Goa.",
+    "Use the 1596 view to trace the Mandovi waterfront, quays and the compact city behind them. Then compare the mint’s royal imagery and Albuquerque’s December 1510 letter. The basilica and UNESCO film show the religious landscape that developed over later decades. Read them alongside evidence of Goan responses to colonial rule.",
   "nanak-kartarpur":
-    "The living sacred site helps locate the narrative, but its present scale and marble surfaces cannot reconstruct Guru Nanak's community. Manuscript, oral tradition and modern pilgrimage evidence require separate dates and provenance.",
+    "Begin with the modern shrine at Kartarpur. Then look at the musician in the 1733 Janamsakhi painting and the volunteers preparing langar at Amritsar in 2007. The three images let you compare the place associated with Guru Nanak’s community, the stories through which he was remembered, and the work that sustains a community kitchen today.",
   "panipat-1526":
-    "A reliable battle map should distinguish documented positions from a modern cartographer's reconstruction. A later Baburnama illustration is evidence of how the victory was remembered and represented; its copying date must remain visible.",
+    "Compare the mounted figures in the painting made for Akbar’s court with the battle formation described on page 472 of Beveridge’s translation. The two modern photographs show Ibrahim Lodi’s tomb and the mosque associated with Babur’s commemoration of the victory. Use their captions to distinguish the battle, the later manuscript and the surviving monuments.",
   "humayun-restoration":
-    "Sher Shah's tomb offers a material counterpoint to a story often told only through Mughal succession. It does not depict Humayun. For exile and restoration, a dated document or identified manuscript passage would supply more direct evidence than a generic royal portrait.",
+    "Begin with Sher Shah’s tomb at Sasaram and Gulbadan Begum’s account of the troops and household after Chausa. Then compare the Safavid mural’s reception scene with the gifts and celebrations in the Akbarnama folio. Each image shows a different aspect of the years between defeat and restoration.",
   "sur-currency":
-    "Compare both sides of the same authenticated coin before discussing the legend, mint or monetary standard. A privately photographed rupee without a secure catalogue identification was not used to assert an exact weight or mint. Currency reform is not established by calling an isolated coin the first rupee.",
+    "Start with the two faces numbered 526 on the catalogue plate. Compare their square inscription panels with the circular legend on the Satgaon silver coin. The copper paisa shows a second denomination, and the later Akbar rupee shows how the silver denomination continued with a different design.",
   "akbar-consolidation":
-    "Fatehpur Sikri is one place where imperial resources took architectural form. The pavilion does not demonstrate the terms of every alliance. The map still needs dated distinctions between campaigns, tributary relationships and direct administration.",
+    "Begin with the Panch Mahal at Fatehpur Sikri. Compare Man Singh’s individual portrait with the crowded battle scene at Sarnal, then look at Govardhan’s later portrait of Akbar. The lion and calf represent an ideal of rule. Read the linked Ujjain farman for a specific example of imperial authority in practice.",
   "goa-printing":
-    "A title page should identify the edition, printer, language and surviving copy. A photograph of a later church or a modern printing press would not show the 1556 press. The missing page is deliberately left as a documented acquisition request.",
+    "Read the Goa imprint at the bottom of Garcia de Orta’s 1563 title page. Compare the Portuguese heading and Tamil type on the 1578 Kollam catechism, then find the Rachol imprint on the 1640 grammar. The linked handwritten Kristapurana offers a comparison with manuscript copying.",
   "talikota-1565":
     "Read the surviving Hampi monument alongside the account of defeat and subsequent relocation. Ruins alone cannot prove that every building was destroyed in one episode or that Vijayanagara political life ended everywhere in 1565.",
   "humayun-garden-tomb":
@@ -41,7 +41,7 @@ export const earlyModernVisualNotes: Readonly<Record<string, string>> = {
   "chand-bibi-defence":
     "Compare the fort entrance with the later painted memory of Chand Bibi. The two images answer different questions: material setting and subsequent representation. Neither supplies a verified siege deployment map.",
   "vernacular-devotion":
-    "Separate the attributed composition of a poem from the date of a surviving manuscript and from a modern performance. A permitted recording should credit the performer, language, text and translation rather than using an anonymous devotional soundtrack.",
+    "Look for the Gurmukhi caption that names Mirabai and Krishna, then compare the handwritten Awadhi leaves with the numbered Marathi verses in print. The Majuli photograph shows a different way to pass on devotional verse through music. Check the dates to distinguish composition, copying, publication and performance.",
   "textile-workshops":
     "Compare the seventeenth-century cover with the early eighteenth-century palampore. Visible pattern and catalogue technique help discuss production; they cannot establish the wages, caste, gender or working conditions of unnamed makers.",
   "malik-ambar":
@@ -105,7 +105,7 @@ export const earlyModernVisualNotes: Readonly<Record<string, string>> = {
   "diwani-1765":
     "The painting was made around 1818, decades after the grant, and reflects subsequent imperial commemoration. Compare it with the National Archives reference to the dated grant. A staged painted handover is not the original legal document.",
   "panipat-1556":
-    "Keep this battle separate from both 1526 and 1761. A coin dated to an accession year would not depict battlefield tactics, and ambiguous numismatic dates should not become an exact visual anchor for the event.",
+    "Compare the crowded fighting in the Melbourne folio with the capture scene in the Chester Beatty folio. Both belong to the Mughal court’s later account of the victory. The archival photograph shows Kalanaur, where Akbar was enthroned months before the battle. Keep this event distinct from the battles of 1526 and 1761.",
   "durgavati-1564":
     "The existing record preserves a discrepancy in the published chronology. A modern statue cannot resolve it. A dated inscription, regional map and checked translation would be more useful than an invented likeness.",
   "tarabai-regency":
@@ -124,7 +124,7 @@ export const earlyModernAdditionalSources: Readonly<Record<string, readonly Hist
       "krishna-dating",
       "Holistic dating: Krishna image and inscription discussion",
       "Government Museum Chennai",
-      "https://govtmuseumchennai.org/uploads/topics/16702340773243.pdf",
+      "https://govtmuseumchennai.org/uploads/topics/16702340773243.pdf#page=160",
     ),
     source(
       "krishna-conservation",
@@ -235,18 +235,10 @@ export const earlyModernVideoGuides: Readonly<
 };
 
 export const earlyModernAdditionalImageNeeds: Readonly<Record<string, string>> = {
-  "vijayanagara-krishnadevaraya":
-    "Add an identified Krishna temple inscription photograph with estampage or checked transcription, publication page and translation distinguishing the campaign and installation dates.",
-  "goa-1510":
-    "Add a dated historical plan of Old Goa with harbour, churches and fortifications identified; explain later additions and provide repository, shelfmark and reproduction licence.",
-  "nanak-kartarpur":
-    "Add a securely identified manuscript folio relevant to Guru Nanak with repository permission, shelfmark, copying date and translation; the modern site photograph is already supplied.",
   "humayun-garden-tomb":
     "Add a measured garden plan with north arrow, scale, publication and conservation phases to complement the modern mausoleum photograph.",
   "fatehpur-sikri":
     "Add a licensed site plan distinguishing court, residential and religious spaces, with north arrow, scale and archaeological source; a pavilion photograph is already supplied.",
-  "akbar-consolidation":
-    "Add a dated farman or securely catalogued portrait of Akbar with accession, translation or attribution and licence; do not use an ambiguously dated coin as an accession-year anchor.",
   "chand-bibi-defence":
     "Add a sourced Ahmadnagar fort plan with documented building phases and the relevant siege account; modern fort and later portrait images are already supplied.",
   "malik-ambar":
