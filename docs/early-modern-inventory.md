@@ -26,14 +26,14 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Second Panipat: Hemu and the contested succession](#panipat-1556)                           | 1556                |      3 | —      |
 | [Garha Katanga: Rani Durgavati resists Mughal conquest](#durgavati-1564)                        | 1564                |      2 | —      |
 | [Talikota: defeat and the relocation of Vijayanagara power](#talikota-1565)                   | 1565                |      4 | —      |
-| [Humayun’s tomb: a garden and a dynastic memorial](#humayun-garden-tomb)                     | 1570 (approx.)      |      1 | UNESCO |
-| [The Hamzanama: collaboration in Akbar’s painting workshop](#hamzanama-workshop)             | 1570 (approx.)      |      1 | —      |
-| [Akbar’s court: debate and sulh-i kul](#akbar-religious-dialogue)                            | 1570–1605 (approx.) |      0 | —      |
-| [Fatehpur Sikri: architecture for an imperial capital](#fatehpur-sikri)                      | 1571–1585 (approx.) |      1 | UNESCO |
-| [Mansabs, jagirs and the financing of empire](#mughal-administration)                        | 1580–1700 (approx.) |      0 | —      |
-| [Fields, markets and the claims of the state](#agrarian-production)                          | 1590–1700 (approx.) |      0 | —      |
-| [Women’s labour and claims in rural society](#women-rural-work)                              | 1590–1700 (approx.) |      0 | —      |
-| [Chand Bibi and the defence of Ahmadnagar](#chand-bibi-defence)                              | 1595                |      2 | —      |
+| [Humayun’s tomb: a garden and a dynastic memorial](#humayun-garden-tomb)                      | 1570 (approx.)      |      4 | UNESCO |
+| [The Hamzanama: collaboration in Akbar’s painting workshop](#hamzanama-workshop)             | 1570 (approx.)      |      4 | —      |
+| [Akbar’s court: debate and sulh-i kul](#akbar-religious-dialogue)                            | 1570–1605 (approx.) |      3 | —      |
+| [Fatehpur Sikri: architecture for an imperial capital](#fatehpur-sikri)                      | 1571–1585 (approx.) |      5 | UNESCO |
+| [Mansabs, jagirs and the financing of empire](#mughal-administration)                        | 1580–1700 (approx.) |      3 | —      |
+| [Fields, markets and the claims of the state](#agrarian-production)                          | 1590–1700 (approx.) |      3 | —      |
+| [Women’s labour and claims in rural society](#women-rural-work)                              | 1590–1700 (approx.) |      3 | —      |
+| [Chand Bibi and the defence of Ahmadnagar](#chand-bibi-defence)                              | 1595                |      4 | —      |
 | [Textile makers: cotton, colour and distant markets](#textile-workshops)                     | 1600–1750 (approx.) |      2 | —      |
 | [Malik Ambar: power and resistance in the Deccan](#malik-ambar)                              | 1600–1620 (approx.) |      1 | —      |
 | [European companies within Indian commercial networks](#company-trading-networks)            | 1600–1750 (approx.) |      1 | —      |
@@ -416,25 +416,26 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 ## Humayun’s tomb: a garden and a dynastic memorial
 
 - ID: `humayun-garden-tomb`
-- Dates: 1570 CE (approximate topic window)
+- Dates: c. 1570 CE
 - Region: Nizamuddin, Delhi
-- Date note: Approximate topic window; not an exact date for every development. The date refers to the monument’s completion, not Humayun’s reign. Restored garden features must be distinguished from surviving original fabric.
+- Date note: UNESCO dates the mausoleum to around 1570. Published accounts give different construction dates. The modern garden restoration was completed in 2003.
 
 ### Available images
 
-- [Humayun's garden tomb, Delhi](<https://commons.wikimedia.org/wiki/File:Humayun%27s_Tomb_(Humayun_Ka_Maqbara_-_Delhi).jpg>) — `/assets/images/early-modern/researched/humayun-tomb.jpg`
-  - The mausoleum commemorates Humayun after his death; the surviving garden and masonry have undergone conservation. Compare the elevated tomb with its garden setting, rather than treating this as an image of his 1555 restoration. Modern photograph: 2021-08-05 17:15:57. Reproduced without further cropping.
-  - Credit: Fazal Ahmad / Wikimedia Commons. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).
+1. [Humayun’s garden tomb, Delhi](<https://commons.wikimedia.org/wiki/File:Humayun%27s_Tomb_(Humayun_Ka_Maqbara_-_Delhi).jpg>) — `humayun-tomb.jpg`. Fazal Ahmad, 2021. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+2. [Restored water channels in the charbagh](https://commons.wikimedia.org/wiki/File:Humayun%27s_Tomb_side_view_and_water_channels.jpg) — `humayun-tomb-garden-channels.jpg`. Tamjeed Ahmed, 2024. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+3. [Humayun’s cenotaph in the central chamber](https://commons.wikimedia.org/wiki/File:Humayun%27s_cenotaph,_within_the_central_chamber_of_Humayun%27s_Tomb,_Delhi.jpg) — `humayun-tomb-central-cenotaph.jpg`. Ekabhishek, 2011. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+4. [Humayun’s Tomb in John Murray’s 1858 photograph](https://commons.wikimedia.org/wiki/File:Humayun%27s_Tomb,_with_the_Barber%27s_Tomb_in_the_foreground,_Delhi,_1858_photograph.jpg) — `humayun-tomb-john-murray-1858.jpg`. British Library, Photo 52(17). [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
 
 **[Watch the film](https://whc.unesco.org/en/list/232/video/)** — Follow the approach through the garden towards the raised mausoleum. Compare the filmed setting with the photograph and distinguish the tomb's construction from Humayun's lifetime. An on-demand publisher player is now available in the video guide; this reference link remains available. No video file is redistributed.
 
 ### Still to add
 
-- `ADD_HUMAYUN_GARDEN_TOMB_EVIDENCE`: Add a measured garden plan with north arrow, scale, publication and conservation phases to complement the modern mausoleum photograph.
+- `ADD_HUMAYUN_GARDEN_TOMB_EVIDENCE` — A reuse-cleared measured garden plan with north arrow, scale, publication date and conservation context. Readers can consult the linked ASI drawing in the meantime.
 
-**Reading guidance:** Look for the relationship between the raised mausoleum and the garden approaches. Modern planting and restored water channels require conservation context. A north arrow and scale are essential before treating an illustration as a measured garden plan.
+**Reading guidance** Trace the paths and channels around the tomb in the measured plan, then compare the 1858 photograph with the restored garden and the view of the central chamber.
 
-**Sources:** [Humayun’s Tomb, Delhi](https://whc.unesco.org/en/list/232/) · [Humayun's garden tomb, Delhi: image record and provenance](<https://commons.wikimedia.org/wiki/File:Humayun%27s_Tomb_(Humayun_Ka_Maqbara_-_Delhi).jpg>) · [Watch: Humayun's Tomb, Delhi](https://whc.unesco.org/en/list/232/video/)
+**Sources** [UNESCO World Heritage record](https://whc.unesco.org/en/list/232/) · [Archnet site record](https://www.archnet.org/sites/1567) · [ASI monument description](https://asi.nic.in/pages/WorldHeritageHumayunTomb) · [ASI garden plan](https://ignca.gov.in/Asi_data/53165.pdf#page=74) · [Garden restoration report](https://www.archnet.org/publications/4655) · [British Library catalogue](https://searcharchives.bl.uk/catalog/040-003043288)
 
 <a id="hamzanama-workshop"></a>
 
@@ -443,21 +444,18 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `hamzanama-workshop`
 - Dates: 1570 CE (approximate topic window)
 - Region: Mughal India
-- Date note: Approximate topic window; not an exact date for every development. The date and artist attributions are approximate. This is one surviving folio, not the complete manuscript or an eyewitness military scene.
+- Date note: Around 1570 anchors the timeline. The commission took years, and each surviving folio has its own catalogue date and attribution.
 
 ### Available images
 
-- ["The Spy Zambur Brings Mahiya to the City of Tawariq", Folio from a Hamzanama (Book of Hamza)](https://www.metmuseum.org/art/collection/search/447743) — `/assets/images/early-modern/met-447743.jpg`
-  - ca. 1570. Ink, opaque watercolor, and gold on cloth; mounted on paper. The Met, 23.264.1. Attributed to Kesav Das and Mah Muhammad. A literary episode, not a documentary view of Akbar’s capital. Reproduced without cropping.
-  - Credit: The Metropolitan Museum of Art; Rogers Fund, 1923. [Public Domain / The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+1. [The Spy Zambur Brings Mahiya to the City of Tawariq](https://www.metmuseum.org/art/collection/search/447743) — `met-447743.jpg`. Attributed to Kesav Das and Mah Muhammad, ca. 1570. The Met, Rogers Fund, 1923, 23.264.1. [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+2. [Assad Ibn Kariba launches a night attack](https://www.metmuseum.org/art/collection/search/447050) — `hamzanama-assad-night-attack-met-18-44-1.jpg`. Attributed to Basavana, Shravana and Tara, ca. 1564–69. The Met, Rogers Fund, 1918, 18.44.1. [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+3. [Persian text on the back of the night-attack folio](https://images.metmuseum.org/CRDImages/is/web-large/53887.jpg) — `hamzanama-assad-night-attack-verso-met-18-44-1.jpg`. Reverse of the same folio. The Met, 18.44.1. [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+4. [Alamshah cuts the chain of the wheel](https://www.clevelandart.org/art/1976.74) — `hamzanama-alamshah-cleveland-1976-74.jpg`. Volume 11, c. 1560s–70s. Cleveland Museum of Art, Gift of George P. Bickford, 1976.74. [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
-### Still to add
+**Reading guidance** Compare the city, encampment and river scenes, then look at how a single leaf carried a painting on one side and the Persian text on the other.
 
-- `ADD_HAMZANAMA_WORKSHOP_EVIDENCE`: Add a second securely catalogued Hamzanama folio for comparison, with artist attribution, date, accession, whole-folio view and reuse licence.
-
-**Reading guidance:** Follow the narrative figures through the painted architecture. This literary illustration reveals workshop storytelling, colour and composition; it is not a documentary street view. An additional folio needs its own attribution and catalogue date.
-
-**Sources:** [The Spy Zambur Brings Mahiya to the City of Tawariq, Hamzanama folio](https://www.metmuseum.org/art/collection/search/447743) · ["The Spy Zambur Brings Mahiya to the City of Tawariq", Folio from a Hamzanama (Book of Hamza): image record and provenance](https://www.metmuseum.org/art/collection/search/447743)
+**Sources** [The Met, Tawariq folio](https://www.metmuseum.org/art/collection/search/447743) · [The Met, night-attack folio](https://www.metmuseum.org/art/collection/search/447050) · [Cleveland Museum of Art, Alamshah folio](https://www.clevelandart.org/art/1976.74) · [The Met, Wonder of the Age exhibition catalogue](https://resources.metmuseum.org/resources/metpublications/pdf/Wonder_of_the_Age_Master_Painters_of_India_1100_1900.pdf#page=38)
 
 <a id="akbar-religious-dialogue"></a>
 
@@ -466,17 +464,17 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `akbar-religious-dialogue`
 - Dates: 1570–1605 CE (approximate topic window)
 - Region: Fatehpur Sikri and the Mughal court
-- Date note: Approximate topic window; not an exact date for every development. This topic window is not a single decree or the founding date of one uniform new religion.
+- Date note: The Ibadat Khana discussions began in 1575. The timeline range covers the debates and later court patronage. Each gallery object has its own production date.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
 
-### Still to add
+1. [Akbar listens to religious discussions](https://viewer.cbl.ie/viewer/object/In_03_263/1/LOG_0000/) — `akbar-ibadat-khana-cbl-in-03-263.jpg`. Narsingh, c. 1603–05, Chester Beatty In 03.263, verso. [Chester Beatty image policy, CC BY 4.0](https://chesterbeatty.ie/about/copyright-2/).
+2. [Yaja and Upayaja perform a sacrifice in the Razmnama](https://www.clevelandart.org/art/2013.305) — `akbar-razmnama-cleveland-2013-305.jpg`. Attributed to Bilal Habshi, 1598, Cleveland Museum of Art 2013.305. [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+3. [Illuminated opening of the Mir’at al-Quds](https://www.clevelandart.org/art/2005.145.1.b) — `akbar-mirat-al-quds-cleveland-2005-145-1-b.jpg`. Copy made for Prince Salim in 1602–04, Cleveland Museum of Art 2005.145.1.b. [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
-- `ADD_AKBAR_RELIGIOUS_DIALOGUE_EVIDENCE`: Add an authenticated manuscript depiction of a court discussion with manuscript date and interpretive caption.
+**Reading guidance** Compare the court’s later depiction of debate with the Persian translation of the Sanskrit Mahabharata and the Jesuit account of the life of Jesus.
 
-**Reading guidance:** An illustrated discussion needs an identified manuscript and production date before its figures can be named. Architectural photographs should not be labelled as the Ibadat Khana without archaeological support. Debate, court policy and later idealisation are separate kinds of evidence.
-
-**Sources:** [The Mughals: 16th to 17th Century](https://ncert.nic.in/textbook/pdf/gess104.pdf)
+**Sources** [Abu’l Fazl’s account of the Ibadat Khana](https://persian.packhum.org/text/000701023/3) · [Badauni’s account of the discussions](https://hindiurduflagship.org/wp/wp-content/uploads/2017/01/Episodes-in-the-life-of-Akbar.pdf#page=39) · [Modern Asian Studies, the making of ṣulḥ-i kull](https://www.cambridge.org/core/journals/modern-asian-studies/article/neoplatonism-and-the-pax-mongolica-in-the-making-of-sulhi-kull-a-view-from-akbars-millennial-history/DF4FBCD1F408DBFD22B3F115B84527C1) · [INFLIBNET, Akbar’s policies](https://ebooks.inflibnet.ac.in/icp01/chapter/akbar-achievements-policies-and-contributions/) · [NCERT, The Mughals](https://ncert.nic.in/textbook/pdf/gess104.pdf)
 
 <a id="fatehpur-sikri"></a>
 
@@ -485,23 +483,19 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `fatehpur-sikri`
 - Dates: 1571–1585 CE (approximate topic window)
 - Region: Fatehpur Sikri, Uttar Pradesh
-- Date note: Approximate topic window; not an exact date for every development. 1571–1585 is the selected capital phase, not the date of every structure. A single environmental explanation cannot account for every decision to relocate.
+- Date note: 1571–1585 marks the capital phase through Akbar’s move to Lahore. Individual buildings have their own construction histories. Smith’s plan was published in 1896.
 
 ### Available images
 
-- [Panch Mahal at Fatehpur Sikri](https://commons.wikimedia.org/wiki/File:Panch_Mahal-Fatehpur-Fatehpur_Sikri_India0014.JPG) — `/assets/images/early-modern/researched/panch-mahal.jpg`
-  - A surviving pavilion in Akbar's planned capital. Its open columned storeys show court architecture; they do not identify the location or participants of a particular religious debate. Modern photograph: 2009-12-04. Reproduced without further cropping.
-  - Credit: Diego Delso / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+1. [Panch Mahal at Fatehpur Sikri](https://commons.wikimedia.org/wiki/File:Panch_Mahal-Fatehpur-Fatehpur_Sikri_India0014.JPG) — `panch-mahal.jpg`. Diego Delso, 2009. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+2. [Fatehpur Sikri in Edmund W. Smith’s 1896 survey](https://iccr.gov.in/sites/default/files/Manuscripts/Other_books_and_manuscripts/ICO00001221.pdf#page=45) — `fatehpur-sikri-smith-survey-plate-i.jpg`. Archaeological Survey of India, Part II, plate I. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+3. [Panorama of Anup Talao and the palace court](https://commons.wikimedia.org/wiki/File:Fatehpur_Sikri_Panorama_05.jpg) — `fatehpur-sikri-anup-talao.jpg`. Ssriram mt, 2018. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+4. [Courtyard of the palace known as Jodha Bai Mahal](https://commons.wikimedia.org/wiki/File:Fatehpur_Sikri,_Jodha_Bai_Mahal_%282002%29_03.jpg) — `fatehpur-sikri-residential-court.jpg`. LBM1948, 2002. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+5. [Buland Darwaza, the southern gateway of Jama Masjid](https://commons.wikimedia.org/wiki/File:Buland_Darwaza_of_Fatehpur_Sikri.jpg) — `fatehpur-sikri-buland-darwaza.jpg`. Sanjande, 2016. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-**[Watch the film](https://whc.unesco.org/en/list/255/video/)** — Compare public courts, residential pavilions and religious spaces. The modern film helps explain spatial relationships without proving the location of every historical episode. An on-demand publisher player is now available in the video guide; this reference link remains available. No video file is redistributed.
+**Reading guidance** Trace the palace and mosque precincts on the survey, then compare the photographs of their approaches, courtyards and gateways.
 
-### Still to add
-
-- `ADD_FATEHPUR_SIKRI_EVIDENCE`: Add a licensed site plan distinguishing court, residential and religious spaces, with north arrow, scale and archaeological source; a pavilion photograph is already supplied.
-
-**Reading guidance:** The open storeys of the Panch Mahal offer a useful comparison with enclosed court spaces. A beautiful pavilion photograph cannot by itself explain the whole city's water supply, residential layout or the reasons for moving the court.
-
-**Sources:** [Fatehpur Sikri](https://whc.unesco.org/en/list/255/) · [Panch Mahal at Fatehpur Sikri: image record and provenance](https://commons.wikimedia.org/wiki/File:Panch_Mahal-Fatehpur-Fatehpur_Sikri_India0014.JPG) · [Watch: Fatehpur Sikri](https://whc.unesco.org/en/list/255/video/)
+**Sources** [UNESCO World Heritage record](https://whc.unesco.org/en/list/255/) · [Smith’s measured plan](https://iccr.gov.in/sites/default/files/Manuscripts/Other_books_and_manuscripts/ICO00001221.pdf#page=45) · [Archnet, Jami’ Masjid](https://next.archnet.org/sites/2648) · [Petruccioli’s urban study](https://s3.amazonaws.com/media.archnet.org/system/publications/contents/3483/original/DPC1425.pdf?1384775285=#page=5) · [UNESCO/NHK film](https://whc.unesco.org/en/list/255/video/)
 
 <a id="mughal-administration"></a>
 
@@ -512,16 +506,17 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - Region: Mughal provinces, with regional variation
 - Date note: Approximate topic window; not an exact date for every development. The range illustrates a developing system, not one unchanged regulation across all provinces.
 
-**Image still needed:** use the acquisition brief below.
+**Gallery order**
 
-### Still to add
+1. The mansab salary schedule, page 248 of H. Blochmann’s 1873 English translation of Abu’l Fazl’s *Ain-i Akbari*. The table gives establishments by rank and monthly salaries in rupees. Public domain.
+2. Akbar’s copper dam, struck in 1000 AH (1591–92 CE) at the Urdu Zafar Qarin mint. Photograph by Drnsreedhar1959, CC BY-SA 3.0.
+3. Shah Jahan’s Persian order for Lucknow, 16 Ramadan 1057 AH (1647 CE). National Museum, New Delhi, 56.33/1. The catalogue describes the order to remit the collections to the royal treasury. Public-domain reproduction on Wikimedia Commons.
 
-- `ADD_MUGHAL_ADMINISTRATION_EVIDENCE`: Add a readable revenue record or mansab list with archive reference, translation and a clear explanation of its units.
-- `RESEARCH_PLACEHOLDER_MUGHAL_ADMINISTRATION`: Add a sourced worked example comparing assessed revenue with realised collection; never invent tax totals to fill a chart.
+**Reading guidance** Compare a scheduled salary, a copper denomination used in revenue accounting, and an imperial instruction to collect revenue. The assessed demand (*jama*) and actual collections (*hasil*) could diverge. Under Shah Jahan, an assignment yielding half its annual assessment could be rated at six months for pay purposes. This explains the accounting rule. A worked example for a named district would need its own receipts.
 
-**Reading guidance:** A mansab, a jagir assignment and cash actually collected are not interchangeable quantities. A future document should explain the administrative unit, accounting date and translation choices. Do not turn a schematic diagram into a uniform empire-wide salary table.
+**Still to research** `RESEARCH_PLACEHOLDER_MUGHAL_ADMINISTRATION` — Add a translated record or pair of records showing both assessed and realised revenue for the same named place and accounting period, with the original units.
 
-**Sources:** [The Mughals: 16th to 17th Century](https://ncert.nic.in/textbook/pdf/gess104.pdf)
+**Sources** [Ain-i Akbari, book II](https://persian.packhum.org/text/000702051/5) · [National Museum catalogue, 56.33/1](https://museumsofindia.gov.in/repository/record/nat_del-56-33-1-4794) · [Nandini Chatterjee, Negotiating Mughal Law](https://www.cambridge.org/core/books/negotiating-mughal-law/contractors-engaging-the-state/75F71269192FA6A2E6681EFE20E06E25) · [IGNOU, Mughal Administration: Mansab and Jagir, §15.2.4, “Month Scale”](https://www.egyankosh.ac.in/bitstream/123456789/20234/1/Unit-15.pdf#page=5) · [NCERT, The Mughals: 16th to 17th Century](https://ncert.nic.in/textbook/pdf/gess104.pdf)
 
 <a id="agrarian-production"></a>
 
@@ -532,16 +527,17 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - Region: Northern India, Gujarat, Rajasthan and the Deccan
 - Date note: Approximate topic window; not an exact date for every development. The window represents late-sixteenth- and seventeenth-century evidence, not the beginning of Indian agriculture. Conditions varied by crop and region.
 
-**Image still needed:** use the acquisition brief below.
+**Gallery order**
 
-### Still to add
+1. Spring crop assessment rates for Awadh, page 76 of H. S. Jarrett’s 1891 translation of the *Ain-i Akbari*. Public domain.
+2. A wedding procession through a Mandi bazaar, c. 1640–50. Metropolitan Museum of Art, 2022.240. Public-domain reproduction from Wikimedia Commons.
+3. An ox-powered Persian wheel from *India Illustrated*, photographed c. 1905. This later view illustrates the operation of a device documented in the Mughal period. Public domain, University of Houston Libraries.
 
-- `ADD_AGRARIAN_PRODUCTION_EVIDENCE`: Add a dated agricultural scene or document; label court paintings as representations rather than statistical surveys.
-- `RESEARCH_PLACEHOLDER_AGRARIAN_PRODUCTION`: Add local crop, irrigation and price series with dates, units and archival references; leave unavailable figures unfilled.
+**Reading guidance** In Akbar’s 24th year, the Awadh table gives 38–46 dams per bigha for wheat and 24–40 for barley. These are assessment rates. Use the 1672 Amjhera order to see how officials dealt with unpaid revenue, then compare the Mandi shops with the translated 1685–86 statement about market rights and dues in the Solapur archive.
 
-**Reading guidance:** A court painting can show an artist's representation of cultivation, while a revenue record describes an administrative demand. Neither automatically measures harvests or household consumption. Regional crops and seasons need local evidence.
+**Still to research** `RESEARCH_PLACEHOLDER_AGRARIAN_PRODUCTION` — Add a local series of recorded crop yields, irrigation use or market prices with a named locality, dates, units and archival references.
 
-**Sources:** [Peasants, Zamindars and the State](https://ncert.nic.in/textbook/pdf/lehs204.pdf)
+**Sources** [NCERT, Peasants, Zamindars and the State](https://ncert.nic.in/textbook/pdf/lehs204.pdf) · [Ain-i Akbari, book III](https://persian.packhum.org/text/000702052/2) · [Lawforms, Amjhera revenue order](https://lawforms.exeter.ac.uk/text.html?id=lf_pDas_1672_dai_lns235ms_r) · [Lawforms, Solapur market statement](https://lawforms.exeter.ac.uk/text.html?id=lf_sDeshmukh_1686_bism_rumal4_06) · [Met catalogue, 2022.240](https://www.metmuseum.org/art/collection/search/76034) · [Max Planck Institute, Persian wheel research](https://www.mpiwg-berlin.mpg.de/research/projects/persian-wheel-and-its-impact-16th-18th-century-india)
 
 <a id="women-rural-work"></a>
 
@@ -549,18 +545,20 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 
 - ID: `women-rural-work`
 - Dates: 1590–1700 CE (approximate topic window)
-- Region: Regional evidence from western and northern India
+- Region: Regional evidence from northern, western and central India
 - Date note: Approximate topic window; not an exact date for every development. These examples cannot establish one uniform experience for women of every caste, class, religion or region.
 
-**Image still needed:** use the acquisition brief below.
+**Gallery order**
 
-### Still to add
+1. *The Construction of Agra Fort*, c. 1590–95, left folio. Miskin designed the composition and Tulsi the Younger coloured this page. Victoria and Albert Museum, IS.2:46-1896. Public domain.
+2. *A Group of Women at a Well*, late seventeenth century. Smithsonian National Museum of Asian Art, Freer Gallery of Art, F1907.208. CC0.
+3. *Daily life in a village*, Mewar, during the reign of Jagat Singh II (1735–51). National Museum, New Delhi, 56.59/32. Public-domain reproduction. Included as a later comparison for spinning and household production.
 
-- `ADD_WOMEN_RURAL_WORK_EVIDENCE`: Add a documented spinning or agricultural image, or a translated petition with archive identifier and reproduction rights.
+**Reading guidance** Follow the people moving materials at Agra, then find the wheel and water jars in the Mughal well scene. Compare those tasks with food processing and spinning in the Mewar painting. For evidence of named women and land, read Nishat Manzar’s discussion of Bibi Shafia’s grant at Nawabpur and the translated schedule of women beneficiaries in the Bhopal Papers.
 
-**Reading guidance:** Keep household production visible even when surviving sources privilege male officeholders. A later photograph of spinning cannot be silently backdated to the Mughal period. A petition, wage record or dated depiction needs its social setting explained.
+**Still to research** `ADD_WOMEN_RURAL_WORK_PRIMARY_DOCUMENT` — Add a reuse-cleared image of a period petition, grant, or wage record connected to a named woman, with an archive reference and translation. Manzar’s chapter links readers to the published Persian records and an English translation of the collective grant schedule.
 
-**Sources:** [Peasants, Zamindars and the State](https://ncert.nic.in/textbook/pdf/lehs204.pdf)
+**Sources** [NCERT, Peasants, Zamindars and the State](https://ncert.nic.in/textbook/pdf/lehs204.pdf) · [Shireen Moosvi, The World of Labour in Mughal India](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5DB14810AF7AA405D1DE44B1A599E4C6/S0020859011000526a.pdf/world_of_labour_in_mughal_india_c15001750.pdf) · [Nishat Manzar, Malwa documents and translation](https://www.namami.gov.in/sites/default/files/book_pdf/Exploring%20Medieval%20India_0.pdf#page=121) · [VMFA, Agra Fort folios](https://vmfa-museum-production-storage.s3.amazonaws.com/f03c12b3-3a66-4112-a8f2-baefdbf6eddd/MughalsLargePrintGuide.pdf#page=18) · [Smithsonian, F1907.208](https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F1907.208/) · [National Museum, Mewar village painting](https://artsandculture.google.com/asset/daily-life-in-a-village-unknown/qAEozsZ0xxGs_g)
 
 <a id="chand-bibi-defence"></a>
 
@@ -569,9 +567,9 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `chand-bibi-defence`
 - Dates: 1595 CE
 - Region: Ahmadnagar, Deccan
-- Date note: Calendar date or conventional political span. This entry dates the siege episode only. Exact troop numbers and dramatic anecdotes require separate verification.
+- Date note: The timeline marks the beginning of the siege in late 1595. The negotiated settlement followed in 1596. A separate Mughal campaign took the fort in 1600.
 
-### Available images
+### Gallery order
 
 - [Chand Bibi Hawking with Attendants in a Landscape](https://www.metmuseum.org/art/collection/search/453975) — `/assets/images/early-modern/met-453975.jpg`
   - ca. 1700. Opaque watercolor, gold, and silver on card-weight paper. The Met, 1999.403. Made c. 1700, long after the queen’s sixteenth-century defence of Ahmadnagar. A later remembered image, not an eyewitness siege portrait. Reproduced without cropping.
@@ -579,14 +577,16 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - [Ahmadnagar Fort entrance](https://commons.wikimedia.org/wiki/File:Ahmednagar_Fort_Main_Gate.jpg) — `/assets/images/early-modern/researched/ahmadnagar-fort.jpg`
   - A modern photograph of the surviving fort entrance. It provides the setting for Chand Bibi's defence, not the fort's exact 1595 appearance or an eyewitness depiction of the siege. Photograph: 2017-10-14 12:52:29. Reproduced without further cropping.
   - Credit: SafarNama / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- The Deccan account of the 1596 settlement. Page 294 of J. S. King’s 1898 English translation of Ali ibn Aziz Allah Tabataba’s *Burhan-i Ma’asir*, *The Indian Antiquary*, vol. 27. Public domain.
+- Portrait of an Ahmadnagar ruler, c. 1565–95, by the Paris Painter. Bibliothèque nationale de France, Supplément Persan 1572, f. 26r. The sitter’s identity is debated. Public-domain reproduction.
 
 ### Still to add
 
-- `ADD_CHAND_BIBI_DEFENCE_EVIDENCE`: Add a sourced Ahmadnagar fort plan with documented building phases and the relevant siege account; modern fort and later portrait images are already supplied.
+- `ADD_CHAND_BIBI_DEFENCE_EVIDENCE` — Add a reuse-cleared survey plan of Ahmadnagar Fort with the survey date and sources for its building phases. An early register lists an engineer’s plan by Lt. J. Nutt, but the register does not reproduce it. [Survey register, entries 28–29](https://upload.wikimedia.org/wikipedia/commons/b/b6/A_register_of_the_maps_of_the_Bombay_and_Madras_presidencies%2C_to_be_found_in_the_various_offices_of_the_Bengal_Presidency_%28IA_dli.ministry.05641%29.pdf#page=88)
 
-**Reading guidance:** Compare the fort entrance with the later painted memory of Chand Bibi. The two images answer different questions: material setting and subsequent representation. Neither supplies a verified siege deployment map.
+**Reading guidance** Compare the fort entrance and the later portrayal of Chand Bibi with the account of how shortages and negotiations brought the first siege to an end. The Deccan chronicle and the *Akbarnama* describe the settlement from different court perspectives. The portrait of an Ahmadnagar ruler provides context for Nizam Shahi kingship.
 
-**Sources:** [Mughal Conquests: Warfare and Alliances, Unit 6](https://egyankosh.ac.in/bitstream/123456789/77569/1/Unit-6.pdf) · [Chand Bibi Hawking with Attendants in a Landscape: image record and provenance](https://www.metmuseum.org/art/collection/search/453975) · [Ahmadnagar Fort entrance: image record and provenance](https://commons.wikimedia.org/wiki/File:Ahmednagar_Fort_Main_Gate.jpg)
+**Sources** [IGNOU, Mughal Conquests](https://egyankosh.ac.in/bitstream/123456789/77569/1/Unit-6.pdf) · [Burhan-i Ma’asir, King’s translation](https://jainqq.org/pagetext/Indian_Antiquary_Vol_27/032519/300) · [Akbarnama, vol. 3](https://persian.packhum.org/text/000701023/13) · [Maharashtra State Gazetteers, Ahmadnagar Fort](https://www.gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/Ahmadnagar/places_Ahmadnagar.html) · [Sarah Waheed, Narratives of a Deccan Warrior Queen](https://www.tandfonline.com/doi/abs/10.1080/00856401.2024.2351704) · [The Met catalogue, Ahmadnagar ruler](https://resources.metmuseum.org/resources/metpublications/pdf/Sultans_of_Deccan_India_1500_1700.pdf#page=82)
 
 <a id="textile-workshops"></a>
 

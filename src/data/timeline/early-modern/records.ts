@@ -432,26 +432,31 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     start: 1570,
     civilization: "Mughal",
     region: "Nizamuddin, Delhi",
-    people: ["Humayun"],
+    people: ["Humayun", "Bega Begum", "Akbar", "Mirak Mirza Ghiyas", "Sayyid Muhammad"],
     theme: "Architecture",
     diagram: "water",
     description:
-      "Completed around 1570, Humayun’s garden-tomb became a major architectural precedent for later Mughal mausoleums.",
+      "Around 1570, a monumental garden-tomb for the Mughal emperor Humayun rose in Delhi’s Nizamuddin area. Bega Begum, also known as Haji Begum, patronised the memorial during Akbar’s reign.",
     background:
-      "The building placed a monumental tomb within a carefully organised garden landscape. Its significance lies in the relationship between architecture, movement, water and royal remembrance.",
+      "The design is attributed to Mirak Mirza Ghiyas and his son Sayyid Muhammad. Raised paths with water channels divide the walled charbagh into four main quarters. At the centre, a high terrace supports the sandstone mausoleum and its marble double dome.",
     consequence:
-      "Later Mughal projects developed related garden-tomb ideas, culminating in major complexes such as the Taj Mahal.",
+      "Members of the Mughal royal family were buried in the complex. The garden-tomb helped establish a form of imperial memorial architecture developed further at the Taj Mahal.",
     evidence:
-      "Read the monument and garden plan together; isolated photographs of the dome leave out much of the design.",
+      "The measured garden plan shows how the paths and water channels frame the raised tomb. Inside, Humayun’s cenotaph stands in the octagonal central chamber, above his burial in the lower level.",
     significance:
-      "Dynastic memory was expressed through designed landscapes as well as inscriptions.",
+      "The garden, raised platform and burial chambers together express how the Mughal court commemorated its dynasty.",
     limits:
-      "The date refers to the monument’s completion, not Humayun’s reign. Restored garden features must be distinguished from surviving original fabric.",
-    sources: ["tomb"],
-    locator: "Description and Outstanding Universal Value",
+      "The timeline uses UNESCO’s approximate date of 1570 for the mausoleum. Published accounts give different construction dates. The water channels and fountains seen today include work from the garden restoration completed in 2003.",
+    sources: [
+      "tomb",
+      "humayunTombArchitecture",
+      "humayunTombAsi",
+      "humayunGardenRestoration",
+      "humayunGardenPlan",
+      "humayunTombMurray",
+    ],
+    locator: "UNESCO Outstanding Universal Value, Archnet site record and ASI garden plan",
     related: ["humayun-restoration", "taj-mahal"],
-    image:
-      "Add a licensed site photograph or measured garden plan with conservation context and north arrow.",
   },
   {
     id: "hamzanama-workshop",
@@ -459,24 +464,24 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     start: 1570,
     civilization: "Mughal manuscript workshops",
     region: "Mughal India",
-    people: ["Kesav Das", "Mah Muhammad", "Akbar"],
+    people: ["Kesav Das", "Mah Muhammad", "Akbar", "Mir Sayyid Ali", "Abd al-Samad"],
     theme: "Art",
     diagram: "oral",
     description:
-      "A large Hamzanama folio dated around 1570 illustrates the scale and collaborative character of early Mughal book painting.",
+      "Early in his reign, Akbar commissioned an illustrated Hamzanama, a collection of legendary adventures about Amir Hamza. The project brought artists from India and Iran into the imperial workshop.",
     background:
-      "The Met attributes this page to Kesav Das and Mah Muhammad. Ink, opaque colour and gold were applied to cloth mounted on paper.",
+      "Mir Sayyid Ali and Abd al-Samad directed the workshop in succession. Painters worked on unusually large cotton sheets, using ink, opaque colour and gold. The Persian narrative was written on paper on the back of the paintings.",
     consequence:
-      "Such projects brought artists and narrative traditions together under court patronage.",
+      "The manuscript originally held about 1,400 paintings across fourteen volumes. The project helped develop an early Mughal painting style as artists brought different approaches to colour, landscape and storytelling into the same workshop.",
     evidence:
-      "The pictured episode belongs to the literary adventures of Hamza. Its elaborate buildings and figures are part of storytelling, not a documentary view of Akbar’s capital.",
-    significance: "Named makers and material techniques help recover the work behind courtly art.",
+      "The Met attributes the Tawariq folio to Kesav Das and Mah Muhammad, and the night-attack folio to Basavana, Shravana and Tara. These attributions give readers two examples of several artists working on one image.",
+    significance:
+      "The surviving folios show how painters and scribes turned a popular storytelling tradition into a large illustrated manuscript for Akbar’s court.",
     limits:
-      "The date and artist attributions are approximate. This is one surviving folio, not the complete manuscript or an eyewitness military scene.",
-    sources: ["hamza"],
-    locator: "Object 23.264.1; date, attributions and materials",
+      "The timeline date of about 1570 anchors one part of a project that took years. Each folio has its own catalogue date and attribution. The paintings illustrate legendary episodes.",
+    sources: ["hamza", "hamzaNightAttack", "hamzaAlamshah", "hamzaWorkshopStudy"],
+    locator: "The Met 23.264.1 and 18.44.1; Cleveland Museum of Art 1976.74",
     related: ["akbar-consolidation", "mansur-nilgai"],
-    image: "A credited photograph of the catalogued Hamzanama folio.",
   },
   {
     id: "fatehpur-sikri",
@@ -489,21 +494,20 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     theme: "Cities",
     diagram: "town",
     description:
-      "Akbar developed Fatehpur Sikri as an imperial capital in the 1570s. Palaces, courtyards, religious buildings and gateways formed an extensive planned ensemble.",
+      "In the 1570s, Akbar built an imperial capital at Fatehpur Sikri. On terraces along the ridge, red sandstone buildings housed the court, the royal household and a congregational mosque.",
     background:
-      "UNESCO dates a principal construction phase to 1571–1573. Buildings occupied different levels of a ridge beside an artificial lake.",
-    consequence: "The court’s later move did not erase the city’s architectural importance.",
+      "The Diwan-i-Am housed public audiences. Residential halls enclosed courtyards, while the open tiers of the Panch Mahal overlooked the palace precinct. The Anup Talao pool and its walkways show how water shaped the palace setting.",
+    consequence:
+      "Akbar shifted the court to Lahore in 1585. Later Mughal emperors still visited Fatehpur Sikri, and UNESCO traces the city’s influence on subsequent Mughal planning, including Shahjahanabad.",
     evidence:
-      "The Jama Masjid, palace spaces and red-sandstone structures should be examined by function and building phase.",
+      "An 1896 archaeological survey shows the palace courts and the separate Jama Masjid precinct. The mosque court contains the tomb of the Sufi saint Salim Chishti and is approached from the south through the Buland Darwaza.",
     significance:
-      "Architecture organised courtly authority, worship and circulation through space.",
+      "The layout shows how gateways, courtyards and changes in level organised access to the emperor, the royal household and places of worship.",
     limits:
-      "1571–1585 is the selected capital phase, not the date of every structure. A single environmental explanation cannot account for every decision to relocate.",
-    sources: ["sikri"],
-    locator: "Brief synthesis and construction chronology",
+      "The 1571–1585 range marks the capital phase. Individual structures have their own construction histories. The survey records remains visible centuries later, and the palace pool shows only one part of the city’s water system.",
+    sources: ["sikri", "sikriSurvey", "sikriMosque", "sikriUrbanStudy"],
+    locator: "UNESCO Outstanding Universal Value; Smith, Part II, plate I",
     related: ["akbar-consolidation", "akbar-religious-dialogue", "shahjahanabad"],
-    image:
-      "Add a licensed panoramic photograph and a sourced site plan distinguishing public, residential and religious spaces.",
   },
   {
     id: "akbar-religious-dialogue",
@@ -512,24 +516,33 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     end: 1605,
     civilization: "Mughal",
     region: "Fatehpur Sikri and the Mughal court",
-    people: ["Akbar", "Abu’l Fazl"],
+    people: ["Akbar", "Abu’l Fazl", "Abd al-Qadir Badauni", "Jerome Xavier"],
     theme: "Philosophy",
     diagram: "oral",
     description:
-      "Debates among religious scholars helped shape Akbar’s approach to rule over diverse communities.",
-    background: "The principle of sulh-i kul emphasised peace across religious divisions.",
+      "In 1575, Akbar began convening religious discussions at the Ibadat Khana in Fatehpur Sikri. The early meetings involved Muslim scholars. The court later heard scholars from several traditions, including Jesuit missionaries who arrived from Goa in 1580.",
+    background:
+      "Sulh-i kul is commonly translated as “peace with all”. Abu’l Fazl expressed it as an ideal of kingship in which the emperor could govern and serve the interests of subjects across religious divisions.",
     consequence:
-      "Abu’l Fazl connected such ideas with an imperial ethic of justice and governance.",
+      "The court also sponsored work across languages and traditions. Akbar commissioned a Persian translation of the Sanskrit Mahabharata, known as the Razmnama, and asked the Jesuit Jerome Xavier for a life of Jesus in Persian.",
     evidence:
-      "Court accounts articulate a political ideal, not proof that all subjects experienced equal treatment.",
-    significance: "Religious debate could inform the language of statecraft.",
+      "Abu’l Fazl’s court history and Badauni’s critical account offer different perspectives on the discussions. Narsingh’s later painting shows how Akbar’s workshop represented them.",
+    significance:
+      "The debates and translations show how the Mughal court used religious inquiry to think about governing a diverse empire.",
     limits:
-      "This topic window is not a single decree or the founding date of one uniform new religion.",
-    sources: ["administration"],
-    locator: "Akbar’s policies and sulh-i kul",
+      "The timeline covers several decades of court debate and patronage. Sulh-i kul describes an imperial ideal. These court sources give limited evidence about how it was applied across the empire.",
+    sources: [
+      "administration",
+      "akbarDebatesChronicle",
+      "akbarBadauniDebates",
+      "akbarSulhStudy",
+      "akbarCourtPolicy",
+      "akbarCourtDebateFolio",
+      "akbarRazmnama",
+      "akbarMirat",
+    ],
+    locator: "Akbarnama, vol. III; Badauni, vol. II; Chester Beatty In 03.263",
     related: ["akbar-consolidation", "vernacular-devotion"],
-    image:
-      "Add an authenticated manuscript depiction of a court discussion with manuscript date and interpretive caption.",
   },
   {
     id: "mughal-administration",
@@ -542,23 +555,29 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     theme: "Economy",
     diagram: "weights",
     description:
-      "Mansabdars held ranked imperial service positions; jagirs assigned revenue income rather than simple private ownership of the land.",
-    background: "Military obligations and salaries linked officials to the court.",
+      "A mansab was a rank in Mughal imperial service. In the developed system, zat set personal rank and pay, while sawar set the cavalry contingent an officer was expected to maintain.",
+    background:
+      "Some officers received cash salaries. Many were paid through a jagir, an assignment of the right to collect revenue from a designated area. Salary assignments were often transferred, and the land itself did not become the officer’s property.",
+    background:
+      "Officers could receive cash or a jagir, usually a transferable assignment of revenue from a designated area. Revenue from khalisa lands was reserved for the imperial treasury.",
     consequence:
-      "Assessment and collection depended on cultivators, local intermediaries and regional conditions.",
+      "Jama was the assessed demand and hasil was what officials actually collected. When collections fell short, an assignment could bring in less than the salary it was meant to cover.",
     evidence:
-      "Administrative categories describe claims and obligations; they do not prove uniform collection everywhere.",
+      "Abu’l Fazl’s Ain-i Akbari lists official salaries and establishments. Shah Jahan’s farman for Lucknow records a particular order to collect revenue and send it to the imperial treasury.",
     significance:
-      "Revenue supported the military and connected rural production to imperial power.",
+      "The system linked rural production to court service and cavalry finance. What reached the court or an officer depended on cultivators, local intermediaries and regional conditions.",
     limits:
-      "The range illustrates a developing system, not one unchanged regulation across all provinces.",
-    sources: ["administration"],
-    locator: "Mansabdars and Jagirdars; zabt and revenue assessment",
+      "The Ain’s salary table records intended rates. The Lucknow farman records an instruction. An account of receipts would be needed to establish what was actually collected.",
+    sources: [
+      "administration",
+      "administrationAin",
+      "administrationLucknow",
+      "administrationChatterjee",
+      "administrationIgnou",
+    ],
+    locator:
+      "Ain-i Akbari, vol. 1, book II, pp. 248–49; National Museum, 56.33/1; Chatterjee, chapter 3; IGNOU, unit 12",
     related: ["sur-currency", "agrarian-production", "regional-successor-states"],
-    image:
-      "Add a readable revenue record or mansab list with archive reference, translation and a clear explanation of its units.",
-    research:
-      "Add a sourced worked example comparing assessed revenue with realised collection; never invent tax totals to fill a chart.",
   },
   {
     id: "agrarian-production",
@@ -571,21 +590,28 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     theme: "Economy",
     diagram: "rice",
     description:
-      "Agriculture linked households, zamindars, markets and state revenue demands. Villages produced food and commercial crops.",
+      "Rural households grew food grains and crops for sale, including cotton and sugarcane. They worked within a network of traders, zamindars and officials who could claim a share of what the fields produced.",
     background:
-      "The Ain-i Akbari recorded cultivation and fiscal arrangements from the court’s viewpoint.",
-    consequence: "Revenue claims could generate negotiation and conflict as well as cooperation.",
-    evidence: "Regional documents help test the court’s account and recover local disputes.",
-    significance: "Rural labour sustained cities, armies and commerce.",
+      "Monsoon rains, wells and other water sources shaped what could be grown. Areas with two main harvests produced spring rabi and autumn kharif crops. Revenue officials used several methods, including crop-sharing and cash assessment by measured area.",
+    consequence:
+      "Cash assessments tied cultivators to markets, where grain and other crops could be sold. When payments fell behind, collection could bring negotiation and conflict. A 1672 order sent an official to collect arrears from Amjhera in Malwa.",
+    evidence:
+      "The Ain-i Akbari gives crop-by-crop rates for Awadh. A translated statement from the Solapur Deshmukh archive records a dispute over a new market area, showing how traders and local authorities negotiated market rights and dues.",
+    significance:
+      "Rural labour sustained towns, trade and armies. Harvests, local prices and access to water shaped how much cultivators could sell or pay.",
     limits:
-      "The window represents late-sixteenth- and seventeenth-century evidence, not the beginning of Indian agriculture. Conditions varied by crop and region.",
-    sources: ["agriculture"],
-    locator: "Sections 1 and 8: agricultural production and the Ain",
+      "The Awadh table gives official assessment rates, and the Mandi painting depicts a market in a literary scene. Household harvests, actual collections and prices require separate evidence by place and period.",
+    sources: [
+      "agriculture",
+      "agricultureAin",
+      "agricultureAmjhera",
+      "agricultureSolapur",
+      "agricultureBazaar",
+      "agricultureIrrigation",
+    ],
+    locator:
+      "Ain-i Akbari, vol. 2, book III, p. 76; Lawforms, Dhar (1672) and Solapur (1685–86) records",
     related: ["mughal-administration", "women-rural-work", "diwani-1765"],
-    image:
-      "Add a dated agricultural scene or document; label court paintings as representations rather than statistical surveys.",
-    research:
-      "Add local crop, irrigation and price series with dates, units and archival references; leave unavailable figures unfilled.",
   },
   {
     id: "women-rural-work",
@@ -593,25 +619,33 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     start: 1590,
     end: 1700,
     civilization: "Peasant and artisan households",
-    region: "Regional evidence from western and northern India",
-    people: [],
+    region: "Regional evidence from northern, western and central India",
+    people: ["Bibi Shafia"],
     theme: "Society",
     diagram: "village",
     description:
-      "Women worked in cultivation, spinning, pottery preparation and other production. Household economies depended on this labour.",
+      "Women weeded and transplanted crops, processed grain, cared for livestock and fetched water. In artisan households they also spun yarn and helped prepare clay for pottery. These tasks supported both household consumption and production for sale.",
     background:
-      "Work outside the home coexisted with unequal authority and restrictive social norms.",
+      "Much of this labour went unrecorded as individual earnings. Women also worked for wages. In a court illustration of Agra Fort under construction, women appear alongside men on the building site.",
     consequence:
-      "Petitions and property transactions reveal women making claims, although records often identify them through male relatives.",
-    evidence: "NCERT compares labour accounts with regional legal and land records.",
-    significance: "Economic participation must not be confused with social equality.",
+      "Petitions and property records can identify women as claimants and land-grant beneficiaries, sometimes through their ties to male relatives. In Malwa, a copy of a farman from Aurangzeb’s reign records a grant to Bibi Shafia in Nawabpur village.",
+    evidence:
+      "Compare the painted well and the building site with the Persian records in the Bhopal Papers. The paintings depict work, while the records name people and specify entitlements.",
+    significance:
+      "Rural production depended on women’s work even where inheritance, wages and control over resources were unequal.",
     limits:
-      "These examples cannot establish one uniform experience for women of every caste, class, religion or region.",
-    sources: ["agriculture"],
-    locator: "Section 3: Women in Agrarian Society",
+      "The Malwa grants concern a documented family. Conditions varied by caste, class, religion and region. The Mewar village painting dates to the eighteenth century and is included as a later comparison.",
+    sources: [
+      "agriculture",
+      "ruralWomenLabour",
+      "ruralWomenMalwa",
+      "ruralWomenAgra",
+      "ruralWomenWell",
+      "ruralWomenMewar",
+    ],
+    locator:
+      "NCERT, Women in Agrarian Society; Moosvi, Women at Work; Manzar, pp. 112–15",
     related: ["agrarian-production", "nur-jahan", "textile-workshops"],
-    image:
-      "Add a documented spinning or agricultural image, or a translated petition with archive identifier and reproduction rights.",
   },
   {
     id: "chand-bibi-defence",
@@ -620,25 +654,32 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     exact: true,
     civilization: "Ahmadnagar Sultanate",
     region: "Ahmadnagar, Deccan",
-    people: ["Chand Bibi", "Prince Murad"],
+    people: ["Chand Bibi", "Prince Murad", "Bahadur Nizam Shah"],
     theme: "States",
     diagram: "town",
-    description: "Chand Bibi led resistance when Mughal forces besieged Ahmadnagar in 1595.",
+    description:
+      "When Prince Murad’s Mughal army besieged Ahmadnagar in late 1595, Chand Bibi led the defence and upheld the claim of the young Bahadur Nizam Shah.",
     background:
-      "The campaign formed part of Mughal attempts to extend authority into the Deccan, where succession disputes and alliances shaped the conflict.",
+      "Ibrahim Nizam Shah’s death set off a succession dispute. One faction sought Mughal help, while support from Bijapur and Golconda strengthened Ahmadnagar’s position during the siege and negotiations.",
     consequence:
-      "The struggle demonstrates that expansion required prolonged military and political effort, rather than automatic submission by regional courts.",
+      "In 1596 the Mughals lifted the siege after securing Berar and accepting Bahadur as ruler. War resumed, and a separate Mughal campaign captured the fort in 1600. Nizam Shahi resistance continued elsewhere.",
     evidence:
-      "Later paintings celebrate Chand Bibi, but they are evidence of her remembered reputation rather than eyewitness records of the siege.",
+      "The Deccan chronicle Burhan-i Ma’asir describes shortages and bargaining over Berar. Abu’l Fazl’s Akbarnama records the Mughal side, while the later hawking painting shows how Chand Bibi was remembered.",
     significance:
-      "Women could exercise military and political authority in early modern Indian states.",
+      "Chand Bibi’s regency combined military leadership and diplomacy. The settlement kept Ahmadnagar in Nizam Shahi hands for several more years, at the cost of Berar.",
     limits:
-      "This entry dates the siege episode only. Exact troop numbers and dramatic anecdotes require separate verification.",
-    sources: ["conquests"],
-    locator: "Deccan campaigns: Ahmadnagar in 1595",
+      "The timeline date marks the opening siege in 1595. Accounts give different dates for the 1596 settlement and disagree over Chand Bibi’s fate. The surviving fort includes later alterations.",
+    sources: [
+      "conquests",
+      "chandBibiDeccanChronicle",
+      "chandBibiAkbarnama",
+      "chandBibiFort",
+      "chandBibiWaheed",
+      "chandBibiRuler",
+    ],
+    locator:
+      "Burhan-i Ma’asir, King’s translation, pp. 291–94; Akbarnama, vol. 3, the first siege and settlement",
     related: ["deccan-sultanate-cultures", "chand-bibi-memory", "malik-ambar"],
-    image:
-      "Add a sourced Ahmadnagar fort plan; if using a later portrait, display its actual date prominently.",
   },
   {
     id: "vernacular-devotion",

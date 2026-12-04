@@ -25,21 +25,21 @@ export const earlyModernVisualNotes: Readonly<Record<string, string>> = {
   "talikota-1565":
     "Compare the Hampi stone chariot with the Ahmadnagar court’s illustration of the battle. Then follow the court’s relocation through Gagan Mahal at Penukonda and Raja Mahal at Chandragiri. The later capitals help explain how Vijayanagara rule continued after the sack of Hampi.",
   "humayun-garden-tomb":
-    "Look for the relationship between the raised mausoleum and the garden approaches. Modern planting and restored water channels require conservation context. A north arrow and scale are essential before treating an illustration as a measured garden plan.",
+    "Use the measured plan in the sources to trace the garden paths and channels around the raised tomb. Then compare the restored waterworks, the interior cenotaph and John Murray’s 1858 view to see what each image documents.",
   "hamzanama-workshop":
-    "Follow the narrative figures through the painted architecture. This literary illustration reveals workshop storytelling, colour and composition; it is not a documentary street view. An additional folio needs its own attribution and catalogue date.",
+    "Compare how three folios guide the eye through a city, a crowded encampment and a rocky river landscape. Look at the Persian text on the back of the night-attack folio to see where the written story sits in relation to the painted scene.",
   "fatehpur-sikri":
-    "The open storeys of the Panch Mahal offer a useful comparison with enclosed court spaces. A beautiful pavilion photograph cannot by itself explain the whole city's water supply, residential layout or the reasons for moving the court.",
+    "Use the 1896 survey plan to locate the mosque enclosure and the palace precinct. Compare the open levels of Panch Mahal, the bridges across Anup Talao, the sheltered residential courtyard and the steps up to Buland Darwaza.",
   "akbar-religious-dialogue":
-    "An illustrated discussion needs an identified manuscript and production date before its figures can be named. Architectural photographs should not be labelled as the Ibadat Khana without archaeological support. Debate, court policy and later idealisation are separate kinds of evidence.",
+    "Start with Narsingh’s later painting of a court discussion. Then compare two ways the Mughal court engaged with religious literature in Persian: the Razmnama retells a Sanskrit epic, and the Mir’at al-Quds presents a Jesuit account of the life of Jesus.",
   "mughal-administration":
-    "A mansab, a jagir assignment and cash actually collected are not interchangeable quantities. A future document should explain the administrative unit, accounting date and translation choices. Do not turn a schematic diagram into a uniform empire-wide salary table.",
+    "Find the monthly salaries in rupees on the right of the Ain-i Akbari table, then compare those figures with the copper dam, another unit used in revenue accounts. In the Lucknow farman, look for the seals and use the museum catalogue to follow the instruction to send collections to the treasury.",
   "agrarian-production":
-    "A court painting can show an artist's representation of cultivation, while a revenue record describes an administrative demand. Neither automatically measures harvests or household consumption. Regional crops and seasons need local evidence.",
+    "Compare wheat and barley in the same year on the Awadh table. Then look for traders’ stalls in the Mandi painting and the oxen driving the water-lifting gear in the later photograph. Read the linked Dhar and Solapur records for specific disputes over collections and market rights.",
   "women-rural-work":
-    "Keep household production visible even when surviving sources privilege male officeholders. A later photograph of spinning cannot be silently backdated to the Mughal period. A petition, wage record or dated depiction needs its social setting explained.",
+    "Look for the workers carrying materials at Agra Fort and the jars and water-lifting wheel in the Mughal well scene. Compare these with the spinning and food preparation in the later Mewar painting. The Bhopal Papers identify named grant holders, while the workers depicted in these paintings are largely anonymous.",
   "chand-bibi-defence":
-    "Compare the fort entrance with the later painted memory of Chand Bibi. The two images answer different questions: material setting and subsequent representation. Neither supplies a verified siege deployment map.",
+    "Compare Chand Bibi’s later hawking portrait with the surviving fort gate. Read the translated Deccan account for what was agreed over Berar, then look at the late-sixteenth-century court portrait and compare the proposed identities of its sitter.",
   "vernacular-devotion":
     "Look for the Gurmukhi caption that names Mirabai and Krishna, then compare the handwritten Awadhi leaves with the numbered Marathi verses in print. The Majuli photograph shows a different way to pass on devotional verse through music. Check the dates to distinguish composition, copying, publication and performance.",
   "textile-workshops":
@@ -235,12 +235,6 @@ export const earlyModernVideoGuides: Readonly<
 };
 
 export const earlyModernAdditionalImageNeeds: Readonly<Record<string, string>> = {
-  "humayun-garden-tomb":
-    "Add a measured garden plan with north arrow, scale, publication and conservation phases to complement the modern mausoleum photograph.",
-  "fatehpur-sikri":
-    "Add a licensed site plan distinguishing court, residential and religious spaces, with north arrow, scale and archaeological source; a pavilion photograph is already supplied.",
-  "chand-bibi-defence":
-    "Add a sourced Ahmadnagar fort plan with documented building phases and the relevant siege account; modern fort and later portrait images are already supplied.",
   "malik-ambar":
     "Add a securely identified administrative document or letter with archive reference, date and translation to accompany the portrait; retain uncertainties in attribution.",
   "jahangir-court":
@@ -262,8 +256,6 @@ export const earlyModernAdditionalImageNeeds: Readonly<Record<string, string>> =
   "diwani-1765":
     "Add a rights-cleared facsimile of the Diwani farman with archive reference, exact date, original text and translation; the supplied c. 1818 painting is a later representation.",
 
-  "hamzanama-workshop":
-    "Add a second securely catalogued Hamzanama folio for comparison, with artist attribution, date, accession, whole-folio view and reuse licence.",
   "mansur-nilgai":
     "Add a rights-cleared image of the same folio's calligraphic reverse with accession, script transcription and its separate date; do not substitute another album page.",
   "shah-jahan-court":
