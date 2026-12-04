@@ -17,54 +17,34 @@ export const classicalEvidence: Readonly<
     text: "The lyrist coin depicts a royal musician with a seated deity on the reverse. It shows how kingship was presented on a specific CNG specimen. The pillar impression reproduces Harishena's fourth-century praise inscription. The same pillar also bears older inscriptions of Ashoka and later inscriptions, including one of Jahangir. The Pune charter records the terms of a grant, while the two sculptures show different religious settings. The Udayagiri date of Gupta year 82 comes from Cave 6. The pictured Varaha relief is in Cave 5.",
   },
   "nalanda-learning": {
-    text: "The paired photographs connect Temple 3's brick mass with a surviving decorated niche. Nalanda's institutional history and the dates of particular walls are different questions: rebuilding accumulated over centuries. The temple is not a classroom plan. UNESCO's nomination dossier provides the appropriate starting point for relating excavated monasteries, shrines and construction phases.",
-    tag: "ADD_NALANDA_PHASED_MONASTERY_PLAN",
-    need: "Add an excavation plan with monastery and temple numbers, scale and phase key. Cite the report page; identify conservation work and do not label every exposed wall as fifth-century.",
+    text: "Temple 3 and its decorated niche show one part of Nalanda's religious architecture. The Monastery 1 photograph shows a passage to residential cells. The Monastery 6 drawing shows how cells, a verandah, a courtyard and shrines fitted together in a separate building. Both monasteries were rebuilt over time. The Archaeological Survey of India also repaired brickwork, so the surviving walls cannot all be assigned to one phase.",
   },
   "aryabhata-499": {
-    text: "The composition date 499 CE does not date every surviving copy of the Aryabhatiya. A useful manuscript image needs a shelfmark, folio, script, copying date and edition reference. A modern portrait or satellite photograph would not show Aryabhata's appearance or his original text. The worked example below uses modern notation and is explicitly a teaching aid.",
-    tag: "ADD_ARYABHATIYA_DATED_FOLIO",
-    need: "Add a rights-cleared Aryabhatiya folio with repository, shelfmark, copying date, verse identifier and matching transcription/translation. Do not label a later copy as an autograph of 499.",
+    text: "The gallery reproduces three pages of Hendrik Kern's 1874 printed Sanskrit edition. On pages 25, 76 and 58, the indented verses and surrounding commentary show how readers encountered both Aryabhata's rules and later explanations. The British Library catalogues a Grantha-script palm-leaf copy dated 1810 with parts of the chapters on time and the sphere. Its catalogue supplies a manuscript reference and description, while the gallery shows the separately published edition.",
   },
   "tamil-devotion": {
-    text: "The Ammaiyar bronze is dated around the late thirteenth century, centuries after the poet and beyond this entry's main window. The cymbals make devotional singing visible in later sculpture. The museum's account of her transformation belongs to sacred biography; it is not a clinical or contemporary eyewitness description. Poetry, later compilations and saint images provide different kinds of evidence.",
-    tag: "ADD_TAMIL_HYMN_TEXT_AND_RECORDING",
-    need: "Add an identified hymn by Andal, Appar or Karaikkal Ammaiyar with Tamil text, work/verse number, attributed translation and a permitted recording with performer and recording date. Separate composition, compilation and performance dates.",
+    text: "Ammaiyar holds cymbals in the late-thirteenth-century bronze. Sambandar holds a bowl and raises one hand in the late-eleventh-century bronze. Both show how later artists remembered the poet-saints, drawing on sacred biography. The 2025 photograph shows how the Vishnu temple associated with Andal looks today.",
   },
   "bihar-buddha-bronze": {
-    text: "The frontal and profile photographs show the same bronze, Met 69.222, dated late sixth to early seventh century and attributed probably to Bihar. The qualified place label matters: it should not become an asserted Nalanda findspot. Its devotional gesture and robe are visible evidence; internal casting features require the museum's technical study rather than an inference from the surface photograph.",
-    tag: "ADD_BIHAR_BRONZE_REVERSE_VIEW",
-    need: "Add a rights-cleared reverse or casting-detail photograph of Met 69.222, if available. Retain the museum's probable Bihar attribution and do not substitute a different bronze.",
+    text: "The first three photographs all show Met 69.222. The raised palm and folds can be read from the surface, and the linked X-rays reveal internal features. The Cleveland standing Buddha has its own dated dedication. The later seated Akshobhya has a documented Kurkihar association in Cleveland's catalogue. Neither comparison fixes a findspot or identifies a workshop for the Met bronze.",
   },
   "ellora-caves": {
-    text: "The exterior and courtyard views show Kailasa, Cave 16, within Ellora's Hindu group. They do not stand for the Buddhist and Jain caves. The timeline's 600-1000 CE range is a broad teaching window: UNESCO's detailed statement describes phases extending earlier and later, including Jain work into the twelfth century. Cave-specific dating is more precise than applying one range to every monument.",
-    tag: "ADD_ELLORA_BUDDHIST_JAIN_COMPARISON",
-    need: "Add identified Buddhist and Jain cave interiors with cave numbers, dating sources and licences, plus a phase-labelled site plan. Do not repeat unsupported claims about impossibly short construction times.",
+    text: "The modern photographs show surviving features of four caves. Kailasa's tower and courtyard belong to the same Hindu monument. Caves 10 and 12 have different layouts within the Buddhist group, while the carved pillar from Indra Sabha comes from the Jain group. The survey plan records their positions along the cliff in the nineteenth century. Cave-specific dating comes from archaeological study and remains approximate.",
   },
   "pallava-mahabalipuram": {
-    text: "The Shore Temple gives a structural-masonry comparison for Mahabalipuram's monolithic rathas and rock-cut mandapas. Those categories describe how buildings were made, not successive stages visible in this single photograph. The site is coastal, but a temple view alone cannot establish the scale or routes of Pallava maritime trade.",
-    tag: "ADD_MAHABALIPURAM_RATHA_COMPARISON",
-    need: "Add a named ratha and a named mandapa image, with monument date and licence, to compare monolithic, excavated and structural architecture. A port-route map needs independent historical sources.",
+    text: "Compare the assembled masonry of the Shore Temple with the Dharmaraja Ratha, carved from one mass of rock. At the Mahishasuramardini Mandapa, the cliff remains around the entrance and above the hall. The separate Olakkanesvara Temple sits on top of that same outcrop. The photographs show the surviving forms. Attribution and dating come from archaeological surveys.",
   },
   "brahmagupta-628": {
-    text: "A typeset arithmetic example can explain the work without pretending to be a seventh-century manuscript. Brahmagupta discussed positive and negative quantities and zero, but his treatment of division by zero must be distinguished from modern arithmetic. A folio should be linked to its copying date and a checked edition, not dated automatically to the work's composition in 628.",
-    tag: "ADD_BRAHMASPHUTASIDDHANTA_FOLIO",
-    need: "Add an identified folio of the Brahmasphutasiddhanta with shelfmark, copying date, chapter/verse and a permitted translation. Include a clear note where historical rules differ from modern mathematics.",
+    text: "Compare verses 18.30–35 in the 1902 Sanskrit edition with the corresponding passage in Colebrooke’s 1817 translation, where the numbered rules run from 31 to 36. Colebrooke uses “cipher” to mean zero. The Sanskrit print includes Dvivedin’s commentary alongside Brahmagupta’s verses.",
   },
   "pattadakal-chalukya": {
-    text: "The photograph identifies the Virupaksha Temple at Pattadakal, associated with Lokamahadevi's patronage around 740. It must not be confused with Hampi's Virupaksha Temple. Comparing its tower with other monuments in the group reveals varied architectural choices, but patronage dates and building phases require inscriptions and architectural study rather than visual resemblance alone.",
-    tag: "ADD_LOKAMAHADEVI_INSCRIPTION",
-    need: "Add the relevant patronage inscription with its location, edition, readable photograph and translation, or a licensed comparative plan of named Pattadakal temples.",
+    text: "The photographs show how the towers and porches differ across Pattadakal. Burgess’s 1874 plan documents the layout of Pattadakal’s Virupaksha Temple. The 1881 facsimile reproduces one inscription from its east porch. Fleet’s transcription and translation explain whose privileges the text records.",
   },
   "khajuraho-chandella": {
-    text: "Kandariya's clustered spires help connect architectural form with the carved exterior. Khajuraho includes Hindu and Jain monuments; this one temple is not the whole ensemble. Its full sculptural programme should be examined rather than reducing the site to a few sensational details. Each close-up should identify its temple and location on the building.",
-    tag: "ADD_KHAJURAHO_IDENTIFIED_SCULPTURE",
-    need: "Add a labelled sculptural panel and a Jain-temple comparison, with exact monument, panel position, dating source, photographer and licence.",
+    text: "The wide photographs show the relation of the towers to the platforms and carved walls. The Ganesha detail comes from the south exterior wall of Lakshmana’s hall. Parsvanatha is a separate Jain monument in the Eastern Group. The 1892 facsimile reproduces the Lakshmana inscription, and Kielhorn’s edition supplies the text and English translation.",
   },
   "chola-temples": {
-    text: "The gallery pairs an eleventh-century Nataraja with a modern Thanjavur festival view and a modern sanctuary-plan illustration. These are three different evidence types. The bronze is not identified as a find from this temple, the festival photograph includes later fabric and lighting, and the plan has no visible scale or phase key. Chola temples remain places of worship as well as historical monuments.",
-    tag: "ADD_CHOLA_INSCRIPTION_AND_PHASED_PLAN",
-    need: "Add a cited temple inscription and a scaled, phased plan. Identify later additions and distinguish the dates of Thanjavur, Gangaikondacholapuram and Darasuram; do not infer dimensions from the unscaled illustration.",
+    text: "Compare the shrine tower at Gangaikondacholapuram with Thanjavur’s tower and the carved chariot steps at Darasuram. The 1891 printed translation documents an inscription from the central shrine at Thanjavur. The festival photograph records living worship in 2025 and includes later structures and lighting. The sanctuary illustration has no visible scale or phase key.",
   },
   "rani-ki-vav": {
     text: "The descending corridor, pavilions and sculptural niches connect practical water access with sacred and memorial architecture. UNESCO describes seven levels in the design. The modern conserved remains should not be read as a direct measurement of the eleventh-century water table. A longitudinal section would explain the relationship between stairways, tank and well shaft more precisely.",
@@ -109,6 +89,45 @@ export const classicalEvidence: Readonly<
 };
 
 export const classicalAdditionalSources: Readonly<Record<string, readonly HistoricalSource[]>> = {
+  "tamil-devotion": [
+    {
+      id: "classical-tamil-tiruppavai-text",
+      title: "Andal, Tiruppavai 1 (anthology verse 474): Tamil text",
+      author: "Andal",
+      publisher: "Project Madurai, e-text 621",
+      url: "https://projectmadurai.org/pm_etexts/utf8/pmuni0621_tam.html",
+    },
+    {
+      id: "classical-tamil-tiruppavai-translation",
+      title: "Andal, Tiruppavai 1 (anthology verse 474): English translation",
+      author: "Kausalya Hart (translator)",
+      publisher: "Project Madurai, e-text 621",
+      url: "https://projectmadurai.org/pm_etexts/utf8/pmuni0621_eng.html",
+    },
+    {
+      id: "classical-tamil-tiruppavai-reading",
+      title: "Listen: Tiruppavai verses 1–5, read in Tamil",
+      author: "Neeru Iyer (reader)",
+      publisher: "LibriVox, catalogued 7 February 2010",
+      url: "https://librivox.org/tiruppavai-by-andal/",
+    },
+    {
+      id: "classical-tamil-met-performance",
+      title: "Watch: Singing the Gods — Devotional Poetry in Tamil Temples",
+      author: "Indira Viswanathan Peterson (performer and commentator)",
+      publisher: "The Metropolitan Museum of Art",
+      publicationYear: 2025,
+      url: "https://www.metmuseum.org/perspectives/singing-the-gods-devotional-poetry-in-tamil-temples",
+    },
+  ],
+  "aryabhata-499": [
+    {
+      id: "classical-aryabhatiya-palm-leaf-catalogue",
+      title: "Aryabhatiya, palm-leaf manuscript of 1810, Mackenzie VIII 89",
+      publisher: "British Library, India Office Library",
+      url: "https://searcharchives.bl.uk/catalog/032-003720638",
+    },
+  ],
   "kushan-connections": [
     {
       id: "classical-kushan-mat-inscription",
@@ -151,6 +170,12 @@ export const classicalAdditionalSources: Readonly<Record<string, readonly Histor
       title: "Nalanda: ASI nomination dossier, plans and archaeological context",
       url: "https://whc.unesco.org/uploads/nominations/1502.pdf",
       publisher: "Archaeological Survey of India / UNESCO",
+    },
+    {
+      id: "classical-nalanda-conservation-report",
+      title: "Nalanda excavations and conservation: Monastery 1 and Monastery 6",
+      url: "https://ignca.gov.in/Asi_data/21768.pdf",
+      publisher: "Archaeological Survey of India, Annual Report 1927–28, pp. 27–30",
     },
   ],
   "indian-devotional-dialogues": [
@@ -218,7 +243,7 @@ export const classicalVideoGuides: Readonly<
     site: 243,
     title: "Ellora Caves",
     focus:
-      "Compare excavated space and carved architectural forms. A site overview includes more traditions and phases than the two Kailasa photographs.",
+      "Use the heritage film to follow the cliff setting, then compare a Buddhist worship hall, a Hindu temple carved free from the surrounding rock, and a pillared Jain interior in the gallery.",
   },
   "pallava-mahabalipuram": {
     site: 249,
@@ -259,6 +284,34 @@ export const classicalVideoGuides: Readonly<
 };
 
 export const classicalReadingNotes: Readonly<Record<string, { title: string; text: string }>> = {
+  "khajuraho-chandella": {
+    title: "Read the wall from the platform to the tower",
+    text: "Start with the Lakshmana photograph and trace the raised platform, the lower hall roofs and the tallest tower above the shrine. Then open the Ganesha photograph to see how a niche and its surrounding bands set a deity apart. At Parsvanatha, look for a comparable arrangement of horizontal sculpture below the rising tower. Read verses 42–43 in Kielhorn’s edition to see how the Lakshmana inscription identifies Yashovarman’s commission and its dedication to Vaikuntha.",
+  },
+  "pattadakal-chalukya": {
+    title: "Follow the temple axis and read the porch record",
+    text: "On Burgess’s Plate XXXIX, start at the gateway at the bottom and pass the detached Nandi pavilion before reaching the pillared hall and shrine. Then open the east-porch facsimile and Fleet’s inscription CII. Lokamahadevi confirms privileges King Vijayaditya had previously given to the singers. The plan shows where people entered the hall, and the inscription records one way the queen supported the people connected to it.",
+  },
+  "pallava-mahabalipuram": {
+    title: "Read the rock face in the Great Relief",
+    text: "Find the cleft between the two boulders, the serpent figures in the cleft, and the elephants to the right. The figure standing on one leg has been read as Arjuna seeking a weapon from Shiva or as Bhagiratha bringing the Ganges to earth. Compare how the sculptors used the outdoor rock face here with the Durga panel carved into a wall inside the mandapa.",
+  },
+  "ellora-caves": {
+    title: "Find four caves on the 1883 survey",
+    text: "Enlarge the nineteenth-century plan. Find Caves 10 and 12 near the right side, then follow the cliff past Kailasa, Cave 16, to Indra Sabha, Cave 32, at lower left. The numbers let you move between the plan and the photographs. Use UNESCO's chronology alongside the survey to see how the periods of excavation overlap.",
+  },
+  "bihar-buddha-bronze": {
+    title: "Read the robe in the photograph and the X-ray",
+    text: "Start with the close-up. Trace the folds from the chest toward the sides of the body. In the Met's X-ray sequence, look at the blue viewing level. The conservators identified ten internal gates that directed molten metal into recessed parts of the robe. At the red level, a surviving piece of the armature is visible in the upper torso. The scan also reveals cast-in repairs on the back and neck. The team used these features to infer the casting method.",
+  },
+  "tamil-devotion": {
+    title: "Read and hear Andal's opening verse",
+    text: "Tiruppavai 1 (verse 474 in this edition of the Nalayira Divya Prabandham) opens with “மார்கழித் திங்கள் மதி நிறைந்த நன்னாளால் நீராடப் போதுவீர் போதுமினோ நேரிழையீர்”. In Kausalya Hart's English translation, the girls call their companions to bathe on the full-moon day of Margazhi. Listen for that invitation at the start of Neeru Iyer's modern reading of verses 1–5. For a separate example of sung performance, follow the Met's 2025 programme with Indira Viswanathan Peterson.",
+  },
+  "nalanda-learning": {
+    title: "Read the monastery plan and the grant",
+    text: "On Plate XL, follow the line marked A–B from the entrance to the main sanctum. The cross-section above the plan shows what that line passes through, including the courtyard and well. Read it with the 1928–29 report, which distinguishes an upper occupation level associated with Devapala's period from an earlier level below. In the copper-plate translation, look for the costs covered by the endowment, from robes and medicine to manuscript copying and repairs. The grant identifies intended uses for the resources. The precise location of Balaputradeva's monastery within the surviving ruins is uncertain.",
+  },
   "gupta-world": {
     title: "Read the pillar's claims and compare the copper-plate grant",
     text: "Read lines 19–23 in the digital edition alongside Fleet's translation. Harishena says that southern rulers such as Vishnugopa of Kanchi were captured and released (lines 19–20), that rulers of Aryavarta were uprooted (line 21), and that frontier rulers including those of Samatata and Kamarupa paid tribute and did homage (lines 22–23). These claims distinguish several kinds of power and leave the extent of direct administration uncertain. On Prabhavatigupta's plates, compare her genealogy (lines 1–10) with the village grant and its privileges (lines 11–18) and the date in year 13 (line 22). The charter records what she granted. How those privileges worked in practice remains uncertain.",
@@ -277,15 +330,15 @@ export const classicalReadingNotes: Readonly<Record<string, { title: string; tex
   },
   "chola-temples": {
     title: "Listen and look: the Nataraja's gestures",
-    text: "The museum's object page includes an audio guide and transcript for this Nataraja. Compare the drum, flame, raised foot and gesture of reassurance with the photograph. This is modern curatorial interpretation of the sculpture's religious imagery, not a surviving Chola-period recording. The image's open-access licence does not automatically cover the audio.",
+    text: "Use the Met’s audio guide and transcript to find the drum, flame, raised foot and gesture of reassurance on the Nataraja. Then look at the modern mould from Swamimalai. In lost-wax casting, a model is encased in clay, the wax is melted out and metal fills the space it leaves. The workshop photograph illustrates how the method is practised today. Finally, read section 2 on page 8 of Hultzsch’s translation to see whose gifts Rajaraja ordered recorded. The Met image and audio have separate reuse terms.",
   },
   "aryabhata-499": {
-    title: "Try the calculation: a modern notation example",
-    text: "Aryabhata's circumference rule can be written in modern notation as ((100 + 4) × 8 + 62,000) ÷ 20,000 = 3.1416. Compare this approximation with π ≈ 3.14159265. The displayed symbols and decimal layout are modern teaching notation, not a facsimile or a claim that the original verse used this typography.",
+    title: "Read the verses: calculate a circumference and picture apparent motion",
+    text: "Start at the bottom of page 25 with Ganitapada II.10. In modern notation the circumference-to-diameter ratio is ((100 + 4) × 8 + 62,000) ÷ 20,000 = 3.1416. Compare it with π ≈ 3.14159265. Then read Golapada IV.9 near the top of page 76. Picture the riverbank seeming to move backward as a boat passes, and compare that view with the stars appearing to move westward. Read IV.10 alongside it to see why translators discuss how the two descriptions fit together. On page 58, verse III.10 gives the age and era count behind the conventional 499 CE date.",
   },
   "brahmagupta-628": {
     title: "Try the rules: fortunes, debts and zero",
-    text: "Modern examples of the rules discussed in the historical account are 7 + 0 = 7, 0 − 7 = −7, and (−3) × (−4) = 12. These examples are newly chosen teaching illustrations. They do not reproduce manuscript notation. In modern arithmetic, division by zero is undefined; Brahmagupta's historical treatment must not be presented as the modern rule.",
+    text: "Read the addition and multiplication rules, then try them in modern notation: 7 + (−7) = 0, 0 − 7 = −7, and (−3) × (−4) = 12. Brahmagupta also states that zero divided by zero gives zero. Modern arithmetic leaves that quotient undefined. A quotient would have to satisfy 0 × q = 0, which every q satisfies, so the equation gives no unique answer. For 7 ÷ 0, the equation 0 × q = 7 has no solution.",
   },
   "ibn-battuta-india": {
     title: "Read the account: communication and movement",

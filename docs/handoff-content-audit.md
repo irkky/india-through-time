@@ -6,15 +6,15 @@ the current compiled catalogue has no verified gallery image, or when an existin
 provenance/reuse metadata. Do not remove an item until its source, historical context and reuse
 status have been checked.
 
-## C01 — Events without a verified gallery (81)
+## C01 — Events without a verified gallery (80)
 
 ### Prehistoric India (1)
 
 `kayatha-culture`
 
-### Classical & Medieval India (3)
+### Classical & Medieval India (2)
 
-`aryabhata-499`, `brahmagupta-628`, `ibn-battuta-india`
+`aryabhata-499`, `ibn-battuta-india`
 
 ### Early Modern India (21)
 

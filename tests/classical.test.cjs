@@ -51,7 +51,7 @@ test("Indian records interleave chronologically, preserve anchors and have compl
 });
 
 test("image assets have rights, provenance and real local files", () => {
-  assert.equal(Object.keys(classicalGalleries).length, 19);
+  assert.equal(Object.keys(classicalGalleries).length, 21);
   for (const gallery of Object.values(classicalGalleries))
     for (const image of gallery) {
       assert.ok(image.alt && image.credit && image.sourceUrl && image.licenseUrl);

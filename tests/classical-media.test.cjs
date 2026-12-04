@@ -9,11 +9,11 @@ const { classicalGalleries } = require("../src/data/scenes/classical-galleries.t
 const { classicalExhibitPresentations } = require("../src/data/scenes/classical-exhibits.ts");
 
 test("Classical media downloads are complete, credited and assigned to valid scenes", () => {
-  assert.equal(manifest.length, 38);
-  assert.equal(Object.keys(classicalGalleries).length, 19);
+  assert.equal(manifest.length, 73);
+  assert.equal(Object.keys(classicalGalleries).length, 21);
   assert.equal(
     new Set(Object.values(classicalGalleries).flatMap((g) => g.map((i) => i.src))).size,
-    40,
+    75,
   );
   for (const item of manifest) {
     const bytes = fs.readFileSync(`public${item.src}`);
@@ -50,7 +50,7 @@ test("Classical media downloads are complete, credited and assigned to valid sce
 test("Classical evidence separates later imagery, external recordings and missing manuscripts", () => {
   assert.equal(
     classicalEvents.reduce((sum, event) => sum + event.details.length, 0),
-    83,
+    90,
   );
   assert.equal(
     classicalEvents.flatMap((event) => event.media).filter((media) => media.kind === "video")
@@ -87,6 +87,151 @@ test("Classical evidence separates later imagery, external recordings and missin
       );
       const reading = event.details.find((detail) => detail.title.startsWith("Read the pillar"));
       assert.ok(reading?.sourceIds.includes("classical-gupta-prashasti-translation"));
+    } else if (event.id === "nalanda-learning") {
+      assert.equal(event.imageNeeds.length, 0);
+      assert.deepEqual(
+        classicalGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "nalanda-temple.jpg",
+          "nalanda-stucco.jpg",
+          "nalanda-monastery-1-cells.jpg",
+          "nalanda-monastery-6-excavation-plan.jpg",
+          "nalanda-devapala-charter-seal.jpg",
+        ],
+      );
+      const reading = event.details.find(
+        (detail) => detail.title === "Read the monastery plan and the grant",
+      );
+      assert.ok(reading?.sourceIds.includes("classical-nalanda-devapala"));
+    } else if (event.id === "aryabhata-499") {
+      assert.equal(event.imageNeeds.length, 0);
+      assert.deepEqual(
+        classicalGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "aryabhatiya-kern-circumference-verse.jpg",
+          "aryabhatiya-kern-moving-boat-verse.jpg",
+          "aryabhatiya-kern-chronology-verse.jpg",
+        ],
+      );
+      assert.ok(
+        classicalGalleries[event.id].every(
+          (image) =>
+            image.category === "Illustration" && image.caption.includes("1874 Sanskrit edition"),
+        ),
+      );
+    } else if (event.id === "tamil-devotion") {
+      assert.equal(event.imageNeeds.length, 0);
+      assert.deepEqual(
+        classicalGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "karaikkal-ammaiyar.jpg",
+          "tamil-devotion-sambandar-met.jpg",
+          "tamil-devotion-srivilliputhur-gopuram.jpg",
+        ],
+      );
+      const reading = event.details.find(
+        (detail) => detail.title === "Read and hear Andal's opening verse",
+      );
+      for (const id of ["text", "translation", "reading"]) {
+        assert.ok(reading?.sourceIds.includes(`classical-tamil-tiruppavai-${id}`));
+      }
+    } else if (event.id === "bihar-buddha-bronze") {
+      assert.equal(event.imageNeeds.length, 0);
+      assert.deepEqual(
+        classicalGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "met-38965.jpg",
+          "bihar-buddha-profile.jpg",
+          "bihar-buddha-met-robe-and-gesture.jpg",
+          "bihar-buddha-comparison-cleveland-591.jpg",
+          "bihar-buddha-kurkihar-akshobhya.jpg",
+        ],
+      );
+      assert.equal(event.contentNeeds[0]?.tag, "MAP_PLACEHOLDER_BIHAR_BUDDHA_BRONZE");
+    } else if (event.id === "ellora-caves") {
+      assert.equal(event.imageNeeds.length, 0);
+      assert.deepEqual(
+        classicalGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "ellora-exterior.jpg",
+          "ellora-kailasa.jpg",
+          "ellora-cave-10-buddhist-chaitya.jpg",
+          "ellora-cave-12-buddhist-monastery.jpg",
+          "ellora-cave-32-jain-interior.jpg",
+          "ellora-1883-general-plan.jpg",
+        ],
+      );
+      assert.equal(event.contentNeeds[0]?.tag, "MAP_PLACEHOLDER_ELLORA_CAVES");
+    } else if (event.id === "pallava-mahabalipuram") {
+      assert.equal(event.imageNeeds.length, 0);
+      assert.deepEqual(
+        classicalGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "shore-temple.jpg",
+          "mahabalipuram-dharmaraja-ratha.jpg",
+          "mahabalipuram-mahishasuramardini-mandapa.jpg",
+          "mahabalipuram-mahishasuramardini-panel.jpg",
+          "mahabalipuram-great-relief.jpg",
+        ],
+      );
+      assert.equal(event.contentNeeds[0]?.tag, "MAP_PLACEHOLDER_PALLAVA_MAHABALIPURAM");
+    } else if (event.id === "brahmagupta-628") {
+      assert.equal(event.imageNeeds.length, 0);
+      const gallery = classicalGalleries[event.id];
+      assert.deepEqual(
+        gallery.map((image) => image.src.split("/").at(-1)),
+        [
+          "brahmagupta-dvivedin-addition-subtraction.jpg",
+          "brahmagupta-dvivedin-multiplication-division.jpg",
+          "brahmagupta-colebrooke-algorithm.jpg",
+          "brahmagupta-colebrooke-division.jpg",
+        ],
+      );
+      assert.ok(gallery.every((image) => image.category === "Illustration"));
+      const reading = event.details.find(
+        (detail) => detail.title === "Try the rules: fortunes, debts and zero",
+      );
+      assert.ok(reading?.sourceIds.includes("classical-brahmagupta-colebrooke"));
+    } else if (event.id === "pattadakal-chalukya") {
+      assert.equal(event.imageNeeds.length, 0);
+      assert.deepEqual(
+        classicalGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "pattadakal-virupaksha.jpg",
+          "pattadakal-mallikarjuna-kasivisvanatha.jpg",
+          "pattadakal-galaganatha.jpg",
+          "pattadakal-burgess-virupaksha-plan.jpg",
+          "pattadakal-lokamahadevi-singers-inscription.jpg",
+        ],
+      );
+      assert.equal(event.contentNeeds[0]?.tag, "MAP_PLACEHOLDER_PATTADAKAL_CHALUKYA");
+    } else if (event.id === "khajuraho-chandella") {
+      assert.equal(event.imageNeeds.length, 0);
+      assert.deepEqual(
+        classicalGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "khajuraho-kandariya.jpg",
+          "khajuraho-lakshmana-temple.jpg",
+          "khajuraho-lakshmana-ganesha-south-niche.jpg",
+          "khajuraho-parsvanatha-jain-temple.jpg",
+          "khajuraho-yashovarman-inscription.jpg",
+        ],
+      );
+      assert.equal(event.contentNeeds[0]?.tag, "MAP_PLACEHOLDER_KHAJURAHO_CHANDELLA");
+    } else if (event.id === "chola-temples") {
+      assert.equal(event.imageNeeds.length, 0);
+      assert.deepEqual(
+        classicalGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "met-39328.jpg",
+          "thanjavur-festival.jpg",
+          "thanjavur-temple.jpg",
+          "chola-gangaikondacholapuram-brihadisvara.jpg",
+          "chola-darasuram-airavatesvara-chariot.jpg",
+          "chola-thanjavur-rajaraja-gifts-translation.jpg",
+          "chola-swamimalai-lost-wax-mould.jpg",
+        ],
+      );
     } else {
       assert.equal(event.imageNeeds.length, 1);
       assert.match(event.imageNeeds[0].tag, /^ADD_[A-Z_]+$/);
@@ -104,12 +249,9 @@ test("Classical evidence separates later imagery, external recordings and missin
       assert.ok(event.sources.some((source) => source.url === media.sourceUrl));
     }
   }
-  for (const id of ["aryabhata-499", "brahmagupta-628", "ibn-battuta-india"]) {
-    assert.equal(classicalGalleries[id], undefined);
-    assert.ok(
-      classicalEvents.find((event) => event.id === id).imageNeeds[0].instruction.includes("copy"),
-    );
-  }
+  const ibnBattuta = classicalEvents.find((event) => event.id === "ibn-battuta-india");
+  assert.equal(classicalGalleries["ibn-battuta-india"], undefined);
+  assert.ok(ibnBattuta.imageNeeds[0].instruction.includes("copy"));
   assert.match(classicalGalleries["tamil-devotion"][0].caption, /late thirteenth century/);
   assert.match(classicalGalleries["delhi-sultanate"][0].caption, /not verified/);
   assert.match(classicalGalleries["konark-sun-temple"][1].caption, /same wheel/);

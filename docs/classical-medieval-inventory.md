@@ -1,10 +1,10 @@
 # Classical & Medieval India: evidence and media inventory
 
-Reviewed **29 October 2026**, with Sections 56, 57, 59 and 60 updated **3 December 2026**. **22 entries, 83 detailed reading sections, 40 local images across 19 galleries, nine external video guides and one museum audio/transcript link.** The original two museum photographs are retained. The researched manifest contains 38 additions.
+Reviewed **29 October 2026**, with Sections 56, 57 and 59–61 updated **3 December 2026** and Sections 62–70 updated **4 December 2026**. **22 entries, 90 detailed reading sections, 75 local images across 21 galleries, nine external video guides and one museum audio/transcript link.** The original two museum photographs are retained. The researched manifest contains 73 additions.
 
 ## How to contribute
 
-The requests below describe remaining evidence, including items for entries that already have galleries. Aryabhata, Brahmagupta and Ibn Battuta retain manuscript or route placeholders. Map requests are listed separately.
+The requests below describe remaining evidence, including items for entries that already have galleries. Aryabhata's and Brahmagupta's folio requests are recorded in this inventory. Ibn Battuta retains an on-page placeholder. Map requests are listed separately.
 
 - Add the requested file with creator, source URL, reuse licence, object/monument date and photograph/copy date.
 - Register additions in `docs/classical-researched-media-manifest.json`; `src/data/scenes/classical-galleries.ts` builds the galleries from it. Keep SHA-256 values in sync with the files.
@@ -16,7 +16,7 @@ The requests below describe remaining evidence, including items for entries that
 - Museum and official heritage records provide dates and context; Commons supplies file-level attribution and reuse licences. All new local JPEGs were visually inspected.
 - A Met frieze (1998.488.2, object 49818) was rejected because its current catalogue date is **Modern**, despite older Kushan-style explanatory text. Cleveland 1941.94 provides a dated Mathura example instead.
 - The Met Ammaiyar bronze dates to the late thirteenth century, not the poet's sixth-century lifetime.
-- Nalanda photographs show Temple 3 and a decorated niche, not a measured monastery plan.
+- Nalanda's gallery includes a measured excavation plan with a cross-section of Monastery 6. The [following season's excavation report](https://indike.org/pramana/inp.archaeology.asi-ar.1928-29.c20) describes a lower occupation level.
 - The Thanjavur plan is a modern unscaled illustration. Its Commons filename sounds like a monument photograph, but visual inspection identified it as a plan. The festival photograph is explicitly dated 2025.
 - Ellora's 600–1000 timeline range is a selected teaching window. The detailed UNESCO statement describes a wider sequence, including later Jain work.
 - Konark's two photographs are not confirmed as the same wheel. No minute-accurate sundial claim is made.
@@ -24,7 +24,7 @@ The requests below describe remaining evidence, including items for entries that
 - The modern Nizamuddin shrine is not presented as entirely medieval. The official monument record identifies later building campaigns.
 - The Hazara Rama photograph belongs to an early-fifteenth-century temple context. The foundation does not establish the exact date of each photographed panel.
 - UNESCO/NHK films and the Met conservation video/audio are **external viewing/listening links**, not downloaded, embedded or autoplayed. Open-image licences do not imply audio/video reuse rights.
-- No securely identified, rights-cleared manuscript photograph was selected for Aryabhata, Brahmagupta or the Rihla. Modern typeset equations, imagined portraits and unrelated folios were not substituted for manuscripts.
+- The Aryabhatiya gallery shows pages from a verified 1874 printed edition. Reuse-cleared manuscript photography remains open for Aryabhata, Brahmagupta and the Rihla.
 - Official NCERT PDF endpoints failed during this pass; the traveller reading was cross-checked through IIT Kanpur SATHEE. Existing NCERT citations remain, with an alternate reading link added.
 
 ## Entry-by-entry coverage
@@ -65,72 +65,101 @@ The requests below describe remaining evidence, including items for entries that
 
 - ID: `nalanda-learning`
 - Timeline: 400 CE–1200 CE (approximate topic window).
-- Gallery: [Nalanda: Temple 3](../public/assets/images/classical/researched/nalanda-temple.jpg); [Nalanda: a shrine detail at Temple 3](../public/assets/images/classical/researched/nalanda-stucco.jpg)
-- **ADD_NALANDA_PHASED_MONASTERY_PLAN**: Add an excavation plan with monastery and temple numbers, scale and phase key. Cite the report page; identify conservation work and do not label every exposed wall as fifth-century.
+- Gallery order: [Temple 3](../public/assets/images/classical/researched/nalanda-temple.jpg), [Temple 3 shrine detail](../public/assets/images/classical/researched/nalanda-stucco.jpg), [Monastery 1 cells](../public/assets/images/classical/researched/nalanda-monastery-1-cells.jpg), [Monastery 6 measured plan and section](../public/assets/images/classical/researched/nalanda-monastery-6-excavation-plan.jpg), [Devapala's charter seal](../public/assets/images/classical/researched/nalanda-devapala-charter-seal.jpg).
+- Plate XL retains the original scale and north arrow. The [ASI nomination dossier](https://whc.unesco.org/uploads/nominations/1502.pdf#page=39) locates the gallery's numbered structures within the wider site.
+- The [DHARMA edition and translation](https://dharmalekha.info/texts/INSBengalCharters00104) document five endowed villages. The seal is visible in the gallery, and the uses of the endowment come from the charter text.
+- **ADD_NALANDA_PHASED_SITE_PLAN** (optional research): A reuse-cleared site-wide plan with numbered monasteries and temples, a scale, and a phase key would complement the published plan of Monastery 6. Cite the report and distinguish conserved fabric where documented.
 
 ### Aryabhata: mathematics and the moving heavens
 
 - ID: `aryabhata-499`
 - Timeline: 499 CE.
-- Gallery: Reserved; no historical image substituted.
-- **ADD_ARYABHATIYA_DATED_FOLIO**: Add a rights-cleared Aryabhatiya folio with repository, shelfmark, copying date, verse identifier and matching transcription/translation. Do not label a later copy as an autograph of 499.
+- Gallery order: [Circumference rule, II.10 (printed p. 25)](../public/assets/images/classical/researched/aryabhatiya-kern-circumference-verse.jpg), [Boat analogy and the following verse, IV.9–10 (printed p. 76)](../public/assets/images/classical/researched/aryabhatiya-kern-moving-boat-verse.jpg), [Dating verse, III.10 (printed p. 58)](../public/assets/images/classical/researched/aryabhatiya-kern-chronology-verse.jpg).
+- All three pages come from [Kern's 1874 Sanskrit edition](https://archive.org/details/aryabhatiyawithc00arya). [Clark's English translation and notes](https://en.wikisource.org/wiki/Index:Aryabhatiya_of_Aryabhata,_English_translation.djvu) accompany the verse references.
+- **ADD_ARYABHATIYA_DATED_FOLIO**: Obtain a reuse-cleared folio image, then record the repository, shelfmark, folio side, script, copying date, verse and matching transcription or translation. A documented lead is [British Library Mackenzie VIII 89](https://searcharchives.bl.uk/catalog/032-003720638), a dated 1810 Grantha-script palm-leaf copy with parts of the chapters on time reckoning and the sphere. The catalogue supplies details for requesting it.
 
 ### Tamil hymns and communities of devotion
 
 - ID: `tamil-devotion`
 - Timeline: 550 CE–1000 CE (approximate topic window).
-- Gallery: [Karaikkal Ammaiyar: later devotional bronze](../public/assets/images/classical/researched/karaikkal-ammaiyar.jpg)
-- **ADD_TAMIL_HYMN_TEXT_AND_RECORDING**: Add an identified hymn by Andal, Appar or Karaikkal Ammaiyar with Tamil text, work/verse number, attributed translation and a permitted recording with performer and recording date. Separate composition, compilation and performance dates.
+- Gallery order: [Karaikkal Ammaiyar bronze](../public/assets/images/classical/researched/karaikkal-ammaiyar.jpg), [Sambandar bronze](../public/assets/images/classical/researched/tamil-devotion-sambandar-met.jpg), [Srivilliputhur temple tower](../public/assets/images/classical/researched/tamil-devotion-srivilliputhur-gopuram.jpg).
+- Read Andal's Tiruppavai 1 (anthology verse 474) in the [Project Madurai Tamil edition](https://projectmadurai.org/pm_etexts/utf8/pmuni0621_tam.html) and [Kausalya Hart's translation](https://projectmadurai.org/pm_etexts/utf8/pmuni0621_eng.html). The first track of [Neeru Iyer's LibriVox reading](https://librivox.org/tiruppavai-by-andal/) includes verses 1–5 and was catalogued in 2010. [Indira Viswanathan Peterson's 2025 Met programme](https://www.metmuseum.org/perspectives/singing-the-gods-devotional-poetry-in-tamil-temples) demonstrates sung devotional poetry and provides a separate listening context.
+- **ADD_TIRUPPAVAI_SUNG_VERSE_ONE** (optional research): Add a reuse-cleared sung recording of the same opening stanza, with performer, recording date and rights documentation. The linked LibriVox reading remains available.
 
 ### Bihar and Buddhist bronze casting
 
 - ID: `bihar-buddha-bronze`
 - Timeline: 550 CE–650 CE (approximate topic window).
-- Gallery: [Buddha Offering Protection](../public/assets/images/classical/met-38965.jpg); [Buddha Offering Protection: profile view](../public/assets/images/classical/researched/bihar-buddha-profile.jpg)
-- **ADD_BIHAR_BRONZE_REVERSE_VIEW**: Add a rights-cleared reverse or casting-detail photograph of Met 69.222, if available. Retain the museum's probable Bihar attribution and do not substitute a different bronze.
-- **MAP_PLACEHOLDER_BIHAR_BUDDHA_BRONZE**: Add a sourced location map of Probably Bihar, India, with modern orientation labels and a legend; do not imply fixed historical borders.
-- [Watch: Inside the Bihar Buddha: 3D X-ray research](https://www.metmuseum.org/essays/3d-xray-bronze-buddha)
+- Gallery order: [Met 69.222, frontal](../public/assets/images/classical/met-38965.jpg), [profile](../public/assets/images/classical/researched/bihar-buddha-profile.jpg), [robe and gesture detail](../public/assets/images/classical/researched/bihar-buddha-met-robe-and-gesture.jpg), [591 CE Standing Buddha](../public/assets/images/classical/researched/bihar-buddha-comparison-cleveland-591.jpg), [late-ninth-century Kurkihar Akshobhya](../public/assets/images/classical/researched/bihar-buddha-kurkihar-akshobhya.jpg).
+- The Met's study of 69.222 links ten internal gates to the casting of recessed drapery. The gallery pairs the exterior views with the existing publisher video and study link. [Met X-ray study](https://www.metmuseum.org/essays/3d-xray-bronze-buddha)
+- **ADD_BIHAR_BRONZE_REVERSE_VIEW** (optional research): The open-access object gallery supplies exterior details. Add a verified rear photograph of Met 69.222 or a technical image with explicit reuse terms if available.
+- **MAP_PLACEHOLDER_BIHAR_BUDDHA_BRONZE**: Add a sourced modern regional map identifying Bihar as a probable attribution only. Mark Kurkihar separately for Cleveland 1970.10 and leave Met 69.222 without a findspot pin.
 
 ### Ellora: Buddhist, Hindu and Jain rock-cut spaces
 
 - ID: `ellora-caves`
 - Timeline: 600 CE–1000 CE (approximate topic window).
-- Gallery: [Kailasa, Ellora: exterior view](../public/assets/images/classical/researched/ellora-exterior.jpg); [Kailasa: carved courtyard and visitors](../public/assets/images/classical/researched/ellora-kailasa.jpg)
-- **ADD_ELLORA_BUDDHIST_JAIN_COMPARISON**: Add identified Buddhist and Jain cave interiors with cave numbers, dating sources and licences, plus a phase-labelled site plan. Do not repeat unsupported claims about impossibly short construction times.
-- **MAP_PLACEHOLDER_ELLORA_CAVES**: Add a sourced location map of Ellora, Maharashtra, with modern orientation labels and a legend; do not imply fixed historical borders.
+- Gallery order:
+  1. [Kailasa, Cave 16: exterior](../public/assets/images/classical/researched/ellora-exterior.jpg)
+  2. [Kailasa, Cave 16: courtyard](../public/assets/images/classical/researched/ellora-kailasa.jpg)
+  3. [Cave 10: Buddhist worship hall](../public/assets/images/classical/researched/ellora-cave-10-buddhist-chaitya.jpg)
+  4. [Cave 12: three-storey Buddhist monastery](../public/assets/images/classical/researched/ellora-cave-12-buddhist-monastery.jpg)
+  5. [Cave 32: Jain Indra Sabha interior](../public/assets/images/classical/researched/ellora-cave-32-jain-interior.jpg)
+  6. [Ellora: 1883 archaeological survey plan](../public/assets/images/classical/researched/ellora-1883-general-plan.jpg)
+- [Cave groups and chronology](https://whc.unesco.org/en/list/243/) and [Plate II in James Burgess's 1883 report](https://ignca.gov.in/Asi_data/1544.pdf#page=19)
+- **MAP_PLACEHOLDER_ELLORA_CAVES**: Add a sourced modern regional locator with orientation and a legend. A phase-labelled site plan could show approximate date ranges and their overlap alongside the nineteenth-century survey.
 - [Watch: Ellora Caves](https://whc.unesco.org/en/list/243/video/)
 
 ### Pallava Mahabalipuram: architecture on the coast
 
 - ID: `pallava-mahabalipuram`
 - Timeline: 600 CE–799 CE (approximate topic window).
-- Gallery: [Shore Temple, Mahabalipuram](../public/assets/images/classical/researched/shore-temple.jpg)
-- **ADD_MAHABALIPURAM_RATHA_COMPARISON**: Add a named ratha and a named mandapa image, with monument date and licence, to compare monolithic, excavated and structural architecture. A port-route map needs independent historical sources.
-- **MAP_PLACEHOLDER_PALLAVA_MAHABALIPURAM**: Add a sourced location map of Mahabalipuram, Tamil Nadu, with modern orientation labels and a legend; do not imply fixed historical borders.
+- Gallery order:
+  1. [Shore Temple](../public/assets/images/classical/researched/shore-temple.jpg)
+  2. [Dharmaraja Ratha](../public/assets/images/classical/researched/mahabalipuram-dharmaraja-ratha.jpg)
+  3. [Mahishasuramardini Mandapa exterior](../public/assets/images/classical/researched/mahabalipuram-mahishasuramardini-mandapa.jpg)
+  4. [Durga and Mahisha inside the mandapa](../public/assets/images/classical/researched/mahabalipuram-mahishasuramardini-panel.jpg)
+  5. [The Great Relief](../public/assets/images/classical/researched/mahabalipuram-great-relief.jpg)
+- [ASI monument overview](https://asi.nic.in/pages/WorldHeritageMahabalipuram) and [K. R. Srinivasan's survey of the mandapa](https://ignca.gov.in/Asi_data/58405.pdf#page=165)
+- **MAP_PLACEHOLDER_PALLAVA_MAHABALIPURAM**: Add a sourced modern locator for Mahabalipuram, Tamil Nadu, with orientation labels and a legend. Any historical port or route layer needs independent historical evidence.
 - [Watch: Mahabalipuram](https://whc.unesco.org/en/list/249/video/)
 
 ### Brahmagupta: zero and rules of calculation
 
 - ID: `brahmagupta-628`
 - Timeline: 628 CE.
-- Gallery: Reserved; no historical image substituted.
-- **ADD_BRAHMASPHUTASIDDHANTA_FOLIO**: Add an identified folio of the Brahmasphutasiddhanta with shelfmark, copying date, chapter/verse and a permitted translation. Include a clear note where historical rules differ from modern mathematics.
+- Gallery order:
+  1. [1902 Sanskrit edition: addition and subtraction, 18.30–32](../public/assets/images/classical/researched/brahmagupta-dvivedin-addition-subtraction.jpg)
+  2. [1902 Sanskrit edition: multiplication and division, 18.33–35](../public/assets/images/classical/researched/brahmagupta-dvivedin-multiplication-division.jpg)
+  3. [1817 Colebrooke translation: rules with zero, p. 339](../public/assets/images/classical/researched/brahmagupta-colebrooke-algorithm.jpg)
+  4. [1817 Colebrooke translation: division continued, p. 340](../public/assets/images/classical/researched/brahmagupta-colebrooke-division.jpg)
+- **ADD_BRAHMASPHUTASIDDHANTA_FOLIO**: Add a reuse-cleared manuscript image of chapter 18, verses 30–35, with its shelfmark, folio number and copying date. The [British Library record for IO SAN 2529d](https://searcharchives.bl.uk/catalog/032-003720262) gives a copying date of 1621 and identifies microfilm IOL 804. The exact folio and image reuse terms still need confirmation.
 
 ### Pattadakal: Chalukya temples and royal patronage
 
 - ID: `pattadakal-chalukya`
 - Timeline: 700 CE–799 CE (approximate topic window).
-- Gallery: [Virupaksha Temple, Pattadakal](../public/assets/images/classical/researched/pattadakal-virupaksha.jpg)
-- **ADD_LOKAMAHADEVI_INSCRIPTION**: Add the relevant patronage inscription with its location, edition, readable photograph and translation, or a licensed comparative plan of named Pattadakal temples.
-- **MAP_PLACEHOLDER_PATTADAKAL_CHALUKYA**: Add a sourced location map of Pattadakal, Karnataka, with modern orientation labels and a legend; do not imply fixed historical borders.
+- Gallery order:
+  1. [Virupaksha Temple](../public/assets/images/classical/researched/pattadakal-virupaksha.jpg)
+  2. [Mallikarjuna and Kasivisvanatha](../public/assets/images/classical/researched/pattadakal-mallikarjuna-kasivisvanatha.jpg)
+  3. [Galaganatha](../public/assets/images/classical/researched/pattadakal-galaganatha.jpg)
+  4. [Burgess’s 1874 plan of Virupaksha](../public/assets/images/classical/researched/pattadakal-burgess-virupaksha-plan.jpg)
+  5. [1881 facsimile of Lokamahadevi’s confirmation of singers’ privileges](../public/assets/images/classical/researched/pattadakal-lokamahadevi-singers-inscription.jpg)
+- [ASI monument overview](https://asi.nic.in/pages/WorldHeritagePattadakal), [1874 survey, Plate XXXIX](https://ignca.gov.in/Asi_data/21523.pdf#page=112) and [1881 inscription facsimile](https://upload.wikimedia.org/wikipedia/commons/8/88/The_Indian_Antiquary_Vol_10.pdf#page=198)
+- **MAP_PLACEHOLDER_PATTADAKAL_CHALUKYA**: Add a sourced modern locator showing Pattadakal on the Malaprabha River in Karnataka, with orientation and a legend. The gallery includes a measured historical plan of Virupaksha.
 - [Watch: Pattadakal](https://whc.unesco.org/en/list/239/video/)
 
 ### Khajuraho: Chandella temples and sculptural programmes
 
 - ID: `khajuraho-chandella`
 - Timeline: 950 CE–1050 CE (approximate topic window).
-- Gallery: [Kandariya Mahadeva Temple](../public/assets/images/classical/researched/khajuraho-kandariya.jpg)
-- **ADD_KHAJURAHO_IDENTIFIED_SCULPTURE**: Add a labelled sculptural panel and a Jain-temple comparison, with exact monument, panel position, dating source, photographer and licence.
+- Gallery order:
+  1. [Kandariya Mahadeva Temple](../public/assets/images/classical/researched/khajuraho-kandariya.jpg)
+  2. [Lakshmana Temple exterior](../public/assets/images/classical/researched/khajuraho-lakshmana-temple.jpg)
+  3. [Ganesha niche on Lakshmana’s south wall](../public/assets/images/classical/researched/khajuraho-lakshmana-ganesha-south-niche.jpg)
+  4. [Parsvanatha Jain Temple](../public/assets/images/classical/researched/khajuraho-parsvanatha-jain-temple.jpg)
+  5. [1892 facsimile of the Lakshmana Temple inscription](../public/assets/images/classical/researched/khajuraho-yashovarman-inscription.jpg)
+- [ASI monument overview](https://asi.nic.in/pages/WorldHeritageKhajuraho), [Lakshmana sculpture and its placement](https://smarthistory.org/lakshmana-temple/) and [Kielhorn’s inscriptions and translation](https://upload.wikimedia.org/wikipedia/commons/d/dc/Epigraphia_Indica_Vol_1_%281892%29.pdf#page=147)
 - **MAP_PLACEHOLDER_KHAJURAHO_CHANDELLA**: Add a sourced location map of Khajuraho, Madhya Pradesh, with modern orientation labels and a legend; do not imply fixed historical borders.
 - [Watch: Khajuraho](https://whc.unesco.org/en/list/240/video/)
 
@@ -138,8 +167,16 @@ The requests below describe remaining evidence, including items for entries that
 
 - ID: `chola-temples`
 - Timeline: 1000 CE–1200 CE (approximate topic window).
-- Gallery: [Shiva as Lord of Dance (Nataraja)](../public/assets/images/classical/met-39328.jpg); [Brihadisvara: a living temple in 2025](../public/assets/images/classical/researched/thanjavur-festival.jpg); [Thanjavur: modern sanctuary-plan illustration](../public/assets/images/classical/researched/thanjavur-temple.jpg)
-- **ADD_CHOLA_INSCRIPTION_AND_PHASED_PLAN**: Add a cited temple inscription and a scaled, phased plan. Identify later additions and distinguish the dates of Thanjavur, Gangaikondacholapuram and Darasuram; do not infer dimensions from the unscaled illustration.
+- Gallery order:
+  1. [Shiva as Lord of Dance (Nataraja)](../public/assets/images/classical/met-39328.jpg)
+  2. [Thanjavur Brihadisvara during Maha Shivaratri in 2025](../public/assets/images/classical/researched/thanjavur-festival.jpg)
+  3. [Thanjavur sanctuary-plan illustration](../public/assets/images/classical/researched/thanjavur-temple.jpg)
+  4. [Brihadisvara at Gangaikondacholapuram](../public/assets/images/classical/researched/chola-gangaikondacholapuram-brihadisvara.jpg)
+  5. [Airavatesvara chariot steps in Darasuram](../public/assets/images/classical/researched/chola-darasuram-airavatesvara-chariot.jpg)
+  6. [Rajaraja’s order to record gifts, 1891 translation](../public/assets/images/classical/researched/chola-thanjavur-rajaraja-gifts-translation.jpg)
+  7. [Modern Swamimalai lost-wax mould](../public/assets/images/classical/researched/chola-swamimalai-lost-wax-mould.jpg)
+- [Thanjavur inscription text and English translation](https://dharmalekha.info/texts/INStfaSIIv02p0i0001) and [UNESCO’s property maps](https://whc.unesco.org/en/list/0250/maps)
+- **ADD_CHOLA_PHASED_PLAN**: Obtain a reuse-cleared, scaled plan of the Thanjavur complex with a legend that distinguishes the core Chola work from later shrines, halls and enclosures. The current sanctuary illustration shows the layout without a scale or phase key.
 - [Listen: the Met's Nataraja audio guide and transcript](https://www.metmuseum.org/art/collection/search/39328)
 - [Watch: Great Living Chola Temples](https://whc.unesco.org/en/list/250/video/)
 

@@ -148,23 +148,23 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     end: 1200,
     civilization: "South Asian monastic networks",
     region: "Bihar, India",
-    people: ["Xuanzang"],
+    people: ["Xuanzang", "Devapala", "Balaputradeva"],
     theme: "Education",
     diagram: "village",
     description:
-      "Nalanda became a major residential monastic and scholastic establishment, linking teaching, debate, patronage and religious life.",
+      "At Nalanda in Bihar, Buddhist monks lived and studied in monasteries built around courtyards. Shrines and stupas stood alongside the residential buildings. The Chinese pilgrim Xuanzang studied at Nalanda in the seventh century.",
     background:
-      "Its surviving buildings accumulated across centuries. Monasteries, shrines and sculpture preserve an institutional landscape rather than a single building called a university.",
+      "Excavations revealed a row of monasteries facing a separate line of stupas and temples. In a typical monastery, a verandah separated the courtyard from the monks' cells. Rebuilding raised floors and altered walls over several centuries. The excavation reports distinguish successive levels, including earlier and later occupation at Monastery 6.",
     consequence:
-      "Students and teachers contributed to international Buddhist intellectual networks. Its organisational example influenced other monastic centres.",
+      "In the ninth century, the Pala ruler Devapala granted five villages at the request of Balaputradeva of Suvarnadvipa, who had established a monastery at Nalanda. The grant supported monks, the copying of Buddhist texts and building repairs. Together with pilgrims' accounts, it shows how travel and patronage sustained Nalanda's ties across Asia.",
     significance:
       "Education depended on institutions and continuing support, as well as celebrated individuals.",
     limits:
-      "400–1200 CE rounds the fifth–thirteenth-century institutional history. Earlier site remains do not establish an equally early university founding.",
-    sources: ["nalanda"],
+      "400–1200 CE is a rounded timeline window. UNESCO dates the institution from the fifth to the thirteenth century. Earlier archaeological remains establish activity at the site before that span, while the visible brickwork includes later building phases and conservation repairs.",
+    sources: ["nalanda", "nalandaExcavations", "nalandaDevapala"],
     related: ["gupta-world"],
     image:
-      "An excavated Nalanda monastery plan with construction phases, scale and publication credit.",
+      "Temple 3, a shrine detail, the passage to Monastery 1's cells, a measured plan of Monastery 6 and Devapala's charter seal.",
   },
   {
     id: "aryabhata-499",
@@ -177,18 +177,24 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     theme: "Science",
     diagram: "oral",
     description:
-      "The Aryabhatiya, composed in 499, set out mathematical procedures and astronomical models in compact Sanskrit verse.",
+      "In the Aryabhatiya, conventionally dated to 499 CE, Aryabhata set out rules for geometry, timekeeping and astronomy in compact Sanskrit verse.",
     background:
-      "Aryabhata worked within established computational traditions. His text treated arithmetic, geometry and trigonometric quantities alongside celestial calculation.",
+      "The work has four sections. The Gitikapada sets out astronomical parameters, and the Ganitapada treats mathematics, including circle measurement. The Kalakriyapada explains time reckoning, while the Golapada treats the celestial sphere, apparent motion and eclipses. Aryabhata explains eclipses through the Moon obscuring the Sun or Earth's shadow falling on the Moon.",
     consequence:
-      "Commentators unpacked the concise verses for later learners. His account of apparent celestial motion included the rotation of Earth, without being a modern heliocentric theory.",
+      "Commentators unpacked the concise verses for later learners. Bhaskara I explained Aryabhata's methods in the seventh century, and the Sanskrit edition shown here pairs the verses with Parameshvara's later commentary. The rotating Earth is one of the text's most debated ideas, especially where the moving-boat analogy and the following verse describe the sky's apparent motion in different terms.",
     significance: "Knowledge travelled through texts, calculation and commentary.",
     limits:
-      "The date is for the composition, not a surviving autograph. Modern imagined portraits are not evidence of Aryabhata's appearance.",
-    sources: ["aryabhata"],
+      "The conventional date of 499 CE comes from an interpretation of the time-reckoning verse III.10, which gives Aryabhata's age and an era count. That date is distinct from the 1874 printing. Earth remains central to the astronomical framework even when its rotation explains apparent daily motion.",
+    sources: [
+      "aryabhata",
+      "aryabhataKern",
+      "aryabhataClark",
+      "aryabhataSanskrit",
+      "aryabhataRotation",
+    ],
     related: ["gupta-world", "brahmagupta-628"],
     image:
-      "A catalogued Aryabhatiya manuscript page with its actual copying date and translation rights.",
+      "Pages from the 1874 Sanskrit edition showing the circumference rule, the boat analogy and the dating verse.",
   },
   {
     id: "tamil-devotion",
@@ -197,22 +203,21 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     end: 1000,
     civilization: "Tamil devotional communities",
     region: "Tamil region, South India",
-    people: ["Andal", "Karaikkal Ammaiyar", "Appar"],
+    people: ["Andal", "Karaikkal Ammaiyar", "Appar", "Sambandar"],
     theme: "Literature",
     diagram: "oral",
     description:
-      "Alvar and Nayanar poets expressed devotion to Vishnu and Shiva in Tamil. Songs linked shrines, travelling devotees and later temple practice.",
+      "Tamil poet-saints made devotion part of everyday speech and song. The Alvars addressed Vishnu, while the Nayanars sang of Shiva. Their hymns linked worshippers to named shrines and to one another.",
     background:
-      "These traditions included women and people of different social backgrounds. Their poetry could question status while participating in changing religious institutions.",
+      "Andal's Tiruppavai speaks in the voices of girls gathering to observe a vow in the Tamil month of Margazhi. Karaikkal Ammaiyar's verses address Shiva. Appar and Sambandar sang at and about particular shrines, and their hymns entered the Tevaram alongside those of Sundarar. The poems bring women and people from varied social backgrounds into the devotional record.",
     consequence:
-      "Later compilations and saint biographies helped sustain communities. Andal and Karaikkal Ammaiyar show the importance of women's voices in this history.",
+      "Collections such as the Nalayira Divya Prabandham and the Tevaram helped transmit the songs. Later temple records show how worship supported trained performers. At Thanjavur, an early eleventh-century inscription records allowances for forty-eight hymn reciters and two drummers.",
     significance: "Vernacular literature helped shape sacred geographies.",
     limits:
-      "The broad window covers composition and compilation; later hagiographies are not precise contemporary biographies.",
-    sources: ["devotion"],
-    locator: "Sections 2.1–2.3",
+      "The 550–1000 CE window covers the early devotional traditions. Individual poems, later collections, accounts of the saints' lives, bronze images and modern recordings belong to different periods. The sources give glimpses of participation across social groups, with limited evidence about access in particular communities.",
+    sources: ["devotion", "tamilTevaram", "tamilThanjavurReciters", "tamilSrivilliputhur"],
     related: ["chola-temples", "indian-devotional-dialogues"],
-    image: "A catalogued hymn manuscript or dated saint sculpture; label the object's later date.",
+    image: "Two catalogued bronzes and a modern photograph of the Srivilliputhur temple tower.",
   },
   {
     id: "bihar-buddha-bronze",
@@ -225,20 +230,25 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     diagram: "stupa",
     people: [],
     description:
-      "A copper-alloy Buddha, attributed probably to Bihar, raises a hand in the gesture of reassurance. The museum dates it to the late sixth or early seventh century.",
+      "A standing copper-alloy Buddha, attributed probably to Bihar, raises a hand in reassurance. X-rays of this late-sixth- to early-seventh-century image show how metal reached the deepest folds of its robe.",
     background:
-      "Casting and finishing created a devotional image with monastic robes and conventional signs of Buddhahood.",
+      "The figure was cast around a core, which left the interior hollow. The Met's conservators used radiographs and three-dimensional imaging to trace channels through the core. Based on casting porosity at the back and the position of these channels, they concluded that the figure was cast horizontally, face down.",
     consequence:
-      "The object offers material evidence for the continuation of Buddhist sculpture after the main Gupta imperial period.",
+      "Gupta-style Buddhist bronzes continued after the main Gupta imperial period. The standing Buddha dated 591 CE offers a contemporary comparison for the raised palm and monastic robe. The inlaid Pala bronze from Kurkihar shows a later tradition of Buddhist metalwork in Bihar.",
     significance:
-      "Object dates and stylistic labels must be distinguished from political chronologies.",
+      "Scientific imaging connects the visible form of a devotional object to decisions made during casting.",
     limits:
-      "550–650 is a rounded display window. The museum qualifies the place of origin as probable; the image is not a portrait or an excavated Nalanda object.",
-    sources: ["biharbronze"],
+      "550–650 CE is the rounded window for the main object. The Met gives Bihar as a probable attribution, and the precise findspot and workshop remain unconfirmed. The technical study concerns particular bronzes, and the Kurkihar comparison dates to the late ninth century.",
+    sources: [
+      "biharbronze",
+      "biharBronzeCasting",
+      "biharBronzeDatedComparison",
+      "biharBronzeKurkihar",
+    ],
     related: ["gupta-world", "nalanda-learning"],
     image:
-      "Add a licensed, dated photograph or catalogue plate for Bihar and Buddhist bronze casting; include the site or findspot, accession if applicable, photographer, source URL and licence.",
-    map: "Add a sourced location map of Probably Bihar, India, with modern orientation labels and a legend; do not imply fixed historical borders.",
+      "Frontal, profile and detail views of Met 69.222, with two catalogued bronze comparisons.",
+    map: "Add a sourced modern regional map identifying Bihar as a probable attribution only. Mark Kurkihar separately for Cleveland 1970.10 and leave Met 69.222 without a findspot pin.",
   },
   {
     id: "ellora-caves",
@@ -251,20 +261,20 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     diagram: "stupa",
     people: [],
     description:
-      "Ellora contains a sequence of Buddhist, Hindu and Jain monasteries and temples cut into basalt cliffs, dating broadly from 600 to 1000 CE.",
+      "Buddhist, Hindu and Jain communities carved worship halls, monasteries and temples into the basalt cliffs at Ellora, Maharashtra.",
     background:
-      "The surviving group includes 34 caves and monuments, requiring sustained planning, excavation and sculptural work.",
+      "Ellora's 34 numbered monuments include the Buddhist worship hall in Cave 10 and the three-storey monastery in Cave 12. At the Hindu Kailasa temple in Cave 16, workers cut away rock around a central mass of basalt to leave a freestanding temple. The Jain Indra Sabha in Cave 32 has a courtyard shrine and a two-storey temple cut into the cliff behind it.",
     consequence:
-      "Their different designs document changing devotional settings and exceptional rock-cut craftsmanship.",
+      "Their designs preserve several ways of shaping the same cliff. A ribbed vault leads worshippers toward a stupa in Cave 10, while courtyards and pillared interiors organise movement through Kailasa and Indra Sabha.",
     significance:
       "Shared geography allows comparison of distinct religious architectural traditions.",
     limits:
-      "The date range covers multiple patrons and phases. Proximity alone cannot prove that relations between all communities were always harmonious.",
-    sources: ["ellora"],
+      "The timeline's 600–1000 CE window is approximate. UNESCO describes a wider span of work, including Jain excavations into the twelfth century. The caves record work by different patrons over several centuries. Their proximity alone cannot establish how the communities interacted.",
+    sources: ["ellora", "elloraCcrt", "elloraCousensPlan"],
     related: ["ajanta-caves", "pallava-mahabalipuram"],
     image:
-      "Add a licensed, dated photograph or catalogue plate for Ellora; include the site or findspot, accession if applicable, photographer, source URL and licence.",
-    map: "Add a sourced location map of Ellora, Maharashtra, with modern orientation labels and a legend; do not imply fixed historical borders.",
+      "Kailasa exterior and courtyard, the Buddhist Caves 10 and 12, the Jain Cave 32 interior, and the 1883 archaeological site plan.",
+    map: "Add a modern regional locator for Ellora, Maharashtra, with a legend. A separate phase-labelled site plan can show broad date ranges and their overlap. The gallery already includes the numbered 1883 survey.",
   },
   {
     id: "pallava-mahabalipuram",
@@ -277,18 +287,19 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     diagram: "town",
     people: [],
     description:
-      "Pallava patrons developed the coastal monuments of Mahabalipuram during the seventh and eighth centuries.",
+      "Pallava patrons at Mahabalipuram, on Tamil Nadu’s Coromandel Coast, commissioned temples and sculpture in the seventh and eighth centuries. Craftspeople cut halls into granite and built shrines from fitted stone blocks.",
     background:
-      "Rock-cut mandapas, monolithic rathas, large reliefs and the Shore Temple demonstrate different approaches to sacred architecture.",
-    consequence: "These monuments preserve an important phase in southern Indian temple design.",
+      "The Archaeological Survey of India associates much of the rock-cut work with Narasimhavarman I, known as Mamalla. The Dharmaraja Ratha in the Five Rathas group was carved from a single rock. At the Mahishasuramardini Mandapa, excavating into an outcrop created a pillared hall with carved panels.",
+    consequence:
+      "Under Rajasimha in the early eighth century, the Shore Temple complex extended Pallava work in structural masonry. It contains two Shiva shrines and a shrine with a reclining Vishnu. Carving out of rock continued alongside structural building.",
     significance:
       "A single site can reveal experiments in form, carving and structural construction.",
     limits:
-      "The window dates the monument group, not the entire Pallava dynasty. A conceptual diagram is not a measured reconstruction.",
-    sources: ["pallava"],
+      "The timeline window describes the principal Pallava building phases. Individual monuments and later additions have their own dates. The coastal setting alone cannot establish specific trade routes or the volume of maritime traffic.",
+    sources: ["pallava", "pallavaAsi", "pallavaCaveSurvey", "pallavaGreatRelief"],
     related: ["tamil-devotion", "pattadakal-chalukya"],
     image:
-      "Add a licensed, dated photograph or catalogue plate for Pallava Mahabalipuram; include the site or findspot, accession if applicable, photographer, source URL and licence.",
+      "Shore Temple, Dharmaraja Ratha, the Mahishasuramardini Mandapa and its Durga panel, and the Great Relief.",
     map: "Add a sourced location map of Mahabalipuram, Tamil Nadu, with modern orientation labels and a legend; do not imply fixed historical borders.",
   },
   {
@@ -302,18 +313,24 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     theme: "Science",
     diagram: "weights",
     description:
-      "Brahmagupta's Brahmasphutasiddhanta gave rules for arithmetic involving zero and negative quantities alongside astronomical calculation.",
+      "In 628 CE, Brahmagupta completed the Brāhmasphuṭasiddhānta, a Sanskrit work on mathematical astronomy. Chapter 18 gives rules for calculating with positive quantities, negative quantities and zero.",
     background:
-      "His work addressed mathematical and astronomical problems within a tradition of competing models and commentary. It built on earlier knowledge while proposing new procedures.",
+      "Brahmagupta used words for wealth and debt to describe positive and negative quantities. Verses 18.30–35 set out rules for addition, subtraction, multiplication and division, followed by squaring and taking roots.",
     consequence:
-      "Indian mathematical texts later informed scholarship in Arabic. Some rules, especially concerning division by zero, differ from modern mathematics.",
-    significance: "Mathematical concepts developed through revision, not one isolated invention.",
+      "The work later reached scholars writing in Arabic. Some of its arithmetic rules are familiar today, such as multiplying by zero to get zero. Its treatment of division by zero differs from ordinary modern arithmetic.",
+    significance:
+      "The verses treat zero as a quantity to calculate with and describe how it behaves alongside positive and negative quantities.",
     limits:
-      "628 dates the work. It should not be described as the invention of every use of zero or as a complete modern number theory.",
-    sources: ["brahmagupta"],
+      "628 CE dates the composition. The gallery shows printed editions from 1817 and 1902. The verses give an early written account of arithmetic with zero. The history of zero as a written numeral is a separate question.",
+    sources: [
+      "brahmagupta",
+      "brahmaguptaSanskrit",
+      "brahmaguptaColebrooke",
+      "brahmaguptaPlofker",
+    ],
     related: ["aryabhata-499"],
     image:
-      "A manuscript folio or modern typeset worked example clearly marked as a teaching transcription.",
+      "Chapter 18 in Sudhākara Dvivedin’s 1902 Sanskrit edition and Henry Thomas Colebrooke’s 1817 English translation.",
   },
   {
     id: "pattadakal-chalukya",
@@ -324,21 +341,21 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     region: "Pattadakal, Karnataka",
     theme: "Architecture",
     diagram: "town",
-    people: ["Lokamahadevi"],
+    people: ["Lokamahadevi", "Trilokamahadevi", "Vikramaditya II"],
     description:
-      "Pattadakal brings together temple forms associated with northern and southern India under Chalukya patronage.",
+      "On the Malaprabha River in present-day Karnataka, the Chalukyas built temples with both tiered southern Dravida towers and curving northern Nagara towers.",
     background:
-      "Queen Lokamahadevi commissioned the Virupaksha Temple around 740 to commemorate her husband’s victory over southern kings.",
+      "Queen Lokamahadevi commissioned Virupaksha, originally called Lokeshvara, around 740 CE to commemorate Vikramaditya II’s victories over the Pallavas. Queen Trilokamahadevi commissioned the neighbouring Mallikarjuna, originally called Trailokeshvara.",
     consequence:
-      "The group preserves Hindu temples and a Jain sanctuary, illustrating varied sacred building traditions.",
+      "The group preserves Hindu temples and a Jain sanctuary. The tiered towers of Virupaksha and Mallikarjuna can be compared with Galaganatha’s curving tower. At Virupaksha, a detached Nandi pavilion stands on the same axis as the hall and Shiva shrine.",
     significance:
-      "Royal women were active patrons whose commissions shaped the surviving landscape.",
+      "The queens’ commissions shaped the temple complex. An Old Kannada inscription also records Lokamahadevi confirming privileges for singers, showing how royal patronage supported people as well as buildings.",
     limits:
-      "This entry focuses on eighth-century patronage within a group with seventh- and eighth-century origins. Dates differ by monument.",
-    sources: ["pattadakal"],
+      "This entry focuses on eighth-century patronage within a group with seventh- and eighth-century origins. Dates differ by monument. The porch inscription records privileges for singers. Evidence for the temple commissions comes from other inscriptions and architectural study.",
+    sources: ["pattadakal", "pattadakalAsi", "pattadakalBurgess", "pattadakalFleet"],
     related: ["pallava-mahabalipuram", "hoysala-temples"],
     image:
-      "Add a licensed, dated photograph or catalogue plate for Pattadakal; include the site or findspot, accession if applicable, photographer, source URL and licence.",
+      "Photographs of Virupaksha, Mallikarjuna beside Kasivisvanatha, and Galaganatha, alongside the 1874 Virupaksha plan and an 1881 inscription facsimile.",
     map: "Add a sourced location map of Pattadakal, Karnataka, with modern orientation labels and a legend; do not imply fixed historical borders.",
   },
   {
@@ -350,21 +367,27 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     region: "Khajuraho, Madhya Pradesh",
     theme: "Art",
     diagram: "town",
-    people: [],
+    people: ["Yashovarman", "Dhanga", "Pahila"],
     description:
-      "Chandella-period Khajuraho developed a major temple landscape, with its peak placed around 950–1050 CE.",
+      "Under the Chandellas, Khajuraho became a major centre of Hindu and Jain temple building. At Lakshmana and Kandariya Mahadeva, tall shrine towers rise above lower halls and carved platforms.",
     background:
-      "Surviving Hindu and Jain temples combine architectural forms with extensive sculptural programmes.",
+      "A Sanskrit inscription dated around 954 CE credits Yashovarman with a temple for Vishnu as Vaikuntha, known today as the Lakshmana Temple. In the Jain temple now called Parsvanatha, an inscription records gifts by Pahila, who was honoured by King Dhanga.",
     consequence:
-      "The remaining monuments provide evidence for religious patronage and highly specialised craft.",
+      "The temples preserve evidence of royal and private patronage. Sculptors used separate parts of the building for different subjects. At Lakshmana, processions and scenes of everyday life appear on the platform, while figures of deities occupy niches and bands higher on the walls.",
     significance:
-      "The ensemble should be understood through architecture, worship and its full range of imagery.",
+      "The placement of the carvings helps explain how worshippers encountered the imagery as they approached the shrine and walked around it.",
     limits:
-      "These dates describe the principal flourishing, not identical construction dates for every temple. Surviving monuments are a partial record.",
-    sources: ["khajuraho"],
+      "The 950–1050 CE window covers the principal period of building. Individual temples, inscriptions and later additions have their own dates. A single sculpture offers only a partial view of a temple’s imagery.",
+    sources: [
+      "khajuraho",
+      "khajurahoAsi",
+      "khajurahoDeva",
+      "khajurahoKielhorn",
+      "khajurahoSethi",
+    ],
     related: ["chola-temples", "hoysala-temples"],
     image:
-      "Add a licensed, dated photograph or catalogue plate for Khajuraho; include the site or findspot, accession if applicable, photographer, source URL and licence.",
+      "Kandariya Mahadeva, Lakshmana Temple and its south-wall Ganesha niche, Parsvanatha, and the Lakshmana inscription facsimile.",
     map: "Add a sourced location map of Khajuraho, Madhya Pradesh, with modern orientation labels and a legend; do not imply fixed historical borders.",
   },
   {
@@ -374,21 +397,23 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     end: 1200,
     civilization: "Chola",
     region: "Tamil Nadu, South India",
-    people: ["Rajaraja I", "Rajendra I", "Rajaraja II"],
+    people: ["Rajaraja I", "Kundavai", "Rajendra I", "Rajaraja II"],
     theme: "Architecture",
     diagram: "pillar",
     description:
-      "Chola patrons sponsored monumental temples and remarkable sculpture. Thanjavur, Gangaikondacholisvaram and Darasuram preserve different building programmes.",
+      "Rajaraja I’s Brihadisvara Temple at Thanjavur was consecrated around 1010 CE. Rajendra I’s Brihadisvara Temple at Gangaikondacholapuram was completed around 1035. Rajaraja II built Airavatesvara at Darasuram in the twelfth century.",
     background:
-      "Royal patronage supported architecture, painting and bronze casting. These complexes also belonged to continuing communities of ritual practice.",
+      "At Thanjavur, an inscription on the central shrine records Rajaraja I’s order to engrave gifts made by himself, his elder sister Kundavai, his queens and other donors. Its lists describe ritual objects, images, ornaments and the weights used to account for them.",
     consequence:
-      "Nataraja images expressed Shiva's cosmic dance in a portable sculptural form. Later generations maintained and modified temple landscapes.",
-    significance: "Art, worship and political patronage were closely connected.",
+      "Copper-alloy images such as Shiva Nataraja gave visible form to worship. Some bronze images could be carried in procession. Later patrons also left marks on the buildings, including the Nayaka-period Subrahmanya shrine at Thanjavur.",
+    significance:
+      "Buildings, inscriptions and bronzes show how patronage sustained worship, skilled work and ritual objects across generations.",
     limits:
-      "1000–1200 CE selects the great temple-building centuries, not the entire Chola dynasty. The gallery bronze dates to the late eleventh century.",
-    sources: ["chola"],
+      "The 1000–1200 CE window covers the major Chola building programmes. Each temple has its own construction history. The Met dates its Nataraja to the late eleventh century and identifies it with Tamil Nadu. Its original temple is unverified.",
+    sources: ["chola", "cholaAsi", "cholaThanjavurGifts", "cholaSwamimalai"],
     related: ["tamil-devotion", "vijayanagara-city"],
-    image: "A Chola Nataraja bronze with actual object date, museum accession and provenance.",
+    image:
+      "A catalogued Nataraja bronze, photographs of the three temple sites, the Thanjavur sanctuary illustration, a published inscription translation and a modern casting mould.",
   },
   {
     id: "rani-ki-vav",
