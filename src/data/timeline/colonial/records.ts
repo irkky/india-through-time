@@ -524,6 +524,7 @@ const rows: Row[] = [
 ];
 
 export type ColonialRecord = Omit<EarlyModernRecord, "sources"> & {
+  image: string;
   sources: (keyof typeof colonialSources)[];
 };
 const links: Record<string, string[]> = {

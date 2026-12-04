@@ -880,6 +880,7 @@ const related: Record<string, string[]> = {
   lockdown: ["republic-vaccination"],
 };
 export const postIndependenceRecords: readonly (Omit<EarlyModernRecord, "sources"> & {
+  image: string;
   sources: string[];
 })[] = rows.map(
   ([

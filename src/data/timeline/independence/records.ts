@@ -516,6 +516,7 @@ const imageSubjects: Record<string, string> = {
   objectives: "The Constituent Assembly debate page for 13 December 1946",
 };
 export const independenceRecords: readonly (Omit<EarlyModernRecord, "sources"> & {
+  image: string;
   sources: string[];
 })[] = rows.map(([key, start, end, title, region, people, description, background, limits]) => ({
   id: `freedom-${key}`,
