@@ -24,8 +24,8 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Akbar: expansion, alliances and imperial consolidation](#akbar-consolidation)               | 1556–1605           |      4 | —      |
 | [Goa, 1556: a printing press enters a manuscript world](#goa-printing)                       | 1556                |      3 | —      |
 | [Second Panipat: Hemu and the contested succession](#panipat-1556)                           | 1556                |      3 | —      |
-| [Garha Katanga: Rani Durgavati resists Mughal conquest](#durgavati-1564)                     | 1564                |      0 | —      |
-| [Talikota: defeat and the relocation of Vijayanagara power](#talikota-1565)                  | 1565                |      1 | —      |
+| [Garha Katanga: Rani Durgavati resists Mughal conquest](#durgavati-1564)                        | 1564                |      2 | —      |
+| [Talikota: defeat and the relocation of Vijayanagara power](#talikota-1565)                   | 1565                |      4 | —      |
 | [Humayun’s tomb: a garden and a dynastic memorial](#humayun-garden-tomb)                     | 1570 (approx.)      |      1 | UNESCO |
 | [The Hamzanama: collaboration in Akbar’s painting workshop](#hamzanama-workshop)             | 1570 (approx.)      |      1 | —      |
 | [Akbar’s court: debate and sulh-i kul](#akbar-religious-dialogue)                            | 1570–1605 (approx.) |      0 | —      |
@@ -372,17 +372,20 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `durgavati-1564`
 - Dates: 1564 CE
 - Region: Central India, present-day Madhya Pradesh
-- Date note: Calendar date or conventional political span. The university biography dates Durgavati’s death to 1564; the NCERT chapter prints 1565 for the attack. This entry follows the former for chronology and the latter for social context. Modern tribal categories should not be projected unchanged onto the past.
+- Date note: The university biography dates Durgavati’s death to 24 June 1564. NCERT gives 1565 for the attack and is used here for social context.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+1. [Asaf Khan battles Durgavati’s forces in the Akbarnama](https://commons.wikimedia.org/wiki/File:Schlacht_gegen_Rani_Durgavati.jpg) — `durgavati-akbarnama-asaf-khan.jpg`. Kesav Kalan and Nar Singh, Victoria and Albert Museum, IS.2:36-1896. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+2. [Madan Mahal Fort at Garha, Jabalpur](https://commons.wikimedia.org/wiki/File:The_Madan_Mahal_Fort_Jabalpur_Madhya_Pradesh_India_DSC_0005.jpg) — `durgavati-madan-mahal-fort.jpg`. Sana Syed Ali, photographed 30 December 2015. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ### Still to add
 
-- `ADD_DURGAVATI_1564_EVIDENCE`: Add a documented regional map or inscription; label modern statues and imagined portraits as commemorative.
+- `ADD_DURGAVATI_REGIONAL_MAP`: A sourced map locating Garha, Narrai and Chauragarh, with uncertainty shown for any reconstructed route or historical boundary.
 
-**Reading guidance:** The existing record preserves a discrepancy in the published chronology. A modern statue cannot resolve it. A dated inscription, regional map and checked translation would be more useful than an invented likeness.
+**Reading guidance** Compare the court’s later portrayal of the battle with a surviving structure tied to Gond rule around Garha. The chronicle places the fighting near Narrai.
 
-**Sources:** [Tribes, Nomads and Settled Communities](https://sathee.iitk.ac.in/ncert-books/class-07/social-science/history-our-past-2/chapter-05-tribes-nomads-and-settled-communites/) · [About Rani Durgavati](https://rdunijbpin.mponline.gov.in/1317/About-Rani-Durgavati)
+**Sources** [Akbarnama, vol. II, ch. LII](https://persian.packhum.org/text/000701022/all) · [V&A folio record](https://collections.vam.ac.uk/item/O9721/asaf-khan-painting-kesav-kalan/) · [National Monuments Authority heritage bye-laws](https://nma.gov.in/showfile.php?lang=1&level=2&lid=1879&ls_id=1535&nma_type=0#page=31) · [Tribes, Nomads and Settled Communities](https://sathee.iitk.ac.in/ncert-books/class-07/social-science/history-our-past-2/chapter-05-tribes-nomads-and-settled-communites/) · [About Rani Durgavati](https://rdunijbpin.mponline.gov.in/1317/About-Rani-Durgavati)
 
 <a id="talikota-1565"></a>
 
@@ -390,22 +393,23 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 
 - ID: `talikota-1565`
 - Dates: 1565 CE
-- Region: Northern Karnataka and the Vijayanagara capital
-- Date note: Calendar date or conventional political span. Do not portray the conflict as an inevitable, permanent division between religious communities.
+- Region: Northern Karnataka, Hampi, and later centres in present-day Andhra Pradesh
+- Date note: The battle took place in January 1565. Chandragiri was a later seat of the court after Penukonda.
 
 ### Available images
 
-- [Stone chariot at the Vittala temple, Hampi](https://commons.wikimedia.org/wiki/File:Iconic_Stone_Chariot_@_Vittala_Temple,_Hampi,_Karnataka.jpg) — `/assets/images/early-modern/researched/vittala-chariot.jpg`
-  - A surviving sacred monument within the Vijayanagara landscape. This modern photograph is not evidence of how the battle of Talikota unfolded or a record of destruction in 1565. The complex developed in multiple phases. Modern photograph: 2016-09-10 15:19:25. Reproduced without further cropping.
-  - Credit: Ram Nagesh Thota / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+1. [Stone chariot at the Vittala temple, Hampi](https://commons.wikimedia.org/wiki/File:Iconic_Stone_Chariot_@_Vittala_Temple,_Hampi,_Karnataka.jpg) — `vittala-chariot.jpg`. Ram Nagesh Thota, 2016. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+2. [The Battle of Talikota in the Ta’rif-i Husain Shahi](https://teluguhistory.org/en/gallery/heras-1927-aravidu-p0268/) — `talikota-heras-1927-plate-vi.webp`. Ahmadnagar court painting reproduced as plate VI in Henry Heras’s 1927 book. [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/).
+3. [Gagan Mahal at Penukonda](https://commons.wikimedia.org/wiki/File:Gagan_Mahal_of_Sri_Krishna_devaraya_,_Andhra_Pradesh.jpg) — `talikota-penukonda-gagan-mahal.jpg`. Nikki 3721, 2019. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+4. [Raja Mahal at Chandragiri](https://commons.wikimedia.org/wiki/File:Chandragiri_Fort_-_Raja_Mahal_(3).jpg) — `talikota-chandragiri-raja-mahal.jpg`. SnapMeUp, 2017. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ### Still to add
 
-- `ADD_TALIKOTA_1565_EVIDENCE`: Add a sourced map separating the battle location, Hampi and later capitals; do not use a later ruin as an image of the battle itself.
+- `ADD_TALIKOTA_REGIONAL_MAP` — A sourced map locating Hampi, Penukonda and Chandragiri, with an approximate area for the battle. Different historical accounts place the fighting in different locations.
 
-**Reading guidance:** Read the surviving Hampi monument alongside the account of defeat and subsequent relocation. Ruins alone cannot prove that every building was destroyed in one episode or that Vijayanagara political life ended everywhere in 1565.
+**Reading guidance** Compare the Ahmadnagar court’s account of the battle with surviving architecture at Hampi and the two later seats of Vijayanagara rule.
 
-**Sources:** [An Imperial Capital: Vijayanagara](https://ncert.nic.in/textbook/pdf/lehs203.pdf) · [Stone chariot at the Vittala temple, Hampi: image record and provenance](https://commons.wikimedia.org/wiki/File:Iconic_Stone_Chariot_@_Vittala_Temple,_Hampi,_Karnataka.jpg)
+**Sources** [NCERT, An Imperial Capital: Vijayanagara](https://ncert.nic.in/textbook/pdf/lehs203.pdf) · [Richard M. Eaton, A History of the Deccan, 1500–1700](https://resources.metmuseum.org/resources/metpublications/pdf/Sultans_of_Deccan_India_1500_1700.pdf#page=24) · [Met catalogue entry for the Ta’rif-i Husain Shahi](https://resources.metmuseum.org/resources/metpublications/pdf/Sultans_of_Deccan_India_1500_1700.pdf#page=73) · [Census of India account of Penukonda](https://censusindia.gov.in/nada/index.php/catalog/30419/download/33600/23237_1961_ANA.pdf#page=165) · [ASI conservation report on Chandragiri](https://ignca.gov.in/Asi_data/21777.pdf#page=85)
 
 <a id="humayun-garden-tomb"></a>
 

@@ -118,6 +118,30 @@ export const earlyModernSources = {
     "https://www.metmuseum.org/exhibitions/listings/2015/deccan-sultans/exhibition-galleries",
   ),
   vijayanagara: ncert("lehs203", "An Imperial Capital: Vijayanagara"),
+  talikotaDeccan: source(
+    "talikota-deccan",
+    "A History of the Deccan, 1500–1700",
+    "Richard M. Eaton / The Metropolitan Museum of Art",
+    "https://resources.metmuseum.org/resources/metpublications/pdf/Sultans_of_Deccan_India_1500_1700.pdf#page=24",
+  ),
+  talikotaChronicle: source(
+    "talikota-chronicle",
+    "Manuscript of the Ta’rif-i Husain Shahi, catalogue no. 8",
+    "The Metropolitan Museum of Art",
+    "https://resources.metmuseum.org/resources/metpublications/pdf/Sultans_of_Deccan_India_1500_1700.pdf#page=73",
+  ),
+  talikotaPenukonda: source(
+    "talikota-penukonda",
+    "Penukonda and Gagan Mahal, Anantapur district survey",
+    "Census of India, 1961",
+    "https://censusindia.gov.in/nada/index.php/catalog/30419/download/33600/23237_1961_ANA.pdf#page=165",
+  ),
+  talikotaChandragiri: source(
+    "talikota-chandragiri",
+    "Conservation report on the royal residences at Chandragiri",
+    "Archaeological Survey of India / Indira Gandhi National Centre for the Arts",
+    "https://ignca.gov.in/Asi_data/21777.pdf#page=85",
+  ),
   krishnaSlab: source(
     "krishna-slab",
     "Krishna temple slab: South Indian Inscriptions IV, no. 254, pp. 44–47",
@@ -473,6 +497,24 @@ export const earlyModernSources = {
     "About Rani Durgavati",
     "Rani Durgavati Vishwavidyalaya, Jabalpur",
     "https://rdunijbpin.mponline.gov.in/1317/About-Rani-Durgavati",
+  ),
+  durgavatiAkbarnama: source(
+    "durgavati-akbarnama",
+    "The Akbarnama, vol. II, ch. LII: the conquest of Garha Katanga",
+    "Abu’l-Fazl, translated by Henry Beveridge / Persian Heritage Foundation",
+    "https://persian.packhum.org/text/000701022/all",
+  ),
+  durgavatiFolio: source(
+    "durgavati-folio",
+    "Asaf Khan in battle with Rani Durgavati’s forces, IS.2:36-1896",
+    "Victoria and Albert Museum",
+    "https://collections.vam.ac.uk/item/O9721/asaf-khan-painting-kesav-kalan/",
+  ),
+  madanMahal: source(
+    "durgavati-madan-mahal",
+    "Madan Mahal protected monument heritage bye-laws",
+    "National Monuments Authority",
+    "https://nma.gov.in/showfile.php?lang=1&level=2&lid=1879&ls_id=1535&nma_type=0#page=31",
   ),
   buxar: source(
     "buxar-coalition",

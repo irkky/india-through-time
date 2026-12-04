@@ -23,7 +23,7 @@ export const earlyModernVisualNotes: Readonly<Record<string, string>> = {
   "goa-printing":
     "Read the Goa imprint at the bottom of Garcia de Orta’s 1563 title page. Compare the Portuguese heading and Tamil type on the 1578 Kollam catechism, then find the Rachol imprint on the 1640 grammar. The linked handwritten Kristapurana offers a comparison with manuscript copying.",
   "talikota-1565":
-    "Read the surviving Hampi monument alongside the account of defeat and subsequent relocation. Ruins alone cannot prove that every building was destroyed in one episode or that Vijayanagara political life ended everywhere in 1565.",
+    "Compare the Hampi stone chariot with the Ahmadnagar court’s illustration of the battle. Then follow the court’s relocation through Gagan Mahal at Penukonda and Raja Mahal at Chandragiri. The later capitals help explain how Vijayanagara rule continued after the sack of Hampi.",
   "humayun-garden-tomb":
     "Look for the relationship between the raised mausoleum and the garden approaches. Modern planting and restored water channels require conservation context. A north arrow and scale are essential before treating an illustration as a measured garden plan.",
   "hamzanama-workshop":
@@ -107,7 +107,7 @@ export const earlyModernVisualNotes: Readonly<Record<string, string>> = {
   "panipat-1556":
     "Compare the crowded fighting in the Melbourne folio with the capture scene in the Chester Beatty folio. Both belong to the Mughal court’s later account of the victory. The archival photograph shows Kalanaur, where Akbar was enthroned months before the battle. Keep this event distinct from the battles of 1526 and 1761.",
   "durgavati-1564":
-    "The existing record preserves a discrepancy in the published chronology. A modern statue cannot resolve it. A dated inscription, regional map and checked translation would be more useful than an invented likeness.",
+    "Compare the Mughal court’s late-sixteenth-century illustration of the battle with the surviving hilltop structure at Madan Mahal. The folio shows how the court remembered the campaign. The fort photograph shows the built landscape of Garha, while the chronicle places the fighting at Narrai.",
   "tarabai-regency":
     "The regency needs dated documentary evidence of authority and campaigns. A portrait made later should be presented as commemoration. Do not assign a fort or palace photograph to Tarabai merely because it is associated with the wider Maratha state.",
 };

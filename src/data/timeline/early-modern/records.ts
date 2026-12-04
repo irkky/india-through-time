@@ -400,24 +400,31 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     start: 1565,
     exact: true,
     civilization: "Vijayanagara and Deccan Sultanates",
-    region: "Northern Karnataka and the Vijayanagara capital",
-    people: ["Rama Raya"],
+    region: "Northern Karnataka, Hampi, and later centres in present-day Andhra Pradesh",
+    people: ["Rama Raya", "Husain Nizam Shah I", "Tirumala Raya", "Sadashiva Raya"],
     theme: "States",
     diagram: "network",
     description:
-      "At Rakshasi-Tangadi, also called Talikota, an alliance of Deccan sultanates defeated Rama Raya’s army in 1565. The capital was subsequently sacked.",
-    background: "Earlier relations included alliances and intervention in succession disputes.",
+      "In January 1565, the sultanates of Ahmadnagar, Bijapur, Golconda and Bidar defeated Vijayanagara’s army at the battle known as Talikota or Rakshasi-Tangadi. Rama Raya was captured and killed. The capital at Hampi was subsequently sacked.",
+    background:
+      "Rama Raya had allied with individual Deccan sultans and intervened in their disputes. Those shifting allegiances preceded the coalition that defeated him.",
     consequence:
-      "Vijayanagara authority continued under the Aravidu rulers from other centres, including Penukonda and Chandragiri.",
-    evidence: "NCERT distinguishes the fate of the capital from the continuation of the dynasty.",
-    significance: "A capital’s destruction need not end a political tradition immediately.",
+      "Tirumala withdrew to Penukonda with King Sadashiva Raya. Vijayanagara rule continued under the Aravidu dynasty, first at Penukonda and later at Chandragiri. Bijapur and Golconda expanded southward after the victory.",
+    evidence:
+      "The illustrated Ta’rif-i Husain Shahi celebrates the victory from the Ahmadnagar court’s perspective. The buildings at Hampi, Penukonda and Chandragiri help distinguish the old capital from the later centres of rule.",
+    significance:
+      "The defeat redistributed power across the Deccan while the Vijayanagara court continued to govern from new centres.",
     limits:
-      "Do not portray the conflict as an inevitable, permanent division between religious communities.",
-    sources: ["vijayanagara"],
-    locator: "Section 2.2: Rakshasi-Tangadi and the Aravidu centres",
+      "The battle dates to 1565. The Aravidu court’s later moves and the buildings shown in the gallery have their own chronologies. Hampi’s surviving buildings reflect several phases of construction and damage.",
+    sources: [
+      "vijayanagara",
+      "talikotaDeccan",
+      "talikotaChronicle",
+      "talikotaPenukonda",
+      "talikotaChandragiri",
+    ],
+    locator: "NCERT section 2.2 and Sultans of Deccan India, catalogue no. 8",
     related: ["vijayanagara-krishnadevaraya", "deccan-sultanate-cultures"],
-    image:
-      "Add a sourced map separating the battle location, Hampi and later capitals; do not use a later ruin as an image of the battle itself.",
   },
   {
     id: "humayun-garden-tomb",
@@ -1569,22 +1576,20 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     theme: "States",
     diagram: "town",
     description:
-      "Rani Durgavati resisted a Mughal invasion of Garha Katanga in 1564. She died during the conflict, followed by further resistance under Bir Narain.",
+      "In 1564, Rani Durgavati led the defence of Garha Katanga against Asaf Khan, a Mughal commander under Akbar. She died during the fighting near Narrai. Her son Bir Narain continued the resistance at Chauragarh.",
     background:
-      "Gond political organisation developed through layered local authority and expanding kingdoms. Durgavati had ruled on behalf of her young son.",
+      "After Dalpat Shah’s death, Durgavati governed for her young son, Bir Narain. The Akbarnama describes Garha Katanga as a kingdom of forts, towns and villages with several local rulers.",
     consequence:
-      "Conquest altered regional power but did not erase Gond society or all local ruling lineages.",
+      "Asaf Khan took Chauragarh after Durgavati’s death. The conquest shifted political power in the region, where Gond ruling lineages continued.",
     evidence:
-      "The NCERT account connects political change with social organisation, rather than presenting forest and tribal communities as outside history.",
+      "Abu’l-Fazl’s court chronicle places the fighting near a narrow ravine between the Gaur and Narmada rivers. Read it alongside NCERT’s discussion of Gond society and the surviving monuments around Garha.",
     significance:
       "Central Indian kingdoms were active participants in the politics of empire and resistance.",
     limits:
-      "The university biography dates Durgavati’s death to 1564; the NCERT chapter prints 1565 for the attack. This entry follows the former for chronology and the latter for social context. Modern tribal categories should not be projected unchanged onto the past.",
-    sources: ["gond", "durgavatiDate"],
-    locator: "A Closer Look: the Gonds; university biography, death date (24 June 1564)",
+      "The university biography dates Durgavati’s death to 24 June 1564. NCERT gives 1565 for the attack and is used here for social context. The illustrated folio was made decades after the fighting for Akbar’s court. The chronicle’s troop and village totals are reported figures.",
+    sources: ["durgavatiAkbarnama", "durgavatiDate", "gond", "durgavatiFolio", "madanMahal"],
+    locator: "Akbarnama, book II, chapter LII; university biography, 24 June 1564",
     related: ["akbar-consolidation", "regional-successor-states"],
-    image:
-      "Add a documented regional map or inscription; label modern statues and imagined portraits as commemorative.",
   },
   {
     id: "tarabai-regency",
