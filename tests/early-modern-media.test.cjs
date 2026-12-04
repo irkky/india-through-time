@@ -9,11 +9,11 @@ const { earlyModernGalleries } = require("../src/data/scenes/early-modern-galler
 const { earlyModernExhibitPresentations } = require("../src/data/scenes/early-modern-exhibits.ts");
 
 test("Early modern media downloads are complete, credited and assigned to valid scenes", () => {
-  assert.equal(manifest.length, 28);
-  assert.equal(Object.keys(earlyModernGalleries).length, 33);
+  assert.equal(manifest.length, 35);
+  assert.equal(Object.keys(earlyModernGalleries).length, 34);
   assert.equal(
     new Set(Object.values(earlyModernGalleries).flatMap((g) => g.map((i) => i.src))).size,
-    33,
+    40,
   );
   for (const item of manifest) {
     const bytes = fs.readFileSync(`public${item.src}`);
@@ -58,8 +58,36 @@ test("Early modern evidence preserves chronology, later-image dates and specific
     4,
   );
   for (const event of earlyModernEvents) {
-    assert.equal(event.imageNeeds.length, 1);
-    assert.match(event.imageNeeds[0].tag, /^ADD_[A-Z0-9_]+_EVIDENCE$/);
+    if (event.id === "calicut-1498") {
+      assert.deepEqual(event.imageNeeds, []);
+      assert.ok(event.contentNeeds.some((need) => need.tag === "MAP_PLACEHOLDER_CALICUT_1498"));
+      assert.deepEqual(
+        earlyModernGalleries[event.id].map((image) => image.src),
+        [
+          "calicut-cantino-malabar-1502.jpg",
+          "calicut-abd-al-razzaq-1857.jpg",
+          "calicut-voyage-journal-1898.jpg",
+          "calicut-kappad-beach-2017.jpg",
+        ].map((name) => `/assets/images/early-modern/researched/${name}`),
+      );
+    } else if (event.id === "deccan-sultanate-cultures") {
+      assert.deepEqual(event.imageNeeds, []);
+      assert.ok(
+        event.contentNeeds.some((need) => need.tag === "MAP_PLACEHOLDER_DECCAN_SULTANATE_CULTURES"),
+      );
+      assert.deepEqual(
+        earlyModernGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "gol-gumbaz.jpg",
+          "deccan-solanki-raga-met-1972-285-1.jpg",
+          "deccan-golconda-kalamkari-rumal-met-28-159-2.jpg",
+          "deccan-bidar-bidri-basin-cma-2020-205.jpg",
+        ],
+      );
+    } else {
+      assert.equal(event.imageNeeds.length, 1);
+      assert.match(event.imageNeeds[0].tag, /^ADD_[A-Z0-9_]+_EVIDENCE$/);
+    }
     assert.ok(event.details.some((detail) => detail.title === "Explore the visual evidence"));
     assert.equal(new Set(event.sources.map((source) => source.id)).size, event.sources.length);
     for (const detail of event.details)

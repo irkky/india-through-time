@@ -22,7 +22,7 @@ export interface EarlyModernRecord {
   sources: (keyof typeof earlyModernSources)[];
   locator: string;
   related: string[];
-  image: string;
+  image?: string;
   map?: string;
   research?: string;
 }
@@ -36,24 +36,28 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     exact: true,
     civilization: "Malabar trading communities",
     region: "Kozhikode (Calicut), Kerala",
-    people: ["Vasco da Gama"],
+    people: ["Vasco da Gama", "Zamorin (Samutiri) of Calicut", "Abd al-Razzaq Samarqandi"],
     theme: "Trade",
     diagram: "network",
     description:
-      "Vasco da Gama reached Calicut by sea in 1498. His arrival brought Portuguese merchants into an Indian Ocean trading system that already connected Indian producers and ports with distant markets.",
+      "Vasco da Gama's fleet anchored off the Malabar coast near Calicut in May 1498 after rounding the Cape of Good Hope and crossing from Malindi. The Portuguese sought access to the spice trade and met Calicut's ruler, the Zamorin (Samutiri).",
     background:
-      "Indian cloth was already traded across Asia and beyond; European arrival did not create these networks.",
-    consequence: "Later European companies competed for access to Indian goods and customers.",
+      "Calicut was a major market for Malabar pepper and ginger and redistributed goods from elsewhere in Asia. Mappila and overseas Muslim merchants helped connect Malabar to other ports, and Indian textiles already circulated widely. Writing about his visit in the 1440s, Abd al-Razzaq describes resident Muslim communities, visiting ships and customs officers who guarded goods pending sale.",
+    consequence:
+      "The voyage established a sea connection between Portugal and India via the Cape. Calicut remained in the hands of its own rulers. In subsequent decades Portuguese attempts to control the pepper trade met resistance from Calicut. The capture of Goa in 1510 was a separate development, and later European companies also competed for Indian goods and customers.",
     evidence:
-      "Textile collections document products made for different markets, not a single export style.",
-    significance: "Begin with Indian ports, merchants and makers as active participants.",
-    limits: "1498 dates the arrival, not the beginning of Indian overseas trade or British rule.",
-    sources: ["ports"],
-    locator: "Trade and international markets",
-    related: ["goa-1510", "textile-workshops"],
-    image:
-      "Add a licensed historical map of Calicut or a documented port artefact; label later maps with their production date.",
-    map: "Map Malabar ports and established Indian Ocean connections; mark routes as schematic rather than exact voyages.",
+      "Compare Abd al-Razzaq's account of customs and shipping with the anonymous Portuguese journal's description of the fleet's anchorage and early encounters. Each witness wrote from a different position. Textile collections provide a wider record of goods made for different markets.",
+    significance:
+      "The newcomers had to negotiate in a port already shaped by the Zamorin, Malabar producers and merchants who traded across the Indian Ocean.",
+    limits:
+      "The voyage journal dates the fleet's anchorage near Calicut to 20 May 1498. That date alone cannot establish an exact place of disembarkation. Indian Ocean commerce was centuries older, and the timeline treats later colonial rule separately.",
+    scope:
+      "1498 CE dates the first Portuguese expedition's arrival off Calicut. The evidence includes a 1440s visit, a 1502 chart and a modern coastal photograph.",
+    sources: ["calicutPort", "calicutRazzaq", "calicutVoyage", "calicutPrange", "ports"],
+    locator:
+      "Calicut's commerce and government, Abd al-Razzaq pp. 13–14, voyage journal pp. 47–49 and the Calicut audiences",
+    related: ["ibn-battuta-india", "goa-1510", "textile-workshops"],
+    map: "Add a sourced schematic of Malabar ports and established links to Gujarat, the Red Sea and East Africa. Label routes as approximate connections and distinguish them from the 1497–1499 voyage.",
   },
   {
     id: "deccan-sultanate-cultures",
@@ -61,27 +65,32 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     start: 1500,
     end: 1687,
     civilization: "Deccan Sultanates",
-    region: "Ahmadnagar, Bijapur, Bidar and Golconda",
-    people: [],
+    region: "Ahmadnagar, Berar, Bijapur, Bidar and Golconda",
+    people: ["Chand Bibi", "Malik Ambar", "Muhammad Adil Shah of Bijapur"],
     theme: "Culture",
     diagram: "town",
     description:
-      "The Deccan sultanates supported distinctive traditions of painting, metalwork and textiles while competing with neighbouring states and, later, Mughal expansion.",
+      "As Bahmani power fragmented, five sultanates emerged across the Deccan: Ahmadnagar, Berar, Bijapur, Bidar and Golconda. They competed for territory and revenue while supporting workshops in painting, metalwork and textiles.",
     background:
-      "Indian and Persian artists, African elites and commercial contacts contributed to these courtly societies. Their histories cannot be reduced to a southern extension of the Mughal court.",
+      "Indian and Persian artists, African-born elites such as Ahmadnagar's Malik Ambar, and merchants with overseas connections helped shape these courts. Some sultanates formed a coalition against Vijayanagara at Talikota in 1565. Alliances changed, and Ahmadnagar absorbed neighbouring Berar in 1574.",
     consequence:
-      "Mughal conquest altered political patronage, but regional artistic traditions continued to circulate.",
+      "Bijapur took over Bidar in the early seventeenth century. The Mughals annexed Bijapur in 1686 and Golconda in 1687. These conquests changed who controlled land and commissioned work. Deccani techniques and styles continued under later patrons.",
     evidence:
-      "Compare works attributed to particular courts, materials and workshops rather than treating all Deccani objects as interchangeable.",
-    significance: "Regional courts were important centres of invention and exchange.",
+      "Read a painted ragamala folio alongside bidri metalwork and kalamkari cloth. A folio can turn a musical mode into a visual scene, a basin shows how artisans hammered bright inlays into a dark alloy, and painted cotton records the use of mordants and dye resists. Architectural evidence at Gol Gumbaz adds the scale of Bijapur's royal patronage.",
+    significance:
+      "These courts were centres of artistic invention. Painters, metalworkers and textile makers combined regional techniques with forms and ideas that travelled between courts and across the Indian Ocean.",
     limits:
-      "1500–1687 is a chapter window, not the shared lifespan of every sultanate. Political boundaries and patronage changed repeatedly.",
-    sources: ["deccan"],
-    locator: "Exhibition historical overview and media traditions",
-    related: ["vijayanagara-krishnadevaraya", "chand-bibi-defence", "deccan-annexations"],
-    image:
-      "Add a securely attributed Deccani metalwork object or architectural photograph with court, date, accession and licence.",
-    map: "Show separately dated Deccan states; do not turn their changing alliances into fixed religious blocs.",
+      "1500–1687 is an approximate topic window. The five states emerged and fell at different times. Museum attributions to Ahmadnagar and Golconda carry degrees of uncertainty, and identifying a place of manufacture cannot establish who commissioned an object.",
+    sources: ["deccan", "deccanHistory", "deccanCourtArts"],
+    locator: "Exhibition galleries and the catalogue essay ‘A History of the Deccan, 1500–1700’",
+    related: [
+      "vijayanagara-krishnadevaraya",
+      "talikota-1565",
+      "chand-bibi-defence",
+      "malik-ambar",
+      "deccan-annexations",
+    ],
+    map: "Add a sourced map locating the five Deccan courts. If showing borders, use dated snapshots with approximate boundaries and explain changing alliances in the legend.",
   },
   {
     id: "vijayanagara-krishnadevaraya",

@@ -117,9 +117,9 @@ const leads: Readonly<Record<string, string>> = {
   "indian-devotional-dialogues":
     "Bhakti and Sufi communities developed distinct devotional traditions that sometimes interacted.",
   "calicut-1498":
-    "Vasco da Gama reached Calicut in 1498, bringing Portuguese merchants into an established Indian Ocean trading system.",
+    "Vasco da Gama's fleet reached Calicut in 1498 and sought access to a spice trade already organised by Malabar's rulers and merchants.",
   "deccan-sultanate-cultures":
-    "The Deccan sultanates supported distinctive traditions of painting, metalwork and textile production.",
+    "Five sultanates emerged from the Bahmani realm and patronised painters, metalworkers, weavers and builders across the Deccan.",
   "goa-1510":
     "Portuguese forces conquered Goa in 1510 and made it a base for maritime trade and government.",
   "sur-currency":

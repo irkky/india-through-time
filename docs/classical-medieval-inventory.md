@@ -1,10 +1,10 @@
 # Classical & Medieval India: evidence and media inventory
 
-Reviewed **29 October 2026**, with Sections 56, 57 and 59–61 updated **3 December 2026** and Sections 62–70 updated **4 December 2026**. **22 entries, 90 detailed reading sections, 75 local images across 21 galleries, nine external video guides and one museum audio/transcript link.** The original two museum photographs are retained. The researched manifest contains 73 additions.
+Reviewed **29 October 2026**, with Sections 56, 57 and 59–61 updated **3 December 2026** and Sections 62–78 updated **4 December 2026**. **22 entries, 97 detailed reading sections, 106 local images across 22 galleries, nine external video guides and one museum audio/transcript link.** The original two museum photographs are retained. The researched manifest contains 104 additions.
 
 ## How to contribute
 
-The requests below describe remaining evidence, including items for entries that already have galleries. Aryabhata's and Brahmagupta's folio requests are recorded in this inventory. Ibn Battuta retains an on-page placeholder. Map requests are listed separately.
+The requests below describe remaining evidence, including items for entries that already have galleries. The folio requests for Aryabhata and Brahmagupta and the itinerary request for Ibn Battuta are recorded here. Map requests are listed separately.
 
 - Add the requested file with creator, source URL, reuse licence, object/monument date and photograph/copy date.
 - Register additions in `docs/classical-researched-media-manifest.json`; `src/data/scenes/classical-galleries.ts` builds the galleries from it. Keep SHA-256 values in sync with the files.
@@ -184,31 +184,55 @@ The requests below describe remaining evidence, including items for entries that
 
 - ID: `rani-ki-vav`
 - Timeline: 1000 CE–1099 CE (approximate topic window).
-- Gallery: [Rani-ki-Vav: descending architecture](../public/assets/images/classical/researched/rani-ki-vav.jpg)
-- **ADD_RANI_KI_VAV_MEASURED_SECTION**: Add a rights-cleared longitudinal section with scale, orientation, tank and shaft labels, source and conservation phases. Mark any reconstructed or inferred historic water levels.
+- Gallery order:
+  1. [Descending architecture](../public/assets/images/classical/researched/rani-ki-vav.jpg)
+  2. [Pillared galleries from the fourth level](../public/assets/images/classical/researched/rani-ki-vav-fourth-level.jpg)
+  3. [Western well shaft](../public/assets/images/classical/researched/rani-ki-vav-western-well-shaft.jpg)
+  4. [Varaha and the earth goddess](../public/assets/images/classical/researched/rani-ki-vav-varaha-relief.jpg)
+  5. [Vamana between carved figures](../public/assets/images/classical/researched/rani-ki-vav-vamana-niche.jpg)
+- [Explore the documented stepwell in 3D](https://www.cyark.org/projects/rani-ki-vav/3D-Explorer)
+- **ADD_RANI_KI_VAV_MEASURED_SECTION**: Obtain a reuse-cleared longitudinal section with scale, orientation, tank and shaft labels, source and conservation phases. Label any water levels that are inferred or reconstructed. The ASI condition-mapping drawings in the [UNESCO nomination materials](https://whc.unesco.org/en/list/922/documents) are a research lead.
 - **MAP_PLACEHOLDER_RANI_KI_VAV**: Add a sourced location map of Patan, Gujarat, with modern orientation labels and a legend; do not imply fixed historical borders.
 
 ### Hoysala Karnataka: temples and named artisans
 
 - ID: `hoysala-temples`
 - Timeline: 1100 CE–1299 CE (approximate topic window).
-- Gallery: [Hoysaleswara Temple, Halebidu](../public/assets/images/classical/researched/hoysaleswara.jpg)
-- **ADD_HOYSALA_ARTISAN_SIGNATURE**: Add a documented artisan signature with a readable image and translation, plus labelled comparisons from Belur and Somanathapura. Keep dates and dedications specific to each temple.
-- **MAP_PLACEHOLDER_HOYSALA_TEMPLES**: Add a sourced location map of Belur, Halebidu and Somanathapura, Karnataka, with modern orientation labels and a legend; do not imply fixed historical borders.
+- Gallery order:
+  1. [Hoysaleswara Temple, Halebidu](../public/assets/images/classical/researched/hoysaleswara.jpg)
+  2. [Channakeshava Temple hall, Belur](../public/assets/images/classical/researched/hoysala-belur-channakeshava.jpg)
+  3. [Three-shrine Keshava Temple, Somanathapura](../public/assets/images/classical/researched/hoysala-somanathapura-keshava.jpg)
+  4. [Inscribed friezes, Somanathapura](../public/assets/images/classical/researched/hoysala-somanathapura-inscribed-friezes.jpg)
+  5. [Archival Plate XIX: sculptures attributed to Chaudeya, Mallitamma and Yalamasaya](../public/assets/images/classical/researched/hoysala-somanathapura-signed-images-plate-xix.jpg)
+- [ICOMOS temple histories](https://whc.unesco.org/document/205738#page=3), [Narasimhachar’s discussion of the sculptors, pp. 5–6](https://upload.wikimedia.org/wikipedia/commons/b/b2/The_Kesava_Temple_At_Somanathapur_Vol._2.pdf#page=25) and [Plate XIX](https://upload.wikimedia.org/wikipedia/commons/b/b2/The_Kesava_Temple_At_Somanathapur_Vol._2.pdf#page=67).
+- **ADD_HOYSALA_ARTISAN_SIGNATURE** (optional research): Add a published transcription tied to the exact photographed frieze that the photographer reads as Bhameya, or obtain a reuse-cleared close-up of a signed pedestal matched to a published edition. Plate XIX documents specific attributions, although its scan is too dark to read the stone lettering reliably.
+- **MAP_PLACEHOLDER_HOYSALA_TEMPLES**: Add a sourced modern locator for Belur, Halebidu and Somanathapura with a legend and orientation. Use the official component coordinates as a reference. [UNESCO component maps](https://whc.unesco.org/en/list/1670/maps/)
 
 ### Bhakti and Sufi communities: poetry and practice
 
 - ID: `indian-devotional-dialogues`
 - Timeline: 1200 CE–1500 CE (approximate topic window).
-- Gallery: [Nizamuddin Dargah in modern Delhi](../public/assets/images/classical/researched/nizamuddin-shrine.jpg)
-- **ADD_KABIR_TEXT_AND_PERFORMANCE**: Add an identified Kabir composition with collection and textual witness, translation credit and a permitted performance recording. Also add a phased Nizamuddin plan if illustrating medieval architecture.
+- Gallery order:
+  1. [Nizamuddin Dargah in modern Delhi](../public/assets/images/classical/researched/nizamuddin-shrine.jpg)
+  2. [Nizamuddin Auliya with three attendants, Smithsonian S1986.122.1](../public/assets/images/classical/researched/nizamuddin-khamsa-folio.jpg)
+  3. [Woven-cloth song in the 1928 Kabir Granthavali introduction](../public/assets/images/classical/researched/kabir-granthavali-woven-cloth.jpg)
+  4. [Qawwali at Nizamuddin Dargah in 2016](../public/assets/images/classical/researched/nizamuddin-dargah-qawwali.jpg)
+- The reading compares the verse quoted on [scan page 63](https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0%3A%E0%A4%95%E0%A4%AC%E0%A5%80%E0%A4%B0_%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%82%E0%A4%A5%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80.djvu/%E0%A5%AC%E0%A5%A9) with [Prahlad Singh Tipanya’s performance](https://www.youtube.com/watch?v=Bte_-QW_WkI) and [Linda Hess’s translation of the sung version](https://ajabshahar.com/songs/details/58/Chaadar-Jheeni-Rang-Jheeni%26title%3DChaadar-Jheeni-Rang-Jheeni). The performance and translation are linked at their publisher.
+- **ADD_NIZAMUDDIN_PHASED_PLAN** (optional research): Add a reuse-cleared plan with a date key distinguishing the shrine, mosque and later additions. Start with the [official monument record](https://nmma.nic.in/nmma/builtDetail.do?refId=11700&state=07).
 
 ### Delhi’s Qutb complex: building and rebuilding power
 
 - ID: `qutb-complex`
 - Timeline: 1200 CE–1311 CE (approximate topic window).
-- Gallery: [Qutb Minar and Alai Darwaza](../public/assets/images/classical/researched/qutb-alai.jpg)
-- **ADD_QUTB_INSCRIPTION_AND_PHASE_KEY**: Add a dated inscription close-up with transcription and a plan distinguishing the mosque, tower, Alai Darwaza and later structures. Identify reused material and later restoration separately.
+- Gallery order:
+  1. [Qutb Minar and Alai Darwaza](../public/assets/images/classical/researched/qutb-alai.jpg)
+  2. [Quwwat-ul-Islam mosque courtyard and prayer screen](../public/assets/images/classical/researched/qutb-quwwat-ul-islam-courtyard.jpg)
+  3. [ASI phased key plan, drawn 1921 and published 1926](../public/assets/images/classical/researched/qutb-asi-phased-plan-1921.jpg)
+  4. [Alai Darwaza eastern entrance, published inscription text](../public/assets/images/classical/researched/qutb-alai-darwaza-eastern-inscription.jpg)
+  5. [Unfinished Alai Minar and the older Qutb Minar](../public/assets/images/classical/researched/qutb-unfinished-alai-minar.jpg)
+- Use [ASI Plate I](https://upload.wikimedia.org/wikipedia/commons/d/d5/Memoirs_of_the_archaeological_survey_of_India_no.22.pdf#page=70) for the site phases and [Husain’s catalogue, p. 97, no. 7](https://upload.wikimedia.org/wikipedia/commons/8/8d/Memoirs_of_the_archaeological_survey_of_India_no.47.pdf#page=106) for the dated eastern inscription. The published text records 15 Shawwal 710 AH (1311 CE).
+- **ADD_QUTB_EASTERN_INSCRIPTION_STONE_DETAIL** (optional research): Add a reuse-cleared photograph of the dated eastern archway inscription in situ, with enough surrounding stonework to match its position against Husain’s catalogue and the published text.
+- **MAP_PLACEHOLDER_QUTB_COMPLEX**: Add a modern locator showing Mehrauli within Delhi. The ASI plan already covers the layout within the complex.
 - **MAP_PLACEHOLDER_QUTB_COMPLEX**: Add a sourced location map of Mehrauli, Delhi, with modern orientation labels and a legend; do not imply fixed historical borders.
 - [Watch: Qutb Minar and its Monuments](https://whc.unesco.org/en/list/233/video/)
 
@@ -216,33 +240,58 @@ The requests below describe remaining evidence, including items for entries that
 
 - ID: `konark-sun-temple`
 - Timeline: 1200 CE–1299 CE (approximate topic window).
-- Gallery: [Konark: a carved chariot wheel](../public/assets/images/classical/researched/konark-wheel.jpg); [Konark: wheel-hub detail](../public/assets/images/classical/researched/konark-detail.jpg)
-- **ADD_KONARK_DOCUMENTED_SITE_PLAN**: Add a scaled plan or archaeological reconstruction that clearly distinguishes surviving and lost structures, with a phase key. Identify the exact wheel if adding an astronomical interpretation.
-- **MAP_PLACEHOLDER_KONARK_SUN_TEMPLE**: Add a sourced location map of Konark, Odisha, with modern orientation labels and a legend; do not imply fixed historical borders.
+- Gallery order:
+  1. [Carved chariot wheel](../public/assets/images/classical/researched/konark-wheel.jpg)
+  2. [Wheel-hub detail from a separate photograph](../public/assets/images/classical/researched/konark-detail.jpg)
+  3. [Audience hall viewed from the dance pavilion](../public/assets/images/classical/researched/konark-jagamohana-from-dance-hall.jpg)
+  4. [Surya in the south niche](../public/assets/images/classical/researched/konark-surya-south-niche.jpg)
+  5. [Bishan Swarup’s scaled ground plan, 1910](../public/assets/images/classical/researched/konark-swarup-ground-plan-1910.jpg)
+  6. [Watercolour of Konark from the north, 1820](../public/assets/images/classical/researched/konark-north-view-watercolour-1820.jpg)
+- Compare [Swarup’s 1910 ground plan](https://ignca.gov.in/Asi_data/8428.pdf#page=116) with the dated north view and [ASI’s description of surviving structures](https://asi.nic.in/pages/WorldHeritageKonarak).
+- **ADD_KONARK_CURRENT_CONDITION_PLAN** (optional research): Add a current, reuse-cleared condition plan with a key for standing masonry, lost fabric, and documented repairs. Plate II records the compound’s footprint in an earlier survey.
+- **MAP_PLACEHOLDER_KONARK_SUN_TEMPLE**: Add a sourced modern locator showing Konark, coastal Odisha and the Bay of Bengal, with orientation and a legend. [UNESCO property maps](https://whc.unesco.org/en/list/0246/maps/)
 - [Watch: Sun Temple, Konark](https://whc.unesco.org/en/list/246/video/)
 
 ### Delhi Sultanate: power and a growing money economy
 
 - ID: `delhi-sultanate`
 - Timeline: 1206 CE–1500 CE (approximate topic window).
-- Gallery: [Coin attributed to Muhammad bin Tughluq](../public/assets/images/classical/researched/tughluq-coin.jpg)
-- **ADD_CATALOGUED_SULTANATE_TANKA**: Add a museum or published tanka with accession, ruler, mint, issue year, metal, weight and both faces. The existing attributed photograph does not fulfil this catalogue-level requirement.
+- Gallery order:
+  1. [Coin attributed to Muhammad bin Tughluq, private collection](../public/assets/images/classical/researched/tughluq-coin.jpg)
+  2. [Iltutmish’s silver tanka, catalogue no. 36](../public/assets/images/classical/researched/delhi-iltutmish-silver-tanka-bmc36.jpg)
+  3. [Alauddin Khalji’s Delhi silver tanka, no. 164](../public/assets/images/classical/researched/delhi-alauddin-khalji-silver-tanka-bmc164.jpg)
+  4. [Muhammad bin Tughluq’s Delhi token tanka, no. 301](../public/assets/images/classical/researched/delhi-muhammad-tughluq-token-bmc301.jpg)
+  5. [Bahlul Lodi’s small Delhi issue, no. 483](../public/assets/images/classical/researched/delhi-bahlul-lodi-base-metal-coin-bmc483.jpg)
+- The four additions come from the 1884 British Museum catalogue. Read the corresponding entries on [p. 13, no. 36](https://upload.wikimedia.org/wikipedia/commons/8/82/Catalogue_of_Indian_Coins_in_the_British_Museum_-_Sult%C3%A1ns_of_Dehl%C3%AD_%281884%29.pdf#page=63), [p. 39, no. 164](https://upload.wikimedia.org/wikipedia/commons/8/82/Catalogue_of_Indian_Coins_in_the_British_Museum_-_Sult%C3%A1ns_of_Dehl%C3%AD_%281884%29.pdf#page=89), [p. 63, no. 301](https://upload.wikimedia.org/wikipedia/commons/8/82/Catalogue_of_Indian_Coins_in_the_British_Museum_-_Sult%C3%A1ns_of_Dehl%C3%AD_%281884%29.pdf#page=113) and [p. 99, no. 483](https://upload.wikimedia.org/wikipedia/commons/8/82/Catalogue_of_Indian_Coins_in_the_British_Museum_-_Sult%C3%A1ns_of_Dehl%C3%AD_%281884%29.pdf#page=149). The [Smithsonian gold coin S1999.18](https://asia-archive.si.edu/object/S1999.18/) remains a linked comparison.
+- **ADD_DELHI_TOKEN_METAL_AND_WEIGHT** (optional research): Find a modern museum or analytical record tied to the pictured token or add a separately catalogued token with a measured weight and alloy. The 1884 entry places no. 301 in the copper and brass series without a specimen-specific weight or alloy.
+- **MAP_PLACEHOLDER_DELHI_SULTANATE**: Add separately dated maps for selected rulers with a legend distinguishing direct rule, tributary claims and uncertain boundaries.
 - **MAP_PLACEHOLDER_DELHI_SULTANATE**: Delhi Sultanate extent under separately dated rulers; distinguish tributary claims from direct control.
 
 ### Ibn Battuta: travelling through connected societies
 
 - ID: `ibn-battuta-india`
 - Timeline: 1333 CE–1347 CE (approximate topic window).
-- Gallery: Reserved; no historical image substituted.
-- **ADD_RIHLA_FOLIO_AND_ANNOTATED_ROUTE**: Add a licensed Rihla folio with shelfmark and copy date, or a referenced route map with visited/reported/uncertain places distinguished. Cite the edition and pages used for the South Asian journey.
+- Gallery order:
+  1. [Opening of the Rihla’s second part, BnF Arabe 2291 (1356)](../public/assets/images/classical/researched/ibn-battuta-rihla-bnf-arabe-2291.jpg)
+  2. [Locator for selected places from Delhi to the Malabar coast](../public/assets/images/classical/researched/ibn-battuta-delhi-malabar-places.jpg)
+  3. [Relay post, vol. III, p. 96 (1855)](../public/assets/images/classical/researched/ibn-battuta-relay-post-rihla-1855.jpg)
+  4. [Calicut and its merchants, vol. IV, p. 89 (1858)](../public/assets/images/classical/researched/ibn-battuta-calicut-rihla-1858.jpg)
+- Compare the [BnF witness](https://gallica.bnf.fr/ark:/12148/btv1b52521475z/f8.item) with [the relay-post transcription](https://fr.wikisource.org/wiki/Page:Ibn_Battuta_-_Voyages_-_Traduction_Sanguinetti_-_Volume_3.djvu/134) and [the Calicut transcription](https://fr.wikisource.org/wiki/Page:Ibn_Battuta_-_Voyages_-_Traduction_Sanguinetti_-_Volume_4.djvu/99). The locator uses modern Natural Earth geography and selected place identifications discussed by [Tamara I. Sears](https://doi.org/10.3998/ars.13441566.0045.003).
+- **ADD_IBN_BATTUTA_ANNOTATED_ITINERARY** (optional research): Add a detailed route keyed to exact chapters and pages. Give places mentioned second-hand and uncertain place identifications their own symbols, and mark reconstructed links between places. The gallery locator covers six places described as visited.
 - [Read: Ibn Battuta on cities and communication](https://sathee.iitk.ac.in/sathee-cuet/student-corner/ncert-books/class-12/themes-in-indian-history/chapter-05-through-the-eyes-of-travellers-perceptions-of-society/)
 
 ### Vijayanagara: capital and sacred landscape
 
 - ID: `vijayanagara-city`
 - Timeline: 1336 CE–1500 CE (approximate topic window).
-- Gallery: [Hazara Rama Temple: narrative reliefs](../public/assets/images/classical/researched/hampi-reliefs.jpg)
-- **ADD_HAMPI_PHASED_URBAN_PLAN**: Add a scaled urban plan distinguishing sacred and royal areas, waterworks and dated phases. Label sixteenth-century additions as later context; cite the survey and distinguish secure from proposed functions.
+- Gallery order:
+  1. [Hazara Rama Temple narrative reliefs](../public/assets/images/classical/researched/hampi-reliefs.jpg)
+  2. [Virupaksha precinct and Hemakuta Hill](../public/assets/images/classical/researched/hampi-hemakuta-virupaksha-landscape.jpg)
+  3. [Sewell’s scaled plan of the central remains, 1900](../public/assets/images/classical/researched/hampi-sewell-city-plan-1900.jpg)
+  4. [Stepped tank and supply channel in the Royal Enclosure](../public/assets/images/classical/researched/hampi-royal-enclosure-stepped-tank.jpg)
+  5. [Abd al-Razzaq on bazaars and water channels, 1857 English edition](../public/assets/images/classical/researched/hampi-abd-al-razzaq-bazaars-1857.jpg)
+- The plan groups remains from several phases. Read it with the [NCERT city plan and water-resources discussion](https://www.ncert.nic.in/textbook/pdf/lehs203.pdf#page=7), the [ASI Royal Enclosure record](https://www.asihampicircle.in/royal-enclosure-area/) and the [eyewitness account](https://www.rarebooksocietyofindia.org/book_archive/196174216674_10151800676911675.pdf#page=128).
+- **ADD_HAMPI_PHASED_URBAN_PLAN** (optional research): Add a modern, reuse-cleared survey with dated phases for the sacred and royal centres and their waterworks, including a key for uncertain dates and sixteenth-century additions. [Vijayanagara Archaeological Atlas project](https://www.deccan-heritage-foundation.org/restoration-projects/completing-the-archaeological-atlas-for-hampi-vijayanagara-karnataka/)
 
 ## Provenance files
 

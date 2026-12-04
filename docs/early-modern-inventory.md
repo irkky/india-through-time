@@ -1,6 +1,6 @@
 # Early Modern India: content and media inventory
 
-Reviewed **29 October 2026**. **54 entries**, **220 evidence sections**, **33 illustrated galleries**, **33 distinct local images** (28 newly researched and five existing Met images), and **four external UNESCO film guides**. The 21 entries without suitable images retain specific acquisition requests; all 54 entries retain an additional evidence tag.
+Reviewed **29 October 2026**, with the Calicut and Deccan courts entries updated **4 December 2026**. The chapter has **54 entries**, **220 evidence sections**, **34 illustrated galleries**, **40 distinct local images** (35 researched images and five original Met images), and **four external UNESCO film guides**. Twenty entries still need their first image. Fifty-two entries retain an additional image request.
 
 See the [authoring guide](early-modern-india-content.md), [new media manifest](early-modern-researched-media-manifest.json) and [original Met manifest](early-modern-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
 
@@ -12,8 +12,8 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 
 | Entry                                                                                        | Date (CE)           | Images | Film   |
 | -------------------------------------------------------------------------------------------- | ------------------- | -----: | ------ |
-| [Calicut: a new arrival in an established trading world](#calicut-1498)                      | 1498                |      0 | —      |
-| [Deccan courts: regional power and artistic exchange](#deccan-sultanate-cultures)            | 1500–1687 (approx.) |      1 | —      |
+| [Calicut: a new arrival in an established trading world](#calicut-1498)                      | 1498                |      4 | —      |
+| [Deccan courts: regional power and artistic exchange](#deccan-sultanate-cultures)            | 1500–1687 (approx.) |      4 | —      |
 | [Devotional poetry in regional languages](#vernacular-devotion)                              | 1500–1700 (approx.) |      0 | —      |
 | [Krishnadevaraya: Vijayanagara’s sixteenth-century expansion](#vijayanagara-krishnadevaraya) | 1509–1529           |      2 | —      |
 | [Goa: Portuguese conquest and a coastal colonial base](#goa-1510)                            | 1510                |      1 | UNESCO |
@@ -74,18 +74,22 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 - ID: `calicut-1498`
 - Dates: 1498 CE
 - Region: Kozhikode (Calicut), Kerala
-- Date note: Calendar date or conventional political span. 1498 dates the arrival, not the beginning of Indian overseas trade or British rule.
+- Date note: The voyage journal dates the fleet's anchorage near Calicut to 20 May 1498. The gallery includes evidence from different dates.
 
-**Image still needed:** use the acquisition brief below.
+**Gallery order**
+
+1. Malabar on the 1502 Cantino planisphere. Public domain. [Image record](https://commons.wikimedia.org/wiki/File:Cantino_planisphere_(1502).jpg)
+2. Abd al-Razzaq on Calicut, pp. 13–14 in the 1857 edition. Public domain. [Digitised edition](https://www.rarebooksocietyofindia.org/book_archive/196174216674_10151800676911675.pdf#page=117)
+3. The anonymous voyage journal on anchoring near Calicut, p. 48 in Ravenstein's 1898 edition. Public domain. [Digitised edition](https://archive.org/details/ajournalfirstvo00ravegoog/page/n98/mode/1up)
+4. Kappad on the Malabar coast, photographed by Sidhardh Ramesh in 2017. CC BY-SA 4.0. [Image record and licence](https://commons.wikimedia.org/wiki/File:Kappad_Beach.jpg)
 
 ### Still to add
 
-- `ADD_CALICUT_1498_EVIDENCE`: Add a licensed historical map of Calicut or a documented port artefact; label later maps with their production date.
-- `MAP_PLACEHOLDER_CALICUT_1498`: Map Malabar ports and established Indian Ocean connections; mark routes as schematic rather than exact voyages.
+- `MAP_PLACEHOLDER_CALICUT_1498` requests a sourced schematic of Malabar ports and established links to Gujarat, the Red Sea and East Africa. Label routes as approximate connections and distinguish them from the 1497–1499 voyage.
 
-**Reading guidance:** Start with the port and its existing commercial connections. A picture of a Portuguese ship alone would obscure Indian merchants, coastal rulers and Asian customers. A modern Beypore beach photograph was rejected because it would not identify the Calicut landing site.
+Use Abd al-Razzaq's earlier description to identify who traded in Calicut and how customs handled goods. Compare it with the journal's first encounters and use the Kappad image for present-day geographic context.
 
-**Sources:** [Indian textiles](https://www.vam.ac.uk/articles/indian-textiles)
+Additional sources include José Luís Ferreira on the port and its merchants, Sebastian R. Prange on a proposed Malayalam account of early Portuguese contact, and the V&A on Indian textile trade. [NOVA University Lisbon](https://eve.fcsh.unl.pt/en/places/calicute) · [Itinerario](https://www.cambridge.org/core/journals/itinerario/article/pagan-king-replies-an-indian-perspective-on-the-portuguese-arrival-in-india/1ED539544CB9F19550CBC77E85D6B6FD) · [V&A](https://www.vam.ac.uk/articles/indian-textiles)
 
 <a id="deccan-sultanate-cultures"></a>
 
@@ -93,23 +97,23 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 
 - ID: `deccan-sultanate-cultures`
 - Dates: 1500–1687 CE (approximate topic window)
-- Region: Ahmadnagar, Bijapur, Bidar and Golconda
-- Date note: Approximate topic window; not an exact date for every development. 1500–1687 is a chapter window, not the shared lifespan of every sultanate. Political boundaries and patronage changed repeatedly.
+- Region: Ahmadnagar, Berar, Bijapur, Bidar and Golconda
+- Date note: The five states emerged and fell at different times. The entry uses 1500–1687 as an approximate window and keeps individual object dates in the captions.
 
-### Available images
+### Gallery order
 
-- [Gol Gumbaz, Bijapur](https://commons.wikimedia.org/wiki/File:Gol_Gumbaz,_Bijapur_1.jpg) — `/assets/images/early-modern/researched/gol-gumbaz.jpg`
-  - The seventeenth-century mausoleum of Muhammad Adil Shah gives a specific Bijapur example within the wider Deccan court story. It is not a building from the opening date of every sultanate. Modern photograph: 2025-10-12 20:09:29. Reproduced without further cropping.
-  - Credit: Rangan Datta Wiki / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+1. Gol Gumbaz, the seventeenth-century mausoleum of Muhammad Adil Shah in Bijapur. Photograph by Rangan Datta Wiki, 2025, CC BY-SA 4.0. [Image record](https://commons.wikimedia.org/wiki/File:Gol_Gumbaz,_Bijapur_1.jpg) · [ASI monument record](https://www.asidharwadcircle.in/gol-gumbaz/)
+2. *Solanki Raga*, around 1590, probably Ahmadnagar. The Met, 1972.285.1. Public-domain reproduction resized for the gallery. [Object record](https://www.metmuseum.org/art/collection/search/452418) · [Image rights](https://commons.wikimedia.org/wiki/File:Solanki_Raga,_Folio_from_a_Ragamala,_ca_1590,_Metmuseum.jpg)
+3. Kalamkari rumal, around 1640–50, attributed to Golconda. The Met, 28.159.2. CC0. [Object record](https://www.metmuseum.org/art/collection/search/448213)
+4. Bidri basin from Bidar, around 1650. Cleveland Museum of Art, 2020.205. CC0. [Object record](https://www.clevelandart.org/art/2020.205)
 
 ### Still to add
 
-- `ADD_DECCAN_SULTANATE_CULTURES_EVIDENCE`: Add a catalogued Deccani metalwork object from a named court, with accession, date, scale and licence, to compare with Bijapur architecture.
-- `MAP_PLACEHOLDER_DECCAN_SULTANATE_CULTURES`: Show separately dated Deccan states; do not turn their changing alliances into fixed religious blocs.
+- `MAP_PLACEHOLDER_DECCAN_SULTANATE_CULTURES` requests a sourced map locating all five Deccan courts. If it shows borders, use dated snapshots with approximate boundaries and explain changing alliances in the legend.
 
-**Reading guidance:** Compare the mass of Gol Gumbaz with the fine surface detail of the court paintings elsewhere in this chapter. Different materials and patrons reveal different aspects of Deccani cultural production; one Bijapur monument cannot represent all four sultanates.
+Compare Bijapur's monumental architecture with the folio's scripts, the painted cotton's use of mordants and resists, and the basin's metal inlay. Each object offers evidence for a different technique or setting within the Deccan.
 
-**Sources:** [Sultans of Deccan India, 1500–1700](https://www.metmuseum.org/exhibitions/listings/2015/deccan-sultans) · [Gol Gumbaz, Bijapur: image record and provenance](https://commons.wikimedia.org/wiki/File:Gol_Gumbaz,_Bijapur_1.jpg) · [Gol Gumbaz](https://www.asidharwadcircle.in/gol-gumbaz/)
+Historical context and chronology draw on Richard M. Eaton's catalogue essay and the curators' gallery texts. [A History of the Deccan, 1500–1700](https://resources.metmuseum.org/resources/metpublications/pdf/Sultans_of_Deccan_India_1500_1700.pdf#page=20) · [Exhibition galleries](https://www.metmuseum.org/exhibitions/listings/2015/deccan-sultans/exhibition-galleries)
 
 <a id="vernacular-devotion"></a>
 

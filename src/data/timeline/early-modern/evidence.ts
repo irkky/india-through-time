@@ -3,9 +3,9 @@
 /** Reading prompts supplement, rather than replace, the sourced historical records. */
 export const earlyModernVisualNotes: Readonly<Record<string, string>> = {
   "calicut-1498":
-    "Start with the port and its existing commercial connections. A picture of a Portuguese ship alone would obscure Indian merchants, coastal rulers and Asian customers. A modern Beypore beach photograph was rejected because it would not identify the Calicut landing site.",
+    "Find the Malabar coast on the 1502 Cantino chart, then compare Abd al-Razzaq's account of cargo and customs with the voyage journal's description of the 1498 anchorage. The Kappad photograph shows the present-day coastline associated with the visit. Use the complete scans to check the printed extracts in context.",
   "deccan-sultanate-cultures":
-    "Compare the mass of Gol Gumbaz with the fine surface detail of the court paintings elsewhere in this chapter. Different materials and patrons reveal different aspects of Deccani cultural production; one Bijapur monument cannot represent all four sultanates.",
+    "Begin with the dome and corner towers of Gol Gumbaz in Bijapur. Then compare the two scripts on the ragamala folio, the overlapping scenes on the painted cotton, and the silver and brass inlay on the Bidar basin. Check the catalogue’s attribution for each object before connecting it to a particular court.",
   "vijayanagara-krishnadevaraya":
     "Move from the carved shrine to the stepped tank. The paired views connect royal patronage with a larger temple landscape. The campaign date, installation date and dates of later repairs must be established separately; a modern photograph cannot settle the inscription's reading.",
   "goa-1510":
@@ -237,8 +237,6 @@ export const earlyModernVideoGuides: Readonly<
 export const earlyModernAdditionalImageNeeds: Readonly<Record<string, string>> = {
   "vijayanagara-krishnadevaraya":
     "Add an identified Krishna temple inscription photograph with estampage or checked transcription, publication page and translation distinguishing the campaign and installation dates.",
-  "deccan-sultanate-cultures":
-    "Add a catalogued Deccani metalwork object from a named court, with accession, date, scale and licence, to compare with Bijapur architecture.",
   "goa-1510":
     "Add a dated historical plan of Old Goa with harbour, churches and fortifications identified; explain later additions and provide repository, shelfmark and reproduction licence.",
   "nanak-kartarpur":

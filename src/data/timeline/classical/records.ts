@@ -424,20 +424,21 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     region: "Patan, Gujarat",
     theme: "Technology",
     diagram: "water",
-    people: [],
+    people: ["Udayamati", "Bhima I"],
     description:
-      "The eleventh-century Rani-ki-Vav combines a subterranean water structure with an elaborate sculptural programme.",
+      "At eleventh-century Patan, a staircase descended from ground level through pillared pavilions to a tank and well shaft. The walls of Rani-ki-Vav carried sculpture throughout the descent.",
     background:
-      "Steps descend through multiple levels toward the well, turning access to water into a carefully designed architectural experience.",
-    consequence: "Its memorial and sacred functions accompanied practical water infrastructure.",
+      "Tradition credits Queen Udayamati with building the stepwell in memory of Bhima I. The east entrance led down toward four pavilions and a rectangular tank near the circular shaft at the western end. Channels carried surplus water from the well into the tank.",
+    consequence:
+      "The builders gave a water supply the form of a sacred memorial. Carved figures include Vishnu in several incarnations. Flooding and silting later buried much of the structure. Excavation and conservation exposed the galleries seen today.",
     significance:
-      "Water management belongs in the history of technology, patronage and religious life together.",
+      "The corridor, tank and shaft show how people reached and stored water. The carved walls show how they gave that journey religious meaning.",
     limits:
-      "The century is a broad dating window. The teaching diagram is not an engineering plan or a claim about the exact historic water level.",
-    sources: ["ranivav"],
+      "The eleventh century is a broad dating window. Some pavilion storeys are missing and parts of the masonry were repaired. The present depths and visible water conditions cannot establish the medieval water level.",
+    sources: ["ranivav", "ranivavIgnca", "ranivavIcomos", "ranivavMankodi", "ranivavScan"],
     related: ["chola-temples", "khajuraho-chandella"],
     image:
-      "Add a licensed, dated photograph or catalogue plate for Rani-ki-Vav; include the site or findspot, accession if applicable, photographer, source URL and licence.",
+      "The descending corridor, fourth-level galleries, western shaft and the Varaha and Vamana sculptures.",
     map: "Add a sourced location map of Patan, Gujarat, with modern orientation labels and a legend; do not imply fixed historical borders.",
   },
   {
@@ -449,17 +450,18 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     region: "Belur, Halebidu and Somanathapura, Karnataka",
     theme: "Art",
     diagram: "town",
-    people: [],
+    people: ["Vishnuvardhana", "Ketamalla Dandanayaka", "Somanatha Dandanayaka", "Narasimha III", "Mallitamma"],
     description:
       "Twelfth- and thirteenth-century Hoysala temples developed a distinctive architectural and sculptural identity in Karnataka.",
     background:
-      "Elaborate platforms, patterned shrine forms and narrative friezes combined earlier and contemporary architectural features.",
+      "Belur’s Channakeshava Temple was consecrated to Vishnu in 1117 CE under Vishnuvardhana. Ketamalla Dandanayaka sponsored the twin Shiva temple at Halebidu, consecrated in 1121 CE. At Somanathapura, Somanatha Dandanayaka commissioned a three-shrine Vishnu temple with support from Narasimha III. It was consecrated in 1268 CE.",
     consequence:
-      "Artist signatures preserved on the monuments make some individual makers visible in the historical record.",
+      "Hoysala sculptors carved repeated bands of animals and stories below larger deity panels. Some relief pedestals carry the names of individual makers. At Somanathapura, the Mysore archaeological survey attributes a relief of Durga slaying the buffalo demon to Mallitamma.",
     significance: "Artisans as well as rulers contributed to the creation of regional styles.",
     limits:
-      "The range covers three separate ensembles and different building phases. It is not a foundation date for all Hoysala temples.",
-    sources: ["hoysala"],
+      "The date range groups three distinct sites. Consecration dates anchor their building histories, while individual halls, towers and carvings can belong to later phases. The survey’s named attributions apply to specific sculptures.",
+    sources: ["hoysala", "hoysalaIcomos", "hoysalaSurvey"],
+    locator: "ICOMOS evaluation, History and development. Narasimhachar, pp. 5–6 and Plates XVIII–XIX.",
     related: ["pattadakal-chalukya", "vijayanagara-city"],
     image:
       "Add a licensed, dated photograph or catalogue plate for Hoysala Karnataka; include the site or findspot, accession if applicable, photographer, source URL and licence.",
@@ -472,21 +474,21 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     end: 1500,
     civilization: "South Asian devotional networks",
     region: "South Asia",
-    people: ["Nizamuddin Auliya", "Kabir"],
+    people: ["Nizamuddin Auliya", "Amir Hasan Sijzi", "Amir Khusrau", "Kabir"],
     theme: "Religion",
     diagram: "oral",
     description:
       "Diverse devotional communities used poetry, teaching and shared practice. Sufi establishments and bhakti traditions formed distinct, sometimes interacting social worlds.",
     background:
-      "Teachers addressed different audiences and religious questions. Devotees transmitted compositions orally and collected them in changing textual forms.",
+      "In early fourteenth-century Delhi, Nizamuddin Auliya’s Chishti khanqah was a place of teaching and hospitality. Amir Hasan Sijzi collected the teacher’s conversations in the Persian Fawa’id al-Fu’ad. In the fifteenth-century north Indian setting associated with Kabir, songs (pads) and short couplets (sakhis) passed through oral performance and into written collections.",
     consequence:
-      "Poetry could challenge hierarchy and narrow religious boundaries, while institutions developed their own relationships with patrons and authority.",
+      "Chishti devotional listening (sama) gave poetry a place in collective practice. In Kabir’s poetry, everyday images such as cloth and weaving could express spiritual questions, while other verses challenged caste and religious pretension. Singers and editors transmitted different versions of poems attributed to him.",
     significance:
       "Regional-language expression widened the historical record beyond royal chronicles.",
     limits:
-      "This is a selected medieval window. Do not merge all traditions into one movement or assign exact biographies from later hagiographies.",
-    sources: ["devotion"],
-    locator: "Sections on Chishti practice and Kabir",
+      "The dates cover selected medieval examples from distinct devotional traditions. Biographical details about Kabir vary across accounts. The dates of printed editions, manuscript copies and modern performances record later stages of transmission.",
+    sources: ["devotion", "devotionKabirHess", "devotionChishtiListening"],
+    locator: "NCERT chapter 6, sections 7–8; Hess, introduction and chapters 1–4; Sharma, p. 74 onward.",
     related: ["tamil-devotion", "delhi-sultanate"],
     image:
       "A dated manuscript or shrine photograph that distinguishes medieval evidence from later additions.",
@@ -500,17 +502,18 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     region: "Mehrauli, Delhi",
     theme: "Architecture",
     diagram: "pillar",
-    people: [],
+    people: ["Qutb al-Din Aibak", "Iltutmish", "Alauddin Khalji", "Firuz Shah Tughluq", "Sikandar Lodi"],
     description:
-      "The early-thirteenth-century Qutb Minar and surrounding monuments document the architectural expression of Sultanate authority in Delhi.",
+      "Successive rulers built and enlarged a congregational mosque in Mehrauli. Its courtyard, Qutb Minar and the gateways record how patronage reshaped the complex across several reigns.",
     background:
-      "Mosques, reused carved materials and later additions preserve different construction histories within the complex.",
+      "Qutb al-Din Aibak began the Quwwat-ul-Islam mosque in the late twelfth century. Its courtyard incorporates reused temple masonry. The Archaeological Survey of India dates the start of the Qutb Minar to 1199 CE. Iltutmish added storeys to the tower and enlarged the mosque.",
     consequence:
-      "The Alai Darwaza, built in 1311, records a later stage in this architectural development.",
+      "Alauddin Khalji enlarged the complex and built its southern gateway, the Alai Darwaza, dated 1311 CE by inscriptions. His planned second tower, the Alai Minar, stopped at its first storey. Repairs under Firuz Shah Tughluq and Sikandar Lodi belong to later phases of the Qutb Minar.",
     significance: "Buildings can be read as layered evidence for conquest, patronage and craft.",
     limits:
-      "The topic begins with the tower’s early-thirteenth-century phase; some surrounding structures are older. Reused materials require site-specific interpretation.",
-    sources: ["qutb"],
+      "The timeline centres on the early-thirteenth-century tower and runs through the gateway’s inscription date. The mosque’s earliest fabric predates that window, and some tower repairs and nearby tombs postdate it. Establishing the source of an individual reused stone requires separate evidence.",
+    sources: ["qutb", "qutbAsi", "qutbPage", "qutbEpigraphs"],
+    locator: "ASI monument history; Page, discussion of the Minar and Alai Darwaza and Plate I; Husain, p. 97, eastern gateway inscription no. 7.",
     related: ["delhi-sultanate", "ibn-battuta-india"],
     image:
       "Add a licensed, dated photograph or catalogue plate for Delhi’s Qutb complex; include the site or findspot, accession if applicable, photographer, source URL and licence.",
@@ -525,18 +528,19 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     region: "Konark, Odisha",
     theme: "Architecture",
     diagram: "town",
-    people: [],
+    people: ["Narasimhadeva I"],
     description:
-      "Konark’s thirteenth-century Sun Temple gives monumental architectural form to the chariot of Surya.",
+      "Under Eastern Ganga king Narasimhadeva I, builders gave the Sun Temple at Konark the form of Surya’s chariot. Twenty-four carved wheels run along the north and south sides of its raised platform.",
     background:
-      "Carved wheels, sculptural imagery and the temple’s coastal setting form part of its distinctive design.",
+      "The temple stands near the Bay of Bengal in coastal Odisha, south of the Mahanadi delta. Its principal sanctuary, audience hall (jagamohana) and separate dance pavilion (nata mandira) are arranged on an east–west axis, with the pavilion at the eastern end.",
     consequence:
-      "The surviving structure remains a major record of eastern Indian sacred architecture.",
+      "The sanctuary tower is lost. The tiered roof of the audience hall now dominates the complex, and the dance pavilion stands open to the sky. A watercolour dated 1820 shows a remnant of the sanctuary tower. The Archaeological Survey of India later documented stabilisation work on the audience hall platform.",
     significance:
       "Odisha’s architectural history adds a regional perspective alongside the contemporary Sultanate and southern kingdoms.",
     limits:
-      "The century marks the building period; the surviving remains are not the complete original temple.",
-    sources: ["konark"],
+      "The date range places the main temple in its thirteenth-century setting. The 1820 watercolour records an already damaged monument, and the 1910 plan records its footprint. The wheel and hub photographs are separate records, and the carvings alone cannot establish a calibrated timekeeping method.",
+    sources: ["konark", "konarkAsi", "konarkSwarup", "konarkConservation"],
+    locator: "UNESCO property description; ASI monument history and 2003 conservation report, section II.4; Swarup, Plate II.",
     related: ["hoysala-temples", "delhi-sultanate"],
     image:
       "Add a licensed, dated photograph or catalogue plate for Konark; include the site or findspot, accession if applicable, photographer, source URL and licence.",
@@ -549,19 +553,20 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     end: 1500,
     civilization: "Delhi Sultanate",
     region: "Delhi and changing South Asian territories",
-    people: ["Alauddin Khalji", "Muhammad bin Tughluq"],
+    people: ["Iltutmish", "Alauddin Khalji", "Muhammad bin Tughluq", "Bahlul Lodi"],
     theme: "Economy",
     diagram: "coin",
     description:
       "Successive Delhi dynasties governed changing territories. Gold, silver and copper coinages illuminate political authority and monetary exchange.",
     background:
-      "Islamic calligraphy increasingly replaced earlier coin designs. The tanka and smaller jittal provided important monetary units, though issues changed under different rulers.",
+      "Under Iltutmish, the silver tanka became a standard denomination alongside smaller coins such as the jital. Earlier designs continued on some issues, alongside coins with Arabic-script legends. Alauddin Khalji’s silver tanka in the gallery names both the ruler and the Delhi mint.",
     consequence:
-      "Attempts at standardisation accompanied expansion of the money economy. Coin legends preserve rulers' titles and claims to authority.",
+      "Coin use expanded as the Sultanate’s economy grew. Muhammad bin Tughluq tried giving copper and brass tokens the value of silver currency. The experiment was withdrawn amid widespread forgery. Under the Lodis, copper and billon, an alloy with relatively little silver, predominated in the coinage.",
     significance: "Coins connect administrative ambitions with material economic evidence.",
     limits:
-      "The Sultanate conventionally lasted 1206–1526; this chapter stops its account at 1500. Do not portray all India as under continuous Delhi control.",
-    sources: ["delhi"],
+      "The Sultanate conventionally lasted from 1206 to 1526. This entry follows developments through 1500 across the Sultanate’s changing territories. Mint names and official denominations show where coins were issued and how rulers valued them. Circulation and purchasing power require other evidence.",
+    sources: ["delhi", "delhiCurrencySystem", "delhiCoinCatalogue"],
+    locator: "RBI medieval currency gallery; The Currency System, pp. 93–101; Lane-Poole catalogue nos. 36, 164, 301 and 483.",
     related: ["indian-devotional-dialogues", "ibn-battuta-india", "vijayanagara-city"],
     image: "A catalogued tanka with ruler, mint, date, weight and both faces.",
     map: "Delhi Sultanate extent under separately dated rulers; distinguish tributary claims from direct control.",
@@ -573,21 +578,21 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     end: 1347,
     civilization: "Indian Ocean networks",
     region: "Delhi, South Asia and Indian Ocean",
-    people: ["Ibn Battuta", "Muhammad bin Tughluq"],
+    people: ["Ibn Battuta", "Muhammad bin Tughluq", "Ibn Juzayy"],
     theme: "Travel",
     diagram: "network",
     description:
-      "Ibn Battuta's account describes travel, court service and journeys through South Asia and the Indian Ocean world.",
+      "Ibn Battuta, a traveller and jurist from Tangier, entered the subcontinent via the Indus region in the 1330s. He served as a qadi, or judge, under Muhammad bin Tughluq in Delhi and later travelled through western India and along the Malabar coast.",
     background:
-      "Scholarly credentials and patronage helped some travellers move between distant courts. His observations include cities, communications, commodities and social differences.",
+      "The Rihla describes horse and foot relays that carried letters and goods. In 1342 the sultan sent Ibn Battuta on a mission to the court in China. His account takes the party through central India to Khambhat and then to the Malabar coast, where the planned departure from Kozhikode was disrupted.",
     consequence:
-      "The later written account provides a valuable but selective view of connected societies. It can be compared with archaeology and other documents.",
+      "His account of Kozhikode describes merchants from far beyond the port and the local figures who received them. After the journeys, Ibn Juzayy worked with Ibn Battuta to produce the Arabic account known as the Rihla. It preserves evidence of court patronage, trade and movement from one traveller’s perspective.",
     significance:
       "Travellers' perspectives illuminate encounters without supplying a neutral survey.",
     limits:
-      "The range follows the South Asian and onward travel episode broadly. The Rihla was composed after the journeys and includes reported material.",
-    sources: ["travellers"],
-    locator: "Ibn Battuta and the Rihla; communication and urban life",
+      "The date range is an approximate window for the South Asian and onward travel episode. The Rihla was compiled after the journeys and includes recollections and reported information. The manuscript’s 1356 date belongs to the copy, and the map uses modern coastlines to locate places he says he visited.",
+    sources: ["travellers", "travellersManuscript", "travellersRelay", "travellersCalicut", "travellersCentralRoutes"],
+    locator: "NCERT chapter 5; BnF Arabe 2291; Defrémery and Sanguinetti, vol. III, pp. 95–97 and vol. IV, pp. 88–98; Sears, pp. 43–44.",
     related: ["delhi-sultanate"],
     image:
       "A Rihla manuscript with shelfmark and copy date, or a sourced map distinguishing reported from visited places.",
@@ -599,20 +604,21 @@ export const classicalRecords: readonly ClassicalRecord[] = [
     end: 1500,
     civilization: "Vijayanagara",
     region: "Hampi, Karnataka, India",
-    people: ["Harihara", "Bukka"],
+    people: ["Harihara", "Bukka", "Deva Raya II", "Abd al-Razzaq Samarqandi"],
     theme: "Cities",
     diagram: "town",
     description:
-      "Vijayanagara developed a large capital at Hampi, integrating monumental architecture with a striking rocky and riverine landscape.",
+      "The Sangama rulers established their capital at Hampi on the Tungabhadra in the fourteenth century. Temples, royal compounds, farms and fortified corridors grew among the granite hills and across the river basin.",
     background:
-      "Its rulers drew on regional political and architectural traditions. Temples and royal structures formed different parts of the city's organisation.",
+      "Rulers patronised existing sacred sites, including the Virupaksha precinct near the river. Farther south, the royal centre included ceremonial and residential areas and temples such as Hazara Rama. The Kamalapuram reservoir supplied irrigation and water for the royal centre, and the Hiriya canal irrigated the valley between the sacred centre and urban core.",
     consequence:
-      "Visitors described the capital's wealth and scale. Surviving remains span multiple reigns, including major works after this chapter's endpoint.",
+      "The Timurid envoy Abd al-Razzaq visited in 1443, under Deva Raya II. He described cultivated spaces between defences, extensive bazaars and stone water channels. Archaeological surveys and standing remains help place those observations within the wider city.",
     significance:
-      "Regional Indian kingdoms had trajectories alongside, rather than simply beneath, Delhi's history.",
+      "Water management, markets and temple patronage helped sustain a major southern capital.",
     limits:
-      "1336 is the conventional foundation; 1500 is only the chapter boundary. The defeat and sack of 1565 lie later and must not date every visible ruin.",
-    sources: ["hampi", "travellers"],
+      "1336 is the conventional foundation date, and 1500 marks the end of this chapter’s account. The city continued to grow in the sixteenth century. Its sack in 1565 was a later event. The surviving buildings and ruins belong to several phases.",
+    sources: ["hampi", "travellers", "hampiUrbanLayout", "hampiRoyalWater", "hampiSewellPlan", "hampiRazzaq"],
+    locator: "NCERT chapter 7, sections 3–5; ASI Royal Enclosure; Sewell, map 3; Abd al-Razzaq in Major (ed.), pp. 23–25.",
     related: ["chola-temples", "delhi-sultanate", "ibn-battuta-india"],
     image:
       "A Hampi monument or urban plan with construction phase; flag sixteenth-century buildings as later context.",

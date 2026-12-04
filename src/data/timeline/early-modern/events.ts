@@ -35,6 +35,7 @@ export const earlyModernEvents: readonly HistoricalEvent[] = [...earlyModernReco
         }
       : undefined;
     const visualNote = earlyModernVisualNotes[entry.id];
+    const imageNeed = earlyModernAdditionalImageNeeds[entry.id] ?? entry.image;
     if (!visualNote) throw new Error(`Missing early modern visual guidance: ${entry.id}`);
     return {
       id: entry.id,
@@ -100,12 +101,14 @@ export const earlyModernEvents: readonly HistoricalEvent[] = [...earlyModernReco
           entry.locator ??
           "Historical overview and chronology; see the linked catalogue separately for pictured objects.",
       })),
-      imageNeeds: [
-        {
-          tag: `ADD_${entry.id.replaceAll("-", "_").toUpperCase()}_EVIDENCE`,
-          instruction: earlyModernAdditionalImageNeeds[entry.id] ?? entry.image,
-        },
-      ],
+      imageNeeds: imageNeed
+        ? [
+            {
+              tag: `ADD_${entry.id.replaceAll("-", "_").toUpperCase()}_EVIDENCE`,
+              instruction: imageNeed,
+            },
+          ]
+        : [],
       contentNeeds: [
         ...(entry.research
           ? [

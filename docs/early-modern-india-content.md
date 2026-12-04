@@ -1,6 +1,6 @@
 # Early Modern India: research and authoring guide
 
-The chapter adds 54 India-focused entries, 220 evidence sections, 33 illustrated galleries with 33 distinct local images, and four external UNESCO film guides. It covers 1498–1765 through political history, regional resistance, farming, women's work, devotional communities, trade, printing, textiles, art, architecture and astronomy. It is a substantial expandable selection, not a claim to contain every historical fact.
+The chapter adds 54 India-focused entries, 220 evidence sections, 34 illustrated galleries with 40 distinct local images, and four external UNESCO film guides. It covers 1498–1765 through political history, regional resistance, farming, women's work, devotional communities, trade, printing, textiles, art, architecture and astronomy. It is a substantial expandable selection, not a claim to contain every historical fact.
 
 ## Chronology
 
@@ -24,7 +24,7 @@ The closing sequence is Plassey (1757), Panipat (1761), Buxar (1764) and the Diw
 
 1. Edit dates, historical text, people, regional labels, source keys and image briefs in `src/data/timeline/early-modern/records.ts`.
 2. Add bibliographic references in `src/data/timeline/early-modern/sources.ts`. Cite the relevant page, section or object record in each entry's `locator`.
-3. Put licensed photographs in `public/assets/images/early-modern/` and register them in `src/data/scenes/early-modern-galleries.ts`, keyed by event ID. Include alt text, object/site date, caption, creator or photographer, credit, licence and source URL. The new 28 assets are registered through `docs/early-modern-researched-media-manifest.json`, including exact event assignments and SHA-256 hashes. A contextual photograph does not automatically fulfil an outstanding manuscript or map request.
+3. Put licensed photographs in `public/assets/images/early-modern/` and register them in `src/data/scenes/early-modern-galleries.ts`, keyed by event ID. Include alt text, object/site date, caption, creator or photographer, credit, licence and source URL. The 35 researched assets are registered through `docs/early-modern-researched-media-manifest.json`, including exact event assignments and SHA-256 hashes. A contextual photograph does not automatically fulfil an outstanding manuscript or map request.
 4. Edit visual reading notes, supplemental sources, video guides and remaining image briefs in `src/data/timeline/early-modern/evidence.ts`. Use the [complete inventory](early-modern-inventory.md) for exact image, map and research tags. Keep tags until the requested evidence is supplied and integrated.
 5. Add new event records through the same schema. Events sort automatically; the phase boundaries in `src/data/timeline/early-modern-india.ts` must also cover their start dates. Update the chapter-count test when intentionally expanding coverage.
 
@@ -40,7 +40,11 @@ The five original images come from The Metropolitan Museum of Art's Open Access 
 
 The 28 additional local JPEGs include Hampi's Krishna temple and tank, the Vittala chariot, Old Goa, Kartarpur, Humayun's tomb, Fatehpur Sikri, Gol Gumbaz, Ahmadnagar and Golconda forts, Itimad-ud-Daulah, the Taj Mahal, the Red Fort entrance, Raigad, Sindhudurg, Jaipur, Padmanabhapuram and Shaniwar Wada. They also include catalogued Mughal portraits, a Coromandel palampore, Malik Ambar, Shivaji and a later representation of the Diwani grant. Files are served locally; no external image host is required during scrolling.
 
-The [researched-media manifest](early-modern-researched-media-manifest.json) records each file's original source, photographer or artist, reuse licence, capture or object date, event assignment and integrity hash. Commons provides the image record; historical interpretation also uses museum catalogues, UNESCO, ASI and institutional publications. Alt text describes the actual downloaded image. Publisher-supplied image derivatives are retained without further cropping or image generation.
+The researched-media manifest records each file's original source, photographer or artist, reuse licence, capture or object date, event assignment and integrity hash. Historical interpretation also uses museum catalogues, UNESCO, ASI and institutional publications. Alt text describes the actual image. [Researched-media manifest](early-modern-researched-media-manifest.json)
+
+The Calicut gallery gained four images on 4 December 2026. The manifest identifies the crop of the Cantino chart, the two extracts rendered from digitised volumes, and the Wikimedia derivative of the 2017 Kappad photograph. [Calicut inventory entry](early-modern-inventory.md#calicut-1498)
+
+The Deccan courts gallery gained three museum objects on 4 December 2026. The captions preserve the catalogue attributions and identify their different materials and techniques. [Deccan courts inventory entry](early-modern-inventory.md#deccan-sultanate-cultures)
 
 Four guided film links lead to UNESCO's pages for [Goa](https://whc.unesco.org/en/list/234/video/), [Humayun's Tomb](https://whc.unesco.org/en/list/232/video/), [Fatehpur Sikri](https://whc.unesco.org/en/list/255/video/) and the [Taj Mahal](https://whc.unesco.org/en/list/252/video/). These original reference links remain alongside the new [video guides](early-modern-videos.md): 32 selected publisher videos with on-demand players and direct watch links. Videos are not downloaded and do not autoplay. Rights remain with the credited producers. Each has a short viewing prompt and is available through the source panel and chapter reader.
 

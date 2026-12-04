@@ -26,6 +26,30 @@ const object = (id: number, title: string) =>
 
 /** Research reviewed 24 October 2026. Object rights are recorded separately in the media manifest. */
 export const earlyModernSources = {
+  calicutPort: source(
+    "calicut-port",
+    "Calicute: port, merchants and Portuguese arrival",
+    "José Luís Ferreira, Encyclopaedia of Portuguese Expansion, NOVA University Lisbon",
+    "https://eve.fcsh.unl.pt/en/places/calicute",
+  ),
+  calicutRazzaq: source(
+    "calicut-razzaq",
+    "Abd al-Razzaq's description of Calicut, pp. 13–14",
+    "Hakluyt Society, India in the Fifteenth Century (1857), digitised by the Rare Book Society of India",
+    "https://www.rarebooksocietyofindia.org/book_archive/196174216674_10151800676911675.pdf#page=117",
+  ),
+  calicutVoyage: source(
+    "calicut-voyage",
+    "A Journal of the First Voyage of Vasco da Gama, 1497–1499",
+    "Anonymous voyage journal, translated and edited by E. G. Ravenstein (Hakluyt Society, 1898)",
+    "https://www.gutenberg.org/files/46440/46440-h/46440-h.htm",
+  ),
+  calicutPrange: source(
+    "calicut-prange",
+    "The Pagan King Replies: An Indian Perspective on the Portuguese Arrival in India",
+    "Sebastian R. Prange, Itinerario (Cambridge University Press)",
+    "https://www.cambridge.org/core/journals/itinerario/article/pagan-king-replies-an-indian-perspective-on-the-portuguese-arrival-in-india/1ED539544CB9F19550CBC77E85D6B6FD",
+  ),
   ports: source(
     "va-textiles",
     "Indian textiles",
@@ -43,6 +67,18 @@ export const earlyModernSources = {
     "Sultans of Deccan India, 1500–1700",
     "The Metropolitan Museum of Art",
     "https://www.metmuseum.org/exhibitions/listings/2015/deccan-sultans",
+  ),
+  deccanHistory: source(
+    "deccan-history",
+    "A History of the Deccan, 1500–1700",
+    "Richard M. Eaton, exhibition catalogue, The Metropolitan Museum of Art",
+    "https://resources.metmuseum.org/resources/metpublications/pdf/Sultans_of_Deccan_India_1500_1700.pdf#page=20",
+  ),
+  deccanCourtArts: source(
+    "deccan-court-arts",
+    "Sultans of Deccan India: exhibition galleries",
+    "Navina Haidar and Marika Sardar, The Metropolitan Museum of Art",
+    "https://www.metmuseum.org/exhibitions/listings/2015/deccan-sultans/exhibition-galleries",
   ),
   vijayanagara: ncert("lehs203", "An Imperial Capital: Vijayanagara"),
   nanak: source(

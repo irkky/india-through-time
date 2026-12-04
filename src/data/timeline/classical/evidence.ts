@@ -47,44 +47,28 @@ export const classicalEvidence: Readonly<
     text: "Compare the shrine tower at Gangaikondacholapuram with Thanjavur’s tower and the carved chariot steps at Darasuram. The 1891 printed translation documents an inscription from the central shrine at Thanjavur. The festival photograph records living worship in 2025 and includes later structures and lighting. The sanctuary illustration has no visible scale or phase key.",
   },
   "rani-ki-vav": {
-    text: "The descending corridor, pavilions and sculptural niches connect practical water access with sacred and memorial architecture. UNESCO describes seven levels in the design. The modern conserved remains should not be read as a direct measurement of the eleventh-century water table. A longitudinal section would explain the relationship between stairways, tank and well shaft more precisely.",
-    tag: "ADD_RANI_KI_VAV_MEASURED_SECTION",
-    need: "Add a rights-cleared longitudinal section with scale, orientation, tank and shaft labels, source and conservation phases. Mark any reconstructed or inferred historic water levels.",
+    text: "UNESCO describes seven levels of stairs and four pavilions. The overview and fourth-level photograph show different points along the same descent. The shaft photograph shows the circular draw well beyond the rectangular tank. UNESCO identifies smooth, undecorated masonry as a sign of certain conservation repairs. The photographs show the conserved monument as it survives today.",
   },
   "hoysala-temples": {
-    text: "Halebidu's Hoysaleswara is one member of the three-site ensemble, alongside Belur and Somanathapura. The photograph shows the richly carved surfaces, not a complete plan. To connect the entry's named-artisan theme to direct evidence, a readable signature must be identified by monument, position, transcription and edition; a decorative close-up alone cannot supply an artist's name.",
-    tag: "ADD_HOYSALA_ARTISAN_SIGNATURE",
-    need: "Add a documented artisan signature with a readable image and translation, plus labelled comparisons from Belur and Somanathapura. Keep dates and dedications specific to each temple.",
+    text: "The photographs show how carved horizontal bands wrap around buildings with different plans. At Somanathapura, short inscriptions appear on frieze ledges and on the bases of some larger sculptures. The photographer reads the name in the frieze close-up as Bhameya. For specific published attributions, use Narasimhachar’s survey and the captions on Plate XIX, where some of the stone lettering is hard to read in the scan.",
   },
   "indian-devotional-dialogues": {
-    text: "The modern Nizamuddin shrine view locates a continuing Chishti devotional centre. The official monument record lists several later building campaigns, so its present dome and other fabric cannot all be dated to the saint's lifetime. A shrine photograph is not an illustration of Kabir's poetry or of all bhakti traditions. Texts, biographies, performance and architecture need separate dates and attributions.",
-    tag: "ADD_KABIR_TEXT_AND_PERFORMANCE",
-    need: "Add an identified Kabir composition with collection and textual witness, translation credit and a permitted performance recording. Also add a phased Nizamuddin plan if illustrating medieval architecture.",
+    text: "The Smithsonian folio preserves how a Sultanate-period manuscript pictured Nizamuddin Auliya and his attendants. The official monument record documents later building phases at the dargah, and the 2016 qawwali photograph shows a specific modern performance. The printed Kabir song likewise records one version in circulation by 1928. Each source documents a different moment in the life of these traditions.",
   },
   "qutb-complex": {
-    text: "The paired tower and gateway make the site's chronology visible: the Alai Darwaza dates to 1311, later than the tower's initial phases. Modern photography records a layered surviving complex, including repairs. Read Arabic and other inscriptions through an edition; architectural reuse needs monument-specific evidence rather than a general claim about every carved stone.",
-    tag: "ADD_QUTB_INSCRIPTION_AND_PHASE_KEY",
-    need: "Add a dated inscription close-up with transcription and a plan distinguishing the mosque, tower, Alai Darwaza and later structures. Identify reused material and later restoration separately.",
+    text: "ASI Plate I distinguishes the mosque of Aibak, Iltutmish’s additions and Alauddin Khalji’s planned enlargement. It records the survey team’s interpretation in 1921, including the dates printed in its legend. The inscription image groups the eastern gateway’s texts by position. Husain’s catalogue distinguishes the dated historical inscription from the undated inscription on the upper marble arch.",
   },
   "konark-sun-temple": {
-    text: "The wheel and separate hub-detail photographs show the Sun Temple's chariot imagery at two scales. They are not confirmed as the same wheel. The surviving building is incomplete, so a full reconstruction needs published evidence. Avoid converting the symbolic wheels into unsupported claims of perfectly accurate clocks or attributing every visible carving to a precisely dated day.",
-    tag: "ADD_KONARK_DOCUMENTED_SITE_PLAN",
-    need: "Add a scaled plan or archaeological reconstruction that clearly distinguishes surviving and lost structures, with a phase key. Identify the exact wheel if adding an astronomical interpretation.",
+    text: "The wheel and hub photographs document carving at two scales, with no shared wheel identification. UNESCO relates the wheel motifs to cycles of seasons and months. Swarup’s 1910 ground plan records the layout and original survey scale. Compare it with the watercolour and the modern view of the hall to distinguish a structure’s footprint from its surviving height.",
   },
   "delhi-sultanate": {
-    text: "The Commons photograph shows both faces of a coin attributed by its contributor to Muhammad bin Tughluq. It is useful as an attributed example, but its mint, issue year, metal and weight are not verified. A separate Smithsonian catalogue records a gold coin of 1325-1326; its data must not be transferred to the pictured private-collection coin. Monetary history requires specimen-level evidence.",
-    tag: "ADD_CATALOGUED_SULTANATE_TANKA",
-    need: "Add a museum or published tanka with accession, ruler, mint, issue year, metal, weight and both faces. The existing attributed photograph does not fulfil this catalogue-level requirement.",
+    text: "The first photograph shows a privately held coin attributed to Muhammad bin Tughluq, with no confirmed mint, issue year, metal or weight. The four catalogue plates show both faces of separately identified specimens. The British Museum recorded weights for the two silver tankas in grains. Their gram values in the captions are conversions. The Smithsonian’s gold coin S1999.18 is a separate comparison.",
   },
   "ibn-battuta-india": {
-    text: "A Rihla manuscript image needs its own copy date and shelfmark; it should not be mistaken for a travel diary written on the spot. The account was composed after the journeys and includes information heard from others. A route map must distinguish places visited, reported places and uncertain sequences instead of turning the narrative into one precise modern GPS track.",
-    tag: "ADD_RIHLA_FOLIO_AND_ANNOTATED_ROUTE",
-    need: "Add a licensed Rihla folio with shelfmark and copy date, or a referenced route map with visited/reported/uncertain places distinguished. Cite the edition and pages used for the South Asian journey.",
+    text: "BnF Arabe 2291 is an early manuscript witness dated to 1356. The two printed pages come from the nineteenth-century Arabic–French edition and preserve separate passages on the relay post and Calicut. The modern locator marks selected places the narrative describes him visiting. It omits intermediate stops, uncertain identifications and the paths between places.",
   },
   "vijayanagara-city": {
-    text: "Hazara Rama supplies an early-fifteenth-century monument within this chapter's pre-1500 window. Its carved narratives belong to a temple in the royal area, not a photographic chronicle of one ruler's reign. The foundation date does not automatically date each repair or panel. Later sixteenth-century Hampi monuments require explicit labels when used to explain the earlier capital.",
-    tag: "ADD_HAMPI_PHASED_URBAN_PLAN",
-    need: "Add a scaled urban plan distinguishing sacred and royal areas, waterworks and dated phases. Label sixteenth-century additions as later context; cite the survey and distinguish secure from proposed functions.",
+    text: "Hazara Rama’s narrative reliefs show the role of temple patronage within the royal centre. The Virupaksha photograph shows a precinct with earlier roots and later additions. Sewell’s scaled 1900 plan shows the distribution of visible remains, including the river, palace area and a reservoir. It uses historical labels and groups structures from different periods. Abd al-Razzaq’s 1443 account describes cultivated land and water channels, and the stepped tank photograph shows one surviving part of the Royal Enclosure’s water system.",
   },
 };
 
@@ -185,6 +169,24 @@ export const classicalAdditionalSources: Readonly<Record<string, readonly Histor
       url: "https://nmma.nic.in/nmma/builtDetail.do?refId=11700&state=07",
       publisher: "Archaeological Survey of India, NMMA",
     },
+    {
+      id: "classical-kabir-woven-cloth-print",
+      title: "Read: Jhini Jhini Bini Chadariya in the Kabir Granthavali introduction",
+      url: "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0%3A%E0%A4%95%E0%A4%AC%E0%A5%80%E0%A4%B0_%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%82%E0%A4%A5%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80.djvu/%E0%A5%AC%E0%A5%A9",
+      publisher: "Shyamsundar Das (ed.), 1928; Hindi Wikisource, scan page 63",
+    },
+    {
+      id: "classical-kabir-woven-cloth-performance",
+      title: "Watch: Chaadar Jheeni Rang Jheeni, sung by Prahlad Singh Tipanya",
+      url: "https://www.youtube.com/watch?v=Bte_-QW_WkI",
+      publisher: "Ajab Shahar / The Kabir Project",
+    },
+    {
+      id: "classical-kabir-woven-cloth-translation",
+      title: "Read: lyrics and English translation of Tipanya’s version",
+      url: "https://ajabshahar.com/songs/details/58/Chaadar-Jheeni-Rang-Jheeni%26title%3DChaadar-Jheeni-Rang-Jheeni",
+      publisher: "Linda Hess (song translation), Ajab Shahar / The Kabir Project",
+    },
   ],
   "delhi-sultanate": [
     {
@@ -284,6 +286,34 @@ export const classicalVideoGuides: Readonly<
 };
 
 export const classicalReadingNotes: Readonly<Record<string, { title: string; text: string }>> = {
+  "vijayanagara-city": {
+    title: "Read the city from the river to the royal enclosure",
+    text: "Find the Tungabhadra at the top of Sewell’s plan and follow the bank to Hampi. Use the Hemakuta photograph to see the Virupaksha precinct in that landscape. Then look south on the plan for the palace enclosures and the reservoir near Kamalapuram. In the stepped tank photograph, find the supply channel above the far rim. Compare it with Abd al-Razzaq’s account of water running near the palace and bazaars. His description explains what impressed him in 1443, while the excavated features show how specific parts of the system were built.",
+  },
+  "delhi-sultanate": {
+    title: "Read the mint, date and value on a coin",
+    text: "Start with Iltutmish’s silver coin, no. 36, whose surviving legend leaves the mint and exact year uncertain. Compare it with Alauddin Khalji’s no. 164, whose reverse margin names Delhi and gives the year AH 695. Both specimens contain silver and weigh close to 11 grams. Muhammad bin Tughluq’s no. 301 declares itself a tanka in circulation even though it belongs to the base-metal token series. Bahlul Lodi’s small Delhi issue shows the continuing use of base-metal coinage in the fifteenth century.",
+  },
+  "konark-sun-temple": {
+    title: "Follow the temple axis from the dance pavilion to the lost tower",
+    text: "On the ground plan, use the north arrow to find the separate pavilion at the east. Trace west through the audience hall to the sanctuary footprint. In the 2018 photograph, look past the dance pavilion to the surviving stepped roof of the hall. In the 1820 north view, look for the narrow remnant that still rose beside it. Then compare Surya’s human form in the sanctuary niche with the carved wheels that give the whole platform the form of his chariot.",
+  },
+  "qutb-complex": {
+    title: "Follow the mosque’s expansion on the survey plan",
+    text: "On ASI Plate I, start with Aibak’s inner mosque court, then follow Iltutmish’s extension and the much larger Khalji perimeter. Locate the Alai Darwaza on the south and the incomplete Alai Minar within the northern extension. In the tower photograph, compare its broad rubble core with the older Qutb Minar behind it. Then read the translation of the eastern gateway inscription, which dates the gateway’s construction to 15 Shawwal 710 AH (1311 CE).",
+  },
+  "indian-devotional-dialogues": {
+    title: "Follow the woven-cloth song from print to performance",
+    text: "Find Jhini Jhini Bini Chadariya near the bottom of the 1928 scan, where Shyamsundar Das quotes it in his introduction. Then listen to Prahlad Singh Tipanya’s Chaadar Jheeni Rang Jheeni and follow Linda Hess’s translation on Ajab Shahar. Both versions use weaving to ask how people care for the life they have received. The sung version adds a washerman and a dyer, showing how an image can travel with different lines. The qawwali photograph documents a separate Chishti performance tradition in Delhi.",
+  },
+  "hoysala-temples": {
+    title: "Look below the carvings to find the makers",
+    text: "Compare the perforated stone screens of Belur’s hall with the three shrine towers rising from Somanathapura’s platform. In the frieze close-up, look along the ledges under the birds and composite animals for short carved names. Then read Plate XIX from left to right: Narasimhachar attributes the Vishnu relief to Chaudeya, Durga slaying the buffalo demon to Mallitamma, and Sarasvati to Yalamasaya. His survey explains that names carved on the pedestals record the makers of particular images.",
+  },
+  "rani-ki-vav": {
+    title: "Follow the descent from the corridor to the shaft",
+    text: "Start with the overview and trace the route from the eastern entrance between the pavilions. In the fourth-level photograph, look for horizontal beams spanning between rows of pillars. Then use the shaft photograph and CyArk’s 3D explorer to locate the circular well beyond the tank. Compare Varaha lifting Bhudevi with Vamana standing among flanking figures. Both are forms of Vishnu carved into the walls people passed on their way down.",
+  },
   "khajuraho-chandella": {
     title: "Read the wall from the platform to the tower",
     text: "Start with the Lakshmana photograph and trace the raised platform, the lower hall roofs and the tallest tower above the shrine. Then open the Ganesha photograph to see how a niche and its surrounding bands set a deity apart. At Parsvanatha, look for a comparable arrangement of horizontal sculpture below the rising tower. Read verses 42–43 in Kielhorn’s edition to see how the Lakshmana inscription identifies Yashovarman’s commission and its dedication to Vaikuntha.",
@@ -341,7 +371,7 @@ export const classicalReadingNotes: Readonly<Record<string, { title: string; tex
     text: "Read the addition and multiplication rules, then try them in modern notation: 7 + (−7) = 0, 0 − 7 = −7, and (−3) × (−4) = 12. Brahmagupta also states that zero divided by zero gives zero. Modern arithmetic leaves that quotient undefined. A quotient would have to satisfy 0 × q = 0, which every q satisfies, so the equation gives no unique answer. For 7 ÷ 0, the equation 0 × q = 7 has no solution.",
   },
   "ibn-battuta-india": {
-    title: "Read the account: communication and movement",
-    text: "The NCERT selection discusses Ibn Battuta's description of horse and foot relay posts and the movement of information and goods. Read the passage as a traveller's account with a particular viewpoint, not a measured survey of every Indian route. Compare what he says he observed with reported information before drawing a journey map.",
+    title: "Compare a relay station with an Indian Ocean port",
+    text: "Read the relay-post excerpt alongside the NCERT selection. Follow the letter from one runner to the next, then look for the goods Ibn Battuta says travelled by the same system. On the Calicut page, identify the merchant leader from Bahrain and the community that gathered at his table. Locate Delhi and Kozhikode on the map, and compare overland networks serving the sultan’s court with the maritime trading networks that converged at the port.",
   },
 };

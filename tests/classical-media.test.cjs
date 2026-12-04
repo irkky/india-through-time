@@ -9,11 +9,11 @@ const { classicalGalleries } = require("../src/data/scenes/classical-galleries.t
 const { classicalExhibitPresentations } = require("../src/data/scenes/classical-exhibits.ts");
 
 test("Classical media downloads are complete, credited and assigned to valid scenes", () => {
-  assert.equal(manifest.length, 73);
-  assert.equal(Object.keys(classicalGalleries).length, 21);
+  assert.equal(manifest.length, 104);
+  assert.equal(Object.keys(classicalGalleries).length, 22);
   assert.equal(
     new Set(Object.values(classicalGalleries).flatMap((g) => g.map((i) => i.src))).size,
-    75,
+    106,
   );
   for (const item of manifest) {
     const bytes = fs.readFileSync(`public${item.src}`);
@@ -50,7 +50,7 @@ test("Classical media downloads are complete, credited and assigned to valid sce
 test("Classical evidence separates later imagery, external recordings and missing manuscripts", () => {
   assert.equal(
     classicalEvents.reduce((sum, event) => sum + event.details.length, 0),
-    90,
+    97,
   );
   assert.equal(
     classicalEvents.flatMap((event) => event.media).filter((media) => media.kind === "video")
@@ -232,6 +232,109 @@ test("Classical evidence separates later imagery, external recordings and missin
           "chola-swamimalai-lost-wax-mould.jpg",
         ],
       );
+    } else if (event.id === "rani-ki-vav") {
+      assert.equal(event.imageNeeds.length, 0);
+      assert.deepEqual(
+        classicalGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "rani-ki-vav.jpg",
+          "rani-ki-vav-fourth-level.jpg",
+          "rani-ki-vav-western-well-shaft.jpg",
+          "rani-ki-vav-varaha-relief.jpg",
+          "rani-ki-vav-vamana-niche.jpg",
+        ],
+      );
+      assert.equal(event.contentNeeds[0]?.tag, "MAP_PLACEHOLDER_RANI_KI_VAV");
+    } else if (event.id === "hoysala-temples") {
+      assert.equal(event.imageNeeds.length, 0);
+      assert.deepEqual(
+        classicalGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "hoysaleswara.jpg",
+          "hoysala-belur-channakeshava.jpg",
+          "hoysala-somanathapura-keshava.jpg",
+          "hoysala-somanathapura-inscribed-friezes.jpg",
+          "hoysala-somanathapura-signed-images-plate-xix.jpg",
+        ],
+      );
+      assert.equal(event.contentNeeds[0]?.tag, "MAP_PLACEHOLDER_HOYSALA_TEMPLES");
+    } else if (event.id === "indian-devotional-dialogues") {
+      assert.equal(event.imageNeeds.length, 0);
+      assert.deepEqual(
+        classicalGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "nizamuddin-shrine.jpg",
+          "nizamuddin-khamsa-folio.jpg",
+          "kabir-granthavali-woven-cloth.jpg",
+          "nizamuddin-dargah-qawwali.jpg",
+        ],
+      );
+    } else if (event.id === "qutb-complex") {
+      assert.equal(event.imageNeeds.length, 0);
+      assert.deepEqual(
+        classicalGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "qutb-alai.jpg",
+          "qutb-quwwat-ul-islam-courtyard.jpg",
+          "qutb-asi-phased-plan-1921.jpg",
+          "qutb-alai-darwaza-eastern-inscription.jpg",
+          "qutb-unfinished-alai-minar.jpg",
+        ],
+      );
+      assert.equal(event.contentNeeds[0]?.tag, "MAP_PLACEHOLDER_QUTB_COMPLEX");
+    } else if (event.id === "konark-sun-temple") {
+      assert.equal(event.imageNeeds.length, 0);
+      assert.deepEqual(
+        classicalGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "konark-wheel.jpg",
+          "konark-detail.jpg",
+          "konark-jagamohana-from-dance-hall.jpg",
+          "konark-surya-south-niche.jpg",
+          "konark-swarup-ground-plan-1910.jpg",
+          "konark-north-view-watercolour-1820.jpg",
+        ],
+      );
+      assert.equal(event.contentNeeds[0]?.tag, "MAP_PLACEHOLDER_KONARK_SUN_TEMPLE");
+    } else if (event.id === "delhi-sultanate") {
+      assert.equal(event.imageNeeds.length, 0);
+      assert.deepEqual(
+        classicalGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "tughluq-coin.jpg",
+          "delhi-iltutmish-silver-tanka-bmc36.jpg",
+          "delhi-alauddin-khalji-silver-tanka-bmc164.jpg",
+          "delhi-muhammad-tughluq-token-bmc301.jpg",
+          "delhi-bahlul-lodi-base-metal-coin-bmc483.jpg",
+        ],
+      );
+      assert.equal(event.contentNeeds[0]?.tag, "MAP_PLACEHOLDER_DELHI_SULTANATE");
+    } else if (event.id === "ibn-battuta-india") {
+      assert.equal(event.imageNeeds.length, 0);
+      assert.deepEqual(
+        classicalGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "ibn-battuta-rihla-bnf-arabe-2291.jpg",
+          "ibn-battuta-delhi-malabar-places.jpg",
+          "ibn-battuta-relay-post-rihla-1855.jpg",
+          "ibn-battuta-calicut-rihla-1858.jpg",
+        ],
+      );
+      assert.match(classicalGalleries[event.id][0].caption, /Arabe 2291/);
+      assert.equal(classicalGalleries[event.id][1].category, "Map");
+    } else if (event.id === "vijayanagara-city") {
+      assert.equal(event.imageNeeds.length, 0);
+      assert.deepEqual(
+        classicalGalleries[event.id].map((image) => image.src.split("/").at(-1)),
+        [
+          "hampi-reliefs.jpg",
+          "hampi-hemakuta-virupaksha-landscape.jpg",
+          "hampi-sewell-city-plan-1900.jpg",
+          "hampi-royal-enclosure-stepped-tank.jpg",
+          "hampi-abd-al-razzaq-bazaars-1857.jpg",
+        ],
+      );
+      assert.equal(classicalGalleries[event.id][2].category, "Map");
     } else {
       assert.equal(event.imageNeeds.length, 1);
       assert.match(event.imageNeeds[0].tag, /^ADD_[A-Z_]+$/);
@@ -249,9 +352,6 @@ test("Classical evidence separates later imagery, external recordings and missin
       assert.ok(event.sources.some((source) => source.url === media.sourceUrl));
     }
   }
-  const ibnBattuta = classicalEvents.find((event) => event.id === "ibn-battuta-india");
-  assert.equal(classicalGalleries["ibn-battuta-india"], undefined);
-  assert.ok(ibnBattuta.imageNeeds[0].instruction.includes("copy"));
   assert.match(classicalGalleries["tamil-devotion"][0].caption, /late thirteenth century/);
   assert.match(classicalGalleries["delhi-sultanate"][0].caption, /not verified/);
   assert.match(classicalGalleries["konark-sun-temple"][1].caption, /same wheel/);

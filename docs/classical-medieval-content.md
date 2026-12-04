@@ -1,6 +1,6 @@
 # Classical & Medieval India
 
-This expandable chapter covers selected Indian histories from c. 200 BCE to 1500 CE. Its 22 India-focused entries now contain **90 detailed reading sections, 75 local images across 21 galleries, 25 selected videos (24 on-demand players and one external tour), nine retained publisher references and one museum audio/transcript link**. Indo-Greek rulers, Kushan connections and travellers are included for their direct relationship to the subcontinent, whose historical geography is not limited to modern national borders.
+This expandable chapter covers selected Indian histories from c. 200 BCE to 1500 CE. Its 22 India-focused entries now contain **97 detailed reading sections, 106 local images across 22 galleries, 25 selected videos (24 on-demand players and one external tour), nine retained publisher references and one museum audio/transcript link**. Indo-Greek rulers, Kushan connections and travellers are included for their direct relationship to the subcontinent, whose historical geography is not limited to modern national borders.
 
 ## Chronology and interpretation
 
@@ -34,9 +34,16 @@ Base research: 24 October 2026. Media and contextual expansion: **29 October 202
 - [Brahmagupta](https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/) — University of St Andrews, MacTutor
 - [Brāhmasphuṭasiddhānta, chapter 18](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/8_jyot/brsphutu.htm) — GRETIL Sanskrit text
 - [Great Living Chola Temples](https://whc.unesco.org/en/list/250/) — UNESCO World Heritage Centre
-- [Coinage: Medieval India](https://m.rbi.org.in/Commonman/English/Currency/Scripts/Medieval.aspx) — Reserve Bank of India Currency Museum
+- [Coinage: Medieval India](https://rbi.org.in/scriptS/mc_medieval.aspx) — Reserve Bank of India Currency Museum
+- [The Coins of the Sultans of Dehli in the British Museum](https://upload.wikimedia.org/wikipedia/commons/8/82/Catalogue_of_Indian_Coins_in_the_British_Museum_-_Sult%C3%A1ns_of_Dehl%C3%AD_%281884%29.pdf#page=5) — Stanley Lane-Poole, 1884 catalogue and plates
+- [The Currency System](https://doi.org/10.1017/CHOL9780521226929.007) — The Cambridge Economic History of India
 - [Through the Eyes of Travellers](https://ncert.nic.in/textbook/pdf/lehs201.pdf) — NCERT, Themes in Indian History II, chapter 5
+- [Rihla manuscript Arabe 2291, opening of the second part](https://gallica.bnf.fr/ark:/12148/btv1b52521475z/f8.item) — Bibliothèque nationale de France
+- [The relay post, vol. III, p. 96](https://fr.wikisource.org/wiki/Page:Ibn_Battuta_-_Voyages_-_Traduction_Sanguinetti_-_Volume_3.djvu/134) and [Calicut, vol. IV, p. 89](https://fr.wikisource.org/wiki/Page:Ibn_Battuta_-_Voyages_-_Traduction_Sanguinetti_-_Volume_4.djvu/99) — Defrémery and Sanguinetti’s Arabic–French edition of Ibn Battuta’s travels
+- [Following River Routes and Artistic Transmissions in Medieval Central India](https://doi.org/10.3998/ars.13441566.0045.003) — Tamara I. Sears
 - [Group of Monuments at Hampi](https://whc.unesco.org/en/list/241/) — UNESCO World Heritage Centre
+- [Capital layout and water resources](https://www.ncert.nic.in/textbook/pdf/lehs203.pdf#page=7) and [Royal Enclosure water system](https://www.asihampicircle.in/royal-enclosure-area/) — NCERT and Archaeological Survey of India
+- [Sewell’s scaled plan of the central remains](https://archive.org/details/forgotten_empire_vijayanagar_-_robert_sewell/page/n128) and [Abd al-Razzaq’s account, pp. 24–25](https://www.rarebooksocietyofindia.org/book_archive/196174216674_10151800676911675.pdf#page=128) — 1900 survey plan and 1857 English edition
 - [Indo-Greek dynasty](https://www.iranicaonline.org/articles/indo-greek-dynasty/) — Encyclopaedia Iranica
 - [Ajanta Caves](https://whc.unesco.org/en/list/242/) — UNESCO World Heritage Centre
 - [Buddha Offering Protection, accession 69.222](https://www.metmuseum.org/art/collection/search/38965) — The Metropolitan Museum of Art
@@ -50,9 +57,18 @@ Base research: 24 October 2026. Media and contextual expansion: **29 October 202
 - [The Temples of Khajuraho](https://ignca.gov.in/Asi_data/18181.pdf#page=90) — Krishna Deva, Archaeological Survey of India
 - [Thanjavur Brihadisvara inscription, South Indian Inscriptions II.1](https://dharmalekha.info/texts/INStfaSIIv02p0i0001) — DHARMA edition and Hultzsch translation
 - [Rani-ki-Vav at Patan](https://whc.unesco.org/en/list/922/) — UNESCO World Heritage Centre
+- [The Rani ki Vav Stepwell at Patan, Gujarat](https://www.sahapedia.org/the-rani-ki-vav-stepwell-patan-gujarat) — Kirit Mankodi
 - [Sacred Ensembles of the Hoysalas](https://whc.unesco.org/en/list/1670/) — UNESCO World Heritage Centre
+- [Hoysala temple histories and consecration dates](https://whc.unesco.org/document/205738#page=3) — ICOMOS evaluation
+- [The sculptors and signed images of Somanathapura](https://upload.wikimedia.org/wikipedia/commons/b/b2/The_Kesava_Temple_At_Somanathapur_Vol._2.pdf#page=25) — R. Narasimhachar, Mysore Archaeological Series, pp. 5–6 and [Plate XIX](https://upload.wikimedia.org/wikipedia/commons/b/b2/The_Kesava_Temple_At_Somanathapur_Vol._2.pdf#page=67)
+- [Nizamuddin Auliya with three attendants, accession S1986.122.1](https://asia-archive.si.edu/object/S1986.122.1/) — Smithsonian National Museum of Asian Art
+- [Bodies of Song: Kabir Oral Traditions and Performative Worlds in Northern India](https://academic.oup.com/book/9305) — Linda Hess
+- [Woven-cloth song in the 1928 Kabir Granthavali introduction](https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0%3A%E0%A4%95%E0%A4%AC%E0%A5%80%E0%A4%B0_%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%82%E0%A4%A5%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80.djvu/%E0%A5%AC%E0%A5%A9) and [Prahlad Singh Tipanya’s recorded version](https://www.youtube.com/watch?v=Bte_-QW_WkI)
 - [Qutb Minar and its Monuments](https://whc.unesco.org/en/list/233/) — UNESCO World Heritage Centre
+- [Qutb complex phased plan, Plate I](https://upload.wikimedia.org/wikipedia/commons/d/d5/Memoirs_of_the_archaeological_survey_of_India_no.22.pdf#page=70) and [Alai Darwaza eastern inscription, no. 7](https://upload.wikimedia.org/wikipedia/commons/8/8d/Memoirs_of_the_archaeological_survey_of_India_no.47.pdf#page=106) — Archaeological Survey of India memoirs
 - [Sun Temple, Konark](https://whc.unesco.org/en/list/246/) — UNESCO World Heritage Centre
+- [Konark temple architecture](https://asi.nic.in/pages/WorldHeritageKonarak) and [2003 conservation report](https://whc.unesco.org/document/162851#page=1) — Archaeological Survey of India
+- [Ground plan of the Konark compound, Plate II](https://ignca.gov.in/Asi_data/8428.pdf#page=116) — Bishan Swarup, 1910
 
 ## Validation
 
