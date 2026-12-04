@@ -43,9 +43,9 @@ export const earlyModernVisualNotes: Readonly<Record<string, string>> = {
   "vernacular-devotion":
     "Look for the Gurmukhi caption that names Mirabai and Krishna, then compare the handwritten Awadhi leaves with the numbered Marathi verses in print. The Majuli photograph shows a different way to pass on devotional verse through music. Check the dates to distinguish composition, copying, publication and performance.",
   "textile-workshops":
-    "Compare the seventeenth-century cover with the early eighteenth-century palampore. Visible pattern and catalogue technique help discuss production; they cannot establish the wages, caste, gender or working conditions of unnamed makers.",
+    "Compare the block-printed musicians on the Gujarati cloth, the silk stitching on the Bengal coverlet and the dyed figures on the Coromandel sarasa. Use the museum descriptions to identify each technique and the maker demonstration to see how a kalam is handled today.",
   "malik-ambar":
-    "Read the individual portrait together with the political account, keeping artistic attribution distinct from military history. A secure museum identification matters: not every Deccani portrait of an African official depicts Malik Ambar.",
+    "Compare the individual portrait, the Mughal court’s imagined victory, and two surviving sites. The paintings preserve different views of Ambar. The fort photograph shows a place linked to Nizam Shahi rule, and the tomb photograph shows how he was commemorated.",
   "adi-granth-1604":
     "The date of compilation is not automatically the date of a photographed copy. An appropriate folio requires repository permission, shelfmark, copy date and an accurately identified passage. Respectful display and translation should follow the holding institution's guidance.",
   "jahangir-court":
@@ -63,7 +63,7 @@ export const earlyModernVisualNotes: Readonly<Record<string, string>> = {
   "kalamkari-cover":
     "The cloth's decoration is evidence of a specific textile tradition. Use the catalogue's technique rather than guessing from colour alone. A close-up should retain enough of the whole object to show where the detail belongs.",
   "company-trading-networks":
-    "The palampore's Sri Lankan market attribution helps prevent a Europe-only account of Indian exports. Company records describe particular institutions; they should be compared with other Indian Ocean commercial evidence. A factory here means a trading establishment.",
+    "Start with the cloth made for Sri Lanka, then compare Surat harbour, the Dutch trading compound in Bengal and the English settlement at Madras. The port views show the companies’ presence. The account of Surat’s brokers explains how those businesses secured credit and goods.",
   "mughal-succession-war":
     "The portrait shows Aurangzeb as a prince before the succession struggle. It cannot illustrate the battle of Samugarh or the capture of a rival. A campaign sequence should identify its narrative sources and uncertain movements.",
   "aurangzeb-reign":
@@ -119,6 +119,20 @@ const source = (id: string, title: string, publisher: string, url: string): Hist
   url,
 });
 export const earlyModernAdditionalSources: Readonly<Record<string, readonly HistoricalSource[]>> = {
+  "company-trading-networks": [
+    source(
+      "company-surat-harbour",
+      "View of the Harbor of Sūrat (Gujarāt), SK-A-4778",
+      "Rijksmuseum",
+      "https://www.rijksmuseum.nl/en/collection/object/View-of-the-Harbor-of-Surat-Gujarat--b919ce586c945d58b54f68906b98dc31",
+    ),
+    source(
+      "company-hooghly-trading-post",
+      "The Trading Post of the Dutch East India Company in Hooghly, Bengal, SK-A-4282",
+      "Rijksmuseum",
+      "https://www.rijksmuseum.nl/en/collection/object/The-Trading-Post-of-the-Dutch-East-India-Company-in-Hooghly-Bengal--d17e986c21eff4ae7608c35080d128e1",
+    ),
+  ],
   "vijayanagara-krishnadevaraya": [
     source(
       "krishna-dating",
@@ -155,6 +169,24 @@ export const earlyModernAdditionalSources: Readonly<Record<string, readonly Hist
       "The arts of the Mughal Empire: Malik Ambar portrait",
       "Victoria and Albert Museum",
       "https://www.vam.ac.uk/articles/the-arts-of-the-mughal-empire",
+    ),
+    source(
+      "malik-ambar-minto-album",
+      "Minto Album folio In. 07A.15: Jahangir shooting the head of Malik Ambar",
+      "Chester Beatty",
+      "https://chesterbeatty.ie/assets/uploads/2025/08/2024_Chester-Beatty-Annual-Report.pdf#page=16",
+    ),
+    source(
+      "malik-ambar-khadki",
+      "District history: Malik Ambar, Khadki and the Nizam Shahi capital",
+      "District Chhatrapati Sambhajinagar, Government of Maharashtra",
+      "https://chhatrapatisambhajinagar.maharashtra.gov.in/en/history/",
+    ),
+    source(
+      "malik-ambar-campaigns",
+      "Medieval history of Buldhana: the campaigns of 1620",
+      "Maharashtra State Gazetteers",
+      "https://gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/Buldhana%20District/history.html",
     ),
   ],
   "shivaji-coronation": [
@@ -235,12 +267,8 @@ export const earlyModernVideoGuides: Readonly<
 };
 
 export const earlyModernAdditionalImageNeeds: Readonly<Record<string, string>> = {
-  "malik-ambar":
-    "Add a securely identified administrative document or letter with archive reference, date and translation to accompany the portrait; retain uncertainties in attribution.",
   "jahangir-court":
     "Add a dated court audience folio with artist, manuscript and accession to compare with the formal portrait, distinguishing episode date and painting date.",
-  "textile-workshops":
-    "Add a licensed technical close-up or process recording with scale, maker and date to explain mordant painting or resist dyeing; preserve the catalogued textiles already supplied.",
   "aurangzeb-reign":
     "Add an identified dated farman with archive reference and a checked translation explaining its locality and purpose; a portrait alone cannot establish policy implementation.",
   "shivaji-coronation":

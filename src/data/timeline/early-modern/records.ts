@@ -721,24 +721,28 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     theme: "Technology",
     diagram: "beads",
     description:
-      "Indian textiles supplied regional and overseas markets. Makers combined spinning, weaving, dyeing, printing and painting to produce fabrics for different uses and customers.",
+      "Spinners, weavers, dyers, printers and painters produced cottons for regional and overseas buyers. The work ranged from weaving plain cloth to finishing it with painted or printed designs.",
     background:
-      "Cotton required preparation to receive lasting colour. Mordants fixed dyes, while resist materials prevented colour from reaching selected areas.",
+      "A mordant helps dye bond to cotton, while a resist such as wax shields selected areas from the dye. Artisans could apply these materials with a pen, brush or carved block, depending on the textile and the pattern.",
     consequence:
-      "Kalamkari and other specialised techniques helped producers adapt patterns to demand. Cloth circulated both as a desired commodity and within wider exchanges for other goods.",
+      "Makers adapted cloth to different buyers. Gujarati printed cottons reached Indonesia, Bengal’s embroidered coverlets were made for Portuguese buyers, and Coromandel workshops supplied painted cottons for Sri Lanka and Japan.",
     evidence:
-      "Fibre, weave and dye analysis can reveal techniques that a painted pattern alone cannot explain.",
+      "The finished textiles preserve differences in fibre, weave and decoration. An early-1730s account from Pondicherry also records stages of dyeing and painting, with cloth samples preserved in one manuscript.",
     significance:
-      "Technical skill and coordinated labour were central to India’s commercial importance.",
+      "Indian merchants and makers linked workshops to regional and overseas markets. European companies entered those networks and sometimes exchanged Indian cloth for goods such as Southeast Asian spices.",
     limits:
-      "This is a selected early modern window, not the invention date of these techniques. Museum luxury textiles do not represent all everyday clothing or labour conditions.",
-    sources: ["textiles"],
-    locator: "Trade; dyes; printing, resist dyeing and painting",
+      "A catalogue can identify a textile’s technique or intended market. Individual makers, wages and working conditions require separate evidence. The Pondicherry account describes a specific demonstration.",
+    sources: [
+      "textiles",
+      "textileGujaratExport",
+      "textileBengalColcha",
+      "textileJapanSarasa",
+      "textileBeaulieu",
+      "textileCoromandelLabour",
+      "textileTradeRoutes",
+    ],
+    locator: "The Met’s textile catalogues and trade timeline; Beaulieu, Ms. 193 (1, 2)",
     related: ["calicut-1498", "women-rural-work", "kalamkari-cover"],
-    image:
-      "Add textile close-ups showing weave, mordant painting and resist dyeing, with catalogue identifiers and scale.",
-    research:
-      "Add sourced workshop wages and production processes by region; avoid presenting one modern craft demonstration as universal historical practice.",
   },
   {
     id: "malik-ambar",
@@ -747,26 +751,24 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     end: 1620,
     civilization: "Ahmadnagar Sultanate",
     region: "Ahmadnagar and the Deccan",
-    people: ["Malik Ambar"],
+    people: ["Malik Ambar", "Murtaza Nizam Shah II", "Jahangir"],
     theme: "States",
     diagram: "network",
     description:
-      "Malik Ambar, an African-born man who had experienced enslavement, rose to become a powerful Deccani military leader and statesman.",
+      "After Mughal forces took Ahmadnagar’s capital in 1600, Malik Ambar helped keep the Nizam Shahi sultanate in power. He backed Murtaza Nizam Shah II and went on to exercise authority as the dynasty’s chief minister and commander.",
     background:
-      "Indian Ocean connections brought people as well as goods to Indian courts, including through coercive systems of enslavement.",
+      "Born in the Ethiopian highlands around 1548, Ambar was trafficked through slave markets linking eastern Africa, the Middle East and India. He gained his freedom in the Deccan and eventually commanded troops that included other men of African origin and Maratha cavalry.",
     consequence:
-      "After the Mughals took Ahmadnagar’s capital in 1600, Ambar rebuilt regional resistance and challenged imperial power by 1620.",
+      "Ambar built a new seat of government at Khadki, now Chhatrapati Sambhajinagar, and reorganised land revenue. Resistance to Mughal expansion continued through renewed fighting in 1620 and beyond.",
     evidence:
-      "The Philadelphia Museum’s portrait is only tentatively identified as Ambar. Its uncertainty matters as much as the biographical association.",
+      "Compare the portrait attributed to Hashim with Abu’l Hasan’s allegory of Jahangir defeating Ambar. Daulatabad Fort shows the terrain of a Nizam Shahi stronghold, and the tomb at Khuldabad places Ambar’s burial in a Deccani shrine landscape.",
     significance:
-      "Early modern Indian political society included influential people with diverse origins.",
+      "Ambar’s career connects Indian Ocean enslavement with the politics of the Deccan. The survival of Nizam Shahi rule after 1600 shows that losing the capital did not end the sultanate.",
     limits:
-      "1600–1620 selects a political episode, not his lifespan. An individual’s rise does not make enslavement benign or typical advancement easy.",
-    sources: ["ambar"],
-    locator: "Portrait of an African Official: historical context and identification",
+      "The dates 1600–1620 cover one phase of Ambar’s career. He died in 1626. Jahangir’s painted victory is imaginary. The separate Philadelphia portrait identifies its African sitter as Ambar only tentatively. Ambar’s rise to power was exceptional within a coercive system.",
+    sources: ["ambar-eaton", "ambar-nizam-shahi", "ambar-met-deccan", "ambar", "ambar-daulatabad", "ambar-khuldabad"],
+    locator: "Eaton, pp. 105–128. The Met catalogue, ‘Ahmadnagar and Berar’ and cat. 21.",
     related: ["chand-bibi-defence", "deccan-annexations"],
-    image:
-      "Add a rights-cleared portrait with the museum’s tentative identification retained; do not relabel an uncertain sitter as certain.",
   },
   {
     id: "adi-granth-1604",
@@ -997,23 +999,24 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     end: 1750,
     civilization: "Indian merchants and European companies",
     region: "Indian ports and textile-producing regions",
-    people: [],
+    people: ["Virji Vora", "Tapidas Parekh"],
     theme: "Trade",
     diagram: "network",
     description:
-      "English and Dutch trading companies entered markets already served by Indian merchants and manufacturers.",
+      "English and Dutch East India companies entered markets already served by Indian merchants and producers. At ports such as Surat they negotiated trading privileges with Indian authorities and relied on local merchants for goods, credit and access to inland markets.",
     background:
-      "Indian textiles were exchanged in Asian trade and increasingly exported to Europe.",
+      "Masulipatnam on the Coromandel coast already traded across the Indian Ocean. Indian cloth continued to reach Asian buyers as exports to Europe grew. A company ‘factory’ was a trading station where agents lived, kept accounts and stored goods.",
     consequence:
-      "Makers adapted products to buyers, while commercial pressure could also exploit weavers.",
-    evidence: "Different export fabrics reveal varied customer preferences.",
-    significance: "Trade history includes Indian commercial agency and unequal bargaining.",
-    limits: "Company trading activity was not yet the same as territorial sovereignty over India.",
-    sources: ["ports"],
-    locator: "Overseas markets, European companies and weavers",
+      "In Surat, Tapidas Parekh arranged purchases, logistics and credit for the English company. Virji Vora lent money and traded with Europeans on his own account. Orders opened new markets for textile producers, while unequal bargaining could put pressure on weavers.",
+    evidence:
+      "A 1655 Company letter-book entry names Surat merchant Virji Vora. A painting of Surat, a view of the Dutch factory at Hooghly–Chinsurah and a plan of Madras show different trading settings. The Coromandel palampore was made for the Sri Lankan market.",
+    significance:
+      "Indian merchants supplied the capital, goods and connections that companies needed. They could work with the companies, bargain over terms and compete with them.",
+    limits:
+      "A fortified settlement shows local company power. Authority varied by port and remained subject to negotiation during this period. European paintings, maps and office records give a partial view of Indian commercial life.",
+    sources: ["ports", "company-surat-merchants", "company-masulipatnam-shipping", "company-virji-vora-letter"],
+    locator: "Nadri, pp. 125–150. British Library, IOR/E/3/84 f. 167v.",
     related: ["textile-workshops", "plassey-1757", "diwani-1765"],
-    image:
-      "Add a dated factory account, port map or textile sample with provenance and an explanation of the word factory as a trading establishment.",
   },
   {
     id: "mughal-succession-war",

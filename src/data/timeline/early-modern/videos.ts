@@ -450,6 +450,18 @@ export const earlyModernVideoLibrary = {
     mode: "youtube",
     videoId: "FWuMZLzhFrM",
   },
+  "kalamkari-process": {
+    id: "early-modern-video-kalamkari-process",
+    title: "Kalamkari: The Process",
+    publisher: "Sahapedia",
+    watchUrl: "https://www.sahapedia.org/kalamkari-the-process",
+    description: "Kalamkari artist J. Niranjan demonstrates the craft in Srikalahasti, Andhra Pradesh.",
+    context:
+      "This demonstration shows living workshop practice. Compare it with Beaulieu’s account and the historical objects in the gallery.",
+    durationSeconds: 349,
+    verifiedAt: "2026-12-05",
+    mode: "external",
+  },
 } satisfies Readonly<Record<string, HistoricalVideo>>;
 
 export const earlyModernPeriodVideos: Readonly<Record<string, readonly HistoricalVideo[]>> = {
@@ -531,6 +543,7 @@ export const earlyModernEventVideos: Readonly<Record<string, readonly Historical
   "textile-workshops": [
     earlyModernVideoLibrary["markets"],
     earlyModernVideoLibrary["textile-coat"],
+    earlyModernVideoLibrary["kalamkari-process"],
   ],
   "malik-ambar": [earlyModernVideoLibrary["deccan-art"]],
   "adi-granth-1604": [earlyModernVideoLibrary["sikh"]],

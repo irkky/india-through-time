@@ -34,9 +34,9 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Fields, markets and the claims of the state](#agrarian-production)                          | 1590–1700 (approx.) |      3 | —      |
 | [Women’s labour and claims in rural society](#women-rural-work)                              | 1590–1700 (approx.) |      3 | —      |
 | [Chand Bibi and the defence of Ahmadnagar](#chand-bibi-defence)                              | 1595                |      4 | —      |
-| [Textile makers: cotton, colour and distant markets](#textile-workshops)                     | 1600–1750 (approx.) |      2 | —      |
-| [Malik Ambar: power and resistance in the Deccan](#malik-ambar)                              | 1600–1620 (approx.) |      1 | —      |
-| [European companies within Indian commercial networks](#company-trading-networks)            | 1600–1750 (approx.) |      1 | —      |
+| [Textile makers: cotton, colour and distant markets](#textile-workshops)                     | 1600–1750 (approx.) |      5 | —      |
+| [Malik Ambar: power and resistance in the Deccan](#malik-ambar)                              | 1600–1620 (approx.) |      4 | —      |
+| [European companies within Indian commercial networks](#company-trading-networks)            | 1600–1750 (approx.) |      4 | —      |
 | [The Adi Granth: compilation and community](#adi-granth-1604)                                | 1604                |      0 | —      |
 | [Jahangir: connoisseurship and the imperial image](#jahangir-court)                          | 1605–1627           |      1 | —      |
 | [Nur Jahan: political influence and imperial patronage](#nur-jahan)                          | 1611–1627           |      1 | —      |
@@ -605,15 +605,19 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - [Palampore](https://www.metmuseum.org/art/collection/search/75909) — `/assets/images/early-modern/researched/met-75909.jpg`
   - first quarter of the 18th century. Cotton (painted resist and mordant, dyed). Met 2010.337. An early eighteenth-century Coromandel palampore made for the Sri Lankan market. Indian Ocean textile demand extended beyond European companies; this object is not proof of a particular Company shipment. Reproduced without cropping.
   - Credit: The Metropolitan Museum of Art; Purchase, Fernando Family Trust Gift, in honor of Dr. Quintus and Mrs. Wimala Fernando, 2010. [Public Domain / The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Painted Textile Depicting Celestial Musicians](https://www.metmuseum.org/art/collection/search/73824) — detail of Gujarati block-printed and dyed cotton, sixteenth–seventeenth century. Associated with export to island Southeast Asia. The Met, 2007.358. CC0.
+- [Coverlet (Colcha)](https://www.metmuseum.org/art/collection/search/229465) — seventeenth-century cotton coverlet with tussah silk embroidery, attributed to Satgaon in Bengal. The Met, 1975.4. CC0.
+- [Sarasa with Figures, Birds, and Fantastic Animals](https://www.metmuseum.org/art/collection/search/74423) — Coromandel cotton made for Japan, late seventeenth to early eighteenth century. The Met, 2010.56. CC0.
+
+**Process demonstration** J. Niranjan demonstrates present-day kalamkari at Srikalahasti, Andhra Pradesh. The video opens on [Sahapedia](https://www.sahapedia.org/kalamkari-the-process).
 
 ### Still to add
 
-- `ADD_TEXTILE_WORKSHOPS_EVIDENCE`: Add a licensed technical close-up or process recording with scale, maker and date to explain mordant painting or resist dyeing; preserve the catalogued textiles already supplied.
-- `RESEARCH_PLACEHOLDER_TEXTILE_WORKSHOPS`: Add sourced workshop wages and production processes by region; avoid presenting one modern craft demonstration as universal historical practice.
+- `RESEARCH_PLACEHOLDER_TEXTILE_WORKSHOPS` — Add dated workshop accounts or wage records with a named locality, task and unit of payment. The existing objects and process sources supply different kinds of evidence for production and trade.
 
-**Reading guidance:** Compare the seventeenth-century cover with the early eighteenth-century palampore. Visible pattern and catalogue technique help discuss production; they cannot establish the wages, caste, gender or working conditions of unnamed makers.
+**Reading guidance** Compare the painted cover and the Sri Lankan palampore with the Gujarati block print, the embroidered Bengal colcha, and the sarasa for Japan. Use the early-1730s Pondicherry account for a documented sequence of colour application. The contemporary demonstration shows the pen in use.
 
-**Sources:** [Indian Textiles: Trade and Production](https://www.metmuseum.org/essays/indian-textiles-trade-and-production) · [Kalamkari Rumal (Cover): image record and provenance](https://www.metmuseum.org/art/collection/search/448212) · [Palampore: image record and provenance](https://www.metmuseum.org/art/collection/search/75909)
+**Sources** [The Met, Indian Textiles: Trade and Production](https://www.metmuseum.org/essays/indian-textiles-trade-and-production) · [The Met, Interwoven Globe](https://www.metmuseum.org/exhibitions/listings/2013/interwoven-globe) · [INHA, Beaulieu’s Pondicherry account](https://corpus.inha.fr/colorants/doc/COLLOT1_B_MNHN_MS_193_1_10.html) · [Prasannan Parthasarathi, Weavers and Merchants](https://www.cambridge.org/core/books/abs/transition-to-a-colonial-economy/weavers-and-merchants-17201760/9946EC7875EE8406551C7FFCA71910E7)
 
 <a id="malik-ambar"></a>
 
@@ -622,21 +626,30 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `malik-ambar`
 - Dates: 1600–1620 CE (approximate topic window)
 - Region: Ahmadnagar and the Deccan
-- Date note: Approximate topic window; not an exact date for every development. 1600–1620 selects a political episode, not his lifespan. An individual’s rise does not make enslavement benign or typical advancement easy.
+- Date note: The timeline follows the rebuilding of Nizam Shahi power after the fall of Ahmadnagar in 1600 and renewed fighting in 1620. The portrait attributed to Hashim and the tomb extend the visual record into the 1620s. Ambar died in 1626.
 
 ### Available images
 
 - [Portrait of Malik Ambar attributed to Hashim](https://commons.wikimedia.org/wiki/File:Malik_amber_ahmadnager_hi.jpg) — `/assets/images/early-modern/researched/malik-ambar.jpg`
   - An early seventeenth-century portrait associated with Hashim, reproduced from the V&A collection through Commons. Published captions give dates around the early 1620s. The portrait presents an individual statesman; it is not a visual record of his whole army or a literal reconstruction of a campaign. Reproduced without further cropping.
   - Credit: Hashim (made) / Wikimedia Commons / Victoria and Albert Museum. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Jahangir’s imagined victory over Malik Ambar](https://commons.wikimedia.org/wiki/File:Jahangir_Shooting_the_Head_of_Malik_Ambar,_Chester_Beatty_Library.png) — `/assets/images/early-modern/researched/jahangir-malik-ambar-minto-album.jpg`
+  - Abu’l Hasan, c. 1616. A Minto Album folio expressing the Mughal court’s hostility to Ambar through allegory. Chester Beatty, In. 07A.15, verso.
+  - Credit: Abu’l Hasan / Chester Beatty / Wikimedia Commons. [Public domain (PD-Art)](https://creativecommons.org/publicdomain/mark/1.0/). Converted to JPEG without cropping.
+- [Daulatabad Fort, a Nizam Shahi stronghold](https://commons.wikimedia.org/wiki/File:Daulatabad_Fort,_Maharashtra.jpg) — `/assets/images/early-modern/researched/malik-ambar-daulatabad-fort.jpg`
+  - Photograph from 24 January 2021 showing the hilltop citadel and buildings below it. The complex accumulated structures over several periods.
+  - Credit: Jhuma Datta / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized without cropping.
+- [Malik Ambar’s tomb at Khuldabad](https://commons.wikimedia.org/wiki/File:Malik_Ambar_Grabmal_Khuldabad.jpg) — `/assets/images/early-modern/researched/malik-ambar-tomb-khuldabad.jpg`
+  - Photograph from 2010 showing the exterior of the square, domed mausoleum near the shrine of Burhan al-Din Gharib.
+  - Credit: Tervlugt / Wikimedia Commons. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Original JPEG.
 
 ### Still to add
 
-- `ADD_MALIK_AMBAR_EVIDENCE`: Add a securely identified administrative document or letter with archive reference, date and translation to accompany the portrait; retain uncertainties in attribution.
+- `ADD_MALIK_AMBAR_EVIDENCE` — Add a securely identified Nizam Shahi revenue order or letter linked to Ambar. Record the issuing authority, date, archive reference, translation and reuse permission.
 
-**Reading guidance:** Read the individual portrait together with the political account, keeping artistic attribution distinct from military history. A secure museum identification matters: not every Deccani portrait of an African official depicts Malik Ambar.
+**Reading guidance** Compare the formal portrait with Jahangir’s imaginary victory. Use the fort and tomb to place the political conflict and Ambar’s commemoration in the Deccan. The Philadelphia Museum’s separate portrait remains a tentative identification.
 
-**Sources:** [Portrait of an African Official](https://www.philamuseum.org/objects/91938) · [Portrait of Malik Ambar attributed to Hashim: image record and provenance](https://commons.wikimedia.org/wiki/File:Malik_amber_ahmadnager_hi.jpg) · [The arts of the Mughal Empire: Malik Ambar portrait](https://www.vam.ac.uk/articles/the-arts-of-the-mughal-empire)
+**Sources** [Richard M. Eaton, Malik Ambar and military slavery](https://doi.org/10.1017/CHOL9780521254847.007) · [Eaton, Mālik ʿAmbar](https://isamveri.org/pdfdkm/13/DKM133276.pdf#page=1) · [The Met, Ahmadnagar and Berar](https://resources.metmuseum.org/resources/metpublications/pdf/Sultans_of_Deccan_India_1500_1700.pdf#page=66) · [Chester Beatty, Minto Album folio](https://chesterbeatty.ie/assets/uploads/2025/08/2024_Chester-Beatty-Annual-Report.pdf#page=16) · [Epigraphia Indica, Nizam Shahi inscriptions](https://ignca.gov.in/Asi_data/75202.pdf#page=96) · [National Monuments Authority, Khuldabad](https://asi.nic.in/admin/whatsnew/download/1150#page=8) · [V&A, The arts of the Mughal Empire](https://www.vam.ac.uk/articles/the-arts-of-the-mughal-empire) · [Philadelphia Museum of Art, Portrait of an African Official](https://www.philamuseum.org/objects/91938)
 
 <a id="company-trading-networks"></a>
 
@@ -645,7 +658,7 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `company-trading-networks`
 - Dates: 1600–1750 CE (approximate topic window)
 - Region: Indian ports and textile-producing regions
-- Date note: Approximate topic window; not an exact date for every development. Company trading activity was not yet the same as territorial sovereignty over India.
+- Date note: The approximate window follows the companies’ commercial activities and settlement growth before the later expansion of Company rule.
 
 ### Available images
 
@@ -653,13 +666,20 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
   - first quarter of the 18th century. Cotton (painted resist and mordant, dyed). Met 2010.337. An early eighteenth-century Coromandel palampore made for the Sri Lankan market. Indian Ocean textile demand extended beyond European companies; this object is not proof of a particular Company shipment. Reproduced without cropping.
   - Credit: The Metropolitan Museum of Art; Purchase, Fernando Family Trust Gift, in honor of Dr. Quintus and Mrs. Wimala Fernando, 2010. [Public Domain / The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
 
+- [Surat harbour and the cotton trade](https://commons.wikimedia.org/wiki/File:Gezicht_op_de_haven_van_S%C5%ABrat_(Gujar%C4%81t),_SK-A-4778.jpg) — `/assets/images/early-modern/researched/surat-harbour-rijksmuseum-sk-a-4778.jpg`
+  - Anonymous Dutch painting, c. 1670. Ships and smaller craft fill the river in front of the Mughal port. Rijksmuseum, SK-A-4778. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Resized without cropping.
+- [The Dutch trading post at Hooghly–Chinsurah](https://commons.wikimedia.org/wiki/File:De_handelsloge_van_de_VOC_in_Hougly_in_Bengalen_Rijksmuseum_SK-A-4282.jpeg) — `/assets/images/early-modern/researched/hooghly-trading-post-rijksmuseum-sk-a-4282.jpg`
+  - Hendrik van Schuylenburgh, 1665. The scene depicts a VOC trading compound and its surroundings in Bengal, including enslaved people at work. Rijksmuseum, SK-A-4282. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Resized without cropping.
+- [Fort St George and the city of Madras](https://commons.wikimedia.org/wiki/File:%22A_Plan_of_Fort_St._George_and_the_City_of_Madras,%22_by_Herman_Moll.jpg) — `/assets/images/early-modern/researched/fort-st-george-madras-moll-plan.jpg`
+  - Herman Moll’s early eighteenth-century plan showing the fortified settlement and its surroundings at present-day Chennai. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). Original JPEG.
+
 ### Still to add
 
-- `ADD_COMPANY_TRADING_NETWORKS_EVIDENCE`: Add a dated factory account, port map or textile sample with provenance and an explanation of the word factory as a trading establishment.
+- `ADD_COMPANY_TRADING_NETWORKS_EVIDENCE` — Add a reuse-cleared scan and transcription of an Indian merchant’s letter or account. A documented lead is Virji Vora’s 1655 letter about a rebate, signed in Gujarati. The linked British Library catalogue record describes the Company’s response. [Surat in the Seventeenth Century, digitised by IGNCA](https://ignca.gov.in/Asi_data/66267.pdf#page=150) · [British Library, IOR/E/3/84 f. 167v](https://searcharchives.bl.uk/catalog/041-001029542)
 
-**Reading guidance:** The palampore's Sri Lankan market attribution helps prevent a Europe-only account of Indian exports. Company records describe particular institutions; they should be compared with other Indian Ocean commercial evidence. A factory here means a trading establishment.
+**Reading guidance** Pair the Sri Lankan-market textile with the images of the Surat harbour, the Dutch trading station in Bengal and the English settlement at Madras. Compare the companies’ view of the trade with Nadri’s account of Indian merchants who arranged credit and supplies. A factory here means a trading establishment.
 
-**Sources:** [Indian textiles](https://www.vam.ac.uk/articles/indian-textiles) · [Palampore: image record and provenance](https://www.metmuseum.org/art/collection/search/75909)
+**Sources** [V&A, Indian textiles](https://www.vam.ac.uk/articles/indian-textiles) · [Ghulam A. Nadri, Indian merchants and the companies in Surat](https://doi.org/10.1515/9789048533381-008) · [Sanjay Subrahmanyam, Masulipatnam shipping](https://www.cambridge.org/core/journals/modern-asian-studies/article/persians-pilgrims-and-portuguese-the-travails-of-masulipatnam-shipping-in-the-western-indian-ocean-15901665/BF0FEC112B138DFB6A5A8E50FF5B0B71) · [The Met, Palampore](https://www.metmuseum.org/art/collection/search/75909)
 
 <a id="adi-granth-1604"></a>
 
