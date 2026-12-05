@@ -557,9 +557,7 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     description:
       "A mansab was a rank in Mughal imperial service. In the developed system, zat set personal rank and pay, while sawar set the cavalry contingent an officer was expected to maintain.",
     background:
-      "Some officers received cash salaries. Many were paid through a jagir, an assignment of the right to collect revenue from a designated area. Salary assignments were often transferred, and the land itself did not become the officer’s property.",
-    background:
-      "Officers could receive cash or a jagir, usually a transferable assignment of revenue from a designated area. Revenue from khalisa lands was reserved for the imperial treasury.",
+      "Officers could receive cash or a jagir, an assignment of the right to collect revenue from a designated area. Jagirs could be reassigned, and the land itself remained separate from the officer’s property. Revenue from khalisa lands was reserved for the imperial treasury.",
     consequence:
       "Jama was the assessed demand and hasil was what officials actually collected. When collections fell short, an assignment could bring in less than the salary it was meant to cover.",
     evidence:
