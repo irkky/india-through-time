@@ -37,13 +37,13 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Textile makers: cotton, colour and distant markets](#textile-workshops)                     | 1600–1750 (approx.) |      5 | —      |
 | [Malik Ambar: power and resistance in the Deccan](#malik-ambar)                              | 1600–1620 (approx.) |      4 | —      |
 | [European companies within Indian commercial networks](#company-trading-networks)            | 1600–1750 (approx.) |      4 | —      |
-| [The Adi Granth: compilation and community](#adi-granth-1604)                                | 1604                |      0 | —      |
-| [Jahangir: connoisseurship and the imperial image](#jahangir-court)                          | 1605–1627           |      1 | —      |
-| [Nur Jahan: political influence and imperial patronage](#nur-jahan)                          | 1611–1627           |      1 | —      |
-| [Mansur’s nilgai: close observation in court painting](#mansur-nilgai)                       | 1620 (approx.)      |      1 | —      |
-| [Shah Jahan: ceremony, portraiture and luxury arts](#shah-jahan-court)                       | 1628–1658           |      1 | —      |
-| [The Taj Mahal: memorial, garden and skilled labour](#taj-mahal)                             | 1632–1653 (approx.) |      1 | UNESCO |
-| [Shahjahanabad: a new capital and the Red Fort](#shahjahanabad)                              | 1638–1648 (approx.) |      1 | —      |
+| [The Adi Granth: compilation and community](#adi-granth-1604)                                | 1604                |      3 | —      |
+| [Jahangir: connoisseurship and the imperial image](#jahangir-court)                          | 1605–1627           |      4 | —      |
+| [Nur Jahan: political influence and imperial patronage](#nur-jahan)                          | 1611–1627           |      4 | —      |
+| [Mansur’s nilgai: close observation in court painting](#mansur-nilgai)                       | 1620 (approx.)      |      4 | —      |
+| [Shah Jahan: ceremony, portraiture and luxury arts](#shah-jahan-court)                       | 1628–1658           |      5 | —      |
+| [The Taj Mahal: memorial, garden and skilled labour](#taj-mahal)                             | 1632–1653 (approx.) |      5 | UNESCO |
+| [Shahjahanabad: a new capital and the Red Fort](#shahjahanabad)                              | 1638–1648 (approx.) |      5 | —      |
 | [A seventeenth-century kalamkari: technology in cloth](#kalamkari-cover)                     | 1640–1650 (approx.) |      1 | —      |
 | [The succession war: competing claims to the Mughal throne](#mughal-succession-war)          | 1657–1659           |      1 | —      |
 | [Aurangzeb: expansion and pressures on imperial rule](#aurangzeb-reign)                      | 1658–1707           |      1 | —      |
@@ -688,17 +688,24 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `adi-granth-1604`
 - Dates: 1604 CE
 - Region: Amritsar, Punjab
-- Date note: Calendar date or conventional political span. 1604 dates the Adi Granth’s installation. It must not be conflated with all later stages in the history of the Guru Granth Sahib.
+- Date note: 1604 dates the compilation and first installation of the Adi Granth. The British Library copy and photographs document later stages in the scripture’s transmission and the sites’ histories.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+- [An illuminated folio from an early Adi Granth copy](https://commons.wikimedia.org/wiki/File:17th_century_Guru_Granth_Sahib_Sikh_scripture_manuscript_page.jpg) — `/assets/images/early-modern/researched/adi-granth-british-library-or-2748.jpg`
+  - British Library, Or. 2748. The volume contains material dated c. 1660–75. Unidentified scribe / British Library. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). Original JPEG.
+- [Ramsar Sahib and the work of compilation](https://commons.wikimedia.org/wiki/File:Gurdwara_Ramsar_Sahib-Amritsar-India05.jpg) — `/assets/images/early-modern/researched/gurdwara-ramsar-sahib-amritsar.jpg`
+  - Modern view of the gurdwara at the site associated with the work of compilation. Photograph by Diego Delso, delso.photo, 7 December 2009. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Original JPEG.
+- [Harmandir Sahib, site of the first installation](https://commons.wikimedia.org/wiki/File:The_golden_temple_at_daytime.jpg) — `/assets/images/early-modern/researched/harmandir-sahib-amritsar-daytime.jpg`
+  - Modern view of the shrine where the scripture was installed in 1604. The gilding reflects nineteenth-century patronage. Photograph by Utkarshroshan, 29 September 2015. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized without cropping.
 
 ### Still to add
 
-- `ADD_ADI_GRANTH_1604_EVIDENCE`: Add a permission-cleared manuscript image with shelfmark and copy date; follow the holding institution’s display guidance.
+- `ADD_ADI_GRANTH_1604_EVIDENCE` — Add a folio from the 1604 Kartarpur Bir with permission for public display from its custodians. Record the folio identifier, identify the passage, and follow the custodians’ guidance for reproduction and any translation.
 
-**Reading guidance:** The date of compilation is not automatically the date of a photographed copy. An appropriate folio requires repository permission, shelfmark, copy date and an accurately identified passage. Respectful display and translation should follow the holding institution's guidance.
+**Reading guidance** The folio shows handwritten transmission. Ramsar Sahib locates the tradition of compilation, and Harmandir Sahib locates the installation. Each image has its own date and answers a different question about the 1604 event.
 
-**Sources:** [Sri Guru Granth Sahib](https://new.sgpc.net/sri-guru-granth-sahib/)
+**Sources** [SGPC, Sri Guru Granth Sahib](https://new.sgpc.net/sri-guru-granth-sahib/) · [SGPC, Guru Arjan](https://new.sgpc.net/ten-guru-sahibs/guru-arjan-sahib/) · [Pashaura Singh, The Adi Granth](https://academic.oup.com/book/4017/chapter-abstract/145667520) · [Sahar Afshar, British Library Or. 2748, fig. 3.1](https://www.open-access.bcu.ac.uk/14181/1/Afshar%2C%20Sahar%20PhD%20Thesis%20published_Final%20version_Submitted%20Apr%202022_Final%20Award%20Jan%202023.pdf#page=90) · [Press Information Bureau, Ramsar](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=44137) · [SGPC, History of Harmandir Sahib](https://sgpc.net/sri-harmandir-sahib-2/)
 
 <a id="jahangir-court"></a>
 
@@ -707,21 +714,27 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `jahangir-court`
 - Dates: 1605–1627 CE
 - Region: Mughal court, northern India
-- Date note: Calendar date or conventional political span. 1605–1627 dates the reign; not every folio in a later album belongs to those years.
+- Date note: 1605–1627 dates the reign. Use the catalogue dates for the paintings, their borders and the works on their reverse sides.
 
 ### Available images
 
 - [Portrait of Emperor Jahangir](https://www.metmuseum.org/art/collection/search/446581) — `/assets/images/early-modern/researched/met-446581.jpg`
   - ca. 1615–20. Ink, opaque watercolor, and gold on paper. Met 13.228.47. A portrait dated around 1615-20, within Jahangir's reign. Courtly representation is not an unmediated record of everyday government. Reproduced without cropping.
   - Credit: The Metropolitan Museum of Art; Gift of Alexander Smith Cochran, 1913. [Public Domain / The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [A Darbar of Jahangir](https://www.si.edu/object/fsg_F1907.202) — `/assets/images/early-modern/researched/jahangir-darbar-freer-f1907-202.jpg`
+  - Early seventeenth-century Mughal audience scene. The Smithsonian catalogue gives a period for the work and leaves the painter and occasion unidentified. Freer Gallery of Art, F1907.202, Gift of Charles Lang Freer. [Smithsonian Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Emperor Jahangir Triumphing Over Poverty](https://commons.wikimedia.org/wiki/File:Emperor_Jahangir_Triumphing_Over_Poverty_LACMA_M.75.4.28_(1_of_2).jpg) — `/assets/images/early-modern/researched/jahangir-triumphing-over-poverty-lacma.jpg`
+  - Attributed to Abu’l Hasan, c. 1620–25. The inscription presents the emperor’s triumph over the personification of poverty. The border is from sixteenth-century Bukhara. LACMA, M.75.4.28, Nasli and Alice Heeramaneck Collection, Museum Associates Purchase. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Mansur’s Diving Dipper and Other Birds](https://www.metmuseum.org/art/collection/search/451263) — `/assets/images/early-modern/researched/mansur-diving-dipper-met-451263.jpg`
+  - Shah Jahan Album. The Met dates the painting on the recto to c. 1610–15 and the work on the verso to c. 1535–45. The Met, 55.121.10.16, Purchase, Rogers Fund and The Kevorkian Foundation Gift, 1955. [The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/). Recompressed without cropping.
 
 ### Still to add
 
-- `ADD_JAHANGIR_COURT_EVIDENCE`: Add a dated court audience folio with artist, manuscript and accession to compare with the formal portrait, distinguishing episode date and painting date.
+- `ADD_JAHANGIR_COURT_EVIDENCE` — For a second audience image tied to a dated occasion, obtain a reuse-cleared reproduction of Balchand’s *Padshahnamah* folio 43v, RCIN 1005025.f. The Royal Collection dates the audience to February 1615 and the painting to c. 1630–50. [Royal Collection catalogue](https://www.rct.uk/collection/1005025.f/jahangir-receives-prince-khurram-on-his-return-from-the-mewar-campaign-19-february-1615)
 
-**Reading guidance:** The dated portrait anchors this entry in courtly visual culture. Compare its formal presentation of the emperor with Mansur's study of an animal; both belong to patronage networks but serve different purposes.
+**Reading guidance** Compare how the formal portrait, audience and allegory picture imperial authority. Then read Jahangir’s remarks on painters alongside Mansur’s bird study. The album folio brings together works from different periods.
 
-**Sources:** [The Art of the Mughals after 1600](https://www.metmuseum.org/essays/the-art-of-the-mughals-after-1600) · [Portrait of Emperor Jahangir: image record and provenance](https://www.metmuseum.org/art/collection/search/446581)
+**Sources** [Jahangir’s memoirs, vol. II](https://www.gutenberg.org/cache/epub/53716/pg53716-images.html) · [The Met, The Art of the Mughals after 1600](https://www.metmuseum.org/essays/the-art-of-the-mughals-after-1600) · [The Met, The Shah Jahan Album](https://www.metmuseum.org/essays/the-shah-jahan-album) · [LACMA, Emperor Jahangir Triumphing Over Poverty](https://collections.lacma.org/object/34094)
 
 <a id="nur-jahan"></a>
 
@@ -730,21 +743,28 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `nur-jahan`
 - Dates: 1611–1627 CE
 - Region: Mughal court, Agra and Lahore
-- Date note: Calendar date or conventional political span. 1611–1627 marks her position during Jahangir’s reign, not her whole life. Elite opportunity cannot stand for the experience of all women.
+- Date note: 1611–1627 covers her marriage and political prominence during Jahangir’s reign. The Agra tomb was completed around 1628. Each site photograph carries its modern capture date.
 
 ### Available images
 
 - [Tomb of Itimad-ud-Daulah, Agra](https://commons.wikimedia.org/wiki/File:Itimad-ud-Daulah%E2%80%99s_Tomb.jpg) — `/assets/images/early-modern/researched/itimad-tomb.jpg`
-  - Nur Jahan's patronage of her father's tomb provides material evidence of elite women's architectural commissions. It does not replace a dated coin, seal or document for studying her political authority. Modern photograph: 2024-12-16 15:27:55. Reproduced without further cropping.
+  - Nur Jahan commissioned this white-marble tomb for her father, Mirza Ghiyas Beg, titled Itimad-ud-Daulah. Agra district records the building phase as 1622–28. Its carved screens and stone inlay show the scale and detail of the commission. Photograph taken on 16 December 2024. Reproduced without further cropping.
   - Credit: Rohit Sharma / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [Patna silver rupee bearing Nur Jahan’s name](https://commons.wikimedia.org/wiki/File:Silver_coin_of_Nur_Jahan,_Patna_mint.jpg) — `/assets/images/early-modern/researched/nur-jahan-silver-rupee-patna.jpg`
+  - Patna, c. 1627. The couplet invokes Jahangir’s order and celebrates the name of Nur Jahan Badshah Begum. Sarmaya catalogues a separate Agra example, accession 2015.44.6. [Comparable Patna specimens and translation](https://coinindia.com/galleries-jahangir.html)
+  - Credit: Drnsreedhar1959, with cleanup and crop by Jbarta, via Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- [Serai Nurmahal, a roadside commission in Punjab](https://commons.wikimedia.org/wiki/File:Nurmahal_Sarai_Mughal_Heritage_Punjab_India.JPG) — `/assets/images/early-modern/researched/nur-jahan-serai-nurmahal-gateway.jpg`
+  - The caravanserai’s inscriptions name Nur Jahan and give AH 1028 and AH 1030 for its foundation and completion, roughly 1619–21. Photograph by Gopal Aggarwal, 12 January 2009. [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).
+- [Nur Jahan holding a portrait of Emperor Jahangir](https://www.clevelandart.org/art/2013.325) — `/assets/images/early-modern/researched/nur-jahan-holding-jahangir-cma-2013-325.jpg`
+  - Attributed to Bishandas, c. 1627. The Cleveland Museum of Art identifies the sitter as Nur Jahan and describes the figure as idealised. Cleveland Museum of Art, 2013.325, from the Catherine and Ralph Benkaim Collection. [CMA Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/). Resized without cropping.
 
 ### Still to add
 
-- `ADD_NUR_JAHAN_EVIDENCE`: Add a verified Nur Jahan coin, seal or document with accession and translation; later idealised portraits need an explicit date warning.
+- `ADD_NUR_JAHAN_EVIDENCE` — Add a reuse-cleared scan and translation of a sealed royal order. One documented lead is Nur Jahan’s nishan to Raja Jai Singh in the Rajasthan State Archives, Bikaner, cited as 168/3 and dated 4 Shawwal 1031 AH (August 1622). Confirm the reference with the archive before reproducing it. [Study of the nishan series](https://ijsser.org/2020files/ijsser_05__111.pdf)
 
-**Reading guidance:** The tomb commission provides a concrete example of patronage. It does not substitute for coins or documentary evidence when assessing Nur Jahan's role in government. Avoid treating a later idealised female portrait as a securely identified likeness.
+**Reading guidance** Compare the rupee’s public use of Nur Jahan’s name with the inscriptions that credit her as patron of the serai. The Agra tomb documents a family commission, while the Cleveland painting offers an idealised court image.
 
-**Sources:** [World-Changing Women: Nur Jahan](https://www.open.edu/openlearn/course/view.php?id=12010) · [Tomb of Itimad-ud-Daulah, Agra: image record and provenance](https://commons.wikimedia.org/wiki/File:Itimad-ud-Daulah%E2%80%99s_Tomb.jpg) · [Tomb of Itimad-ud-Daulah](https://agra.nic.in/tourist-place/tomb-of-itimad-ud-daulah-baby-taj/)
+**Sources** [Open University, Nur Jahan](https://www.open.edu/openlearn/course/view.php?id=12010) · [Ruby Lal, Domesticity and Power in the Early Mughal World](https://assets.cambridge.org/97805218/50223/excerpt/9780521850223_excerpt.htm) · [Munis D. Faruqui, Mughal succession](https://www.cambridge.org/core/books/princes-of-the-mughal-empire-15041719/prologue/7C57A054E5219164421083A6673BFB97) · [Sarmaya, Agra rupee](https://sarmaya.in/objects/numismatics/nur-jahan-silver-rupee-coin-of-agra-mint/) · [Parshati Dutta, Serai Nurmahal’s inscriptions](https://doi.org/10.1080/00856401.2024.2362055) · [District Agra, Tomb of Itimad-ud-Daulah](https://agra.nic.in/tourist-place/tomb-of-itimad-ud-daulah-baby-taj/)
 
 <a id="mansur-nilgai"></a>
 
@@ -753,21 +773,28 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `mansur-nilgai`
 - Dates: 1620 CE (approximate topic window)
 - Region: Mughal India
-- Date note: Approximate topic window; not an exact date for every development. This is a courtly animal study, not a modern zoological dataset or a photograph. The date is approximate.
+- Date note: The timeline follows the approximate date of Mansur’s painting, c. 1620. The calligraphy on the same leaf dates to c. 1540.
 
 ### Available images
 
 - ["Study of a Nilgai (Blue Bull)", Folio from the Shah Jahan Album](https://www.metmuseum.org/art/collection/search/451261) — `/assets/images/early-modern/met-451261.jpg`
-  - verso: ca. 1620; recto ca. 1540. Ink, opaque watercolor, and gold on paper. The Met, 55.121.10.13. Painting by Mansur, c. 1620; the catalogue separately dates the calligraphy on the other side to c. 1540. Reproduced without cropping.
+  - Mansur’s painting on the verso, c. 1620. Ink, opaque watercolour, and gold on paper. The Met, 55.121.10.13. The Met suggests that Mansur probably observed the animal in Jahangir’s zoological garden. Reproduced without cropping.
   - Credit: The Metropolitan Museum of Art; Purchase, Rogers Fund and The Kevorkian Foundation Gift, 1955. [Public Domain / The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Calligraphy on the same leaf](https://www.metmuseum.org/art/collection/search/451261) — `/assets/images/early-modern/researched/nilgai-folio-calligraphy-met-451261-recto.jpg`
+  - Recto, c. 1540. Mir ‘Ali Haravi wrote the short Persian poem. It tells of a lovesick patient who would rather stay ill so a handsome physician keeps visiting. The Met, 55.121.10.13. [The Emperors’ Album, catalogue entry 48](https://www.metmuseum.org/met-publications/the-emperors-album-images-of-mughal-india)
+  - Credit: Mir ‘Ali Haravi / The Metropolitan Museum of Art. [The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/). Resized without cropping.
+- [A male nilgai in Madhya Pradesh](https://commons.wikimedia.org/wiki/File:Nilgai_(Boselaphus_tragocamelus)_male.jpg) — `/assets/images/early-modern/researched/nilgai-male-jamtra-madhya-pradesh.jpg`
+  - Modern comparison showing the horns, throat patch and sloping back in a potato field at Jamtra. Photograph by Charles J. Sharp, 24 November 2017. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized without cropping.
+- [Mansur’s Red-Headed Vulture and Long-Billed Vulture](https://www.metmuseum.org/art/collection/search/451260) — `/assets/images/early-modern/researched/mansur-vultures-met-451260.jpg`
+  - Painted verso of a separate Shah Jahan Album leaf, c. 1615–20. Compare the visible differences in the heads, beaks and feathers. The Met, 55.121.10.12. [The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
 
 ### Still to add
 
-- `ADD_MANSUR_NILGAI_EVIDENCE`: Add a rights-cleared image of the same folio's calligraphic reverse with accession, script transcription and its separate date; do not substitute another album page.
+- `ADD_MANSUR_NILGAI_EVIDENCE` — Add a checked Persian transcription of the calligraphic panel on The Met’s 55.121.10.13 recto. The gallery now shows the recto and summarises the poem. The museum’s published English translation is in [catalogue entry 48](https://www.metmuseum.org/met-publications/the-emperors-album-images-of-mughal-india).
 
-**Reading guidance:** Look closely at the animal's profile, coat and setting. Retain the distinction between the painting's date and the older calligraphy on the reverse. Scientific observation and imperial collecting are related contexts, not proof of a modern zoological survey.
+**Reading guidance** Compare the painted animal with the modern photograph. Then turn to the earlier calligraphy on the same leaf and the birds on a separate leaf to see how the album combines observation, composition and collecting.
 
-**Sources:** [Study of a Nilgai, by Mansur](https://www.metmuseum.org/art/collection/search/451261) · ["Study of a Nilgai (Blue Bull)", Folio from the Shah Jahan Album: image record and provenance](https://www.metmuseum.org/art/collection/search/451261)
+**Sources** [The Met, Study of a Nilgai](https://www.metmuseum.org/art/collection/search/451261) · [The Met, The Shah Jahan Album](https://www.metmuseum.org/essays/the-shah-jahan-album) · [The Emperors’ Album, catalogue entries 47–48](https://www.metmuseum.org/met-publications/the-emperors-album-images-of-mughal-india) · [Animal Diversity Web, Nilgai](https://animaldiversity.org/accounts/Boselaphus_tragocamelus/)
 
 <a id="shah-jahan-court"></a>
 
@@ -776,21 +803,29 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `shah-jahan-court`
 - Dates: 1628–1658 CE
 - Region: Agra and Delhi
-- Date note: Calendar date or conventional political span. The reign dates are not the dates of every pictured object. Album components need separate dating.
+- Date note: 1628–1658 is the reign span. The gallery dates each artwork and identifies the earlier work on the reverse of each album folio.
 
 ### Available images
 
 - ["Shah Jahan on Horseback", Folio from the Shah Jahan Album](https://www.metmuseum.org/art/collection/search/451267) — `/assets/images/early-modern/met-451267.jpg`
-  - verso: ca. 1630; recto: ca. 1530–50. Ink, opaque watercolor, and gold on paper. The Met, 55.121.10.21. Painting by Payag, c. 1630. A formal imperial portrait; the associated calligraphy is earlier. Reproduced without cropping.
+  - Payag’s portrait dates to c. 1630. His signature on the bow confirms the attribution written by Shah Jahan. Mir ‘Ali Haravi’s calligraphy on the reverse dates to c. 1530–50. The Met, 55.121.10.21. Reproduced without cropping.
   - Credit: The Metropolitan Museum of Art; Purchase, Rogers Fund and The Kevorkian Foundation Gift, 1955. [Public Domain / The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Shah Jahan on a terrace with his portrait pendant](https://www.metmuseum.org/art/collection/search/451270) — `/assets/images/early-modern/researched/shah-jahan-portrait-pendant-chitarman-met-451270.jpg`
+  - Chitarman’s portrait dates to 1627–28. The earlier verso dates to c. 1530–50. The Met, 55.121.10.24. [The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Attendants at an imperial durbar](https://www.metmuseum.org/art/collection/search/825597) — `/assets/images/early-modern/researched/shah-jahan-attendants-durbar-hunhar-met-825597.jpg`
+  - Hunhar’s c. 1645 painting preserves the right side of a diplomatic audience. The emperor’s part of the scene is missing. The Met, 2022.180. [The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Shah Jahan’s white jade wine cup](https://commons.wikimedia.org/wiki/File:Wine-cup-shah-jahan.JPG) — `/assets/images/early-modern/researched/shah-jahan-nephrite-cup-va-is-12-1962.jpg`
+  - Made for the emperor in 1657. Photograph by Colindla, reproduced unchanged. The photographer lists 31 December 2008 and the camera metadata gives a different date. [V&A, IS.12-1962](https://www.vam.ac.uk/articles/the-wine-cup-of-shah-jahan) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- [Mughal carpet fragments with lattice and blossoms](https://www.metmuseum.org/art/collection/search/446644) — `/assets/images/early-modern/researched/mughal-lattice-blossom-carpet-met-446644.jpg`
+  - Around 1650, attributed to Kashmir or Lahore. Fine pashmina wool pile on a silk foundation. The Met, 14.40.723. [The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
 
 ### Still to add
 
-- `ADD_SHAH_JAHAN_COURT_EVIDENCE`: Add a documented court audience folio with accession and date to compare with the equestrian portrait; identify the represented occasion separately from the painting date.
+- `ADD_SHAH_JAHAN_COURT_EVIDENCE` — Add a reuse-cleared image of the complete two-page accession audience for comparison with Hunhar’s surviving fragment. Catalogue the depicted occasion and the painting date separately. [Royal Collection Trust, accession audience by Bichitr and Ramdas](https://www.rct.uk/collection/publications/eastern-encounters/shah-jahan-receives-his-three-eldest-sons-and-asaf-khan-during-his-accession-ceremonies-by-bichitr).
 
-**Reading guidance:** The equestrian portrait projects imperial authority through pose and ornament. Compare the court image with the architectural commissions in the next entries. Its painting date must not be transferred to the older calligraphy associated with the folio.
+**Reading guidance** Compare how Payag and Chitarman portray imperial authority through pose and ornament. Look for the musicians above the gateway and the direction the figures face in Hunhar’s painting. Compare the documented imperial ownership of the jade cup with the carpet’s evidence for the period’s textiles and floral design.
 
-**Sources:** [The Art of the Mughals after 1600](https://www.metmuseum.org/essays/the-art-of-the-mughals-after-1600) · [Shah Jahan on Horseback, by Payag](https://www.metmuseum.org/art/collection/search/451267) · ["Shah Jahan on Horseback", Folio from the Shah Jahan Album: image record and provenance](https://www.metmuseum.org/art/collection/search/451267)
+**Sources** [The Art of the Mughals after 1600](https://www.metmuseum.org/essays/the-art-of-the-mughals-after-1600) · [The Shah Jahan Album](https://www.metmuseum.org/essays/the-shah-jahan-album) · The object and photographic records linked above.
 
 <a id="taj-mahal"></a>
 
@@ -799,24 +834,32 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `taj-mahal`
 - Dates: 1632–1653 CE (approximate topic window)
 - Region: Agra, Uttar Pradesh
-- Date note: Approximate topic window; not an exact date for every development. The displayed range covers successive building phases. Sources also use 1631 for the commission context; this is not a claim that every structure took exactly the same years.
+- Date note: Mumtaz Mahal died in 1631. UNESCO’s detailed account dates the main construction to 1632–1648 and the associated works to 1653. The interior inscription dates to 1638–39, and Shah Jahan’s cenotaph was added in 1666.
 
 ### Available images
 
 - [Taj Mahal, Agra](https://commons.wikimedia.org/wiki/File:Taj_Mahal_in_March_2004.jpg) — `/assets/images/early-modern/researched/taj-mahal.jpg`
   - The central mausoleum and its minarets belong to Shah Jahan's funerary complex for Mumtaz Mahal. The photograph does not show the entire riverfront, mosque, guest house or construction sequence. Modern photograph: 6 March 2004 (according to Exif data). Reproduced without further cropping.
   - Credit: Dhirad, picture edited by J. A. Knudsen / Wikimedia Commons. [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/).
+- [Plan of the Taj Mahal and the Yamuna riverfront](https://commons.wikimedia.org/wiki/File:Taj_site_plan.png) — `/assets/images/early-modern/researched/taj-mahal-site-plan.png`
+  - Modern schematic by Mcginnly, drawn in 2007 and labelled by Cmglee in 2011. The numbers identify Mehtab Bagh (1), river terrace (2), garden (3), forecourt (4), and former bazaar and caravanserai (5). The Great Gate sits between 3 and 4. The terrace holds the mausoleum between the mosque on the west and guest house on the east. The northern end of the complex is on the left. Mcginnly, labels by Cmglee / Wikimedia Commons. [Public domain (released by the author)](https://commons.wikimedia.org/wiki/File:Taj_site_plan.png#Licensing).
+- [The Great Gate of the Taj Mahal](https://commons.wikimedia.org/wiki/File:Taj_Mahal,_The_Great_Gate,_Agra,_India.jpg) — `/assets/images/early-modern/researched/taj-mahal-great-gate.jpg`
+  - The Great Gate, or Darwaza-i Rauza, stands between the forecourt and the garden. Its red sandstone, pale inlaid ornament and tall arch frame the entrance to the garden. Photographed on 29 September 2007. Resized without cropping. © Vyacheslav Argenberg / Wikimedia Commons. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [The Taj Mahal across the Yamuna](https://commons.wikimedia.org/wiki/File:DSCF4869-Taj-Mahal-panaromic-view-from-North-Mehtab-Bagh-across-Yamuna-river-by-Manish-Jhawar-on-23-Sep-2021.jpg) — `/assets/images/early-modern/researched/taj-mahal-yamuna-riverfront.jpg`
+  - Viewed south from Mehtab Bagh on 23 September 2021. The mausoleum stands between the eastern guest house on the left and the western mosque on the right. The photograph shows the river terrace and the modern riverbank. Wikimedia downsized the photograph without cropping. Manish Jhawar / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Carved flowers and stone inlay in the Taj Mahal](https://commons.wikimedia.org/wiki/File:Detail_of_Marble_Carving_and_Inlay_-_Mausoleum_-_Taj_Mahal_-_Agra_-_Uttar_Pradesh_-_India_%2812650273685%29.jpg) — `/assets/images/early-modern/researched/taj-mahal-marble-carving-and-inlay.jpg`
+  - Two kinds of stonework meet on the mausoleum. Flowers carved in shallow relief stand out from the marble, while pieces of coloured stone sit flush with the surface in the border. Photographed on 19 February 2014. Wikimedia downsized the photograph without cropping. Adam Jones / Flickr, via Wikimedia Commons. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
 
-**[Watch the film](https://whc.unesco.org/en/list/252/video/)** — Move from the central mausoleum to the wider garden and associated buildings. Compare the film with the still image; the two views do not replace a measured site plan. An on-demand publisher player is now available in the video guide; this reference link remains available. No video file is redistributed.
+**Watch the film** Use the on-demand player and the gallery plan to identify the main parts of the complex. [UNESCO video](https://whc.unesco.org/en/list/252/video/)
 
 ### Still to add
 
-- `ADD_TAJ_MAHAL_EVIDENCE`: Add a licensed photograph and dated plan, identifying the mausoleum, mosque, guest house, gateway, garden and river.
-- `RESEARCH_PLACEHOLDER_TAJ_MAHAL`: Add archival evidence for named craft specialists, materials and labour arrangements; do not insert unsupported popular construction anecdotes.
+- `ADD_TAJ_MAHAL_EVIDENCE` — The gallery now includes a dated schematic. A reuse-cleared measured survey or historical plan with scale, survey date and building phases would support closer study. Koch’s figure 4 provides a measured reference.
+- `RESEARCH_PLACEHOLDER_TAJ_MAHAL` — Add checked archival references for workshop organisation, payments and material supply. Koch’s figure 19 records Amanat Khan’s signature and the inscription date.
 
-**Reading guidance:** Read the mausoleum within a larger riverfront and garden complex. Symmetry in the front view is not a complete site plan. Construction of the central tomb and completion of associated works should remain distinct chronological questions.
+**Reading guidance** Use the plan to trace the approach from forecourt to river terrace. Compare the two sandstone buildings in the river view. Use the marble close-up to distinguish shallow carving from flush inlay.
 
-**Sources:** [Taj Mahal](https://whc.unesco.org/en/list/252/) · [Taj Mahal, Agra: image record and provenance](https://commons.wikimedia.org/wiki/File:Taj_Mahal_in_March_2004.jpg) · [Watch: Taj Mahal](https://whc.unesco.org/en/list/252/video/)
+**Sources** [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/252/) · [Ebba Koch, Muqarnas 22 (2005), figs. 4, 17 and 19–20](https://s3.amazonaws.com/media.archnet.org/system/publications/contents/5423/original/DPC2168.pdf?1384792803) · [Uttar Pradesh Tourism, calligraphy and decoration](https://www.tajmahal.gov.in/calligraphy.aspx).
 
 <a id="shahjahanabad"></a>
 
@@ -825,22 +868,30 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `shahjahanabad`
 - Dates: 1638–1648 CE (approximate topic window)
 - Region: Shahjahanabad, Delhi
-- Date note: Approximate topic window; not an exact date for every development. 1638–1648 is the principal foundation and construction phase. Later damage, rebuilding and restoration mean that present appearances are not an untouched seventeenth-century snapshot.
+- Date note: The 1638–1648 timeline window covers the foundation and principal building phase. ICOMOS dates construction of the fort to 1639–1648. Salimgarh dates to 1546. The Moti Masjid, built for Aurangzeb in 1659–60, and the British military buildings erected after 1857 belong to later phases.
 
 ### Available images
 
 - [Arched entrance passage at the Red Fort](https://commons.wikimedia.org/wiki/File:Lahori_Gate,_Red_Fort,_Delhi.jpg) — `/assets/images/early-modern/researched/red-fort.jpg`
-  - The palace-fort anchors Shah Jahan's new capital. The surviving entrance includes later alterations; the modern flag and visitors belong to the photograph, not seventeenth-century court life. Modern photograph: 2021-10-08 12:30:10. Reproduced without further cropping.
+  - The Lahori Gate passage opens into Chhatta Chowk, the fort’s covered bazaar. The photograph shows visitors and shops in October 2021. Reproduced without further cropping.
   - Credit: Ranjeet Chauhan / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [Shahjahanabad on an 1857 city plan](https://commons.wikimedia.org/wiki/File:Plan_of_the_city_of_Delhi,_from_the_Illustrated_London_News,_1857.jpg) — `/assets/images/early-modern/researched/shahjahanabad-city-plan-1857.jpg`
+  - This plan appeared in The Illustrated London News in 1857. Find the King’s Palace, Salimgarh (labelled Selimgurh) and the Yamuna (River Jumna) on the right. The map records Delhi as presented to nineteenth-century readers during the uprising, about two centuries after the Mughal capital was founded. Wikimedia resized the scan without cropping. The Illustrated London News (1857) / Frances W. Pritchett’s map archive / Wikimedia Commons. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Chandni Chowk in Samuel Bourne’s photograph](https://id.rijksmuseum.nl/200407860) — `/assets/images/early-modern/researched/shahjahanabad-chandni-chowk-bourne.jpg`
+  - Samuel Bourne photographed Chandni Chowk in 1865–70. Jahanara Begum patronised the square and caravanserai along this main route out of the fort. The Rijksmuseum identifies the raised strip as the former course of the canal, which had been filled by the time of the photograph. Albumen print, Rijksmuseum RP-F-F80185. Museum image supplied at 2400 pixels wide without cropping. Samuel Bourne / Rijksmuseum, RP-F-F80185. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Diwan-i Am, the hall of public audience](https://commons.wikimedia.org/wiki/File:Diwan-i-Aam_Red_Fort_Delhi.jpg) — `/assets/images/early-modern/researched/red-fort-diwan-i-am.jpg`
+  - The Diwan-i Am was the Red Fort’s hall of public audience in Shah Jahan’s palace. Its open arcade faced a courtyard on the route from the Lahori Gate. Photographed on 19 July 2014. Wikimedia resized the photograph without cropping. Rashid Jorvee / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Rang Mahal, a pavilion in the royal residential area](https://commons.wikimedia.org/wiki/File:Rang_Mahal,_Red_Fort,_Delhi.jpg) — `/assets/images/early-modern/researched/red-fort-rang-mahal.jpg`
+  - Rang Mahal belonged to the row of private pavilions along the fort’s former riverfront. The Nahr-i Behisht connected the pavilions and brought water into the residential area. Photographed on 29 November 2014. Wikimedia resized the photograph without cropping. Rashid Jorvee / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ### Still to add
 
-- `ADD_SHAHJAHANABAD_EVIDENCE`: Add a licensed historic city plan or site photograph with the date and building phase clearly stated.
-- `RESEARCH_PLACEHOLDER_SHAHJAHANABAD`: Add separately sourced accounts of Jahanara’s patronage, bazaars, neighbourhoods, water supply and urban workers.
+- `ADD_SHAHJAHANABAD_EVIDENCE` — A reuse-cleared measured plan keyed to the original palace buildings, later additions and the former riverbank would support closer study. The gallery includes a published 1857 city plan.
+- `RESEARCH_PLACEHOLDER_SHAHJAHANABAD` — Add dated evidence on neighbourhoods, market workers and water distribution beyond Chandni Chowk and the palace.
 
-**Reading guidance:** The gate connects the palace-fort with the wider city. A palace entrance is not a representative sample of markets, neighbourhoods or ordinary housing. Historical maps need their actual survey date and a legend for later interventions.
+**Reading guidance** Use the 1857 plan to locate the city walls, fort and Yamuna. Compare Chandni Chowk outside the fort with Chhatta Chowk inside it, then follow the route toward the public audience hall and private pavilions.
 
-**Sources:** [Red Fort Complex](https://whc.unesco.org/en/list/231/) · [Arched entrance passage at the Red Fort: image record and provenance](https://commons.wikimedia.org/wiki/File:Lahori_Gate,_Red_Fort,_Delhi.jpg)
+**Sources** [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/231/) · [ICOMOS evaluation](https://whc.unesco.org/archive/advisory_body_evaluation/231rev.pdf) · [Archnet, Lal Qil’a](https://www.archnet.org/sites/2158) · [Encyclopaedia of Islam, Chāndnī Chawk](https://isamveri.org/pdfdkm/04/DKM040287.pdf#page=62) · [Rijksmuseum, Samuel Bourne’s photograph](https://id.rijksmuseum.nl/200407860).
 
 <a id="kalamkari-cover"></a>
 

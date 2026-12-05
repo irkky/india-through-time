@@ -775,26 +775,24 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     exact: true,
     civilization: "Sikh community",
     region: "Amritsar, Punjab",
-    people: ["Guru Arjan"],
+    people: ["Guru Arjan", "Bhai Gurdas", "Baba Buddha"],
     theme: "Religion",
     diagram: "oral",
     description:
-      "Guru Arjan compiled the Adi Granth and installed it at Harmandir Sahib in Amritsar in 1604.",
+      "Guru Arjan, the fifth Sikh Guru, compiled the Adi Granth with Bhai Gurdas as scribe. In 1604 Guru Arjan installed the volume at Harmandir Sahib in Amritsar. The SGPC records Baba Buddha as its first granthi, entrusted with the scripture and its reading.",
     background:
-      "The collection brought together the hymns of Sikh Gurus and other devotional voices in a shared scriptural setting.",
+      "Guru Arjan brought together his own compositions, hymns of the first four Sikh Gurus, and works by devotional poets known as Bhagats, including Kabir. The compilation was written in Gurmukhi script, and much of it was organised by raga, a melodic framework for singing.",
     consequence:
-      "Compilation and communal recitation strengthened the textual and institutional life of the Sikh community.",
+      "At Harmandir Sahib, congregations gathered to listen to the scripture being read and to hear its hymns sung as kirtan. The installation gave these practices a shared text and a central place of worship.",
     evidence:
-      "The SGPC’s account explains the scripture’s history and religious significance; manuscript studies can further distinguish particular copies and textual stages.",
+      "Manuscript comparison traces Guru Arjan’s editorial work before 1604. The British Library’s Or. 2748 contains material dated c. 1660–75. Its illustrated folio shows how scribes transmitted the scripture in later decades.",
     significance:
-      "Texts become historically important through compilation, preservation and collective use.",
+      "The sequence of hymns helped guide communal singing, and copying carried the scripture to other congregations. The Adi Granth was an early stage in the history of the Guru Granth Sahib, which Sikhs recognise as their enduring Guru.",
     limits:
-      "1604 dates the Adi Granth’s installation. It must not be conflated with all later stages in the history of the Guru Granth Sahib.",
-    sources: ["granth"],
-    locator: "Compilation by Guru Arjan and installation in 1604",
+      "1604 dates the first installation of the Adi Granth. The British Library folio belongs to a later copy, and both gurdwara photographs show modern views. The scripture’s later history includes the addition of Guru Tegh Bahadur’s hymns.",
+    sources: ["granth", "granth-arjan", "granth-compilation", "granth-or-2748"],
+    locator: "Guru Arjan’s compilation and installation. British Library, Or. 2748.",
     related: ["nanak-kartarpur", "khalsa-1699"],
-    image:
-      "Add a permission-cleared manuscript image with shelfmark and copy date; follow the holding institution’s display guidance.",
   },
   {
     id: "jahangir-court",
@@ -804,23 +802,24 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     exact: true,
     civilization: "Mughal",
     region: "Mughal court, northern India",
-    people: ["Jahangir", "Mansur"],
+    people: ["Jahangir", "Mansur", "Abu’l Hasan"],
     theme: "Art",
     diagram: "oral",
     description:
-      "Jahangir’s court placed strong emphasis on portraiture, observation and the distinctive work of individual painters.",
+      "Jahangir continued the imperial workshop tradition inherited from Akbar. His memoirs praise painters including Mansur and Abu’l Hasan. He claimed that he could recognise individual painters’ work even when several artists had contributed to the same image.",
     background:
-      "Imperial collecting and artistic judgement developed from earlier Mughal workshop traditions.",
-    consequence: "Albums combined images and calligraphy, sometimes produced in different periods.",
+      "Imperial albums brought together portraits, studies of animals and plants, and pieces of calligraphy. A folio could combine works made decades apart. Artists also placed the emperor in allegories that pictured the qualities he wished to claim as a ruler.",
+    consequence:
+      "A formal portrait, a court assembly and an allegory present different aspects of imperial authority. Mansur’s studies reflect another kind of patronage. Jahangir’s memoirs recount his observations of an unfamiliar diving bird and his instruction to Mansur to paint it.",
     evidence:
-      "Artist attributions and album construction help distinguish a painting’s date from its later setting.",
-    significance: "Courtly art records acts of selection as well as depicted subjects.",
-    limits: "1605–1627 dates the reign; not every folio in a later album belongs to those years.",
-    sources: ["laterMughals"],
-    locator: "Jahangir and the rise of individual artists",
+      "The Freer darbar shows the arrangement of a Mughal court audience. LACMA’s allegory portrays Jahangir triumphing over a personification of poverty. Mansur’s bird painting shares a leaf with an earlier work on the reverse, a pairing documented in The Met’s catalogue.",
+    significance:
+      "Jahangir cultivated a reputation for artistic judgement and curiosity about nature. Painters also helped him project an image of ordered court life, justice and generosity.",
+    limits:
+      "1605–1627 dates the reign. The memoirs give Jahangir’s own account of his judgement. Court scenes arrange rank for the viewer, and allegories express ideals about kingship. A painting, its border and the work on its reverse can have different dates.",
+    sources: ["laterMughals", "jahangir-memoirs", "jahangir-album", "jahangir-birds"],
+    locator: "Tuzuk-i-Jahangiri, vol. II, pp. 20–21. The Met, Shah Jahan Album.",
     related: ["hamzanama-workshop", "mansur-nilgai", "nur-jahan"],
-    image:
-      "Add a catalogued Jahangir-period portrait with original and later album dates clearly separated.",
   },
   {
     id: "nur-jahan",
@@ -830,26 +829,24 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     exact: true,
     civilization: "Mughal",
     region: "Mughal court, Agra and Lahore",
-    people: ["Nur Jahan", "Jahangir"],
+    people: ["Nur Jahan", "Jahangir", "Ladli Begum", "Shahryar"],
     theme: "Society",
     diagram: "seal",
     description:
-      "After her marriage to Jahangir in 1611, Nur Jahan became an influential participant in Mughal court politics and patronage.",
+      "Mehr-un-Nissa married Jahangir in 1611 and became known as Nur Jahan. She exercised authority through the imperial household and court. Orders survive in her name, and some gold and silver coins issued under Jahangir carry her title.",
     background:
-      "Family connections, access to the emperor and the organisation of the royal household helped create paths to authority.",
+      "Kinship, access to Jahangir and alliances among nobles gave Nur Jahan influence over court appointments and succession. Her daughter Ladli Begum married Jahangir’s son Shahryar, whose claim Nur Jahan later supported.",
     consequence:
-      "Jahangir’s death in 1627 altered the political balance and the position of the imperial household.",
+      "Nur Jahan’s commissions included Serai Nurmahal on the Agra–Lahore route and her father’s tomb in Agra. After Jahangir died in 1627, Shahryar’s bid for the throne failed and Khurram succeeded as Shah Jahan. Nur Jahan’s influence at court diminished.",
     evidence:
-      "Her history should be examined through documents, material patronage and scholarship, rather than reduced to stories of romance or intrigue.",
+      "A Patna rupee names Nur Jahan in its Persian legend and invokes Jahangir’s authority. The Serai Nurmahal inscriptions name her as the patron. The Cleveland painting, attributed to Bishandas, presents an idealised figure identified as Nur Jahan holding Jahangir’s portrait.",
     significance:
-      "Women’s political agency formed part of imperial government, not merely its private background.",
+      "Nur Jahan exercised political authority through royal orders, court alliances and public commissions. Her case shows how the imperial household was involved in governing the Mughal Empire.",
     limits:
-      "1611–1627 marks her position during Jahangir’s reign, not her whole life. Elite opportunity cannot stand for the experience of all women.",
-    sources: ["nur"],
-    locator: "Biography: marriage, power and succession",
+      "1611–1627 covers her marriage and political prominence during Jahangir’s reign. Coins, orders and inscriptions document specific acts and claims of authority. Her position was exceptional even among elite Mughal women.",
+    sources: ["nur", "nur-household-power", "nur-succession", "nur-agra-rupee", "nur-serai-inscriptions", "nur-royal-orders"],
+    locator: "Sarmaya, 2015.44.6. Serai Nurmahal’s foundation and completion inscriptions.",
     related: ["jahangir-court", "women-rural-work", "shah-jahan-court"],
-    image:
-      "Add a verified Nur Jahan coin, seal or document with accession and translation; later idealised portraits need an explicit date warning.",
   },
   {
     id: "mansur-nilgai",
@@ -857,26 +854,24 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     start: 1620,
     civilization: "Mughal painting workshops",
     region: "Mughal India",
-    people: ["Mansur", "Jahangir"],
+    people: ["Mansur", "Jahangir", "Mir ‘Ali Haravi"],
     theme: "Art",
     diagram: "oral",
     description:
-      "Mansur’s study of a nilgai, dated around 1620, shows the attention to animals associated with Jahangir-period painting.",
+      "Around 1620, Mansur painted a male nilgai, a South Asian antelope also called the blue bull. The profile brings out the animal’s short horns, sloping back and coat. The Met notes the whorl of hair at the base of the neck.",
     background:
-      "The painting was incorporated into the Shah Jahan Album. The associated calligraphy belongs to an earlier period.",
+      "Jahangir encouraged close observation of animals and plants at his court. The Met suggests that Mansur probably observed this nilgai in the imperial zoological garden. The sparse ground in the painting draws attention to the animal’s form.",
     consequence:
-      "An album leaf can preserve several histories of making, collecting and arrangement in one object.",
+      "The painting became part of the Shah Jahan Album. On the other side is Persian calligraphy written by Mir ‘Ali Haravi around 1540. The two sides show how Mughal album makers brought together painting and calligraphy from different generations.",
     evidence:
-      "The museum dates the painted verso to about 1620 and the calligraphic recto to about 1540; these dates should not be merged.",
+      "The painted verso and calligraphic recto share The Met’s accession 55.121.10.13. The catalogue identifies the recto’s text as a short Persian poem about lovesickness. A modern nilgai photograph and Mansur’s vulture study give readers two ways to compare his attention to form and texture.",
     significance:
-      "Careful object reading connects natural observation with workshop and collecting practices.",
+      "Mansur’s study preserves individual details of the animal within a carefully composed portrait. Its pairing with calligraphy shows the value collectors placed on both kinds of work.",
     limits:
-      "This is a courtly animal study, not a modern zoological dataset or a photograph. The date is approximate.",
-    sources: ["mansur"],
-    locator: "Object catalogue: painter, verso/recto dates and materials",
+      "The painting is dated approximately. The garden is a probable setting for the observation. The painted background leaves the original circumstances of the encounter open.",
+    sources: ["mansur", "jahangir-album", "mansur-album-catalogue", "mansur-vultures", "mansur-nilgai-species"],
+    locator: "The Met, 55.121.10.13, both sides. The Emperors’ Album, catalogue entries 47–48.",
     related: ["jahangir-court", "shah-jahan-court"],
-    image:
-      "The catalogued painting by Mansur, with the album’s different dates retained in its caption.",
   },
   {
     id: "shah-jahan-court",
@@ -886,24 +881,30 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     exact: true,
     civilization: "Mughal",
     region: "Agra and Delhi",
-    people: ["Shah Jahan", "Payag"],
+    people: ["Shah Jahan", "Payag", "Chitarman", "Hunhar"],
     theme: "Art",
     diagram: "beads",
     description:
-      "Shah Jahan’s court developed highly formal royal imagery alongside refined architecture and luxury objects.",
+      "Shah Jahan’s court used formal portraits and ceremonial audiences to display imperial rank. At a durbar, the placement of courtiers and the reception of visitors made the hierarchy visible.",
     background:
-      "Workshops used materials including precious stone, metal, textiles and painted paper.",
+      "Court patronage brought together painters, jewellers, textile workers and stone carvers. A 1657 cup was carved from white nephrite jade for Shah Jahan. A contemporary floral carpet shows how weavers worked with silk and fine pashmina wool.",
     consequence:
-      "Imperial images projected hierarchy and authority rather than offering neutral scenes of everyday life.",
+      "Payag’s mounted emperor and Chitarman’s emperor on a terrace both use the halo, dress and ornament to project authority. Chitarman also shows Shah Jahan holding a jewelled pendant containing his own portrait.",
     evidence:
-      "Payag’s mounted portrait is dated around 1630; its associated calligraphy is earlier.",
-    significance: "Materials and ceremony helped make sovereignty visible.",
+      "Hunhar’s c. 1645 durbar fragment shows Mughal courtiers, members of a Persian delegation and musicians above the gate. The people and animals face the missing page where the emperor would have received the envoy.",
+    significance: "Portraits, diplomatic ceremony and luxury objects each made imperial authority visible in a different setting.",
     limits:
-      "The reign dates are not the dates of every pictured object. Album components need separate dating.",
-    sources: ["laterMughals", "shahPortrait"],
-    locator: "Shah Jahan’s patronage; Payag portrait catalogue",
+      "Court pictures present a formal image of imperial life. The painted portraits and the older work on the reverse of each album leaf have separate dates. The surviving durbar fragment gives a partial view of the ceremony.",
+    sources: [
+      "laterMughals",
+      "shahPortrait",
+      "shah-jahan-terrace",
+      "shah-jahan-durbar",
+      "shah-jahan-cup",
+      "shah-jahan-carpet",
+    ],
+    locator: "Portrait folios, imperial durbar and the jade cup and carpet catalogue records",
     related: ["taj-mahal", "shahjahanabad", "mughal-succession-war"],
-    image: "The catalogued Payag portrait of Shah Jahan on horseback, with its component dates.",
   },
   {
     id: "taj-mahal",
@@ -912,27 +913,25 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     end: 1653,
     civilization: "Mughal",
     region: "Agra, Uttar Pradesh",
-    people: ["Shah Jahan", "Mumtaz Mahal"],
+    people: ["Shah Jahan", "Mumtaz Mahal", "Amanat Khan"],
     theme: "Architecture",
     diagram: "water",
     description:
-      "Shah Jahan commissioned the Taj Mahal in memory of Mumtaz Mahal. Its mausoleum, garden, subsidiary buildings and riverfront setting form one planned complex.",
+      "Shah Jahan commissioned the Taj Mahal in memory of Mumtaz Mahal, who died in 1631. The white marble mausoleum stands at the Yamuna end of a planned complex reached through a forecourt, the Great Gate and a four-part garden.",
     background:
-      "UNESCO’s detailed account dates the main construction from 1632 to 1648, with associated works completed by 1653.",
+      "UNESCO’s detailed account dates the main construction from 1632 to 1648, with associated works completed by 1653. Masons, stonecutters, carvers, inlayers, calligraphers and dome builders came from across the Mughal Empire and from Central Asia and Iran.",
     consequence:
-      "The complex developed earlier Mughal garden-tomb traditions through a carefully balanced architectural ensemble.",
+      "The complex adapted the Mughal garden-tomb tradition to a riverfront site. Paths and water channels divide the garden into four quarters. On the terrace, a red sandstone mosque to the west and the corresponding guest house to the east frame the mausoleum.",
     evidence:
-      "Marble carving, inlay, calligraphy and landscape planning show distinct kinds of skilled work. The garden and river are essential to understanding the design.",
+      "Carvers raised flowers in shallow relief, while inlayers set coloured stone into the marble surface. Inside the main tomb hall, Amanat Khan’s signed inscription on the south arch gives a date of 1638–39 and documents one specialist’s contribution.",
     significance: "Monumental patronage depended on coordinated labour and technical expertise.",
     limits:
-      "The displayed range covers successive building phases. Sources also use 1631 for the commission context; this is not a claim that every structure took exactly the same years.",
-    sources: ["taj"],
-    locator: "Brief synthesis: 1632–1648 and subsidiary works through 1653",
+      "The timeline gives UNESCO’s main building phases. Shah Jahan’s cenotaph was added in 1666. Modern photographs show the complex after later changes, and the gallery plan is a schematic overview. The signed inscription identifies a calligrapher and dates a specific piece of work.",
+    sources: ["taj", "taj-architecture-koch", "taj-calligraphy"],
+    locator: "UNESCO’s building dates, Koch’s site plan and dated inscription (figs. 4 and 19), and the official calligraphy account",
     related: ["humayun-garden-tomb", "shah-jahan-court"],
-    image:
-      "Add a licensed photograph and dated plan, identifying the mausoleum, mosque, guest house, gateway, garden and river.",
     research:
-      "Add archival evidence for named craft specialists, materials and labour arrangements; do not insert unsupported popular construction anecdotes.",
+      "Add checked archival references for workshop organisation, payments and the sourcing of materials. Amanat Khan’s signed inscription already documents the calligrapher and one phase of work.",
   },
   {
     id: "shahjahanabad",
@@ -941,27 +940,32 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     end: 1648,
     civilization: "Mughal",
     region: "Shahjahanabad, Delhi",
-    people: ["Shah Jahan"],
+    people: ["Shah Jahan", "Jahanara Begum"],
     theme: "Cities",
     diagram: "town",
     description:
-      "The Red Fort served as the palace-fort of Shah Jahan’s new capital, Shahjahanabad, developed in the seventeenth century.",
+      "Shah Jahan moved the Mughal court from Agra to his new capital, Shahjahanabad. The Red Fort stood at the eastern end of the city’s main axis, beside the Yamuna. ICOMOS dates the fort’s construction to 1639–1648.",
     background:
-      "Its pavilions, gardens and water channel organised the royal residential landscape within a fortified enclosure.",
-    consequence: "The complex influenced later architectural and garden design in northern India.",
+      "Beyond the Lahori Gate, the covered bazaar of Chhatta Chowk led inward toward the Diwan-i Am, the hall of public audience. Along the river side, the Nahr-i Behisht, or Stream of Paradise, carried water through the private palace pavilions.",
+    consequence:
+      "The fort’s pavilions and gardens influenced later design in northern India. Outside the walls, Chandni Chowk connected the palace to the wider city. Jahanara Begum patronised its market square, gardens and caravanserai.",
     evidence:
-      "The adjoining Salimgarh is older, dating to 1546. Buildings within the combined heritage property therefore require separate chronologies.",
+      "The 1857 city plan shows the palace beside the Yamuna and the older Salimgarh Fort, built in 1546. Samuel Bourne’s 1865–70 photograph shows Chandni Chowk after the British filled its canal. The Rijksmuseum identifies the raised strip in the street as the canal’s former course.",
     significance:
-      "Urban history connects a court’s ceremonial centre to the design of its wider capital.",
+      "The route from the market street to the audience hall shows how the new capital linked trade, court ceremony and the imperial household.",
     limits:
-      "1638–1648 is the principal foundation and construction phase. Later damage, rebuilding and restoration mean that present appearances are not an untouched seventeenth-century snapshot.",
-    sources: ["redFort"],
-    locator: "Description, planning and historical context",
+      "The timeline covers the foundation and principal building phase. Salimgarh predates it, and Aurangzeb added the Moti Masjid in 1659–60. British demolitions and military construction after 1857 reshaped the fort. The river’s course also shifted east.",
+    sources: [
+      "redFort",
+      "red-fort-icomos",
+      "red-fort-layout",
+      "shahjahanabad-chandni-chowk",
+      "shahjahanabad-jahanara",
+    ],
+    locator: "Fort construction and later alterations, palace route and pavilions, and Chandni Chowk’s patronage and historical photograph",
     related: ["fatehpur-sikri", "shah-jahan-court", "nadir-delhi"],
-    image:
-      "Add a licensed historic city plan or site photograph with the date and building phase clearly stated.",
     research:
-      "Add separately sourced accounts of Jahanara’s patronage, bazaars, neighbourhoods, water supply and urban workers.",
+      "Add dated records of neighbourhoods, artisans and market workers, and evidence for how water was distributed beyond the palace and Chandni Chowk.",
   },
   {
     id: "kalamkari-cover",

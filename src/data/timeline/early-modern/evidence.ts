@@ -47,19 +47,19 @@ export const earlyModernVisualNotes: Readonly<Record<string, string>> = {
   "malik-ambar":
     "Compare the individual portrait, the Mughal court’s imagined victory, and two surviving sites. The paintings preserve different views of Ambar. The fort photograph shows a place linked to Nizam Shahi rule, and the tomb photograph shows how he was commemorated.",
   "adi-granth-1604":
-    "The date of compilation is not automatically the date of a photographed copy. An appropriate folio requires repository permission, shelfmark, copy date and an accurately identified passage. Respectful display and translation should follow the holding institution's guidance.",
+    "Look for the illuminated heading, handwritten Gurmukhi and marginal writing on the later folio. The two site photographs place the compilation tradition at Ramsar and the first installation at Harmandir Sahib. The buildings reflect the sites’ later histories.",
   "jahangir-court":
-    "The dated portrait anchors this entry in courtly visual culture. Compare its formal presentation of the emperor with Mansur's study of an animal; both belong to patronage networks but serve different purposes.",
+    "Compare the formal portrait with the Freer darbar. In the audience scene, the canopy and placement of attendants signal rank. In the allegory, a globe and a halo frame the emperor’s claim to just rule. Mansur’s bird study shows what the same court valued in close observation.",
   "nur-jahan":
-    "The tomb commission provides a concrete example of patronage. It does not substitute for coins or documentary evidence when assessing Nur Jahan's role in government. Avoid treating a later idealised female portrait as a securely identified likeness.",
+    "Read the names on the rupee beside the inscriptions that credit Nur Jahan at the serai. The tomb shows the scale of her architectural patronage. The painting’s image of Jahangir within a portrait invites a different question about how court art pictured her relationship to imperial authority.",
   "mansur-nilgai":
-    "Look closely at the animal's profile, coat and setting. Retain the distinction between the painting's date and the older calligraphy on the reverse. Scientific observation and imperial collecting are related contexts, not proof of a modern zoological survey.",
+    "Compare the animal’s horns, throat patch and silhouette with the modern photograph. Then look at the recto to see how the album pairs Mansur’s painting with earlier calligraphy. Compare the painted ground and the treatment of feathers in the separate vulture study.",
   "shah-jahan-court":
-    "The equestrian portrait projects imperial authority through pose and ornament. Compare the court image with the architectural commissions in the next entries. Its painting date must not be transferred to the older calligraphy associated with the folio.",
+    "Compare the poses and ornament in the two portraits, then follow the direction of the attendants’ gaze in the audience scene. The emperor would have appeared on the missing page. The cup has a documented link to Shah Jahan. The floral carpet illustrates the quality and design of textiles made during his reign.",
   "taj-mahal":
-    "Read the mausoleum within a larger riverfront and garden complex. Symmetry in the front view is not a complete site plan. Construction of the central tomb and completion of associated works should remain distinct chronological questions.",
+    "Start with the numbered plan. Follow the Great Gate through the four-part garden to the terrace, then use the view across the Yamuna to locate the mosque and guest house. In the marble detail, look for the contrast between flowers cut in relief and coloured stone set into the surface.",
   shahjahanabad:
-    "The gate connects the palace-fort with the wider city. A palace entrance is not a representative sample of markets, neighbourhoods or ordinary housing. Historical maps need their actual survey date and a legend for later interventions.",
+    "Locate the palace, Salimgarh and the Yamuna on the 1857 plan. Compare the covered bazaar inside the fort with Bourne’s later photograph of Chandni Chowk outside it. Then compare the public audience hall with Rang Mahal, a pavilion in the royal residential area.",
   "kalamkari-cover":
     "The cloth's decoration is evidence of a specific textile tradition. Use the catalogue's technique rather than guessing from colour alone. A close-up should retain enough of the whole object to show where the detail belongs.",
   "company-trading-networks":
@@ -119,6 +119,46 @@ const source = (id: string, title: string, publisher: string, url: string): Hist
   url,
 });
 export const earlyModernAdditionalSources: Readonly<Record<string, readonly HistoricalSource[]>> = {
+  "jahangir-court": [
+    source(
+      "jahangir-freer-darbar",
+      "A Darbar of Jahangir, F1907.202",
+      "Smithsonian National Museum of Asian Art",
+      "https://www.si.edu/object/fsg_F1907.202",
+    ),
+    source(
+      "jahangir-lacma-allegory",
+      "Emperor Jahangir Triumphing Over Poverty, M.75.4.28",
+      "Los Angeles County Museum of Art",
+      "https://collections.lacma.org/object/34094",
+    ),
+    source(
+      "jahangir-balchand-audience",
+      "Jahangir receives Prince Khurram on his return from the Mewar campaign, RCIN 1005025.f",
+      "Royal Collection Trust",
+      "https://www.rct.uk/collection/1005025.f/jahangir-receives-prince-khurram-on-his-return-from-the-mewar-campaign-19-february-1615",
+    ),
+  ],
+  "adi-granth-1604": [
+    source(
+      "granth-ramsar",
+      "Guru Granth Sahib: The Guru Eternal",
+      "Press Information Bureau, Government of India",
+      "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=44137",
+    ),
+    source(
+      "granth-harmandir",
+      "History of Sachkhand Sri Harmander Sahib",
+      "Shiromani Gurdwara Parbandhak Committee",
+      "https://sgpc.net/sri-harmandir-sahib-2/",
+    ),
+    source(
+      "granth-amritsar",
+      "The City – Amritsar",
+      "Shiromani Gurdwara Parbandhak Committee",
+      "https://sgpc.net/the-city-amritsar/",
+    ),
+  ],
   "company-trading-networks": [
     source(
       "company-surat-harbour",
@@ -161,6 +201,18 @@ export const earlyModernAdditionalSources: Readonly<Record<string, readonly Hist
       "Tomb of Itimad-ud-Daulah",
       "Agra District, Government of Uttar Pradesh",
       "https://agra.nic.in/tourist-place/tomb-of-itimad-ud-daulah-baby-taj/",
+    ),
+    source(
+      "nur-patna-coin-type",
+      "Patna silver rupees naming Jahangir and Nur Jahan",
+      "CoinIndia, comparative specimens and translation",
+      "https://coinindia.com/galleries-jahangir.html",
+    ),
+    source(
+      "nur-cleveland-portrait",
+      "Nur Jahan holding a portrait of Emperor Jahangir, 2013.325",
+      "The Cleveland Museum of Art",
+      "https://www.clevelandart.org/art/2013.325",
     ),
   ],
   "malik-ambar": [
@@ -262,13 +314,11 @@ export const earlyModernVideoGuides: Readonly<
     site: 252,
     title: "Taj Mahal",
     focus:
-      "Move from the central mausoleum to the wider garden and associated buildings. Compare the film with the still image; the two views do not replace a measured site plan.",
+      "Use the film and the gallery plan to follow the route from the Great Gate through the garden and locate the buildings on the river terrace.",
   },
 };
 
 export const earlyModernAdditionalImageNeeds: Readonly<Record<string, string>> = {
-  "jahangir-court":
-    "Add a dated court audience folio with artist, manuscript and accession to compare with the formal portrait, distinguishing episode date and painting date.",
   "aurangzeb-reign":
     "Add an identified dated farman with archive reference and a checked translation explaining its locality and purpose; a portrait alone cannot establish policy implementation.",
   "shivaji-coronation":
@@ -284,10 +334,6 @@ export const earlyModernAdditionalImageNeeds: Readonly<Record<string, string>> =
   "diwani-1765":
     "Add a rights-cleared facsimile of the Diwani farman with archive reference, exact date, original text and translation; the supplied c. 1818 painting is a later representation.",
 
-  "mansur-nilgai":
-    "Add a rights-cleared image of the same folio's calligraphic reverse with accession, script transcription and its separate date; do not substitute another album page.",
-  "shah-jahan-court":
-    "Add a documented court audience folio with accession and date to compare with the equestrian portrait; identify the represented occasion separately from the painting date.",
   "kalamkari-cover":
     "Add a museum-authorised technical close-up of this same cover with scale and location key, or a documented process demonstration with maker and recording permissions.",
   "chand-bibi-memory":

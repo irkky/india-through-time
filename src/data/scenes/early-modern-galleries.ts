@@ -29,15 +29,15 @@ const originalGalleries: Readonly<Record<string, readonly PrehistoryGalleryImage
   "mansur-nilgai": [
     museumImage(
       451261,
-      "A nilgai in profile on a pale ground, surrounded by an ornamental album border",
-      "Painting by Mansur, c. 1620; the catalogue separately dates the calligraphy on the other side to c. 1540.",
+      "A blue-grey male nilgai in profile against a pale ground, framed by gold floral scrollwork",
+      "Mansur shows the slim legs, dark mane and distinctive whorl of hair at the base of the neck. The Met suggests he probably observed the animal in Jahangir’s zoological garden. Mir ‘Ali Haravi’s earlier calligraphy is on the recto of this same leaf.",
     ),
   ],
   "shah-jahan-court": [
     museumImage(
       451267,
       "Shah Jahan riding a decorated horse, holding a spear, with a halo behind his head",
-      "Painting by Payag, c. 1630. A formal imperial portrait; the associated calligraphy is earlier.",
+      "Payag painted this portrait around 1630. A tiny signature on the tip of the bow confirms the attribution Shah Jahan wrote below the painting. Mir ‘Ali Haravi’s calligraphy on the other side dates to c. 1530–50. The Met, 55.121.10.21.",
     ),
   ],
   "kalamkari-cover": [
