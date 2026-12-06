@@ -973,26 +973,25 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     start: 1640,
     end: 1650,
     civilization: "Indian textile workshops",
-    region: "India, textile-producing workshops",
+    region: "Golconda, Deccan (attributed), and Amber Palace near Jaipur (documented inventory)",
     people: [],
     theme: "Technology",
     diagram: "beads",
     description:
-      "A cotton rumal dated 1640–1650 preserves painted and dyed decoration made through multiple stages of preparation and colour application.",
+      "The Met dates this cotton rumal, or cover, to 1640–50 and attributes it to Golconda in the Deccan. Among its flowers, birds and animals are courtly figures in Persian and Indian dress.",
     background:
-      "The museum describes a plain-woven cotton base with mordant-painted, dyed and resist-dyed patterning.",
+      "The design was made after the cotton was woven. Painters applied a mordant where a dye needed to bind to the fibres. A resist protected selected areas from a dye bath, preserving the cloth’s ground or a colour already applied.",
     consequence:
-      "Such surviving objects allow the study of practical craft knowledge and the visual language of furnishing textiles.",
+      "The same techniques could decorate small covers, large figural hangings and tent panels. These objects show how painters and dyers worked together to control fine lines, light areas and colour across different forms.",
     evidence:
-      "Examine the distinction between the woven structure and colours applied afterwards. A museum photograph shows the surface, while technical analysis establishes materials and processes.",
+      "The Met reads the cover’s Amber Palace storeroom notation as November–December 1673. That date records the cloth in an inventory decades after its estimated production. The gallery includes a photograph of the marked corner.",
     significance:
-      "An object can explain production more precisely than a generic illustration of trade.",
+      "The cover preserves evidence of both textile making and palace collecting. Its materials tell us about workshop practice, and the inventory mark gives the object a later documented place and date.",
     limits:
-      "The catalogue dates this cover approximately. It does not identify every maker, workshop or original owner; those details remain unknown here.",
-    sources: ["kalamkari"],
-    locator: "Object catalogue: date and medium",
+      "The workshop, makers and original patron remain unidentified. The museum photographs show the design and the mark. Identifying the exact dyes and working sequence for this cover would require technical evidence specific to the object.",
+    sources: ["kalamkari", "kalamkari-dye-research", "kalamkari-deccan-hanging", "kalamkari-qanat"],
+    locator: "Rumal catalogue and Amber inventory date, dyeing research, and comparative Deccan textiles",
     related: ["textile-workshops", "women-rural-work"],
-    image: "The museum’s open-access image of the dated kalamkari cover.",
   },
   {
     id: "company-trading-networks",
@@ -1027,26 +1026,38 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     end: 1659,
     exact: true,
     civilization: "Mughal and allied regional elites",
-    region: "Northern and central India",
-    people: ["Dara Shikoh", "Aurangzeb", "Shah Shuja", "Murad Bakhsh", "Shah Jahan"],
+    region: "Northern and central India, Gujarat, the Deccan and Bengal",
+    people: [
+      "Dara Shikoh",
+      "Aurangzeb",
+      "Shah Shuja",
+      "Murad Bakhsh",
+      "Shah Jahan",
+      "Jahanara Begum",
+      "Jaswant Singh of Marwar",
+    ],
     theme: "States",
     diagram: "network",
     description:
-      "Shah Jahan’s illness in 1657 precipitated a struggle among his sons. Aurangzeb emerged victorious and took imperial power.",
+      "When Shah Jahan fell seriously ill in 1657, his four sons competed for the throne. The emperor favoured Dara Shikoh. Shah Shuja mobilised in Bengal, Murad Bakhsh in Gujarat and Aurangzeb in the Deccan.",
     background:
-      "Princes depended on military followings and shifting alliances. Rajput participation did not follow a single, uniform political position.",
+      "Aurangzeb and Murad joined forces. They defeated the imperial army led by Jaswant Singh and Qasim Khan at Dharmat in April 1658, then defeated Dara at Samugarh near Agra in May.",
     consequence:
-      "The war reshaped the ruling household and relationships between imperial contenders and regional elites.",
+      "Aurangzeb confined Shah Jahan, arrested Murad and took the throne in 1658. In 1659 he defeated Shuja at Khajwa and Dara near Ajmer at Deorai. Dara was captured and executed later that year.",
     evidence:
-      "Modern research compares accounts of allegiance and honour rather than assuming that one religious identity dictated every alliance.",
-    significance: "Succession involved institutions, rival households and negotiated loyalties.",
+      "The brothers negotiated over a possible division of the empire. Jahanara Begum put forward a partition proposal on Shah Jahan’s behalf. Accounts of Dharmat also show that Rajput nobles and their followers made different choices about whom to support.",
+    significance: "The war turned on regional power bases, support from nobles and negotiations within the imperial family. Aurangzeb’s victory kept the empire under one ruler.",
     limits:
-      "1657–1659 marks the central conflict, not the lifespan of its consequences. Avoid reducing the war to a simple modern ideological contest.",
-    sources: ["succession"],
-    locator: "Succession chronology and Rajput allegiances",
+      "The dates cover the main struggle. Shuja continued resisting after Khajwa and fled to Arakan in 1660. Murad remained a prisoner until his execution in 1661. The Samugarh drawing is a courtly portrayal whose details should be compared with written accounts.",
+    sources: [
+      "succession",
+      "succession-princes",
+      "succession-campaigns",
+      "succession-samugarh-art",
+      "succession-aurangzeb-portrait",
+    ],
+    locator: "Accounts of Dharmat, partition negotiations, the campaigns of 1658–59, and museum records for the portrait and battle drawing",
     related: ["shah-jahan-court", "aurangzeb-reign"],
-    image:
-      "Add a sourced sequence of battles and alliances; distinguish confirmed movements from later narrative claims.",
   },
   {
     id: "aurangzeb-reign",
@@ -1060,28 +1071,36 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     theme: "States",
     diagram: "network",
     description:
-      "Aurangzeb’s long reign combined territorial expansion with sustained conflict and increasing demands on imperial resources.",
+      "Aurangzeb ruled from 1658 to 1707. He annexed Bijapur in 1686 and Golconda in 1687, extending Mughal rule deep into the Deccan. Maratha resistance continued after Sambhaji’s execution in 1689.",
     background:
-      "Mansabdari and jagirdari arrangements linked service, troop maintenance and claims on agricultural revenue.",
+      "The mansab system tied official rank to military obligations. Many officers were paid through jagirs, assignments of revenue from specified areas. The late-reign campaigns increased the need to support troops and find dependable revenue in contested districts.",
     consequence:
-      "The relationship between military commitments, available revenue and regional resistance became central to later debates about imperial decline.",
+      "Aurangzeb reimposed jizya on non-Muslim subjects in 1679 and ordered the destruction of particular temples, including Keshava Deva at Mathura in 1670. Other records show local grants and exemptions, so individual orders need to be read in context.",
     evidence:
-      "Historians disagree about the relative weight of institutional, fiscal and political causes. The linked teaching chapter presents several interpretations.",
-    significance: "Territorial size alone is not a measure of administrative strength.",
+      "In a Persian farman dated 27 June 1689, Aurangzeb directed Asad Khan to take precautions against Sambhaji’s supporters. A separate 1701 grant in the National Museum records a garden in Malwa and instructs local officials to refrain from taxing the recipients.",
+    significance:
+      "Conquest enlarged the empire and created new obligations. Historians debate how prolonged warfare, struggles over revenue assignments and decisions about provincial government weakened Mughal authority.",
     limits:
-      "1658–1707 dates the reign, not the end of the Mughal dynasty. Neither one ruler’s personality nor one policy explains all subsequent changes.",
-    sources: ["aurangzeb"],
-    locator: "Introduction; jagirdari crisis and interpretations of decline",
+      "The reign ended with Aurangzeb’s death in 1707. The dynasty continued. A map shows approximate territorial reach, while a farman records an instruction. Local evidence is needed to see how much control officials exercised or whether they carried out a particular order.",
+    sources: [
+      "aurangzeb",
+      "conquests",
+      "aurangzeb-deccan-wars",
+      "aurangzeb-imperial-crisis",
+      "aurangzeb-jizya-research",
+      "aurangzeb-temple-research",
+      "aurangzeb-asad-khan-farman",
+      "aurangzeb-malwa-grant",
+    ],
+    locator: "Deccan annexations and war, jagir and revenue debates, jizya and temple policy, and the 1689 and 1701 farmans",
     related: [
       "mughal-administration",
       "saraighat-1671",
       "deccan-annexations",
       "regional-successor-states",
     ],
-    image:
-      "Add a dated farman, coin or portrait with provenance and context rather than a modern imagined likeness.",
     research:
-      "Add a separately sourced dossier on jizya, temple policies, grants and local conflicts, distinguishing individual orders, implementation and historical interpretations.",
+      "Add checked translations and dated local records showing how officials implemented specific jizya, temple and revenue orders.",
   },
   {
     id: "saraighat-1671",
@@ -1091,26 +1110,31 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     exact: true,
     civilization: "Ahom kingdom",
     region: "Guwahati and the Brahmaputra, Assam",
-    people: ["Lachit Borphukan", "Ram Singh"],
+    people: ["Lachit Borphukan", "Ram Singh", "Chakradhwaj Singha", "Udayaditya Singha"],
     theme: "States",
     diagram: "water",
     description:
-      "After the Ahoms recovered Guwahati in 1667, renewed Mughal campaigns culminated in the Ahom victory at Saraighat in 1671.",
+      "Ahom forces recovered Guwahati in 1667 under Chakradhwaj Singha. Aurangzeb sent Raja Ram Singh I of Amber to recover it. In 1671, during Udayaditya Singha’s reign, forces led by Lachit Borphukan defeated the Mughal expedition on the Brahmaputra near Guwahati.",
     background:
-      "Lachit Borphukan commanded Ahom forces against an expedition led by Ram Singh. The campaign included an Ahom defeat at Alaboi in 1669.",
+      "Mir Jumla’s earlier Mughal expedition occupied the Ahom capital at Garhgaon in 1662. The renewed struggle over Guwahati included an Ahom defeat on land at Alaboi in 1669. The fighting at Saraighat in 1671 took place primarily on the river.",
     consequence:
-      "River warfare at Saraighat checked Mughal efforts to establish control in the region.",
+      "The victory kept Guwahati in Ahom hands in 1671. The Mughals regained it in 1679, and the Ahoms retook it in 1682 under Gadadhar Singha.",
     evidence:
-      "The Kamrup district account identifies the campaign sequence and the importance of boats and river terrain.",
-    significance: "Northeastern Indian states shaped the limits of imperial expansion.",
+      "Historian S. K. Bhuyan draws on Assamese chronicles and other records to place the final fighting in the river reach between Kamakhya, Itakhuli and Aswakranta. The Kamrup district account describes the importance of boats and river terrain.",
+    significance:
+      "Control of the Brahmaputra at Guwahati mattered to both powers. The campaign shows how the Ahom kingdom defended that corridor and shaped the limits of Mughal expansion in northeastern India.",
     limits:
-      "The range follows this campaign, not all Ahom–Mughal relations. Modern memorials are commemorations, not surviving battle installations; casualty totals need independent scrutiny.",
-    sources: ["saraighat"],
+      "The 1667–1671 dates cover one campaign in a longer conflict. The chronicles support a broad location for the fighting. Exact vessel positions and widely repeated casualty totals remain uncertain. The gallery shows the river landscape, a later map and portrait, and Lachit’s burial mound.",
+    sources: [
+      "saraighat",
+      "saraighat-bhuyan",
+      "saraighat-ncert",
+      "saraighat-gait",
+      "saraighat-ram-singh-portrait",
+      "saraighat-maidam",
+    ],
     locator: "Guwahati recovery, Alaboi and Saraighat sequence",
     related: ["aurangzeb-reign", "regional-successor-states"],
-    image:
-      "Add a sourced Brahmaputra battle-location map; label modern memorial photographs as modern.",
-    map: "Show the river and named campaign locations without inventing exact ship positions.",
   },
   {
     id: "shivaji-coronation",
@@ -1119,28 +1143,31 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     exact: true,
     civilization: "Maratha",
     region: "Raigad and the western Deccan",
-    people: ["Shivaji"],
+    people: ["Shivaji", "Gaga Bhatt", "Henry Oxinden"],
     theme: "States",
     diagram: "seal",
     description:
-      "Shivaji’s coronation at Raigad in 1674 gave ceremonial expression to a Maratha sovereignty built through years of military and political activity.",
+      "On 6 June 1674, Shivaji was crowned Chhatrapati at Raigad. Gaga Bhatt, a scholar from Banaras, officiated. The ceremony formally asserted a Maratha kingship built through years of campaigning, negotiation and administration.",
     background:
-      "Fort control, mobile forces, coastal defence and negotiation were important to the growth of his state.",
+      "Shivaji built his power in the western Deccan and the Konkan by gaining control of forts, organising mobile forces and strengthening coastal defences. In 1665 he ceded forts under the Treaty of Purandar. Within a few years his forces resumed hostilities with the Mughals and recovered several positions.",
     consequence:
-      "Administrative organisation and royal authority accompanied campaigning; later Maratha rulers inherited and transformed this political project.",
+      "Raigad served as the seat of government. Royal offices and revenue collection helped sustain the kingdom. Later Maratha rulers inherited and reshaped these institutions as their territory expanded.",
     evidence:
-      "The IGNOU unit separates the coronation from earlier campaigns, military organisation and administrative structures.",
+      "East India Company envoy Henry Oxinden described seeing Shivaji enthroned among his nobles and presenting a ring at court. Raigad’s surviving buildings give the account a physical setting. Gold hon coins carry royal names and titles in Nagari script.",
     significance:
-      "State formation required revenue, institutions and legitimacy as well as territorial gains.",
+      "The ceremony gave public form to a claim to sovereignty. Holding territory, collecting revenue and managing relations with neighbouring powers made that claim durable.",
     limits:
-      "1674 is the coronation year, not the beginning of all Maratha activity. Later imperial frontiers must not be projected back onto Shivaji’s kingdom.",
-    sources: ["shivaji"],
-    locator: "Sections 15.4, 15.6 and 15.8",
+      "Oxinden describes the audience he attended. Reconstructing the full ritual requires other accounts. The surviving fort had multiple phases of use, the album portrait is later, and the photographed coin’s precise minting date is unverified. The later Maratha Empire covered more territory than Shivaji’s kingdom.",
+    sources: [
+      "shivaji",
+      "shivaji-sarkar",
+      "shivaji-oxinden",
+      "shivaji-raigad",
+      "shivaji-raigad-unesco",
+      "shivaji-hon-csmvs",
+    ],
+    locator: "Raigad in 1674, Oxinden’s account of the court and Maratha coinage",
     related: ["maratha-fort-networks", "maratha-expansion", "aurangzeb-reign"],
-    image:
-      "Add a verified seal, contemporary document or photograph of Raigad with construction phases; identify later coronation paintings as retrospective.",
-    research:
-      "Add sourced campaign entries for Pratapgad, Surat, Purandar and the Agra episode, separating documented events from later anecdotes.",
   },
   {
     id: "tegh-bahadur-1675",
@@ -1149,25 +1176,33 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     exact: true,
     civilization: "Sikh community",
     region: "Delhi and Punjab",
-    people: ["Guru Tegh Bahadur", "Aurangzeb"],
+    people: ["Guru Tegh Bahadur", "Aurangzeb", "Guru Gobind Singh", "Bhai Jaita", "Lakhi Shah"],
     theme: "Religion",
     diagram: "pillar",
     description:
-      "Guru Tegh Bahadur was executed in Delhi in 1675 under Mughal authority. Sikh tradition remembers his death as martyrdom in defence of religious conscience.",
+      "Mughal authorities executed Guru Tegh Bahadur, the ninth Sikh Guru, in Delhi in 1675 during Aurangzeb’s reign. Sikh tradition remembers him as a martyr who defended the right of others to practise their faith, including Kashmiri Pandits who sought his help.",
     background:
-      "The SGPC account places the event within conflict over coercion and faith and explains its central place in Sikh remembrance.",
+      "Guru Tegh Bahadur led Sikh congregations from 1664 to 1675. A surviving hukamnama, or written directive, to the congregation at Benares (Varanasi) acknowledges its offerings and asks it to assist Bhai Kalyan Das. His hymns were later included in the Guru Granth Sahib.",
     consequence:
-      "The episode became important to Sikh understandings of sacrifice and the protection of others’ religious practice.",
+      "His son succeeded him as Guru Gobind Singh. Sikh tradition remembers Lakhi Shah for arranging the cremation of the Guru’s body in Delhi and Bhai Jaita for carrying his head to Anandpur Sahib. Gurdwaras commemorate these sites.",
     evidence:
-      "Gurdwara Sis Ganj commemorates the execution site. A later commemorative building should not be mistaken for the original seventeenth-century setting.",
-    significance: "Political violence and its remembrance both require historical attention.",
+      "Sis Ganj Sahib in Chandni Chowk commemorates the execution site, while Rakab Ganj Sahib marks the place associated with the cremation of his body. A separate Sis Ganj Sahib at Anandpur commemorates the cremation of his head.",
+    significance:
+      "The martyrdom became central to Sikh teachings about courage and freedom of conscience. The shrines connect that memory to particular places in Delhi and Punjab.",
     limits:
-      "The year is well established; the cited narrative is a Sikh institutional account. Detailed motives and sequences warrant comparison with other contemporary sources.",
-    sources: ["tegh"],
-    locator: "Execution at Delhi in 1675 and Sis Ganj commemoration",
+      "The execution in Delhi in 1675 is well established. Accounts differ on the authorities’ motives and the sequence leading to it. The gallery’s shrine photographs and later portrait document remembrance. The hukamnama concerns the Guru’s relationship with a congregation during his lifetime.",
+    sources: [
+      "tegh",
+      "tegh-pashaura-singh",
+      "tegh-historiography",
+      "tegh-shrines-delhi",
+      "tegh-sis-ganj-delhi-heritage",
+      "tegh-shrine-anandpur",
+      "tegh-hukamnama",
+      "tegh-portrait",
+    ],
+    locator: "Delhi, 1675, and commemoration in Delhi and Anandpur Sahib",
     related: ["adi-granth-1604", "khalsa-1699", "aurangzeb-reign"],
-    image:
-      "Add a licensed site photograph with construction history, or an appropriately contextualised manuscript source.",
   },
   {
     id: "maratha-fort-networks",
@@ -1176,26 +1211,33 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     end: 1760,
     civilization: "Maratha",
     region: "Sahyadri ranges, Konkan coast and peninsular India",
-    people: [],
+    people: ["Shivaji", "Rajaram", "Kanhoji Angre", "Tulaji Angre", "Balaji Bajirao"],
     theme: "Technology",
     diagram: "network",
     description:
-      "Maratha power depended on a connected landscape of hill, coastal and island forts, not simply on isolated strongholds.",
+      "Maratha rulers built, adapted and reused forts across the Sahyadri hills and the Konkan coast. Hill forts supported government and inland defence. Coastal and island forts housed naval forces and helped regulate maritime trade.",
     background:
-      "Fortifications were built, adapted and expanded in relation to terrain, routes and military needs. Existing structures could acquire new roles under later rulers.",
+      "Raigad was Shivaji’s hilltop capital, and he began building Sindhudurg on an island near Malvan in 1664. During the Mughal offensive of 1689, Rajaram established his court at the older hill fortress of Gingee in present-day Tamil Nadu. Mughal forces captured Gingee in 1698.",
     consequence:
-      "The network supported defence, territorial control and the protection of trade through mountain passes and along the coast.",
+      "In the eighteenth century, Kanhoji Angre and his successors used coastal bases to assert authority over shipping. In 1755, Peshwa Balaji Bajirao allied with the English East India Company against Tulaji Angre at Suvarnadurg. In 1756 the allies took Vijaydurg, which the Company later handed over to the Peshwa.",
     evidence:
-      "Raigad, Sindhudurg and other surviving forts contain multiple phases; UNESCO’s serial property covers a much longer chronology than this entry.",
-    significance: "Landscape knowledge and engineering formed part of military organisation.",
+      "Compare Raigad’s cliffs and Gingee’s fortified hills with the sea-facing walls of Sindhudurg. UNESCO’s component maps locate the sites. Pierre-Charles Canot’s print of the 1755 attack on Suvarnadurg shows how the campaign was represented to a British audience.",
+    significance:
+      "The sites show how Maratha rulers maintained seats of government, moved power across regions and contested authority over trade along the Konkan coast.",
     limits:
-      "1680–1760 is a selected viewing window. The full fort tradition extends from the seventeenth into the nineteenth century, with some structures older still.",
-    sources: ["forts"],
-    locator: "Brief synthesis: terrain, networks and building phases",
+      "1680–1760 is a viewing window. The forts have earlier and later building phases. The 2025 World Heritage inscription groups twelve surviving sites across this longer history, and the print offers one perspective on a particular campaign.",
+    sources: [
+      "forts",
+      "maratha-forts-surveys",
+      "maratha-forts-map",
+      "maratha-forts-sindhudurg",
+      "maratha-forts-gingee",
+      "maratha-forts-navy",
+      "maratha-forts-ratnagiri",
+      "maratha-forts-canot",
+    ],
+    locator: "Raigad, Sindhudurg, Gingee and the 1755 Suvarnadurg campaign",
     related: ["shivaji-coronation", "maratha-expansion"],
-    image:
-      "Add licensed photographs of a hill fort and an island fort with their names and construction histories.",
-    map: "Plot identified forts and passes on a sourced regional map; distinguish routes from political borders.",
   },
   {
     id: "deccan-annexations",
@@ -1205,25 +1247,33 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     exact: true,
     civilization: "Mughal and Deccan states",
     region: "Bijapur and Golconda, Deccan",
-    people: ["Aurangzeb"],
+    people: ["Aurangzeb", "Sikandar Adil Shah", "Abul Hasan Qutb Shah", "Sambhaji", "Rajaram"],
     theme: "States",
     diagram: "town",
     description:
-      "Mughal forces annexed Bijapur in 1686 and Golconda in 1687, ending the sovereignty of two major Deccan sultanates.",
+      "Sikandar Adil Shah surrendered Bijapur to Aurangzeb’s forces in 1686. Golconda fell after a prolonged siege in 1687, and its last ruler, Abul Hasan Qutb Shah, was sent to captivity at Daulatabad. The annexations ended the independence of the Adil Shahi and Qutb Shahi states.",
     background:
-      "The conquests followed a long history of campaigning and shifting relations between imperial and regional powers.",
+      "The Mughals had long alternated between treaties and military pressure in the Deccan. In the 1680s, Aurangzeb pressed Bijapur to support his campaign against Sambhaji. Bijapur and Golconda pursued their own alliances, and Mughal pressure shifted to outright annexation.",
     consequence:
-      "Territorial annexation did not end resistance or make the enlarged empire easy to administer.",
+      "Mughal officials had to secure districts and collect revenue while the war continued. After Sambhaji’s execution in 1689, Rajaram established his court at Gingee and Maratha commanders continued to fight in the Deccan. Aurangzeb remained in the region until his death in 1707.",
     evidence:
-      "A conquest date should be distinguished from the continuing work of occupation, revenue collection and local negotiation.",
-    significance: "Military success could create new governing burdens.",
+      "The House of Bijapur portrays Sikandar in a dynastic assembly, while the portrait of Abul Hasan shows how Golconda represented its last sultan. Surviving architecture at both sites anchors those paintings in place. Provincial records studied by John F. Richards help trace the work of governing after conquest.",
+    significance:
+      "Taking the capitals gave the Mughals new provinces. Holding those provinces required garrisons, cooperation from local officials, and a steady flow of revenue during a continuing war.",
     limits:
-      "The dates refer to the two annexations, not to uniform Mughal control over the entire Deccan.",
-    sources: ["conquests"],
-    locator: "Aurangzeb’s Deccan campaigns and annexations",
-    related: ["deccan-sultanate-cultures", "malik-ambar", "aurangzeb-reign"],
-    image:
-      "Add a dated fort plan or siege account with source and translation; do not invent army deployment diagrams.",
+      "1686–1687 dates the two annexations. Mughal control varied across the Deccan afterward. The paintings document claims to royal authority, and the modern photographs show surviving buildings after centuries of change. Accounts of the sieges provide a different kind of evidence.",
+    sources: [
+      "conquests",
+      "deccan-annexations-ignou",
+      "deccan-annexations-karnatik",
+      "aurangzeb-deccan-wars",
+      "aurangzeb-imperial-crisis",
+      "deccan-annexations-gagan-mahal",
+      "deccan-annexations-house-bijapur",
+      "deccan-annexations-abul-hasan",
+    ],
+    locator: "Bijapur in 1686, Golconda in 1687, and the continuing Deccan wars",
+    related: ["deccan-sultanate-cultures", "malik-ambar", "aurangzeb-reign", "maratha-fort-networks"],
   },
   {
     id: "khalsa-1699",
@@ -1232,26 +1282,40 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     exact: true,
     civilization: "Sikh community",
     region: "Anandpur Sahib, Punjab",
-    people: ["Guru Gobind Singh"],
+    people: [
+      "Guru Gobind Singh",
+      "Bhai Daya Singh",
+      "Bhai Dharam Singh",
+      "Bhai Himmat Singh",
+      "Bhai Mohkam Singh",
+      "Bhai Sahib Singh",
+    ],
     theme: "Religion",
     diagram: "oral",
     description:
-      "Guru Gobind Singh established the Khalsa at Anandpur in 1699, giving new institutional form to Sikh collective commitment and discipline.",
+      "At Vaisakhi in 1699, Guru Gobind Singh founded the Khalsa at Anandpur. Sikh tradition names the first five initiates, the Panj Piare or Five Beloved, as Bhai Daya Singh, Bhai Dharam Singh, Bhai Himmat Singh, Bhai Mohkam Singh and Bhai Sahib Singh.",
     background:
-      "The development followed changes in Sikh leadership, community organisation and relations with political authorities.",
-    consequence: "Khalsa identity became central to later Sikh religious and political life.",
+      "The Khalsa took shape within an established network of Sikh congregations. The SGPC account describes the Guru calling on congregations to approach him directly and initiating the Five with amrit in a rite known as khande di pahul. Sikh tradition holds that the Guru then received initiation from them.",
+    consequence:
+      "In 1708 Guru Gobind Singh commissioned Banda Singh Bahadur to lead the Khalsa in Punjab. Over the eighteenth century, Sikh leaders and communities shaped new institutions, including the regional Sikh groupings known as misls.",
     evidence:
-      "The SGPC account explains the event within Sikh tradition, including its association with the Baisakhi gathering.",
-    significance: "Religious community-building could also reshape political organisation.",
+      "A 1708 hukamnama, or directive, to the Varanasi congregation uses the language of the Khalsa. A woodblock print published in 1875 shows how Sikh artists later pictured the initiation at Anandpur. Takht Sri Kesgarh Sahib commemorates the founding site.",
+    significance:
+      "Initiation established a shared discipline and affirmed equality across caste and regional backgrounds. The Sikh Rehat Maryada describes the Five Ks observed by initiated Sikhs today. These are kesh (uncut hair), kangha (comb), kara (steel bracelet), kirpan (sheathed sword), and kachhera (a prescribed undergarment).",
     limits:
-      "1699 dates the Khalsa’s establishment, not the origin of Sikhism. Calendar conversions for the exact day should be specified rather than silently mixed.",
-    sources: ["khalsa"],
-    locator: "Baisakhi 1699 at Anandpur and formation of the Khalsa",
+      "Vaisakhi 1699 dates the founding of the Khalsa within an older Sikh community. Accounts differ on details of the first gathering and on when particular practices took their present form. The directive, the print, and the shrine photograph each come from a different period.",
+    sources: [
+      "khalsa",
+      "khalsa-grewal-baisakhi",
+      "khalsa-fenech",
+      "khalsa-dhavan",
+      "khalsa-banda",
+      "khalsa-hukamnama",
+      "khalsa-kesgarh",
+      "khalsa-rehat-maryada",
+    ],
+    locator: "Vaisakhi 1699, Anandpur Sahib, early correspondence and later remembrance",
     related: ["nanak-kartarpur", "adi-granth-1604", "tegh-bahadur-1675"],
-    image:
-      "Add a sourced manuscript or licensed Anandpur site photograph; distinguish later commemorative art from contemporary evidence.",
-    research:
-      "Add dated records for Banda Singh Bahadur, Sikh misls and later confederation, with a clear transition into the next chapter.",
   },
   {
     id: "chand-bibi-memory",
@@ -1263,20 +1327,27 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     theme: "Art",
     diagram: "oral",
     description:
-      "A painting made around 1700 presents Chand Bibi hawking with attendants, showing how an earlier queen became a lasting subject of Deccani art.",
+      "Around 1700, a Deccani painter pictured Chand Bibi riding out to hawk with attendants. Other eighteenth-century artists also portrayed her on horseback, sometimes playing polo. Together the works show how a sixteenth-century regent became a recurring subject of painting.",
     background:
-      "Her defence of Ahmadnagar belonged to the sixteenth century. The painting was produced much later and follows a popular visual theme.",
+      "Chand Bibi held regencies in Bijapur and Ahmadnagar and led the defence of Ahmadnagar during the Mughal siege that began in 1595. The paintings postdate her lifetime and recast her through courtly pursuits usually associated with princes and sultans.",
     consequence:
-      "Images could preserve an admired political figure through courtly and symbolic conventions.",
+      "Later artists repeated the figure of the mounted queen while varying the landscape, attendants and activity. Art historian Deborah Hutton connects that repetition to the way Chand Bibi was remembered and to the circulation of popular subjects among collectors.",
     evidence:
-      "The museum interprets the red colouring on the horse’s lower body as henna associated with bravery. This is symbolic representation, not proof of an observed incident.",
-    significance: "Later memory is a historical subject in its own right.",
+      "In The Met’s painting a ceremonial sunshade marks her rank, and the museum reads the red henna on the horse as a possible reference to bravery in battle. The separate hawking portrait pairs her with a hound. The National Museum’s polo scene sets mounted women against a broad green field.",
+    significance:
+      "The paintings made a woman’s authority visible through the imagery of horsemanship, hunting and sport. Their choices help explain which aspects of Chand Bibi’s public image endured.",
     limits:
-      "The date belongs to the painting, not Chand Bibi’s lifetime. It is not an eyewitness portrait of the 1595 siege.",
-    sources: ["bibi"],
-    locator: "Object 1999.403: date, subject and iconographic interpretation",
+      "Around 1700 dates The Met’s painting. The two companion works have their own eighteenth-century catalogue dates. They show how later artists represented Chand Bibi. Accounts of the siege and regencies come from different sources.",
+    sources: [
+      "bibi",
+      "chand-bibi-polo",
+      "chand-bibi-hawking-album",
+      "chand-bibi-hutton",
+      "chand-bibi-met-context",
+      "chandBibiWaheed",
+    ],
+    locator: "Met 1999.403, National Museum 63.1378 and an eighteenth-century Deccani album painting",
     related: ["chand-bibi-defence", "deccan-sultanate-cultures"],
-    image: "The catalogued c. 1700 painting, explicitly labelled as a later representation.",
   },
   {
     id: "regional-successor-states",

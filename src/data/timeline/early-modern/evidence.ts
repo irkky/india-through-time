@@ -61,27 +61,27 @@ export const earlyModernVisualNotes: Readonly<Record<string, string>> = {
   shahjahanabad:
     "Locate the palace, Salimgarh and the Yamuna on the 1857 plan. Compare the covered bazaar inside the fort with Bourne’s later photograph of Chandni Chowk outside it. Then compare the public audience hall with Rang Mahal, a pavilion in the royal residential area.",
   "kalamkari-cover":
-    "The cloth's decoration is evidence of a specific textile tradition. Use the catalogue's technique rather than guessing from colour alone. A close-up should retain enough of the whole object to show where the detail belongs.",
+    "Find the seated figure in the lower-left area of the full cover, then compare the fine lines and light areas in the close-up. The handwritten inventory mark supplies a later date. Compare the small cover with the architectural hanging and tent panel to see what the technique could do at a larger scale.",
   "company-trading-networks":
     "Start with the cloth made for Sri Lanka, then compare Surat harbour, the Dutch trading compound in Bengal and the English settlement at Madras. The port views show the companies’ presence. The account of Surat’s brokers explains how those businesses secured credit and goods.",
   "mughal-succession-war":
-    "The portrait shows Aurangzeb as a prince before the succession struggle. It cannot illustrate the battle of Samugarh or the capture of a rival. A campaign sequence should identify its narrative sources and uncertain movements.",
+    "Compare how the four brothers were pictured before the succession war. Then look at the Samugarh drawing attributed to Payag. The portraits show how the Mughal court represented princes. Written accounts help establish who formed alliances, where they fought and what happened after the victory.",
   "aurangzeb-reign":
-    "Royal portraiture is evidence for representation, not a complete judgement on a reign. Dated orders and regional studies are needed to examine military, fiscal and religious policies and their uneven implementation.",
+    "Compare the map’s broad territorial reach with the specific instruction in the 1689 farman. Locate Golconda on the map and in the surviving fort photograph. Then compare the imperial portrait with the much later watercolour of Aurangzeb’s grave at Khuldabad.",
   "saraighat-1671":
-    "A useful visual would locate the Brahmaputra channel and the relevant positions using a sourced reconstruction. Modern bridges and memorials must not be drawn into a seventeenth-century battle plan. Unverified tactical diagrams were not added.",
+    "Follow the Brahmaputra on the 1906 map from Srighat to Gauhati, then compare it with the modern photograph. Use the chronicles to trace the campaign. The later portrait identifies Ram Singh, and Lachit’s burial mound in Jorhat preserves a different part of the story.",
   "shivaji-coronation":
-    "The portrait dates to 1680-1687, after the 1674 coronation; Raigad's surviving walls supply site context. Pairing them does not create an eyewitness ceremony scene. The coronation platform and ritual documents still need independently identified evidence.",
+    "Read Oxinden’s description of his audience, then look at the gateway that faces the throne site. The album portrait dates to 1680–1687. Compare that later image of Shivaji with the name and title on the gold hon, whose exact minting date is uncertain.",
   "tegh-bahadur-1675":
-    "A photograph of Sis Ganj would show a later commemorative building, not the execution in 1675. Any account of motives should identify its source and tradition. An unverified historical photograph is not a substitute for a securely catalogued manuscript.",
+    "Compare the directive sent to Benares during the Guru’s lifetime with the later portrait and the two Delhi shrines. Read the SGPC account alongside modern scholarship to see how Sikh tradition remembers the martyrdom and why historians debate the lead-up to the execution.",
   "maratha-fort-networks":
-    "Compare hill and sea-facing fortifications: terrain, access and visibility pose different problems. Two examples do not reconstruct the complete network. The modern heritage designation must remain separate from the forts' construction and occupation dates.",
+    "Compare the cliffs below Raigad, the hilltop and lower buildings at Gingee, and the ramparts at the water’s edge at Sindhudurg. Then locate all three on UNESCO’s maps and read Canot’s Suvarnadurg print alongside the Ratnagiri Gazetteer’s account of the Peshwa–Company alliance.",
   "deccan-annexations":
-    "The surviving Golconda interior gives a physical setting for the annexation narrative. Later conservation and missing structures complicate reconstruction. A fort photograph is not a diagram of the 1687 siege or proof of how every gate was used.",
+    "Compare the two portraits for their different expressions of royal authority, then look at the surviving buildings at Bijapur and Golconda. Read Richards’s work on the Deccan wars and provincial records to follow what changed after the capitals fell.",
   "khalsa-1699":
-    "Anandpur's modern heritage museum and later gurdwara photographs must be distinguished from the foundation narrative. A manuscript needs copy date and textual context; a modern memorial does not document the appearance of the gathering in 1699.",
+    "Locate the founding site at Kesgarh Sahib. Compare the 1708 directive, which shows how the Guru addressed a congregation, with the 1875 print, which shows how the initiation was remembered. Use the SGPC account and historians’ readings to trace changing interpretations of the gathering.",
   "chand-bibi-memory":
-    "Return to the defence entry and compare its event date with this painting's c. 1700 date. The time gap is part of the interpretation: the object records a later remembered heroine rather than a surviving eyewitness siege scene.",
+    "Compare the sunshade and attendants in The Met’s painting with the hound in the second hawking portrait and the group of players in the polo scene. Notice what changes and what remains recognisable. The Ahmadnagar entry provides the historical record of the defence.",
   "regional-successor-states":
     "Use separately dated regional evidence instead of a single map implying that Mughal authority vanished everywhere in 1707. Formal allegiance, appointment, revenue control and military power can point to different relationships.",
   "provincial-courts":
@@ -248,6 +248,12 @@ export const earlyModernAdditionalSources: Readonly<Record<string, readonly Hist
       "British Museum",
       "https://www.britishmuseum.org/collection/object/A_1974-0617-0-11-12",
     ),
+    source(
+      "shivaji-hon-title-face",
+      "Gold hon, title face: second photograph used in the gallery",
+      "Pratishkhedekar, CC BY-SA 4.0, Wikimedia Commons",
+      "https://commons.wikimedia.org/wiki/File:Shivrai_Hon_02_(cropped).jpg",
+    ),
   ],
   "maratha-fort-networks": [
     source(
@@ -319,12 +325,6 @@ export const earlyModernVideoGuides: Readonly<
 };
 
 export const earlyModernAdditionalImageNeeds: Readonly<Record<string, string>> = {
-  "aurangzeb-reign":
-    "Add an identified dated farman with archive reference and a checked translation explaining its locality and purpose; a portrait alone cannot establish policy implementation.",
-  "shivaji-coronation":
-    "Add a documented view or measured plan of the coronation platform at Raigad and a dated ritual account; keep the supplied 1680-1687 portrait separate from the 1674 ceremony.",
-  "maratha-fort-networks":
-    "Add a sourced comparative plan of Raigad and Sindhudurg with terrain, scale, date and construction phases; hill and coastal photographs are already supplied.",
   "jaipur-1727":
     "Add a historical street-grid plan with survey date, legend and later additions identified; the palace detail does not show the founding city layout.",
   "jaipur-observatory":
@@ -333,9 +333,4 @@ export const earlyModernAdditionalImageNeeds: Readonly<Record<string, string>> =
     "Add a sourced coastal battle-location map or documented Colachel memorial photograph; the palace view supplies Travancore context only.",
   "diwani-1765":
     "Add a rights-cleared facsimile of the Diwani farman with archive reference, exact date, original text and translation; the supplied c. 1818 painting is a later representation.",
-
-  "kalamkari-cover":
-    "Add a museum-authorised technical close-up of this same cover with scale and location key, or a documented process demonstration with maker and recording permissions.",
-  "chand-bibi-memory":
-    "Add a second catalogued representation of Chand Bibi to compare how her memory changed, retaining each object's production date and attribution.",
 };

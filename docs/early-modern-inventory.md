@@ -44,16 +44,16 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Shah Jahan: ceremony, portraiture and luxury arts](#shah-jahan-court)                       | 1628–1658           |      5 | —      |
 | [The Taj Mahal: memorial, garden and skilled labour](#taj-mahal)                             | 1632–1653 (approx.) |      5 | UNESCO |
 | [Shahjahanabad: a new capital and the Red Fort](#shahjahanabad)                              | 1638–1648 (approx.) |      5 | —      |
-| [A seventeenth-century kalamkari: technology in cloth](#kalamkari-cover)                     | 1640–1650 (approx.) |      1 | —      |
-| [The succession war: competing claims to the Mughal throne](#mughal-succession-war)          | 1657–1659           |      1 | —      |
-| [Aurangzeb: expansion and pressures on imperial rule](#aurangzeb-reign)                      | 1658–1707           |      1 | —      |
-| [Saraighat: Ahom resistance on the Brahmaputra](#saraighat-1671)                             | 1667–1671           |      0 | —      |
-| [Shivaji’s coronation and Maratha state formation](#shivaji-coronation)                      | 1674                |      2 | —      |
-| [Guru Tegh Bahadur’s execution and Sikh memory](#tegh-bahadur-1675)                          | 1675                |      0 | —      |
-| [Maratha forts: terrain, defence and coastal connections](#maratha-fort-networks)            | 1680–1760 (approx.) |      2 | —      |
-| [Bijapur and Golconda: annexation without an end to war](#deccan-annexations)                | 1686–1687           |      1 | —      |
-| [The Khalsa: a new form of Sikh collective identity](#khalsa-1699)                           | 1699                |      0 | —      |
-| [Remembering Chand Bibi in Deccani painting](#chand-bibi-memory)                             | 1700 (approx.)      |      1 | —      |
+| [A seventeenth-century kalamkari: technology in cloth](#kalamkari-cover)                     | 1640–1650 (approx.) |      5 | —      |
+| [The succession war: competing claims to the Mughal throne](#mughal-succession-war)          | 1657–1659           |      5 | —      |
+| [Aurangzeb: expansion and pressures on imperial rule](#aurangzeb-reign)                      | 1658–1707           |      5 | —      |
+| [Saraighat: Ahom resistance on the Brahmaputra](#saraighat-1671)                             | 1667–1671           |      4 | —      |
+| [Shivaji’s coronation and Maratha state formation](#shivaji-coronation)                      | 1674                |      4 | —      |
+| [Guru Tegh Bahadur’s execution and Sikh memory](#tegh-bahadur-1675)                          | 1675                |      4 | —      |
+| [Maratha forts: terrain, defence and coastal connections](#maratha-fort-networks)            | 1680–1760 (approx.) |      5 | —      |
+| [Bijapur and Golconda: annexation without an end to war](#deccan-annexations)                | 1686–1687           |      4 | —      |
+| [The Khalsa: a new form of Sikh collective identity](#khalsa-1699)                           | 1699                |      3 | —      |
+| [Remembering Chand Bibi in Deccani painting](#chand-bibi-memory)                             | 1700 (approx.)      |      3 | —      |
 | [Tarabai: leadership during the Maratha–Mughal wars](#tarabai-regency)                       | 1700–1707 (approx.) |      0 | —      |
 | [After 1707: authority shifts toward the regions](#regional-successor-states)                | 1707–1761 (approx.) |      0 | —      |
 | [Bengal, Awadh and Hyderabad: provincial states take shape](#provincial-courts)              | 1710–1740 (approx.) |      0 | —      |
@@ -899,22 +899,32 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 
 - ID: `kalamkari-cover`
 - Dates: 1640–1650 CE (approximate topic window)
-- Region: India, textile-producing workshops
-- Date note: Approximate topic window; not an exact date for every development. The catalogue dates this cover approximately. It does not identify every maker, workshop or original owner; those details remain unknown here.
+- Region: Golconda in the Deccan (attributed) and Amber Palace near Jaipur (inventory)
+- Date note: The Met dates the cover to c. 1640–50. Its Amber Palace storeroom notation dates to November–December 1673. The makers, exact workshop and original patron remain unidentified.
 
 ### Available images
 
 - [Kalamkari Rumal (Cover)](https://www.metmuseum.org/art/collection/search/448212) — `/assets/images/early-modern/met-448212.jpg`
   - 1640–50. Cotton; plain weave, mordant painted and dyed, resist dyed. The Met, 28.159.1. A seventeenth-century textile; the catalogue identifies mordant painting and resist dyeing. Reproduced without cropping.
   - Credit: The Metropolitan Museum of Art; Rogers Fund, 1928. [Public Domain / The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Rumal detail: a seated figure on a patterned cushion](https://www.metmuseum.org/art/collection/search/448212) — `/assets/images/early-modern/researched/kalamkari-rumal-seated-figure-met-448212.jpg`
+  - The Met’s colour detail shows a seated figure in the lower-left area of the rumal. Fine outlines separate the clothing, cushion and leaves against the red ground. This is a detail of the gallery’s first object, dated 1640–50, The Met 28.159.1. The museum’s framing is retained. The Metropolitan Museum of Art / Rogers Fund, 1928. [The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Rumal detail: the corner with the Amber inventory mark](https://www.metmuseum.org/art/collection/search/448212) — `/assets/images/early-modern/researched/kalamkari-rumal-amber-mark-met-448212.jpg`
+  - The museum’s archival photograph shows the marked corner of the same cover, The Met 28.159.1. The Met reads the Amber Palace inventory notation as November–December 1673. The museum dates the cloth itself to 1640–50. The museum’s framing is retained. The Metropolitan Museum of Art / Rogers Fund, 1928. [The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Deccan kalamkari hanging with figures in an architectural setting](https://www.metmuseum.org/art/collection/search/447118) — `/assets/images/early-modern/researched/kalamkari-architectural-hanging-met-447118.jpg`
+  - This Deccan hanging, c. 1640–50, uses mordant and resist dyeing on plain-woven cotton. Sylvia Houghteling points to fine iron-based outlines and tiny white stars reserved on the central woman’s blouse. The hanging is a separate object, The Met 20.79. Resized without cropping. The Metropolitan Museum of Art / Gift of Mrs. Albert Blum, 1920. [The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Seventeenth-century painted cotton tent panel](https://www.metmuseum.org/art/collection/search/448587) — `/assets/images/early-modern/researched/kalamkari-qanat-met-448587.jpg`
+  - Attributed to the Deccan. The Met interprets this seventeenth-century panel as one of a set that could enclose an outdoor space. The flowering design shows how mordant and resist dyeing could be used on portable furnishings. The Met 31.82.1. Resized without cropping. The Metropolitan Museum of Art / Rogers Fund, 1931. [The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+
+**Workshop demonstration** J. Niranjan demonstrates kalamkari in Srikalahasti, Andhra Pradesh. The film documents living practice and provides a comparison for the museum’s historical textiles. [Sahapedia](https://www.sahapedia.org/kalamkari-the-process)
 
 ### Still to add
 
-- `ADD_KALAMKARI_COVER_EVIDENCE`: Add a museum-authorised technical close-up of this same cover with scale and location key, or a documented process demonstration with maker and recording permissions.
+- `ADD_KALAMKARI_COVER_EVIDENCE` — Add a scale-bearing technical image or a conservation report identifying dyes and application layers on The Met’s 28.159.1. The gallery now includes museum details of the design and inventory mark, and the video guide links to Niranjan’s demonstration.
 
-**Reading guidance:** The cloth's decoration is evidence of a specific textile tradition. Use the catalogue's technique rather than guessing from colour alone. A close-up should retain enough of the whole object to show where the detail belongs.
+**Reading guidance** Locate the seated figure in the lower-left area of the full cover and trace its outlines in the colour detail. Use the archival view to find the inventory mark. Compare the cover with the hanging and tent panel to see how artists used the same techniques on much larger cloths.
 
-**Sources:** [Kalamkari Rumal (Cover)](https://www.metmuseum.org/art/collection/search/448212) · [Kalamkari Rumal (Cover): image record and provenance](https://www.metmuseum.org/art/collection/search/448212)
+**Sources** [The Met’s rumal catalogue](https://www.metmuseum.org/art/collection/search/448212) · [Sylvia Houghteling, *Painting with Dyes in Early Modern South Asia*](https://www.metmuseum.org/perspectives/painting-with-dyes-early-modern-south-asia) · [Architectural hanging](https://www.metmuseum.org/art/collection/search/447118) · [Tent panel](https://www.metmuseum.org/art/collection/search/448587).
 
 <a id="mughal-succession-war"></a>
 
@@ -922,22 +932,37 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 
 - ID: `mughal-succession-war`
 - Dates: 1657–1659 CE
-- Region: Northern and central India
-- Date note: Calendar date or conventional political span. 1657–1659 marks the central conflict, not the lifespan of its consequences. Avoid reducing the war to a simple modern ideological contest.
+- Region: Northern and central India, Gujarat, the Deccan and Bengal
+- Date note: 1657–1659 covers the principal struggle. Shuja fled to Arakan in 1660, and Murad was executed in 1661.
 
 ### Available images
 
 - [Prince Aurangzeb](https://www.metmuseum.org/art/collection/search/454817) — `/assets/images/early-modern/researched/met-454817.jpg`
   - ca. 1653–55. Opaque watercolor and gold on cloth. Met 2022.182. A princely portrait dated around 1653-55, before the succession war and Aurangzeb's accession. It cannot illustrate a particular battle or alliance. Reproduced without cropping.
   - Credit: The Metropolitan Museum of Art; Howard Hodgkin Collection, Purchase, Florence and Herbert Irving Acquisitions, Harris Brisbane Dick, and 2020 Benefit Funds; Howard S. and Nancy Marks, Lila Acheson Wallace, and Friends of Islamic Art Gifts; Louis V. Bell, Harris Brisbane Dick, Fletcher, and Rogers Funds and Joseph Pulitzer Bequest; and funds from various donors, 2022. [Public Domain / The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Shah Jahan with his young son Dara Shikoh](https://www.metmuseum.org/art/collection/search/451283) — `/assets/images/early-modern/researched/succession-dara-and-shah-jahan-met-451283.jpg`
+  - Nanha painted this Shah Jahan Album folio around 1620. Dara, later Shah Jahan’s favoured successor, appears as a child examining jewels with his father. The calligraphy on the reverse dates to c. 1530–50. The Met, 55.121.10.36. Resized without cropping. Nanha / The Metropolitan Museum of Art / Purchase, Rogers Fund and The Kevorkian Foundation Gift, 1955. [Public Domain / The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Shah Shuja with a beloved](https://www.metmuseum.org/art/collection/search/451282) — `/assets/images/early-modern/researched/succession-shah-shuja-met-451282.jpg`
+  - Govardhan painted this album folio around 1632, well before Shah Shuja mobilised in Bengal in 1657. The earlier recto dates to c. 1530–50. The Met, 55.121.10.35. Resized without cropping. Govardhan / The Metropolitan Museum of Art / Purchase, Rogers Fund and The Kevorkian Foundation Gift, 1955. [Public Domain / The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Portrait of Murad Bakhsh](https://www.clevelandart.org/art/2013.327) — `/assets/images/early-modern/researched/succession-murad-cma-2013-327.jpg`
+  - This miniature is attributed to Balchand and dated c. 1635. The Cleveland museum identifies it as a portrait jewel later mounted on an album page with eighteenth-century borders. Murad later allied with Aurangzeb. Cleveland Museum of Art, 2013.327. Museum image reproduced as supplied. Attributed to Balchand / Cleveland Museum of Art / From the Catherine and Ralph Benkaim Collection. [Cleveland Museum of Art Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [The Battle of Samugarh](https://commons.wikimedia.org/wiki/File:Payag_-_The_Battle_of_Samugarh_-_1999.298_-_Arthur_M._Sackler_Museum.jpg) — `/assets/images/early-modern/researched/succession-samugarh-harvard-1999-298.jpg`
+  - Attributed to Payag, c. 1658. The drawing depicts the battle near Agra at which Aurangzeb and Murad defeated Dara Shikoh. It offers a Mughal visual account of the battle. Written sources are needed to establish the sequence of events and identify particular participants. Harvard Art Museums, 1999.298. Commons file reproduced as supplied. Attributed to Payag / Harvard Art Museums, Arthur M. Sackler Museum / Gift of Stuart Cary Welch, Jr. / via Wikimedia Commons. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+
+### Principal events
+
+- **Late 1657** — Shah Jahan fell ill. Dara had his father’s support, while Shuja in Bengal, Murad in Gujarat and Aurangzeb in the Deccan mobilised. Aurangzeb and Murad agreed to cooperate and discussed dividing the empire.
+- **April–May 1658** — The brothers defeated the imperial forces at Dharmat, then defeated Dara at Samugarh. Jahanara Begum made a further partition proposal on Shah Jahan’s behalf after these victories.
+- **Later in 1658** — Aurangzeb confined his father, arrested Murad and took the throne.
+- **1659** — Aurangzeb defeated Shuja at Khajwa in January and Dara at Deorai near Ajmer in March. Dara was captured and executed later that year.
 
 ### Still to add
 
-- `ADD_MUGHAL_SUCCESSION_WAR_EVIDENCE`: Add a sourced sequence of battles and alliances; distinguish confirmed movements from later narrative claims.
+- `ADD_MUGHAL_SUCCESSION_WAR_EVIDENCE` — Add a sourced campaign map that distinguishes documented battle sites from uncertain routes, or an archival facsimile and checked translation of a partition proposal. Faruqui cites ‘Inayat Khan’s account of the agreement between Aurangzeb and Murad, British Library Ethe 411, fols. 38b–40b.
 
-**Reading guidance:** The portrait shows Aurangzeb as a prince before the succession struggle. It cannot illustrate the battle of Samugarh or the capture of a rival. A campaign sequence should identify its narrative sources and uncertain movements.
+**Reading guidance** Compare the four princes across the portraits and album paintings. Use the Samugarh drawing to examine how a Mughal artist represented the battle. Use the written sources for the order of events and the negotiations among rival households.
 
-**Sources:** [Scrambling for glory: assessing Rajput identity in a Mughal war of succession (1657–1659)](https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/scrambling-for-glory-assessing-true-rajput-identity-in-a-mughal-war-of-succession-16571659/ED942AAF54963DAD5AE56A7B3D837888) · [Prince Aurangzeb: image record and provenance](https://www.metmuseum.org/art/collection/search/454817)
+**Sources** [Rajput allegiances at Dharmat](https://doi.org/10.1017/S135618632510120X) · [Munis D. Faruqui on the succession and proposed partitions](https://doi.org/10.1017/CBO9781139135474.005) · [Jadunath Sarkar, `History of Aurangzib`, vol. 2](https://archive.org/details/historyofaurangz02sarkuoft) · [Harvard Art Museums, Samugarh drawing](https://harvardartmuseums.org/collections/object/216542).
 
 <a id="aurangzeb-reign"></a>
 
@@ -946,22 +971,37 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `aurangzeb-reign`
 - Dates: 1658–1707 CE
 - Region: Northern India and the Deccan
-- Date note: Calendar date or conventional political span. 1658–1707 dates the reign, not the end of the Mughal dynasty. Neither one ruler’s personality nor one policy explains all subsequent changes.
+- Date note: 1658–1707 covers Aurangzeb’s reign. Mughal rule continued after his death. The 1707 map is a modern reconstruction, and the Khuldabad watercolour dates to 1850–56.
 
 ### Available images
 
 - [Equestrian Portrait of Aurangzeb](https://www.metmuseum.org/art/collection/search/447816) — `/assets/images/early-modern/researched/met-447816.jpg`
   - 17th century. Opaque watercolor on paper. Met 25.138.1. The catalogue dates this equestrian portrait to the seventeenth century. Royal imagery does not establish the effects of individual policies. Reproduced without cropping.
   - Credit: The Metropolitan Museum of Art; Rogers Fund, 1925. [Public Domain / The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [The Mughal Empire near the end of Aurangzeb’s reign](https://commons.wikimedia.org/wiki/File:Mughal_Empire,_1707.png) — `/assets/images/early-modern/researched/aurangzeb-empire-1707.png`
+  - Modern reconstruction of approximate Mughal territorial extent in 1707, based on historical atlases. The shading groups regions under imperial claims or influence, where the strength of local control varied. Map made in 2020, with revisions through February 2024. Reproduced as supplied. Avantiputra7 / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Aurangzeb’s order to Asad Khan, 1689](https://commons.wikimedia.org/wiki/File:Firman_of_Aurangzeb,_India,_1689,_The_David_Collection,_Copenhagen_%282%29_%2835601188223%29.jpg) — `/assets/images/early-modern/researched/aurangzeb-farman-asad-khan-1689.jpg`
+  - This Persian farman was issued on 27 June 1689. The David Collection identifies it as an instruction to Asad Khan to take precautions against Sambhaji’s supporters. Aurangzeb’s name and seal are visible near the top. The David Collection, 21/1989. Photograph taken 29 June 2017 and resized without cropping. Richard Mortel / Flickr, via Wikimedia Commons. Manuscript in The David Collection, Copenhagen. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+- [The Baradari at Golconda Fort](https://commons.wikimedia.org/wiki/File:Golconda_Fort_013.jpg) — `/assets/images/early-modern/researched/aurangzeb-golconda-baradari.jpg`
+  - The Baradari pavilion stands within Golconda Fort, the Qutb Shahi stronghold captured by Aurangzeb in 1687. This modern view shows surviving buildings at the site. Photographed on 6 December 2013. Resized without cropping. Bernard Gagnon / Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- [Aurangzeb’s grave at Khuldabad, painted in the 1850s](https://commons.wikimedia.org/wiki/File:Tomb_of_Aurangzeb_at_Khuldabad,_Aurangabad,_1850s.jpg) — `/assets/images/early-modern/researched/aurangzeb-khuldabad-carpenter.jpg`
+  - William Carpenter painted Aurangzeb’s grave in the shrine courtyard at Khuldabad between 1850 and 1856. The scene records a nineteenth-century appearance of the burial place. The British Library notes that the marble railing was a later addition. British Library, WD4222. Reproduced as supplied by Commons. William Carpenter / British Library, WD4222 / via Wikimedia Commons. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+
+### Principal events and evidence
+
+- **1670 and 1679** — The Keshava Deva temple at Mathura was destroyed on imperial orders in 1670. Aurangzeb reimposed jizya on non-Muslim subjects in 1679. [Richard M. Eaton, temple desecration](https://doi.org/10.1093/jis/11.3.283) · [Mouez Khalfaoui, jizya and legal scholarship](https://www.gorgiaspress.com/images/uploaded/Gorgias%20Open%20Repository/978-1-4632-4231-2_QAOK.pdf#page=182).
+- **1686–1689** — Bijapur fell in 1686 and Golconda in 1687. Maratha resistance persisted. The 1689 Persian order to Asad Khan addresses Sambhaji’s supporters. [John F. Richards, the Deccan wars](https://www.cambridge.org/core/books/abs/mughal-empire/deccan-wars/8EBE1DB47AAD56A621ACC304C13E2F85) · [The David Collection, 21/1989](https://davidmus.dk/kunst-fra-islams-verden/kalligrafi/item/944?culture=en-us).
+- **1701** — An order grants a garden in Malwa for the maintenance of Shaikh Lal Muhammad and other recipients. It directs local officers to refrain from imposing taxes on them. [National Museum, New Delhi, 67.137](https://museumsofindia.gov.in/repository/record/nat_del-67-137-4717).
+- **1707** — Aurangzeb died in his encampment at Ahmadnagar and was buried at Khuldabad. [Richards, *Imperial decline and collapse, 1707–1720*](https://www.cambridge.org/core/books/abs/mughal-empire/imperial-decline-and-collapse-17071720/A01E45A19482EB08C94025261E5E1E59) · [British Library, WD4222](https://searcharchives.bl.uk/catalog/040-003280846).
 
 ### Still to add
 
-- `ADD_AURANGZEB_REIGN_EVIDENCE`: Add an identified dated farman with archive reference and a checked translation explaining its locality and purpose; a portrait alone cannot establish policy implementation.
-- `RESEARCH_PLACEHOLDER_AURANGZEB_REIGN`: Add a separately sourced dossier on jizya, temple policies, grants and local conflicts, distinguishing individual orders, implementation and historical interpretations.
+- `ADD_AURANGZEB_REIGN_EVIDENCE` — Add a checked transcription and full translation of The David Collection farman 21/1989. The gallery provides the photograph and a summary based on the museum’s catalogue.
+- `RESEARCH_PLACEHOLDER_AURANGZEB_REIGN` — Add dated local records of how jizya, temple and revenue orders were implemented in particular districts.
 
-**Reading guidance:** Royal portraiture is evidence for representation, not a complete judgement on a reign. Dated orders and regional studies are needed to examine military, fiscal and religious policies and their uneven implementation.
+**Reading guidance** Compare the empire’s extent on the map with the specific instruction in the farman. Use the Golconda photograph to locate the surviving site and Carpenter’s watercolour to see how the burial place appeared in the nineteenth century.
 
-**Sources:** [The Decline of Mughal Empire and their Contribution](https://ebooks.inflibnet.ac.in/icp01/chapter/the-decline-of-mughal-empire-and-their-contribution/) · [Equestrian Portrait of Aurangzeb: image record and provenance](https://www.metmuseum.org/art/collection/search/447816)
+**Sources** [Richards, *The Imperial Crisis in the Deccan*](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/imperial-crisis-in-the-deccan/29A72155D142006BBF550307179F4E4C) · [IGNOU, *Mughal Conquests*](https://egyankosh.ac.in/bitstream/123456789/77569/1/Unit-6.pdf) · The museum and historical records linked above.
 
 <a id="saraighat-1671"></a>
 
@@ -970,18 +1010,22 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `saraighat-1671`
 - Dates: 1667–1671 CE
 - Region: Guwahati and the Brahmaputra, Assam
-- Date note: Calendar date or conventional political span. The range follows this campaign, not all Ahom–Mughal relations. Modern memorials are commemorations, not surviving battle installations; casualty totals need independent scrutiny.
+- Date note: The range begins with the Ahom recovery of Guwahati in 1667, includes their defeat at Alaboi in 1669 and ends with their victory at Saraighat in 1671. The Mughals regained Guwahati in 1679, and the Ahoms retook it in 1682.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+1. `saraighat-brahmaputra-kakati.jpg` — The Brahmaputra and modern Saraighat Bridge. Vikramjit Kakati, with edits to the Commons file by Sisyphos23. [Photograph](https://commons.wikimedia.org/wiki/File:Saraighat_Bridge,_Guwahati,_Assam,_India.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+2. `saraighat-assam-map-gait-1906.jpg` — A regional map from E. A. Gait’s 1906 history showing the Brahmaputra, Srighat and Gauhati under historical spellings. [Digitised frontispiece](https://upload.wikimedia.org/wikipedia/commons/0/02/A_History_of_Assam_by_E._A._Gait.pdf#page=10) · [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/)
+3. `saraighat-ram-singh-cma-2013-330-a.jpg` — A portrait of Raja Ram Singh I of Amber painted c. 1680–85, after the battle. [Cleveland Museum of Art, 2013.330.a](https://www.clevelandart.org/art/2013.330.a) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+4. `saraighat-lachit-maidam.jpg` — Gitartha Bordoloi’s 2012 photograph of the entrance to Lachit Borphukan’s burial mound in Jorhat district. [Photograph](https://commons.wikimedia.org/wiki/File:Lachit_Barphukan%27s_maidam.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 ### Still to add
 
-- `ADD_SARAIGHAT_1671_EVIDENCE`: Add a sourced Brahmaputra battle-location map; label modern memorial photographs as modern.
-- `MAP_PLACEHOLDER_SARAIGHAT_1671`: Show the river and named campaign locations without inventing exact ship positions.
+- `MAP_PLACEHOLDER_SARAIGHAT_1671` — A sourced local map of the Brahmaputra reach around Kamakhya, Itakhuli and Aswakranta. Give the date of the mapped river channel and mark the uncertainty around where the fighting took place.
 
-**Reading guidance:** A useful visual would locate the Brahmaputra channel and the relevant positions using a sourced reconstruction. Modern bridges and memorials must not be drawn into a seventeenth-century battle plan. Unverified tactical diagrams were not added.
+**Reading guidance** Compare the 1906 map and modern river photograph for geographic context. Read Bhuyan alongside the Kamrup district account to trace the fighting and discuss which details can be located with confidence.
 
-**Sources:** [The Battle of Alaboi and the Battle of Saraighat](https://kamrup.assam.gov.in/about-us/battle-alaboi-and-saraighat)
+**Sources** [Kamrup district, *The Battle of Alaboi and the Battle of Saraighat*](https://kamrup.assam.gov.in/about-us/battle-alaboi-and-saraighat) · [S. K. Bhuyan, *Lachit Barphukan and His Times*](https://ignca.gov.in/Asi_data/5258.pdf#page=102) · [NCERT, *North East India: People, History and Culture*](https://www.ncert.nic.in/pdf/publication/otherpublications/tinei101.pdf#page=40) · [E. A. Gait, *A History of Assam*](https://archive.org/details/historyofassam00gait) · [Assam Directorate of Archaeology, protected sites, entry 124](https://archaeology.assam.gov.in/information-services/detail/list-of-protected-archaeological-sites-and-monuments)
 
 <a id="shivaji-coronation"></a>
 
@@ -990,7 +1034,7 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `shivaji-coronation`
 - Dates: 1674 CE
 - Region: Raigad and the western Deccan
-- Date note: Calendar date or conventional political span. 1674 is the coronation year, not the beginning of all Maratha activity. Later imperial frontiers must not be projected back onto Shivaji’s kingdom.
+- Date note: The coronation at Raigad on 6 June 1674 formalised Shivaji’s claim to kingship after years of state building in the Deccan and Konkan. The later Maratha Empire covered a wider area.
 
 ### Available images
 
@@ -1000,15 +1044,19 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - [Shivaji: a late seventeenth-century album portrait](https://commons.wikimedia.org/wiki/File:Shivaji_British_Museum.jpg) — `/assets/images/early-modern/researched/shivaji-portrait.jpg`
   - British Museum 1974,0617,0.11.12; the linked record dates the painting to 1680-1687. This is later than the coronation of 1674 and should not be read as a depiction of that ceremony. Reproduced without further cropping.
   - Credit: Unidentified artist / Wikimedia Commons. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Nagarkhana gateway to the royal court at Raigad](https://commons.wikimedia.org/wiki/File:Nagarkhana,_Raigad_Fort,_India.jpg) — `/assets/images/early-modern/researched/shivaji-raigad-nagarkhana.jpg`
+  - Nilamgandhre’s 2013 photograph locates the gateway facing the throne site. [Raigad District site description](https://raigad.gov.in/en/tourist-place/forts-in-raigad/) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- **Shivaji’s name and title on a gold hon** — `/assets/images/early-modern/researched/shivaji-gold-hon-two-faces.jpg`
+  - Two exhibition photographs by Pratishkhedekar, resized and placed side by side. Left: ‘Shri Raja Shiva’. Right: ‘Chhatrapati’. The precise minting date of the Basti Solanki collection specimen is unverified. The CSMVS museum guide describes a separate specimen, accession 3257. [Name face](https://commons.wikimedia.org/wiki/File:Shivrai_Hon_01_(cropped).jpg) · [Title face](https://commons.wikimedia.org/wiki/File:Shivrai_Hon_02_(cropped).jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [CSMVS guide, p. 83](https://csmvs.in/wp-content/uploads/2024/02/Guidebookinner-pages.pdf#page=83)
 
 ### Still to add
 
-- `ADD_SHIVAJI_CORONATION_EVIDENCE`: Add a documented view or measured plan of the coronation platform at Raigad and a dated ritual account; keep the supplied 1680-1687 portrait separate from the 1674 ceremony.
-- `RESEARCH_PLACEHOLDER_SHIVAJI_CORONATION`: Add sourced campaign entries for Pratapgad, Surat, Purandar and the Agra episode, separating documented events from later anecdotes.
+- `ADD_SHIVAJI_CORONATION_EVIDENCE` — A reuse-cleared measured site plan identifying the royal court, throne platform, Nagarkhana, and documented construction or restoration phases.
+- `RESEARCH_PLACEHOLDER_SHIVAJI_CORONATION` — A catalogued facsimile or critical edition of a contemporary Marathi or Sanskrit ritual account to compare with Oxinden’s description of the audience.
 
-**Reading guidance:** The portrait dates to 1680-1687, after the 1674 coronation; Raigad's surviving walls supply site context. Pairing them does not create an eyewitness ceremony scene. The coronation platform and ritual documents still need independently identified evidence.
+**Reading guidance** Compare the gateway photograph with Oxinden’s description of his audience. The portrait dates to 1680–1687. The coin shows how Shivaji’s name and title were communicated in metal.
 
-**Sources:** [Rise of Marathas: Shivaji Maharaj, Unit 15](https://www.egyankosh.ac.in/bitstream/123456789/116367/1/Unit-15.pdf) · [Surviving masonry at Raigad: image record and provenance](<https://commons.wikimedia.org/wiki/File:A_Room_With_a_View_-_The_Ruins_of_King_Sivaji%27s_Fort,_Raigad_(4044206909).jpg>) · [Shivaji: a late seventeenth-century album portrait: image record and provenance](https://commons.wikimedia.org/wiki/File:Shivaji_British_Museum.jpg) · [Portraits of Indian Princes: Shivaji, 1974,0617,0.11.12](https://www.britishmuseum.org/collection/object/A_1974-0617-0-11-12)
+**Sources** [IGNOU, *Rise of Marathas: Shivaji Maharaj*](https://www.egyankosh.ac.in/handle/123456789/116367) · [Henry Oxinden’s account, reproduced in *House of Shivaji*, p. 175](https://ignca.gov.in/Asi_data/35126.pdf#page=176) · [Jadunath Sarkar, *Shivaji and His Times*, chapters V–IX](https://en.wikisource.org/wiki/Shivaji_and_His_Times) · [UNESCO, *Maratha Military Landscapes of India*](https://whc.unesco.org/en/list/1739/) · [British Museum, Shivaji portrait, 1974,0617,0.11.12](https://www.britishmuseum.org/collection/object/A_1974-0617-0-11-12)
 
 <a id="tegh-bahadur-1675"></a>
 
@@ -1017,17 +1065,22 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `tegh-bahadur-1675`
 - Dates: 1675 CE
 - Region: Delhi and Punjab
-- Date note: Calendar date or conventional political span. The year is well established; the cited narrative is a Sikh institutional account. Detailed motives and sequences warrant comparison with other contemporary sources.
+- Date note: 1675 dates the execution in Delhi. The hukamnama dates to the Guru’s lifetime, and the portrait and shrine photographs document later remembrance. The cited historical accounts differ on the lead-up to the execution.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+1. `tegh-bahadur-sis-ganj-delhi.jpg` — Ravi Dwivedi’s 2021 photograph of the Chandni Chowk shrine that commemorates the execution. [Image source](https://commons.wikimedia.org/wiki/File:SisGanj_Sahib_Gurudwara,_Delhi.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Building history](https://nmma.nic.in/nmma/builtDetail.do?CultAff=15&refId=11616)
+2. `tegh-bahadur-benares-hukamnama.jpg` — A directive to the Benares congregation from the Dr. Gurpal Singh Bhuller Collection, dated c. 1665–1675. [Scan and reuse information](https://commons.wikimedia.org/wiki/File:Hukamnama_manuscript_(historically_issued_edict,_order,_or_injunction_by_the_Sikh_gurus)_01.jpg) · [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/) · [Catalogue and translation](https://www.sikhmuseum.com/words/hukam/hukam1.html)
+3. `tegh-bahadur-rakab-ganj-delhi.jpg` — Historiansimar’s 2022 photograph of the gurdwara associated with the cremation of the Guru’s body. [Image source](https://commons.wikimedia.org/wiki/File:Gurdwara_Sri_Rakabganj_Sahib.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+4. `tegh-bahadur-sikh-school-portrait.jpg` — A Punjab Hills miniature dated c. 1875–1900 by the Academy of Fine Arts and Literature. [Image source](https://commons.wikimedia.org/wiki/File:Portrait_of_Guru_Tegh_Bahadur.jpg) · [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/) · [Catalogue](https://artsandculture.google.com/asset/portrait-of-guru-teg-bahadur-unknown-sikh-school/YgGYVOzn25kVlg)
 
 ### Still to add
 
-- `ADD_TEGH_BAHADUR_1675_EVIDENCE`: Add a licensed site photograph with construction history, or an appropriately contextualised manuscript source.
+- `ADD_TEGH_BAHADUR_1675_EVIDENCE` — Add a reuse-cleared photograph of the separate Sis Ganj Sahib at Anandpur, Punjab, with its correct location and connection to the cremation of the Guru’s head. [Anandpur built heritage record](https://nmma.nic.in/nmma/builtDetail.do?dynasty=66&refId=13810)
 
-**Reading guidance:** A photograph of Sis Ganj would show a later commemorative building, not the execution in 1675. Any account of motives should identify its source and tradition. An unverified historical photograph is not a substitute for a securely catalogued manuscript.
+**Reading guidance** Compare a written record of the Guru’s lifetime with the distinct stories preserved at the Delhi shrines. Use the Sikh institutional account and the scholarly studies to discuss why explanations of the execution differ.
 
-**Sources:** [Sri Guru Tegh Bahadur Ji](https://sgpc.net/ten-guru-sahibs/guru-tegh-bahadur-sahib/)
+**Sources** [Shiromani Gurdwara Parbandhak Committee](https://new.sgpc.net/ten-guru-sahibs/guru-tegh-bahadur-sahib/) · [Delhi Sikh Gurdwara Management Committee](https://www.dsgmc.in/DharmParchar/SriGuruTeghBahadurJi) · [Pashaura Singh in *Sikh Formations*](https://www.tandfonline.com/doi/abs/10.1080/17448727.2021.1984058) · [Rajbir Singh Judge in the *Journal of the American Academy of Religion*](https://academic.oup.com/jaar/article-abstract/92/2/354/7890452)
 
 <a id="maratha-fort-networks"></a>
 
@@ -1036,7 +1089,7 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `maratha-fort-networks`
 - Dates: 1680–1760 CE (approximate topic window)
 - Region: Sahyadri ranges, Konkan coast and peninsular India
-- Date note: Approximate topic window; not an exact date for every development. 1680–1760 is a selected viewing window. The full fort tradition extends from the seventeenth into the nineteenth century, with some structures older still.
+- Date note: The 1680–1760 window covers Rajaram at Gingee and the eighteenth-century struggle for Konkan ports. Sindhudurg’s construction began in 1664, and several sites contain older or later building phases. The UNESCO inscription dates to 2025.
 
 ### Available images
 
@@ -1046,15 +1099,18 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - [Sindhudurg sea-facing walls](https://commons.wikimedia.org/wiki/File:Sindhudurg_Fort,_Back_Wall.jpg) — `/assets/images/early-modern/researched/sindhudurg.jpg`
   - Compare this coastal fortification with Raigad's hill setting. The different terrain helps explain defensive choices; the photograph alone cannot establish garrison size or the range of naval control. Modern photograph: 2012-12-26. Reproduced without further cropping.
   - Credit: Aparnavenugopal / Wikimedia Commons. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0).
+- **Takmak Tok and the cliffs of Raigad** — `/assets/images/early-modern/researched/maratha-raigad-takmak-tok.jpg`. Chetan Karkhanis’s 2010 photograph shows the cliff and valley below Shivaji’s hilltop capital. [Image source](https://commons.wikimedia.org/wiki/File:Raigad_Fort_Tak_Mak_Tok_The_famous_cliff.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- **Gingee Fort: the Rajagiri citadel and lower complex** — `/assets/images/early-modern/researched/maratha-gingee-fort-panorama.jpg`. PlaneMad’s 2007 panorama shows the hill citadel and buildings below it at the Tamil Nadu site where Rajaram established his court in 1689. [Image source](https://commons.wikimedia.org/wiki/File:Gingee_Fort_panorama.jpg) · [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
+- **Suvarnadurg in an eighteenth-century print** — `/assets/images/early-modern/researched/maratha-suvarnadurg-canot-1755.jpg`. Pierre-Charles Canot’s print, British Museum 1898,0725.8.1823, shows the 1755 Company attack on the fort. The Ratnagiri Gazetteer also records the Peshwa’s role in the campaign against Tulaji Angre. [Print source](https://commons.wikimedia.org/wiki/File:The_Attack_of_Severndroog_by_Commodore_James,_2d._April_1755_799496001.jpg) · [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/) · [Ratnagiri Gazetteer](https://www.gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/RATNAGIRI/his_english.html)
 
 ### Still to add
 
-- `ADD_MARATHA_FORT_NETWORKS_EVIDENCE`: Add a sourced comparative plan of Raigad and Sindhudurg with terrain, scale, date and construction phases; hill and coastal photographs are already supplied.
-- `MAP_PLACEHOLDER_MARATHA_FORT_NETWORKS`: Plot identified forts and passes on a sourced regional map; distinguish routes from political borders.
+- `ADD_MARATHA_FORT_NETWORKS_EVIDENCE` — Add reuse-cleared measured plans that compare Raigad and Sindhudurg at a stated scale. Label surveyed terrain and dated construction phases.
+- `MAP_PLACEHOLDER_MARATHA_FORT_NETWORKS` — Add a regional map of selected historical routes and forts with a legend distinguishing routes, terrain and boundaries. UNESCO’s linked component maps already identify the modern locations.
 
-**Reading guidance:** Compare hill and sea-facing fortifications: terrain, access and visibility pose different problems. Two examples do not reconstruct the complete network. The modern heritage designation must remain separate from the forts' construction and occupation dates.
+**Reading guidance** Compare Raigad’s cliffs and Gingee’s fortified hill with the coastal walls of Sindhudurg. Use the modern component maps to locate the forts, and compare Canot’s print with the Ratnagiri Gazetteer for the 1755 campaign.
 
-**Sources:** [Maratha Military Landscapes of India](https://whc.unesco.org/en/list/1739/) · [Surviving masonry at Raigad: image record and provenance](<https://commons.wikimedia.org/wiki/File:A_Room_With_a_View_-_The_Ruins_of_King_Sivaji%27s_Fort,_Raigad_(4044206909).jpg>) · [Sindhudurg sea-facing walls: image record and provenance](https://commons.wikimedia.org/wiki/File:Sindhudurg_Fort,_Back_Wall.jpg) · [Maratha Military Landscapes: inscription and component forts](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152148&lang=2&reg=48)
+**Sources** [UNESCO World Heritage listing](https://whc.unesco.org/en/list/1739/) · [UNESCO component maps](https://whc.unesco.org/en/list/1739/maps/) · [ICOMOS evaluation](https://whc.unesco.org/document/222061) · [Maharashtra State Gazetteer on Rajaram and Gingee](https://gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/History%20Part/History_III/chapter_1.pdf#page=24) · [Sindhudurg District history](https://sindhudurg.nic.in/en/about_district/history/) · [Philip MacDougall, *Naval Resistance to Britain’s Growing Power in India*](https://www.cambridge.org/core/books/naval-resistance-to-britains-growing-power-in-india-16601800/1DECF32155D34C979968C97845E69C37) · [Press Information Bureau, inscription and component forts](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152148&lang=2&reg=48)
 
 <a id="deccan-annexations"></a>
 
@@ -1063,21 +1119,24 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `deccan-annexations`
 - Dates: 1686–1687 CE
 - Region: Bijapur and Golconda, Deccan
-- Date note: Calendar date or conventional political span. The dates refer to the two annexations, not to uniform Mughal control over the entire Deccan.
+- Date note: Bijapur surrendered in 1686 and Golconda fell in 1687. Mughal officials took on new districts and revenue obligations while Maratha resistance continued.
 
 ### Available images
 
 - [Surviving architecture at Golconda](<https://commons.wikimedia.org/wiki/File:Golconda_Fort,_Hyderabad_(Oct_2025)_-_3.jpg>) — `/assets/images/early-modern/researched/golconda.jpg`
   - The fort preserves several building phases and subsequent conservation. Read it as the material setting of Qutb Shahi power; a modern view cannot reconstruct the Mughal siege deployments of 1687. Modern photograph: 13 October 2025 (according to Exif data). Reproduced without further cropping.
   - Credit: Kuldeepburjbhalaike / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- **Gagan Mahal inside Bijapur’s citadel** — `/assets/images/early-modern/researched/deccan-annexations-bijapur-gagan-mahal.jpg`. Srinidhi T G’s 2019 photograph shows the surviving facade of the royal residence and council hall built by Ali Adil Shah I in 1561. [Image record](https://commons.wikimedia.org/wiki/File:Gagan_Mahal,_Bijapur,_Karnataka.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [ASI record](https://www.asidharwadcircle.in/monument/the-gagan-mahal/)
+- **The House of Bijapur** — `/assets/images/early-modern/researched/deccan-annexations-house-of-bijapur-met.jpg`. Kamal Muhammad and Chand Muhammad, c. 1680. The dynastic painting includes the young Sikandar Adil Shah and brings rulers from different generations into one assembly. [The Met, 1982.213](https://www.metmuseum.org/art/collection/search/453183) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- **Abul Hasan, the last sultan of Golconda** — `/assets/images/early-modern/researched/deccan-annexations-abul-hasan-rijksmuseum.jpg`. Golconda, c. 1686. The full Witsen Album page includes Persian and Portuguese labels around the miniature. [Rijksmuseum, RP-T-00-3186-23](https://id.rijksmuseum.nl/200495725) · [Image file and CC0 notice](https://commons.wikimedia.org/wiki/File:Portret_van_Sultan_Abul_Hasan,_de_schoonzoon_van_Sultan_Abdullah_de_vader_van_Abul_Hasan_is_de_schoonzoon_geweest_van_Ibrahim_Padshah,_RP-T-00-3186-23.jpg)
 
 ### Still to add
 
-- `ADD_DECCAN_ANNEXATIONS_EVIDENCE`: Add a dated fort plan or siege account with source and translation; do not invent army deployment diagrams.
+- `ADD_DECCAN_ANNEXATIONS_EVIDENCE` — Add a reuse-cleared, securely dated plan of Bijapur or Golconda, or a catalogued facsimile of a siege account. For a written record, include the archive reference, folio and a sourced translation.
 
-**Reading guidance:** The surviving Golconda interior gives a physical setting for the annexation narrative. Later conservation and missing structures complicate reconstruction. A fort photograph is not a diagram of the 1687 siege or proof of how every gate was used.
+**Reading guidance** Compare the two paintings for claims to royal authority and the photographs for the surviving built settings. Read Richards to trace the challenges of administration and revenue collection after annexation.
 
-**Sources:** [Mughal Conquests: Warfare and Alliances, Unit 6](https://egyankosh.ac.in/bitstream/123456789/77569/1/Unit-6.pdf) · [Surviving architecture at Golconda: image record and provenance](<https://commons.wikimedia.org/wiki/File:Golconda_Fort,_Hyderabad_(Oct_2025)_-_3.jpg>)
+**Sources** [IGNOU, *Mughal Conquests: Warfare and Alliances*](https://egyankosh.ac.in/bitstream/123456789/77569/1/Unit-6.pdf) · [IGNOU, *Rise of the Marathas in the 17th Century*](https://www.egyankosh.ac.in/bitstream/123456789/20226/1/Unit-10.pdf#page=9) · [Richards, *The Hyderabad Karnatik, 1687–1707*](https://www.cambridge.org/core/journals/modern-asian-studies/article/hyderabad-karnatik-16871707/4DA7638D91EFA10E9CCA0E1163C304AB) · [Richards, *The Deccan Wars*](https://www.cambridge.org/core/books/abs/mughal-empire/deccan-wars/8EBE1DB47AAD56A621ACC304C13E2F85) · [Richards, *The Imperial Crisis in the Deccan*](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/imperial-crisis-in-the-deccan/29A72155D142006BBF550307179F4E4C)
 
 <a id="khalsa-1699"></a>
 
@@ -1086,18 +1145,22 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `khalsa-1699`
 - Dates: 1699 CE
 - Region: Anandpur Sahib, Punjab
-- Date note: Calendar date or conventional political span. 1699 dates the Khalsa’s establishment, not the origin of Sikhism. Calendar conversions for the exact day should be specified rather than silently mixed.
+- Date note: Vaisakhi 1699 marks the founding at Anandpur within the older Sikh community. The record uses the festival and year because sources present the exact civil date in different calendar conventions. The directive is dated 1708 and the woodblock print was published in 1875.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+1. `khalsa-kesgarh-sahib-anandpur.jpg` — Ms Sarah Welch’s 2017 photograph of the shrine that commemorates the founding site. [Image record](https://commons.wikimedia.org/wiki/File:4_Sri_Kesgarh_Takhat_Anandpur_Sahib_Gurudwara_Punjab_India_Khalsa_birthplace.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Rupnagar District site record](https://rupnagar.nic.in/tourism/places-of-interest/)
+2. `khalsa-varanasi-hukamnama-1708.jpg` — Guru Gobind Singh’s directive to the Varanasi congregation, dated 3 February 1708. Document 65, published as figure 7A.1 in J. S. Grewal’s *Master of the White Hawk*. [Facsimile and provenance](https://commons.wikimedia.org/wiki/File:Hukamnama_of_Guru_Gobind_Singh_addressed_to_the_congregation_of_Varanasi,_dated_3_February_1708.jpg) · [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/)
+3. `khalsa-panj-piare-woodblock-1875.jpg` — A hand-coloured print of the initiation published by Bhai Buta Singh in Amritsar in 1875. Gurmukhi labels identify the Five Beloved. [Image record](https://commons.wikimedia.org/wiki/File:Hand-coloured_woodblock_print_depicting_Guru_Gobind_Singh_initiating_the_first-five_members_of_the_Khalsa_(Panj_Piare)_in_1699,_Amritsar,_Punjab,_published_by_Bhai_Buta_Singh,_Bazaar_Mai_Seva,_1875.jpg) · [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/)
 
 ### Still to add
 
-- `ADD_KHALSA_1699_EVIDENCE`: Add a sourced manuscript or licensed Anandpur site photograph; distinguish later commemorative art from contemporary evidence.
-- `RESEARCH_PLACEHOLDER_KHALSA_1699`: Add dated records for Banda Singh Bahadur, Sikh misls and later confederation, with a clear transition into the next chapter.
+- `ADD_KHALSA_1699_EVIDENCE` — Add a reuse-cleared folio from an early account of the Khalsa, such as a catalogued manuscript of Sainapati’s *Gursobha*. Identify the date of the copy and provide a sourced translation for the passage shown.
+- `RESEARCH_PLACEHOLDER_KHALSA_1699` — The section now introduces Banda Singh Bahadur and the misls. Dedicated timeline records for those developments remain to be researched.
 
-**Reading guidance:** Anandpur's modern heritage museum and later gurdwara photographs must be distinguished from the foundation narrative. A manuscript needs copy date and textual context; a modern memorial does not document the appearance of the gathering in 1699.
+**Reading guidance** Use the shrine photograph to locate Anandpur’s place in the story. Compare how the Guru addressed a congregation in the 1708 directive with how a nineteenth-century printmaker pictured the founding.
 
-**Sources:** [Sri Guru Gobind Singh Ji](https://sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/)
+**Sources** [SGPC, *Sri Guru Gobind Singh Ji*](https://sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/) · [J. S. Grewal, *The Baisakhi of 1699*](https://academic.oup.com/book/36926/chapter-abstract/322204187) · [Louis E. Fenech, *The Cherished Five in Sikh History*](https://academic.oup.com/book/39691) · [Purnima Dhavan, *When Sparrows Became Hawks*](https://academic.oup.com/book/34589) · [SGPC, *Sikh Rehat Maryada*](https://sgpc.net/storage/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=55)
 
 <a id="chand-bibi-memory"></a>
 
@@ -1106,21 +1169,19 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `chand-bibi-memory`
 - Dates: 1700 CE (approximate topic window)
 - Region: Deccan, India
-- Date note: Approximate topic window; not an exact date for every development. The date belongs to the painting, not Chand Bibi’s lifetime. It is not an eyewitness portrait of the 1595 siege.
+- Date note: Around 1700 is the date of The Met’s anchor painting. The gallery also includes works dated 1700–1750 and more broadly to the eighteenth century. Each painting was made after Chand Bibi’s lifetime.
 
 ### Available images
 
 - [Chand Bibi Hawking with Attendants in a Landscape](https://www.metmuseum.org/art/collection/search/453975) — `/assets/images/early-modern/met-453975.jpg`
   - ca. 1700. Opaque watercolor, gold, and silver on card-weight paper. The Met, 1999.403. Made c. 1700, long after the queen’s sixteenth-century defence of Ahmadnagar. A later remembered image, not an eyewitness siege portrait. Reproduced without cropping.
   - Credit: The Metropolitan Museum of Art; Louis E. and Theresa S. Seley Purchase Fund for Islamic Art, 1999. [Public Domain / The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- **Chand Bibi playing Polo** — `/assets/images/early-modern/researched/chand-bibi-memory-playing-polo-national-museum.jpg`. Golconda style, 1700–1750. A group of mounted players shows how a courtly sport could carry the theme of skilled horsemanship. [National Museum, New Delhi, 63.1378](https://artsandculture.google.com/asset/chand-bibi-playing-polo/7AEWM_q-PKpBmg) · [Image record and reuse information](https://commons.wikimedia.org/wiki/File:Chand_Bibi_playing_Polo_-_Google_Art_Project.jpg)
+- **Chand Bibi hawking with a hound** — `/assets/images/early-modern/researched/chand-bibi-memory-hawking-with-hound.jpg`. Deccan, eighteenth century. A hound runs alongside the horse, with a settlement and fields behind them. [Sotheby’s catalogue, 6 April 2011, lot 248](https://www.sothebys.com/en/auctions/ecatalogue/2011/arts-of-the-islamic-world-l11220/lot.248.html) · [Image record and reuse information](https://commons.wikimedia.org/wiki/File:ChandBibiHawking.png)
 
-### Still to add
+**Reading guidance** Compare who accompanies Chand Bibi, how the riders fill the landscape, and what details signal status. The defence entry and its chronicles supply the political context for the later images.
 
-- `ADD_CHAND_BIBI_MEMORY_EVIDENCE`: Add a second catalogued representation of Chand Bibi to compare how her memory changed, retaining each object's production date and attribution.
-
-**Reading guidance:** Return to the defence entry and compare its event date with this painting's c. 1700 date. The time gap is part of the interpretation: the object records a later remembered heroine rather than a surviving eyewitness siege scene.
-
-**Sources:** [Chand Bibi Hawking with Attendants in a Landscape](https://www.metmuseum.org/art/collection/search/453975) · [Chand Bibi Hawking with Attendants in a Landscape: image record and provenance](https://www.metmuseum.org/art/collection/search/453975)
+**Sources** [The Met, *Chand Bibi Hawking with Attendants in a Landscape*](https://www.metmuseum.org/art/collection/search/453975) · [Courtney A. Stewart, *Feminine Power of the Deccan*](https://www.metmuseum.org/perspectives/feminine-power) · [Deborah Hutton, *Portraits of ‘A Noble Queen’*](https://www.academia.edu/45568579/Portraits_of_A_Noble_Queen_Chand_Bibi_in_the_Historical_Imaginary) · [Sarah Waheed, *Whatever Happened to Chand Bibi Sultan?*](https://doi.org/10.1080/00856401.2024.2351704)
 
 <a id="tarabai-regency"></a>
 

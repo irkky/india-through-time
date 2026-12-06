@@ -553,7 +553,10 @@ export const earlyModernEventVideos: Readonly<Record<string, readonly Historical
   "shah-jahan-court": [earlyModernVideoLibrary["courts"]],
   "taj-mahal": [earlyModernVideoLibrary["taj"]],
   shahjahanabad: [earlyModernVideoLibrary["red-fort"]],
-  "kalamkari-cover": [earlyModernVideoLibrary["kalamkari"]],
+  "kalamkari-cover": [
+    earlyModernVideoLibrary["kalamkari"],
+    earlyModernVideoLibrary["kalamkari-process"],
+  ],
   "company-trading-networks": [
     earlyModernVideoLibrary["markets"],
     earlyModernVideoLibrary["commerce"],
