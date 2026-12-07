@@ -2,6 +2,22 @@
 
 Reviewed **29 October 2026**. **36 entries**, **154 evidence sections**, **17 illustrated galleries**, **21 distinct local images** (19 newly researched and two existing Met images), and **six external film guides**. The 19 entries without suitable images retain specific acquisition requests; all 36 entries retain an additional evidence tag.
 
+Section 133 update, 7 December 2026. Three public-domain scans bring the Colonial Era inventory to **18 illustrated galleries** and **24 distinct local images**.
+
+Section 134 update, 8 December 2026. Four public-domain images bring the Colonial Era inventory to **19 illustrated galleries** and **28 distinct local images**.
+
+Section 135 update, 8 December 2026. Three public-domain images bring the Colonial Era inventory to **20 illustrated galleries** and **31 distinct local images**.
+
+Section 136 update, 8 December 2026. The Permanent Settlement now has three public-domain images, bringing the Colonial Era inventory to **21 illustrated galleries** and **34 distinct local images**.
+
+Section 137 update, 8 December 2026. Srirangapatna now has four images, bringing the Colonial Era inventory to **22 illustrated galleries** and **38 distinct local images**.
+
+Section 138 update, 8 December 2026. The Paika rebellion now has four images, bringing the Colonial Era inventory to **23 illustrated galleries** and **42 distinct local images**.
+
+Section 139 update, 8 December 2026. The Third Anglo-Maratha War now has four images, bringing the Colonial Era inventory to **24 illustrated galleries** and **46 distinct local images**.
+
+Section 140 update, 8 December 2026. The sati prohibition gallery now has three images, bringing the Colonial Era inventory to **24 illustrated galleries** and **48 distinct local images**.
+
 Video update, 4 November 2026: **34 selected on-demand publisher videos** now accompany all five periods and 36 entries. The six earlier archive/heritage references remain available. See the [video guide](colonial-videos.md) for sources, scope notes and remaining focused-video requests.
 
 See the [authoring guide](colonial-india-content.md), [new media manifest](colonial-researched-media-manifest.json) and [original Met manifest](colonial-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
@@ -14,14 +30,14 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 
 | Entry                                                                                        | Date (CE)           | Images | Film      |
 | -------------------------------------------------------------------------------------------- | ------------------- | -----: | --------- |
-| [Bengal famine: revenue and rural catastrophe](#colonial-bengal-famine)                      | 1770                |      0 | —         |
-| [Regulating Act: parliamentary oversight of Company rule](#colonial-regulating-act)          | 1773                |      0 | —         |
-| [Pitt's India Act: Company rule under stronger state control](#colonial-pitt-act)            | 1784                |      0 | —         |
-| [Permanent Settlement: fixing revenue, changing rural power](#colonial-permanent-settlement) | 1793                |      0 | —         |
-| [Srirangapatna: the defeat of Tipu Sultan](#colonial-mysore-1799)                            | 1799                |      0 | —         |
-| [Paika rebellion: resistance in Odisha](#colonial-paika-1817)                                | 1817                |      0 | —         |
-| [Maratha defeat and the expansion of Company supremacy](#colonial-maratha-1818)              | 1817–1818           |      0 | —         |
-| [Sati prohibition and contested social reform](#colonial-sati-1829)                          | 1829                |      1 | —         |
+| [Bengal famine: revenue and rural catastrophe](#colonial-bengal-famine)                      | 1770                |      3 | —         |
+| [Regulating Act: parliamentary oversight of Company rule](#colonial-regulating-act)          | 1773                |      4 | —         |
+| [Pitt's India Act: Company rule under stronger state control](#colonial-pitt-act)            | 1784                |      3 | —         |
+| [Permanent Settlement: fixing revenue, changing rural power](#colonial-permanent-settlement) | 1793                |      3 | Published |
+| [Srirangapatna: the defeat of Tipu Sultan](#colonial-mysore-1799)                            | 1799                |      4 | Published |
+| [Paika rebellion: resistance in Odisha](#colonial-paika-1817)                                | 1817                |      4 | Published |
+| [Maratha defeat and the expansion of Company supremacy](#colonial-maratha-1818)              | 1817–1818           |      4 | Published |
+| [Sati prohibition and contested social reform](#colonial-sati-1829)                          | 1829                |      3 | Published |
 | [English education and the politics of knowledge](#colonial-education-1835)                  | 1835                |      0 | —         |
 | [Girls' education: the Phules' work in Pune](#colonial-girls-education)                      | 1848                |      1 | —         |
 | [Anglo-Sikh war and the annexation of Punjab](#colonial-punjab-1849)                         | 1848–1849           |      0 | —         |
@@ -58,18 +74,27 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 - ID: `colonial-bengal-famine`
 - Dates: 1770 CE
 - Region: Bengal
-- Date note: Calendar date or conventional political span. Mortality estimates depend on uncertain population evidence; no precise total is asserted here.
+- Date note: 1770 marks the famine’s peak. Company letters were reporting grain scarcity in 1769, and the 1772 dispatch described the effects on cultivation and revenue. The death toll remains uncertain.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+- [Company letters warn of grain scarcity in 1769](https://en.wikisource.org/wiki/Page:The_Annals_of_Rural_Bengal_Vol_1.djvu/421) — `/assets/images/colonial/researched/bengal-famine-1769-company-warning.jpg`
+  - Company correspondence from Bengal reports unusual shortages of grain and warns that prolonged drought could lead to famine. The September and November 1769 extracts appear in Appendix B of William Wilson Hunter’s 1872 edition of The Annals of Rural Bengal. Re-encoded without cropping.
+  - Credit: East India Company, General Letters from Bengal, excerpted by William Wilson Hunter / Smith, Elder & Co., via Wikisource. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [A 1772 report compares revenue collections](https://en.wikisource.org/wiki/Page:The_Annals_of_Rural_Bengal_Vol_1.djvu/403) — `/assets/images/colonial/researched/bengal-famine-1772-revenue-report.jpg`
+  - A dispatch from Fort William dated 3 November 1772 compares revenue collections before, during and after the famine. It describes assessments charged to people who remained to cover rents lost when neighbours died or fled. The figures are revenue accounts and the dispatch’s population estimate is uncertain. Hunter, 1872, p. 381. Re-encoded without cropping.
+  - Credit: Warren Hastings and the Fort William Council, reproduced by William Wilson Hunter / Smith, Elder & Co., via Wikisource. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [A deserted market in the opening of Anandamath](https://bn.wikisource.org/wiki/%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%3A%E0%A6%86%E0%A6%A8%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%AE%E0%A6%A0_%28%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC_%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A6%A3%2C_%E0%A7%A7%E0%A7%AE%E0%A7%AE%E0%A7%A9%29.djvu/%E0%A7%A7%E0%A7%A9) — `/assets/images/colonial/researched/bengal-famine-anandamath-1883.jpg`
+  - Bankim Chandra Chattopadhyay opens his historical novel with a deserted village market in Bengali year 1176. First published in book form in 1882, the novel reimagines the famine more than a century later. This page is from the 1883 second edition. Re-encoded without cropping.
+  - Credit: Bankim Chandra Chattopadhyay / 1883 Chinsurah edition, West Bengal Public Library Network scan via Wikimedia Commons. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
 
 ### Still to add
 
-- `ADD_COLONIAL_BENGAL_FAMINE_EVIDENCE`: A dated revenue document or famine-related archival extract; no unrelated photograph.
-- `RESEARCH_PLACEHOLDER_COLONIAL_BENGAL_FAMINE`: Add a translated primary document and regional scholarship for Bengal famine: revenue and rural catastrophe; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_BENGAL_FAMINE_LOCAL_ACCOUNT` — Add a rights-cleared, contemporary Bengali or Persian account from an affected district if an authenticated copy is available. Include the archive reference, original text and translation.
 
-**Reading guidance:** A revenue ledger or dated administrative letter can establish what officials knew and demanded. It cannot by itself measure all deaths or explain every cause. Photographs of the 1943 famine belong to a different catastrophe; no such substitution is used here.
+**Reading guidance:** Use the 1769 letters to see when officials reported shortages. Read the 1772 dispatch for changes in land revenue and who was made to pay. The Bengali novel shows how a later writer used the famine as a setting.
 
-**Sources:** [Ruling the Countryside](https://ncert.nic.in/textbook/pdf/hess203.pdf)
+**Sources** [NCERT, Ruling the Countryside](https://ncert.nic.in/textbook/pdf/hess203.pdf) · [John R. McLane, The famine of 1770](https://www.cambridge.org/core/books/abs/land-and-local-kingship-in-eighteenthcentury-bengal/famine-of-1770/932B785B5186FD79ADB4EC5FF5127F85) · [Company letters, 1769](https://en.wikisource.org/wiki/Page:The_Annals_of_Rural_Bengal_Vol_1.djvu/421) · [Fort William dispatch, 3 November 1772](https://en.wikisource.org/wiki/Page:The_Annals_of_Rural_Bengal_Vol_1.djvu/401) · [Anandamath, 1883 edition](https://bn.wikisource.org/wiki/%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%3A%E0%A6%86%E0%A6%A8%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%AE%E0%A6%A0_%28%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC_%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%B0%E0%A6%A3%2C_%E0%A7%A7%E0%A7%AE%E0%A7%AE%E0%A7%A9%29.djvu/%E0%A7%A7%E0%A7%A9) · [University of Exeter, guide to British Library sources](https://faminetales.exeter.ac.uk/items/show/56)
 
 <a id="colonial-regulating-act"></a>
 
@@ -78,18 +103,26 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 - ID: `colonial-regulating-act`
 - Dates: 1773 CE
 - Region: Bengal and British administration
-- Date note: Calendar date or conventional political span. This was oversight of Company government, not the start of Crown rule.
+- Date note: Parliament passed the Act in 1773. The Crown issued the charter for the Supreme Court at Fort William in 1774. The statute scans come from the 1774 printing.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
 
-### Still to add
+- [The 1773 Regulating Act opens with reforms in London](https://en.wikisource.org/wiki/Page:Ruffhead_-_The_Statutes_at_Large_-_vol_11.djvu/856) — `/assets/images/colonial/researched/regulating-act-1773-statutory-preamble.jpg`
+  - The Act’s preamble sets out Parliament’s case for intervening in Company affairs. Section I replaces annual elections for all directors with staggered terms. Page 814 of the 1774 printing of The Statutes at Large, volume XI. Resized without cropping.
+  - Credit: Parliament of Great Britain / Charles Eyre and William Strahan, 1774; Google scan via Wikisource. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [The Governor-General and Council at Fort William](https://en.wikisource.org/wiki/Page:Ruffhead_-_The_Statutes_at_Large_-_vol_11.djvu/858) — `/assets/images/colonial/researched/regulating-act-1773-governor-general-council.jpg`
+  - Section VII establishes a governor-general and four councillors for Fort William. Section VIII gives the council a majority vote, with a casting vote in a tie. Section IX sets out oversight and reporting. Printed page 816, The Statutes at Large, volume XI. Resized without cropping.
+  - Credit: Parliament of Great Britain / Charles Eyre and William Strahan, 1774; Google scan via Wikisource. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [The royal charter for the Supreme Court at Fort William](https://en.wikisource.org/wiki/Page:Letters_Patent,_Establishing_a_Supreme_Court_of_Judicature,_at_Fort-William,_in_Bengal.pdf/13) — `/assets/images/colonial/researched/regulating-act-1774-fort-william-charter.jpg`
+  - The 1774 letters patent recite the Act’s authorisation for a Supreme Court at Fort William in Calcutta. This page describes the chief justice and three other judges and their civil, criminal, admiralty and ecclesiastical jurisdictions. London printing, page 2. Reproduced without cropping.
+  - Credit: George III, letters patent / London, 1774; Internet Archive digitization, via Wikisource. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Warren Hastings in a 1795 engraving](https://www.metmuseum.org/art/collection/search/363937) — `/assets/images/colonial/researched/regulating-act-1795-warren-hastings.jpg`
+  - The Act named Hastings the first Governor-General of the Presidency of Fort William in Bengal. George Townley Stubbs published this engraving after George Stubbs in 1795, well after Hastings took office. The Met, 17.3.756-2053. Reproduced without cropping.
+  - Credit: George Townley Stubbs, after George Stubbs / The Metropolitan Museum of Art, 17.3.756-2053. [Public Domain / The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
 
-- `ADD_COLONIAL_REGULATING_ACT_EVIDENCE`: A legible facsimile of the 1773 Act with archive reference.
-- `RESEARCH_PLACEHOLDER_COLONIAL_REGULATING_ACT`: Add a translated primary document and regional scholarship for Regulating Act: parliamentary oversight of Company rule; include author, date, archive reference and disagreements.
+**Reading guidance:** Compare the staggered election of directors in section I with the council’s majority vote in section VIII. Then read the charter page to see how the judiciary was constituted. Use the portrait to identify Hastings and the sources to follow disputes over the court’s jurisdiction.
 
-**Reading guidance:** Read the statute alongside a diagram of Company and parliamentary authority. A portrait of Warren Hastings cannot show the distribution of legal powers. The requested facsimile should identify the act, section and publication date.
-
-**Sources:** [Parliament and the East India Company](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/parliament-and-the-east-india-company/)
+**Sources** [UK Parliament on the Company’s financial crisis and oversight](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/parliament-and-the-east-india-company/) · [13 Geo. III c. 63, opening page](https://en.wikisource.org/wiki/Page:Ruffhead_-_The_Statutes_at_Large_-_vol_11.djvu/856) · [Sections VII–IX](https://en.wikisource.org/wiki/Page:Ruffhead_-_The_Statutes_at_Large_-_vol_11.djvu/858) · [Letters Patent, printed p. 2](https://en.wikisource.org/wiki/Page:Letters_Patent,_Establishing_a_Supreme_Court_of_Judicature,_at_Fort-William,_in_Bengal.pdf/13) · [Robert Travers on the Calcutta Supreme Court](https://www.cambridge.org/core/books/abs/ideology-and-empire-in-eighteenthcentury-india/sovereignty-custom-and-natural-law-the-calcutta-supreme-court-17741781/C202382FA172C05F3EAC42F852A209F9)
 
 <a id="colonial-pitt-act"></a>
 
@@ -98,18 +131,27 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 - ID: `colonial-pitt-act`
 - Dates: 1784 CE
 - Region: Company territories
-- Date note: Calendar date or conventional political span. Distinguish political supervision from the Company's commercial activities.
+- Date note: The Act dates to 1784. The engraving was published in 1789, and the statute extracts come from the 1904 edition.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+- [Pitt’s India Act appoints commissioners](https://upload.wikimedia.org/wikipedia/commons/0/00/Select_statutes%2C_cases%2C_and_documents_to_illustrate_English_constitutional_history%2C_1660-1832%3B_with_a_supplement_from_1832-1894%3B_%28IA_selectstatutesca00robeiala%29.pdf#page=169) — `/assets/images/colonial/researched/pitt-act-1784-board-appointment-p145.jpg`
+  - The opening clauses authorise the Crown to appoint up to six commissioners for Indian affairs, including a secretary of state and the chancellor of the exchequer. The commissioners formed the Board of Control. This is printed page 145 of C. Grant Robertson’s 1904 collection of statutory extracts. Rendered without cropping.
+  - Credit: Parliament of Great Britain, excerpted by C. Grant Robertson / Methuen & Co. and G. P. Putnam’s Sons, 1904; UCLA Libraries scan via Internet Archive. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [The Company’s Secret Committee carries orders to India](https://upload.wikimedia.org/wikipedia/commons/0/00/Select_statutes%2C_cases%2C_and_documents_to_illustrate_English_constitutional_history%2C_1660-1832%3B_with_a_supplement_from_1832-1894%3B_%28IA_selectstatutesca00robeiala%29.pdf#page=173) — `/assets/images/colonial/researched/pitt-act-1784-secret-committee-p149.jpg`
+  - Section XVI requires the Company’s directors to appoint a Secret Committee of up to three directors to transmit confidential orders. Section XVII limits the Board’s role in appointing Company servants. This is printed page 149 of Robertson’s 1904 collection of statutory extracts. Rendered without cropping.
+  - Credit: Parliament of Great Britain, excerpted by C. Grant Robertson / Methuen & Co. and G. P. Putnam’s Sons, 1904; UCLA Libraries scan via Internet Archive. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [William Pitt the Younger in a 1789 engraving](https://www.nga.gov/artworks/119632-william-pitt) — `/assets/images/colonial/researched/pitt-act-william-pitt-jones-1789.jpg`
+  - John Jones’s engraving identifies Pitt as chancellor of the exchequer. It was published in 1789, five years after Pitt’s government introduced the Act. National Gallery of Art, 2001.118.14. Resized without cropping.
+  - Credit: John Jones / National Gallery of Art, Washington, 2001.118.14. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
 
 ### Still to add
 
-- `ADD_COLONIAL_PITT_ACT_EVIDENCE`: The Act or a sourced diagram of the Board of Control and Company directors.
-- `RESEARCH_PLACEHOLDER_COLONIAL_PITT_ACT`: Add a translated primary document and regional scholarship for Pitt's India Act: Company rule under stronger state control; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_PITT_ACT_CONTEMPORARY_PRINTING` — Add a legible, rights-cleared scan of a complete contemporary printing of 24 Geo. III, sess. 2, c. 25, with its edition and archive reference. The gallery includes selected clauses from the 1904 edition.
 
-**Reading guidance:** Compare the 1784 arrangements with the earlier 1773 act, keeping Company commerce and state supervision distinct. A modern organisational diagram needs a source for each relationship; it is not an eighteenth-century document.
+**Reading guidance:** Compare the Board’s appointment rules with the Secret Committee’s responsibility for transmitting orders. Section VI supplies the scope of the Board’s powers. Compare those powers with the reporting rules set out in the 1773 Act.
 
-**Sources:** [Parliament and the East India Company](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/parliament-and-the-east-india-company/)
+**Sources** [UK Parliament on the East India Company](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/parliament-and-the-east-india-company/) · [Opening clauses, printed p. 145](https://upload.wikimedia.org/wikipedia/commons/0/00/Select_statutes%2C_cases%2C_and_documents_to_illustrate_English_constitutional_history%2C_1660-1832%3B_with_a_supplement_from_1832-1894%3B_%28IA_selectstatutesca00robeiala%29.pdf#page=169) · [Section VI, printed p. 146](https://upload.wikimedia.org/wikipedia/commons/0/00/Select_statutes%2C_cases%2C_and_documents_to_illustrate_English_constitutional_history%2C_1660-1832%3B_with_a_supplement_from_1832-1894%3B_%28IA_selectstatutesca00robeiala%29.pdf#page=170) · [Secret Committee provisions, printed p. 149](https://upload.wikimedia.org/wikipedia/commons/0/00/Select_statutes%2C_cases%2C_and_documents_to_illustrate_English_constitutional_history%2C_1660-1832%3B_with_a_supplement_from_1832-1894%3B_%28IA_selectstatutesca00robeiala%29.pdf#page=173) · [C. H. Philips on the Secret Committee](https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/secret-committee-of-the-east-india-company-ii/BBF639A3B1521F1C7544B2F948FC836C) · [National Gallery of Art, 2001.118.14](https://www.nga.gov/artworks/119632-william-pitt)
 
 <a id="colonial-permanent-settlement"></a>
 
@@ -118,18 +160,21 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 - ID: `colonial-permanent-settlement`
 - Dates: 1793 CE
 - Region: Bengal
-- Date note: Calendar date or conventional political span. A fixed state demand did not guarantee fixed or fair rents for cultivators.
+- Date note: The proclamation was issued on 22 March 1793. The gallery includes a later printed edition, a 1794 map edition and a portrait published in 1798.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+- [The 1793 proclamation in Dutt’s economic history](https://commons.wikimedia.org/wiki/File:The_economic_history_of_India_under_early_British_rule,_from_the_rise_of_the_British_power_in_1757_to_the_accession_of_Queen_Victoria_in_1837_(IA_economichistoryo00dutt).pdf) — `/assets/images/colonial/researched/permanent-settlement-proclamation-dutt-p93.jpg`
+- [Rennell’s survey of Bengal and Bihar, 1794 edition](https://commons.wikimedia.org/wiki/File:An_actual_survey,_of_the_provinces_of_Bengal,_Bahar_%26c._(1794)_By_Major_James_Rennell.jpg) — `/assets/images/colonial/researched/permanent-settlement-rennell-bengal-map-1794.jpg`
+- [Cornwallis in a 1798 engraving](https://www.rijksmuseum.nl/en/collection/object/Portret-van-Charles-Cornwallis--b19ddd4efa349f31e6c3e519804a5b3b) — `/assets/images/colonial/researched/permanent-settlement-cornwallis-smith-1798.jpg`
 
 ### Still to add
 
-- `ADD_COLONIAL_PERMANENT_SETTLEMENT_EVIDENCE`: A dated estate auction notice or revenue ledger with translation.
-- `RESEARCH_PLACEHOLDER_COLONIAL_PERMANENT_SETTLEMENT`: Add a translated primary document and regional scholarship for Permanent Settlement: fixing revenue, changing rural power; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_PERMANENT_SETTLEMENT_BURDWAN_SALE_NOTICE` — A rights-cleared notice or sale register from the 1797 Burdwan auction. Record the archive reference, estate names, date, rights and a transcription or translation.
 
-**Reading guidance:** A dated Bengal revenue agreement would connect the policy to land, assessment and intermediaries. Label its district and parties. It should not stand for ryotwari or mahalwari arrangements elsewhere, or imply that cultivators experienced a single uniform settlement.
+Compare the revenue fixed by the proclamation with NCERT’s Burdwan auction account and McLane’s study of the estates. Keep the amounts the estates owed to the Company separate from the rents cultivators owed to landholders.
 
-**Sources:** [Ruling the Countryside](https://ncert.nic.in/textbook/pdf/hess203.pdf)
+[Proclamation reproduced by Dutt, pp. 93–94](https://upload.wikimedia.org/wikipedia/commons/4/4a/The_economic_history_of_India_under_early_British_rule%2C_from_the_rise_of_the_British_power_in_1757_to_the_accession_of_Queen_Victoria_in_1837_%28IA_economichistoryo00dutt%29.pdf#page=123) · [McLane on Burdwan](https://www.cambridge.org/core/books/abs/land-and-local-kingship-in-eighteenthcentury-bengal/burdwan-under-the-decennial-and-permanent-settlements/69FC188E81365C2BCBDACD4DBDA311B7) · [NCERT, Colonialism and the Countryside](https://sathee.iitk.ac.in/sathee-railway-exams/student-corner/ncert-books/class-12/themes-in-indian-history/chapter-09-colonialism-and-the-countryside-exploring-official-archives/) · [Banglapedia](https://en.banglapedia.org/index.php?title=Permanent_Settlement,_The)
 
 <a id="colonial-mysore-1799"></a>
 
@@ -138,18 +183,22 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 - ID: `colonial-mysore-1799`
 - Dates: 1799 CE
 - Region: Mysore, Karnataka
-- Date note: Calendar date or conventional political span. British battle prints celebrate conquest; they are not neutral eyewitness photographs.
+- Date note: The assault took place on 4 May 1799. The treaty documents the political settlement that followed later in 1799.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+- [The northwest angle of Srirangapatna Fort](https://ignca.gov.in/Asi_data/17084.pdf#page=178) — `/assets/images/colonial/researched/srirangapatna-1799-siege-plan-beatson.jpg`
+- [The assault in a British regimental history](https://commons.wikimedia.org/wiki/File:Storming_of_Seringapatam.jpg) — `/assets/images/colonial/researched/srirangapatna-1799-storming-madeley-1851.jpg`
+- [The surviving Water Gate at Srirangapatna](https://commons.wikimedia.org/wiki/File:Mysore_Srirangapatna_Watergate.JPG) — `/assets/images/colonial/researched/srirangapatna-water-gate-kaja-ravi-kiran.jpg`
+- [The 1799 subsidiary treaty with Mysore](https://archive.org/details/in.ernet.dli.2015.32438) — `/assets/images/colonial/researched/mysore-1799-subsidiary-treaty-p158.jpg`
 
 ### Still to add
 
-- `ADD_COLONIAL_MYSORE_1799_EVIDENCE`: A licensed contemporary print of Srirangapatna, identifying artist, date and viewpoint.
-- `RESEARCH_PLACEHOLDER_COLONIAL_MYSORE_1799`: Add a translated primary document and regional scholarship for Srirangapatna: the defeat of Tipu Sultan; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_MYSORE_1799_MYSOREAN_ACCOUNT` — A rights-cleared Mysorean court document or account of the period, with archive reference, date and a short translation. Tipu’s dream register (British Library, IO Islamic 2563) is one option for his court’s outlook in the years before the siege.
 
-**Reading guidance:** A surviving fort photograph would locate Srirangapatna, while a dated siege plan would explain the campaign. Keep British victory paintings separate from measured topography and from Indian accounts. A generic image of Tipu Sultan cannot establish battlefield positions.
+Compare the plan’s river and fort wall with the regimental print’s depiction of the crossing. The Water Gate photograph shows its surviving fabric. The treaty extract identifies the political terms that followed the capture.
 
-**Sources:** [Storming of Seringapatam, 4 May 1799](https://collection.nam.ac.uk/detail.php?acc=1971-02-33-550-1)
+[Macquarie University’s campaign account](https://www.mq.edu.au/macquarie-archive/seringapatam/intro.html) · [Beatson’s siege plan](https://ignca.gov.in/Asi_data/17084.pdf#page=178) · [The subsidiary treaty](https://upload.wikimedia.org/wikipedia/commons/0/0e/A_Collection_Of_Treaties%2C_Engagements_And_Sunnuds_Vol._5_%28IA_in.ernet.dli.2015.32438%29.pdf#page=173) · [Kate Brittlebank on Tipu’s dream register](https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/accessing-the-unseen-realm-the-historical-and-textual-contexts-of-tipu-sultans-dream-register1/61DA055DDDA05B3C9CB7635EEE2DA28E)
 
 <a id="colonial-paika-1817"></a>
 
@@ -158,18 +207,22 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 - ID: `colonial-paika-1817`
 - Dates: 1817 CE
 - Region: Khordha, Odisha
-- Date note: Calendar date or conventional political span. Do not reduce its diverse participants to a single modern national organisation.
+- Date note: The main rising began in March 1817. Jagabandhu’s surrender in 1825 belongs to its aftermath.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+- [Paika service lands in Stirling’s account](https://commons.wikimedia.org/wiki/File:An_Account,_Geographical,_Statistical_and_Historical_of_Orissa_Proper_or_Cuttack_(IA_dli.granth.90433).pdf) — `/assets/images/colonial/researched/paika-1817-stirling-service-lands.jpg`
+- [The uprising in Pyarimohan Acharya’s Odia history](https://commons.wikimedia.org/wiki/File:Odishara_Itihas.pdf) — `/assets/images/colonial/researched/paika-1817-acharya-odia-history-p142.jpg`
+- [The forest at Barunei, Khordha](https://commons.wikimedia.org/wiki/File:Forest_at_Barunei_-_panoramio.jpg) — `/assets/images/colonial/researched/paika-1817-barunei-forest.jpg`
+- [Buxi Jagabandhu commemorated in Khordha](https://commons.wikimedia.org/wiki/File:Buxi_Jagabandhu_Statue_at_Khordha_1.jpg) — `/assets/images/colonial/researched/paika-1817-jagabandhu-khordha-statue.jpg`
 
 ### Still to add
 
-- `ADD_COLONIAL_PAIKA_1817_EVIDENCE`: A sourced Khordha site photograph or archival proclamation; date modern memorials explicitly.
-- `RESEARCH_PLACEHOLDER_COLONIAL_PAIKA_1817`: Add a translated primary document and regional scholarship for Paika rebellion: resistance in Odisha; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_PAIKA_1817_ARCHIVAL_DOCUMENT` — A reuse-cleared scan of a Khordha petition or related contemporary record, or Walter Ewer’s report to W. B. Bayley of 13 May 1818. Include the archive reference, page or folio, date, and transcription or translation. Tanabe identifies the report in his notes.
 
-**Reading guidance:** Prioritise a Khordha document, an identified local site or a community account with provenance. A later memorial illustrates remembrance rather than the appearance of the 1817 uprising. Date both the event and the memorial.
+Compare Stirling’s description of service lands with Acharya’s narrative of the rising. Tanabe examines whose participation each account records and how later historians interpreted it. The portrait sculpture documents local remembrance, and its installation date remains unverified.
 
-**Sources:** [Paika Rebellion of Odisha](https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=168762)
+[Khordha district history of the rebellion](https://khordha.odisha.gov.in/en/about-district/paik-rebellion) · [Tanabe on participation and historical accounts](https://www.cambridge.org/core/journals/international-journal-of-asian-studies/article/genealogies-of-the-paika-rebellion-heterogeneities-and-linkages/4F1D10668F4ED9EE67FA01845047B201) · [Stirling, printed p. 61](https://upload.wikimedia.org/wikipedia/commons/4/4e/An_Account%2C_Geographical%2C_Statistical_and_Historical_of_Orissa_Proper_or_Cuttack_%28IA_dli.granth.90433%29.pdf#page=65) · [Acharya, printed p. 142](https://upload.wikimedia.org/wikipedia/commons/4/49/Odishara_Itihas.pdf#page=164)
 
 <a id="colonial-maratha-1818"></a>
 
@@ -178,18 +231,22 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 - ID: `colonial-maratha-1818`
 - Dates: 1817–1818 CE
 - Region: Western and central India
-- Date note: Calendar date or conventional political span. The outcome did not make all Indian territories directly administered British provinces.
+- Date note: 1817–1818 covers the main campaigns and the Peshwa’s surrender. Blacker’s map includes related operations through 1819.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+- [Blacker’s map of the war and territorial transfers](https://commons.wikimedia.org/wiki/File:Map_of_Mahratta_war_of_1817,_18_%26_19.jpg) — `/assets/images/colonial/researched/maratha-1818-blacker-campaign-map.jpg`
+- [The terms offered to Baji Rao II](https://commons.wikimedia.org/wiki/File:Political_And_Military_Transactions_In_India_Vol.2_(IA_in.ernet.dli.2015.195878).pdf) — `/assets/images/colonial/researched/maratha-1818-peshwa-surrender-prinsep-p276.jpg`
+- [Vishrambaug Wada, the Peshwa’s Pune residence](https://commons.wikimedia.org/wiki/File:Vishrambaug_Wada_(Entire).jpg) — `/assets/images/colonial/researched/maratha-1818-vishrambaug-wada.jpg`
+- [The Koregaon Bhima memorial](https://commons.wikimedia.org/wiki/File:Bhima_Koregaon_Victory_Pillar.jpg) — `/assets/images/colonial/researched/maratha-1818-koregaon-memorial.jpg`
 
 ### Still to add
 
-- `ADD_COLONIAL_MARATHA_1818_EVIDENCE`: A dated campaign map distinguishing annexation from treaty relationships.
-- `RESEARCH_PLACEHOLDER_COLONIAL_MARATHA_1818`: Add a translated primary document and regional scholarship for Maratha defeat and the expansion of Company supremacy; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_MARATHA_1818_MARATHI_CORRESPONDENCE` — A reuse-cleared 1817–1818 letter or record from a Maratha court, with sender, recipient, date, archive reference and an English translation. A letter on the surrender negotiations or the administration of Satara would provide a court perspective.
 
-**Reading guidance:** A map should distinguish the 1817-18 campaigns and different Maratha powers rather than colouring all western India as one battlefield. Palace remains can provide context, but neither their later damage nor their present appearance directly records the war.
+Compare Blacker’s mapped transfers with the surrender negotiations and the separate Mandsaur treaty. The two photographs document the Peshwa’s Pune residence and the later public memory of Koregaon.
 
-**Sources:** [From Trade to Territory](https://www.ncert.nic.in/textbook/pdf/hess202.pdf)
+[Maharashtra State Gazetteer](https://www.gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/History%20Part/History_III/chapter_5.pdf#page=32) · [British Library surrender correspondence](https://searcharchives.bl.uk/catalog/040-000564193) · [Prinsep’s printed account](https://upload.wikimedia.org/wikipedia/commons/3/37/Political_And_Military_Transactions_In_India_Vol.2_%28IA_in.ernet.dli.2015.195878%29.pdf#page=289) · [Treaty of Mandsaur](https://gsl.lbsnaa.gov.in/opac-tmpl/bootstrap/Books/116098.pdf#page=54) · [Kumbhojkar on Koregaon](https://doi.org/10.7765/9781526111890.00010)
 
 <a id="colonial-sati-1829"></a>
 
@@ -198,22 +255,23 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 - ID: `colonial-sati-1829`
 - Dates: 1829 CE
 - Region: Bengal Presidency
-- Date note: Calendar date or conventional political span. Legislation alone did not end gender inequality or represent every woman's voice.
+- Date note: Bengal Regulation XVII was passed on 4 December 1829. Separate measures followed in Madras and Bombay in 1830. The Privy Council dismissed the appeal in 1832.
 
-### Available images
+### Gallery order
 
 - [Ram Mohan Roy: an early nineteenth-century portrait](https://commons.wikimedia.org/wiki/File:Bust_portrait_of_the_Hindu_reformer_Ram_Mohan_Roy..jpg) — `/assets/images/colonial/researched/ram-mohan-roy.jpg`
   - V&A portrait record O16865, dated around 1820 in the image catalogue; artist unidentified. This likeness is not an illustration of a sati ceremony or the 1829 regulation. Legal change, reform advocacy and women's experiences require different sources. Reproduced without further cropping.
   - Credit: Unidentified artist / Victoria and Albert Museum / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Bust_portrait_of_the_Hindu_reformer_Ram_Mohan_Roy..jpg#Licensing).
+- [Bengal Regulation XVII, sections II–V](https://biblicalstudies.org.uk/pdf/general-baptist-repository/general-baptist-repository_1830.pdf#page=288) — `/assets/images/colonial/researched/sati-1829-bengal-regulation-1830-p280.jpg`. Public-domain text in an 1830 printing.
+- [Rammohun Roy’s 1818 dialogue](https://rarebooksocietyofindia.org/book_archive/196174216674_10151378258591675.pdf#page=135) — `/assets/images/colonial/researched/sati-1829-roy-conference-1818-p123.jpg`. Public-domain English translation in the 1901 collected edition.
 
 ### Still to add
 
-- `ADD_COLONIAL_SATI_1829_EVIDENCE`: The Bengal regulation and an Indian reformer's publication, with translations.
-- `RESEARCH_PLACEHOLDER_COLONIAL_SATI_1829`: Add a translated primary document and regional scholarship for Sati prohibition and contested social reform; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_SATI_1829_WIDOW_ACCOUNT` — A reuse-cleared contemporary letter, deposition or other account from Bengal that preserves a widow’s own words. Record who collected or translated it, the date, archive reference and any limits on attribution.
 
-**Reading guidance:** The portrait identifies Ram Mohan Roy within the reform discussion. It is not a depiction of sati or proof of the law's implementation. Pair it with the text and territorial scope of the 1829 regulation and with women's voices where identifiable.
+Compare Roy’s dialogue with the prohibition and reporting duties in the regulation. Read the Calcutta petition and the parliamentary discussion alongside Lata Mani’s study of whose voices the surviving sources preserve.
 
-**Sources:** [Women, Caste and Reform](https://ncert.nic.in/textbook/pdf/hess207.pdf) · [Ram Mohan Roy: an early nineteenth-century portrait: image record and provenance](https://commons.wikimedia.org/wiki/File:Bust_portrait_of_the_Hindu_reformer_Ram_Mohan_Roy..jpg)
+[NCERT, Women, Caste and Reform](https://ncert.nic.in/textbook/pdf/hess207.pdf) · [Calcutta petition against the ban](https://chnm.gmu.edu/wwh/p/104.html) · [House of Lords discussion of the counter-petition](https://api.parliament.uk/historic-hansard/lords/1831/jul/01/suttees) · [Lata Mani, Contentious Traditions](https://www.ucpress.edu/book/9780520214071/contentious-traditions)
 
 <a id="colonial-education-1835"></a>
 

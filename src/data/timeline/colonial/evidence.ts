@@ -1,21 +1,21 @@
 import type { HistoricalSource } from "@/types/history";
 export const colonialVisualNotes: Readonly<Record<string, string>> = {
   "colonial-bengal-famine":
-    "A revenue ledger or dated administrative letter can establish what officials knew and demanded. It cannot by itself measure all deaths or explain every cause. Photographs of the 1943 famine belong to a different catastrophe; no such substitution is used here.",
+    "Compare the 1769 letters, which warn of grain scarcity, with the 1772 dispatch, which looks back at collections and the pressure on surviving households. Read the opening of Anandamath as later historical fiction about the famine.",
   "colonial-regulating-act":
-    "Read the statute alongside a diagram of Company and parliamentary authority. A portrait of Warren Hastings cannot show the distribution of legal powers. The requested facsimile should identify the act, section and publication date.",
+    "Compare the Act’s preamble and rules for electing directors with sections VII–IX on the Bengal council. Use the royal charter to identify the court’s judges and jurisdiction. Hastings’s later portrait identifies the first Governor-General named in the Act.",
   "colonial-pitt-act":
-    "Compare the 1784 arrangements with the earlier 1773 act, keeping Company commerce and state supervision distinct. A modern organisational diagram needs a source for each relationship; it is not an eighteenth-century document.",
+    "Find the ministers named in the opening clauses, then follow a confidential order from the Board to the Company’s Secret Committee and onward to India. Use the engraving to identify Pitt and the statute to trace how power was divided.",
   "colonial-permanent-settlement":
-    "A dated Bengal revenue agreement would connect the policy to land, assessment and intermediaries. Label its district and parties. It should not stand for ryotwari or mahalwari arrangements elsewhere, or imply that cultivators experienced a single uniform settlement.",
+    "In the printed proclamation, find the people addressed and the clause that fixed their assessed revenue. Then read the Burdwan auction account to see who could retain control when estates were sold for arrears. The survey map locates the region, and the later engraving identifies Cornwallis.",
   "colonial-mysore-1799":
-    "A surviving fort photograph would locate Srirangapatna, while a dated siege plan would explain the campaign. Keep British victory paintings separate from measured topography and from Indian accounts. A generic image of Tipu Sultan cannot establish battlefield positions.",
+    "Follow the Kaveri and the fort wall on the siege plan, then see how the regimental print depicts the crossing. The modern photograph shows the surviving Water Gate. Read the treaty’s opening to identify the restored ruler and the Company’s role in the reduced kingdom.",
   "colonial-paika-1817":
-    "Prioritise a Khordha document, an identified local site or a community account with provenance. A later memorial illustrates remembrance rather than the appearance of the 1817 uprising. Date both the event and the memorial.",
+    "Find where Stirling links service land with cultivation and militia duty. In Acharya’s Odia account, look for the passage on the March 1817 arrival from Ghumsar. The Barunei photograph locates Khordha’s landscape, and the statue documents later remembrance of Jagabandhu.",
   "colonial-maratha-1818":
-    "A map should distinguish the 1817-18 campaigns and different Maratha powers rather than colouring all western India as one battlefield. Palace remains can provide context, but neither their later damage nor their present appearance directly records the war.",
+    "Read Blacker’s map legend for frontiers and territorial transfers. Compare the terms offered to Baji Rao with the treaty reached with the Holkars. The Pune residence gives context for the Peshwa’s court, and the Koregaon obelisk shows how the battle has been commemorated.",
   "colonial-sati-1829":
-    "The portrait identifies Ram Mohan Roy within the reform discussion. It is not a depiction of sati or proof of the law's implementation. Pair it with the text and territorial scope of the 1829 regulation and with women's voices where identifiable.",
+    "Read how Roy’s dialogue presents opposing arguments about scripture. Find section II of the regulation for the prohibition, then sections III and IV for reporting and prosecution. The portrait identifies Roy, and the two printed pages show how reform and law were argued and recorded.",
   "colonial-education-1835":
     "The requested page should identify the Minute and its date, with a short transcription rather than a decorative quotation. Distinguish a policy argument about state support from the varied languages and institutions through which Indians continued to learn.",
   "colonial-girls-education":

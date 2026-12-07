@@ -37,6 +37,7 @@ export const colonialEvents: readonly HistoricalEvent[] = [...colonialRecords]
         }
       : undefined;
     const visualNote = colonialVisualNotes[entry.id];
+    const imageNeed = colonialAdditionalImageNeeds[entry.id] ?? entry.image;
     if (!visualNote) throw new Error(`Missing colonial visual guidance: ${entry.id}`);
     return {
       id: entry.id,
@@ -110,12 +111,14 @@ export const colonialEvents: readonly HistoricalEvent[] = [...colonialRecords]
           entry.locator ??
           "Historical overview and chronology; see the linked catalogue separately for pictured objects.",
       })),
-      imageNeeds: [
-        {
-          tag: `ADD_${entry.id.replaceAll("-", "_").toUpperCase()}_EVIDENCE`,
-          instruction: colonialAdditionalImageNeeds[entry.id] ?? entry.image,
-        },
-      ],
+      imageNeeds: imageNeed
+        ? [
+            {
+              tag: `ADD_${entry.id.replaceAll("-", "_").toUpperCase()}_EVIDENCE`,
+              instruction: imageNeed,
+            },
+          ]
+        : [],
       contentNeeds: [
         ...(entry.research
           ? [

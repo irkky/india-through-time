@@ -18,118 +18,6 @@ type Row = [
 ];
 const rows: Row[] = [
   [
-    "colonial-bengal-famine",
-    1770,
-    null,
-    "Bengal famine: revenue and rural catastrophe",
-    "Bengal",
-    "Economy",
-    "rural",
-    "A devastating famine struck Bengal in 1770 under Company revenue administration.",
-    "Revenue demands and commercial priorities placed pressure on rural production.",
-    "The catastrophe exposes the human stakes of extracting revenue from agriculture.",
-    "Mortality estimates depend on uncertain population evidence; no precise total is asserted here.",
-    "A dated revenue document or famine-related archival extract; no unrelated photograph.",
-  ],
-  [
-    "colonial-regulating-act",
-    1773,
-    null,
-    "Regulating Act: parliamentary oversight of Company rule",
-    "Bengal and British administration",
-    "Government",
-    "regulation",
-    "The Regulating Act of 1773 introduced parliamentary controls over Company government.",
-    "Investigations exposed financial and administrative problems.",
-    "A governor-general and council became central to the new arrangement.",
-    "This was oversight of Company government, not the start of Crown rule.",
-    "A legible facsimile of the 1773 Act with archive reference.",
-  ],
-  [
-    "colonial-pitt-act",
-    1784,
-    null,
-    "Pitt's India Act: Company rule under stronger state control",
-    "Company territories",
-    "Government",
-    "regulation",
-    "The India Act of 1784 strengthened British government supervision of the Company.",
-    "The earlier regulatory system had left unresolved conflicts of authority.",
-    "Company institutions continued within a tighter political framework.",
-    "Distinguish political supervision from the Company's commercial activities.",
-    "The Act or a sourced diagram of the Board of Control and Company directors.",
-  ],
-  [
-    "colonial-permanent-settlement",
-    1793,
-    null,
-    "Permanent Settlement: fixing revenue, changing rural power",
-    "Bengal",
-    "Economy",
-    "rural",
-    "The Permanent Settlement fixed the Company's revenue demand on zamindars in 1793.",
-    "Officials expected stable collections and investment in land.",
-    "Failure to pay could lead to estate sales; cultivators faced demands from landlords.",
-    "A fixed state demand did not guarantee fixed or fair rents for cultivators.",
-    "A dated estate auction notice or revenue ledger with translation.",
-  ],
-  [
-    "colonial-mysore-1799",
-    1799,
-    null,
-    "Srirangapatna: the defeat of Tipu Sultan",
-    "Mysore, Karnataka",
-    "States",
-    "mysore",
-    "Company and allied forces captured Srirangapatna in 1799; Tipu Sultan died during the assault.",
-    "The siege concluded the fourth Anglo-Mysore war.",
-    "The defeat transformed the balance of power in southern India.",
-    "British battle prints celebrate conquest; they are not neutral eyewitness photographs.",
-    "A licensed contemporary print of Srirangapatna, identifying artist, date and viewpoint.",
-  ],
-  [
-    "colonial-paika-1817",
-    1817,
-    null,
-    "Paika rebellion: resistance in Odisha",
-    "Khordha, Odisha",
-    "Resistance",
-    "paika",
-    "The Paika rebellion challenged Company rule in Odisha in 1817 under Buxi Jagabandhu.",
-    "Changes to landholding and authority created grievances among the Paikas and other communities.",
-    "The uprising demonstrates resistance before 1857 and beyond the main presidency cities.",
-    "Do not reduce its diverse participants to a single modern national organisation.",
-    "A sourced Khordha site photograph or archival proclamation; date modern memorials explicitly.",
-  ],
-  [
-    "colonial-maratha-1818",
-    1817,
-    1818,
-    "Maratha defeat and the expansion of Company supremacy",
-    "Western and central India",
-    "States",
-    "expansion",
-    "The third Anglo-Maratha war ended the Peshwa's power in 1818.",
-    "Earlier wars and alliances had already expanded Company influence.",
-    "Company supremacy combined annexed territories with subordinate princely states.",
-    "The outcome did not make all Indian territories directly administered British provinces.",
-    "A dated campaign map distinguishing annexation from treaty relationships.",
-  ],
-  [
-    "colonial-sati-1829",
-    1829,
-    null,
-    "Sati prohibition and contested social reform",
-    "Bengal Presidency",
-    "Society",
-    "reform",
-    "The colonial government prohibited sati in Bengal in 1829.",
-    "Indian reformers, including Rammohun Roy, campaigned against the practice.",
-    "The measure became part of wider arguments about custom, law and women's rights.",
-    "Legislation alone did not end gender inequality or represent every woman's voice.",
-    "The Bengal regulation and an Indian reformer's publication, with translations.",
-  ],
-  [
     "colonial-education-1835",
     1835,
     null,
@@ -524,12 +412,235 @@ const rows: Row[] = [
 ];
 
 export type ColonialRecord = Omit<EarlyModernRecord, "sources"> & {
-  image: string;
   sources: (keyof typeof colonialSources)[];
 };
+
+const bengalFamine: ColonialRecord = {
+  id: "colonial-bengal-famine",
+  start: 1770,
+  exact: true,
+  title: "Bengal famine: revenue and rural catastrophe",
+  region: "Bengal",
+  theme: "Economy",
+  civilization: "India under colonial rule",
+  people: [],
+  diagram: "network",
+  description:
+    "After drought and grain shortages in 1769, famine devastated Bengal in 1770. Its effects extended into Bihar.",
+  background:
+    "The East India Company had held revenue rights since 1765. Reports from Bengal warned in late 1769 that grain was scarce and revenue collections were likely to fall.",
+  consequence:
+    "Deaths and flight left land uncultivated. A 1772 Company dispatch described assessments on people who remained to cover rents lost when neighbours died or fled.",
+  evidence:
+    "Compare the drought warning in the 1769 letters with the 1772 dispatch on revenue collections. Both record what Company officials reported. Bankim’s later novel shows how the famine was remembered in Bengali literature.",
+  significance:
+    "Crop failure reduced the grain supply, while continued revenue demands made it harder for rural households to survive and for cultivation to recover.",
+  limits:
+    "No comprehensive census establishes the death toll. Contemporary estimates were uneven, and Company revenue figures do not measure how many people died.",
+  scope:
+    "1770 marks the famine’s peak. Grain shortages were already reported in 1769, and the consequences continued afterward.",
+  sources: ["rural", "famine1770", "famine1769Letters", "famine1772Dispatch"],
+  locator: "Hunter, Appendices A and B; McLane, chapter 10",
+  related: ["diwani-1765", "colonial-permanent-settlement"],
+};
+
+const regulatingAct: ColonialRecord = {
+  id: "colonial-regulating-act",
+  start: 1773,
+  exact: true,
+  title: "Regulating Act: parliamentary oversight of Company rule",
+  region: "Bengal and British administration",
+  theme: "Government",
+  civilization: "India under colonial rule",
+  people: ["Warren Hastings"],
+  diagram: "oral",
+  description:
+    "In 1773, Parliament created a Governor-General and Council of four at Fort William in Bengal and named Warren Hastings as the first Governor-General.",
+  background:
+    "The East India Company had acquired large territorial revenues in India. A financial crisis in 1772 and parliamentary investigations into Company affairs brought its government and finances under scrutiny.",
+  consequence:
+    "Council decisions were made by majority vote. The Act gave Bengal conditional oversight of other presidencies in matters of war and treaties. It also authorised the Crown to establish a Supreme Court at Fort William by charter in 1774.",
+  evidence:
+    "The printed Act sets out the council’s voting rules and requires the Company’s directors to pass revenue and government reports to British ministers. The 1774 letters patent describe the new court’s composition and powers.",
+  significance:
+    "Parliament changed how the Company governed Bengal and how officials in London could scrutinise its decisions. The Company remained in charge of territorial administration.",
+  limits:
+    "The Act left room for disputes between the Supreme Court and the Company government over jurisdiction. Pitt’s India Act introduced a stronger system of supervision in 1784.",
+  scope:
+    "1773 dates the Act. The Crown issued the charter for the Supreme Court at Fort William in 1774.",
+  sources: ["regulation", "regulatingStatute", "regulatingCouncil", "fortWilliamCharter", "regulatingCourt"],
+  locator: "13 Geo. III c. 63, §§ I and VII–IX; Letters Patent, 1774, printed p. 2",
+  related: ["colonial-pitt-act", "colonial-crown-1858"],
+};
+
+const pittAct: ColonialRecord = {
+  id: "colonial-pitt-act",
+  start: 1784,
+  exact: true,
+  title: "Pitt's India Act: Company rule under stronger state control",
+  region: "Company territories",
+  theme: "Government",
+  civilization: "India under colonial rule",
+  people: ["William Pitt the Younger"],
+  diagram: "oral",
+  description:
+    "In 1784, Parliament authorised the Crown to appoint up to six commissioners to a Board of Control. The Board could direct the East India Company’s civil, military and revenue affairs in India.",
+  background:
+    "The Regulating Act of 1773 had created the Governor-General and Council in Bengal and required reporting to ministers in Britain. Pitt’s government strengthened what ministers could do with that oversight.",
+  consequence:
+    "The Board could revise the Company directors’ dispatches and send confidential orders on war, peace and negotiations through a Secret Committee of up to three directors. The directors continued to manage Company trade.",
+  evidence:
+    "The opening clauses set out who could serve on the Board. Section VI describes its powers, and sections XV–XVII explain how confidential orders travelled and limit the Board’s role in appointing Company servants.",
+  significance:
+    "British ministers could now direct major decisions about Company territories in India through the Company’s own governing bodies.",
+  limits:
+    "The Act sets out formal powers. Company records show how officials used and contested those powers in practice. Company government continued until 1858.",
+  sources: ["regulation", "pittActOpening", "pittActPowers", "pittActDispatches", "pittActCommittee"],
+  locator: "24 Geo. III, sess. 2, c. 25, §§ I–VI and XV–XVII; Robertson, pp. 145–149",
+  related: ["colonial-regulating-act", "colonial-crown-1858"],
+};
+
+const permanentSettlement: ColonialRecord = {
+  id: "colonial-permanent-settlement",
+  start: 1793,
+  exact: true,
+  title: "Permanent Settlement: fixing revenue, changing rural power",
+  region: "Bengal",
+  theme: "Economy",
+  civilization: "India under colonial rule",
+  people: ["Charles Cornwallis"],
+  diagram: "network",
+  description:
+    "On 22 March 1793, Cornwallis proclaimed that the land revenue assessed under the ten-year settlement would be fixed permanently. The East India Company recognised zamindars, independent talukdars and other qualifying landholders as proprietors responsible for paying that assessment.",
+  background:
+    "The Company had experimented with different ways of collecting land revenue after acquiring the diwani in 1765. Officials hoped a permanent assessment would make receipts more predictable and encourage proprietors to invest in agriculture.",
+  consequence:
+    "Revenue arrears exposed estates to public sale. At the 1797 Burdwan auction, agents and servants bought many lots on the raja’s behalf, helping him retain control despite the sales.",
+  evidence:
+    "The proclamation identifies who owed the fixed assessment. The Burdwan auction account shows how estate holders could use intermediaries to retain control. Read both alongside regional studies of landholding and rent.",
+  significance:
+    "The settlement reshaped who could hold, collect rent from and lose estates. Cultivators paid rent to landholders, and the fixed sum payable to the Company gave cultivators no equivalent guarantee about their own rents.",
+  limits:
+    "The proclamation records the Company’s policy. Specific rents, tenure rights and local bargaining varied. Burdwan provides a district case, and the map gives geographical context for Bengal and Bihar.",
+  sources: ["permanentProclamation", "permanentBurdwan", "countryside", "permanentBanglapedia", "rural"],
+  locator: "Proclamation of 22 March 1793, arts. I–III, reprinted in Dutt, pp. 93–94. NCERT, Colonialism and the Countryside, §1.1.",
+  related: ["diwani-1765", "colonial-bengal-famine", "colonial-indigo-1859"],
+};
+
+const srirangapatna: ColonialRecord = {
+  id: "colonial-mysore-1799",
+  start: 1799,
+  exact: true,
+  title: "Srirangapatna: the defeat of Tipu Sultan",
+  region: "Mysore, Karnataka",
+  theme: "States",
+  civilization: "India under colonial rule",
+  people: ["Tipu Sultan", "Krishnaraja Wodeyar III"],
+  diagram: "network",
+  description:
+    "On 4 May 1799, an army led by General George Harris, with forces sent by the Nizam of Hyderabad, captured Tipu Sultan’s capital of Srirangapatna. Tipu died during the assault, which ended the Fourth Anglo-Mysore War.",
+  background:
+    "The fortified capital stood on an island in the Kaveri. An earlier siege had ended with the Treaty of Srirangapatna in 1792, when Tipu ceded territory. War resumed in 1799 amid rivalry over southern India and Company concerns about Tipu’s contacts with the French.",
+  consequence:
+    "The Company and Hyderabad took territory from Tipu’s former dominions. A smaller Mysore kingdom was re-established under the Wodeyar dynasty. Its ruler, Krishnaraja Wodeyar III, entered a subsidiary alliance that gave the Company a military role in the state.",
+  significance:
+    "The capture ended Tipu’s rule and expanded Company power in southern India. The settlement used both territorial annexation and a treaty with the restored Mysore court.",
+  evidence:
+    "The siege plan locates the attack on the northwest angle of the fort. A later regimental print presents the conquest from a British military perspective. The subsidiary treaty records the terms imposed after the battle.",
+  limits:
+    "The plan and print record the attackers’ perspective. The surviving Water Gate shows part of the fort as photographed in 2008. Kate Brittlebank’s study of Tipu’s dream register provides a different source for his court and political outlook.",
+  scope: "The assault took place on 4 May 1799. The treaty extract records the settlement that followed later that year.",
+  sources: ["mysoreCampaign", "mysoreSiegePlan", "mysoreTreaty", "mysoreCourt", "mysore", "expansion"],
+  locator: "Beatson’s 1800 campaign account, siege-plan plate facing printed p. 144. Aitchison, vol. V, no. XXVIII, p. 158.",
+  related: ["colonial-maratha-1818", "colonial-crown-1858"],
+};
+
+const paikaRebellion: ColonialRecord = {
+  id: "colonial-paika-1817",
+  start: 1817,
+  exact: true,
+  title: "Paika rebellion: resistance in Odisha",
+  region: "Khordha, Odisha",
+  theme: "Resistance",
+  civilization: "Indian resistance and communities",
+  people: ["Buxi Jagabandhu"],
+  diagram: "network",
+  description:
+    "In March 1817, Kandha groups from Ghumsar entered the Banapur area of Khordha and were joined by Paikas led by Buxi Jagabandhu, the former military commander of Khordha. Rebels attacked Company offices and the uprising spread to places including Puri and Pipili.",
+  background:
+    "The Paikas combined cultivation with military service, and many held land in return for that service. After the Company occupied coastal Odisha in 1803 and took control of Khordha, it resumed service lands. Changes in revenue collection and the Company’s salt monopoly added to local grievances.",
+  consequence:
+    "Company forces suppressed the main rising in 1817. Jagabandhu and supporters continued sporadic resistance, and he surrendered in 1825.",
+  evidence:
+    "Andrew Stirling describes the link between service land, cultivation and militia duty. Pyarimohan Acharya’s later Odia history recounts Jagabandhu’s grievances and the rising. Akio Tanabe compares how colonial officers, regional historians and later scholars have explained participation.",
+  significance:
+    "The rising brought together groups with different aims, including Paikas defending service rights, Kandha participants defending local autonomy, and people aggrieved by changes to land and livelihoods. It was a major challenge to early Company rule in Odisha.",
+  limits:
+    "Accounts disagree about the uprising’s reach, motives and political aims. Colonial records reflect officials’ priorities, and later histories and memorials show how the event was remembered.",
+  scope: "1817 marks the main rising in Khordha and nearby areas. Jagabandhu’s surrender in 1825 belongs to its aftermath.",
+  sources: ["paikaDistrict", "paikaTanabe", "paikaStirling", "paikaAcharya", "paikaAftermath", "paika"],
+  locator: "Stirling, printed p. 61. Acharya, 1925 edition, printed pp. 141–143. Tanabe, International Journal of Asian Studies 17(1), pp. 1–18.",
+  related: ["colonial-santhal-hul", "colonial-rebellion-1857"],
+};
+
+const marathaDefeat: ColonialRecord = {
+  id: "colonial-maratha-1818",
+  start: 1817,
+  end: 1818,
+  exact: true,
+  title: "Maratha defeat and the expansion of Company supremacy",
+  region: "Western and central India",
+  theme: "States",
+  civilization: "India under colonial rule",
+  people: ["Baji Rao II", "Pratap Singh of Satara", "John Malcolm"],
+  diagram: "network",
+  description:
+    "The Third Anglo-Maratha War ended the Peshwa’s rule. Baji Rao II’s forces fought at Khadki near Pune in November 1817. Company forces also fought the Bhonsles at Sitabuldi near Nagpur and the Holkars at Mahidpur. Baji Rao surrendered to John Malcolm on 3 June 1818.",
+  background:
+    "As Governor-General Hastings mobilised against the Pindaris in central India, the Company pressured Maratha rulers to accept new terms. The Peshwa, the Bhonsles of Nagpur, the Holkars of Indore and the Scindias of Gwalior each faced different military and diplomatic choices.",
+  consequence:
+    "The Company abolished the office of Peshwa, took over much of its territory, and pensioned Baji Rao II, who settled at Bithur. It recognised Pratap Singh as ruler of a smaller Satara state under its protection. The Treaty of Mandsaur imposed territorial and political concessions on the Holkars.",
+  evidence:
+    "Valentine Blacker’s campaign map marks frontiers and territorial transfers. Henry T. Prinsep’s account describes the terms Malcolm offered Baji Rao, including a proposed annual allowance of at least eight lakh rupees. Read the Mandsaur treaty for a separate settlement with another Maratha court.",
+  significance:
+    "The outcome extended Company supremacy across western and central India through both direct rule and treaties that constrained surviving states. At Koregaon, the Company commemoration of the January 1818 battle later became a site of Dalit remembrance, including for the Mahar soldiers who fought there.",
+  limits:
+    "Company officers’ maps and accounts prioritise their own campaigns and negotiations. The Koregaon obelisk and its later commemorations show how the meaning of the battle changed over time.",
+  scope: "1817–1818 covers the main campaigns and the Peshwa’s surrender. Related operations continued into 1819, the final year shown on Blacker’s map.",
+  sources: ["marathaGazetteer", "marathaSurrender", "marathaPrinsep", "marathaMandsaur", "marathaKoregaon", "marathaWada", "expansion"],
+  locator: "British Library IOR/L/PS/19/2. Prinsep, vol. II, printed p. 276. Treaty of Mandsaur, January 1818.",
+  related: ["colonial-mysore-1799", "colonial-rebellion-1857"],
+};
+
+const satiProhibition: ColonialRecord = {
+  id: "colonial-sati-1829",
+  start: 1829,
+  exact: true,
+  title: "Sati prohibition and contested social reform",
+  region: "Bengal Presidency",
+  theme: "Society",
+  civilization: "India under colonial rule",
+  people: ["Rammohun Roy", "William Bentinck"],
+  diagram: "network",
+  description:
+    "On 4 December 1829, Governor-General William Bentinck in Council passed Regulation XVII. It made sati, the burning or burial alive of a Hindu widow, illegal in territories directly subject to the Bengal Presidency. Aiding or abetting the practice could be prosecuted as culpable homicide.",
+  background:
+    "Rammohun Roy published an argument against sati in Bengali and in English translation in 1818. He used a dialogue to dispute claims that Hindu scriptures required it. Indian opponents of the ban also invoked scripture and challenged the Company’s authority to intervene.",
+  consequence:
+    "Separate measures extended the prohibition to Madras and Bombay in 1830. Opponents petitioned against the Bengal regulation, and supporters submitted a counter-petition. The Privy Council dismissed the appeal in 1832.",
+  evidence:
+    "Compare Roy’s dialogue with the printed regulation. The dialogue stages a dispute about scripture and custom. The regulation specifies what officers were to do and how courts could treat those who assisted. The petition and parliamentary record show that the ban remained contested.",
+  significance:
+    "The prohibition altered criminal law and made local officials responsible for preventing the practice. The controversy raised questions about women’s lives, who could interpret religious tradition, and the reach of colonial government.",
+  limits:
+    "Printed arguments and official records rarely preserve widows’ own words. Lata Mani’s study asks whose views shaped the debate. The date of the regulation establishes the legal change and leaves its enforcement and women’s circumstances open to further evidence.",
+  scope: "4 December 1829 dates the Bengal regulation. Madras and Bombay measures followed in 1830, and the appeal was dismissed in 1832.",
+  sources: ["satiRegulation", "satiRoy", "satiPetition", "satiCounterPetition", "satiAppeal", "satiMani", "reform"],
+  locator: "Bengal Regulation XVII, sections II–V, printed in The General Baptist Repository and Missionary Observer, 1830, p. 280. Roy, English Works, vol. II, pp. 121–138.",
+  related: ["colonial-widow-remarriage", "colonial-girls-education"],
+};
+
 const links: Record<string, string[]> = {
-  "colonial-bengal-famine": ["diwani-1765", "colonial-permanent-settlement"],
-  "colonial-regulating-act": ["colonial-pitt-act", "colonial-crown-1858"],
   "colonial-girls-education": ["colonial-education-1835", "colonial-widow-remarriage"],
   "colonial-awadh-1856": ["colonial-rebellion-1857"],
   "colonial-rebellion-1857": ["colonial-crown-1858", "colonial-santhal-hul"],
@@ -540,9 +651,6 @@ const links: Record<string, string[]> = {
   "colonial-transfer-1946": ["colonial-act-1935", "colonial-independence-1947"],
 };
 const people: Record<string, string[]> = {
-  "colonial-mysore-1799": ["Tipu Sultan"],
-  "colonial-paika-1817": ["Buxi Jagabandhu"],
-  "colonial-sati-1829": ["Rammohun Roy"],
   "colonial-girls-education": ["Savitribai Phule", "Jyotirao Phule"],
   "colonial-widow-remarriage": ["Ishwarchandra Vidyasagar"],
   "colonial-birsa": ["Birsa Munda"],
@@ -552,7 +660,7 @@ const people: Record<string, string[]> = {
   "colonial-salt-1930": ["Mahatma Gandhi"],
   "colonial-quit-india": ["Mahatma Gandhi"],
 };
-export const colonialRecords: readonly ColonialRecord[] = rows.map(
+const condensedRecords: ColonialRecord[] = rows.map(
   ([
     id,
     start,
@@ -596,3 +704,15 @@ export const colonialRecords: readonly ColonialRecord[] = rows.map(
     research: `Add a translated primary document and regional scholarship for ${title}; include author, date, archive reference and disagreements.`,
   }),
 );
+
+export const colonialRecords: readonly ColonialRecord[] = [
+  bengalFamine,
+  regulatingAct,
+  pittAct,
+  permanentSettlement,
+  srirangapatna,
+  paikaRebellion,
+  marathaDefeat,
+  satiProhibition,
+  ...condensedRecords,
+];

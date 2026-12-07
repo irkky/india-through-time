@@ -83,33 +83,33 @@ export const earlyModernVisualNotes: Readonly<Record<string, string>> = {
   "chand-bibi-memory":
     "Compare the sunshade and attendants in The Met’s painting with the hound in the second hawking portrait and the group of players in the polo scene. Notice what changes and what remains recognisable. The Ahmadnagar entry provides the historical record of the defence.",
   "regional-successor-states":
-    "Use separately dated regional evidence instead of a single map implying that Mughal authority vanished everywhere in 1707. Formal allegiance, appointment, revenue control and military power can point to different relationships.",
+    "Compare Saadat Khan’s presence at the Delhi court with the Mughal regnal formula on the Bengal rupee. The first shows a provincial governor in an imperial setting, while the second shows a regional mint using imperial conventions. The Lucknow painting shows how artistic practices travelled between courts.",
   "provincial-courts":
-    "Coins and documents can retain imperial titles while provincial rulers exercise substantial power. Each specimen needs its own mint, date and reading. A later palace from one city cannot represent Bengal, Awadh and Hyderabad together.",
+    "Use Katra Masjid’s dated inscription to place Murshid Quli Khan’s building programme. Read the Awadh and Hyderabad portraits as later representations of their founders. Administrative records and independently dated coins are needed to trace who collected revenue and made appointments.",
   "maratha-expansion":
-    "Pune's surviving palace complex supplies a centre of power, not the limits of Maratha territory. A campaign route, a tribute claim and direct administration must have different symbols on any future map.",
+    "Start with Shaniwar Wada as a seat of Peshwa power. Compare Baji Rao’s mounted portrait with his 1739 letter to Chimaji Appa. The letter records his immediate concerns, while the Vasai print shows the fort roughly eight decades after its capture. Use the studies of Malwa to distinguish campaign routes, tribute claims and direct administration.",
   "jaipur-1727":
-    "A decorated palace portal is a detail within a city that developed after its foundation. The street grid requires a plan or aerial view. Later monuments and surface colours should not be silently projected back to 1727.",
+    "Start with the inset on the 1914 map. Trace a broad avenue past the palace precinct and identify the named chowkris. Then look for street width and trading activity in the 1907 Johri Bazaar stereograph. The palace portal photograph records surviving decoration, while the portrait identifies the founder.",
   "jaipur-observatory":
-    "Ask what each instrument measures and how its orientation makes that measurement possible. A photograph cannot supply the scale or observation time required for a worked example. Avoid calling every curved surface a sundial.",
+    "Compare three ways of reading the sky. Follow the shadow along the Samrat’s curved scale for solar time. Look for the alternating gaps and measuring surfaces in the Jai Prakash bowl. At the Rama Yantra, look at the curved wall where observers could read angular measurements. A worked example would need a documented observation, its time and a readable scale.",
   "nadir-delhi":
-    "Contemporary testimony and later retellings should be distinguished when discussing the invasion and violence. Unsupported casualty totals and treasure valuations are not converted into charts. A route map still needs a dated source.",
+    "Use the 1742 foldout to place Delhi within the region, then follow the written accounts from the Indus crossing to Lahore, Karnal and Delhi. Muzaffar Ali Khan’s portrait predates the battle in which he died. Compare descriptions of the occupation with Anand Ram Mukhlis’s account and keep disputed casualty and plunder totals separate from the documented sequence.",
   "colachel-1741":
-    "The palace view explains Travancore's court setting, not the coastal battle. A future map should locate Colachel and identify the relevant campaign chronology. Do not depict the Dutch defeat as the end of all European activity in India.",
+    "Use the palace courtyard to place Travancore’s court inland and the older coastal chart to see the maritime setting. Read the victory pillar as a later commemoration. At Udayagiri Fort, the tomb records De Lannoy’s later ties to Travancore. Compare those objects with the siege account and the 1753 treaty.",
   "plassey-1757":
-    "The memorial makes later remembrance visible. The battle's political arrangements and commercial consequences need documents, not inferences from the monument. Troop counts and casualty figures require explicit sources before visual comparison.",
+    "Read the plan’s legend to place the battle beside the Bhagirathi. Look at articles IV and IX of the printed agreement for compensation and rights over land. Compare these terms with Hayman’s imagined meeting and the later memorial to see how the political bargain and the battle were represented.",
   "panipat-1761":
-    "A map should distinguish the approach campaign, supply routes and battlefield positions. Later memorials or heroic paintings cannot independently verify deployment details. The outcome should not be equated with an immediate end to Maratha power.",
+    "Read Kashi Raj Pandit’s account for what shortages meant inside the Maratha camp, keeping in mind that he served Shuja ud-Daula. Compare the writing with the later drawing’s depiction of the battle and the Kala Amb memorial’s link to local tradition. Gordon’s account follows Maratha recovery over the next decade.",
   "buxar-1764":
-    "The battle and the subsequent negotiations are distinct stages. A treaty image must identify the document, parties and date rather than use a generic seal. Keep the 1765 Diwani grant in its own entry.",
+    "Find the Buxar marker on the map and distinguish it from nearby Chausa, where a different battle took place in 1539. Read the opening of the 1765 treaty to identify the parties to the peace. The portraits show how Shuja ud-Daulah and Hector Munro were represented after the battle.",
   "diwani-1765":
-    "The painting was made around 1818, decades after the grant, and reflects subsequent imperial commemoration. Compare it with the National Archives reference to the dated grant. A staged painted handover is not the original legal document.",
+    "Start with the date and office named in the English printing of the farman. Compare West’s staged handover with Khairullah’s Mughal court portrait. Use Rennell’s later map to locate the region, then look in the written sources for who actually collected revenue.",
   "panipat-1556":
     "Compare the crowded fighting in the Melbourne folio with the capture scene in the Chester Beatty folio. Both belong to the Mughal court’s later account of the victory. The archival photograph shows Kalanaur, where Akbar was enthroned months before the battle. Keep this event distinct from the battles of 1526 and 1761.",
   "durgavati-1564":
     "Compare the Mughal court’s late-sixteenth-century illustration of the battle with the surviving hilltop structure at Madan Mahal. The folio shows how the court remembered the campaign. The fort photograph shows the built landscape of Garha, while the chronicle places the fighting at Narrai.",
   "tarabai-regency":
-    "The regency needs dated documentary evidence of authority and campaigns. A portrait made later should be presented as commemoration. Do not assign a fort or palace photograph to Tarabai merely because it is associated with the wider Maratha state.",
+    "Read the 1929 book illustration as evidence of Tarabai’s later reputation. The 1894 photograph documents an entrance at Panhala, where the Satara Gazetteer places her in 1705. The Kolhapur Gazetteer’s summary of her September 1707 letter records the case she made for her son’s succession.",
 };
 
 const source = (id: string, title: string, publisher: string, url: string): HistoricalSource => ({
@@ -288,9 +288,9 @@ export const earlyModernAdditionalSources: Readonly<Record<string, readonly Hist
     ),
     source(
       "grant-record",
-      "Our Heritage: English copy of the farman of 12 August 1765",
+      "English copy of the farman of 12 August 1765 (Home Public Consultations, 9 September 1765, No. 2)",
       "National Archives of India",
-      "https://nationalarchives.nic.in/sites/default/files/2026-01/34.%20Our%20Heritage.pdf",
+      "https://nationalarchives.nic.in/sites/default/files/2026-01/34.%20Our%20Heritage.pdf#page=5",
     ),
   ],
 };
@@ -324,13 +324,4 @@ export const earlyModernVideoGuides: Readonly<
   },
 };
 
-export const earlyModernAdditionalImageNeeds: Readonly<Record<string, string>> = {
-  "jaipur-1727":
-    "Add a historical street-grid plan with survey date, legend and later additions identified; the palace detail does not show the founding city layout.",
-  "jaipur-observatory":
-    "Add an instrument-labelled measured drawing with orientation, scale and a worked observation from an authoritative source, to complement the modern photograph.",
-  "colachel-1741":
-    "Add a sourced coastal battle-location map or documented Colachel memorial photograph; the palace view supplies Travancore context only.",
-  "diwani-1765":
-    "Add a rights-cleared facsimile of the Diwani farman with archive reference, exact date, original text and translation; the supplied c. 1818 painting is a later representation.",
-};
+export const earlyModernAdditionalImageNeeds: Readonly<Record<string, string>> = {};

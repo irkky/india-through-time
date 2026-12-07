@@ -1356,24 +1356,30 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     end: 1761,
     civilization: "Regional Indian states",
     region: "Bengal, Awadh, Hyderabad and other regions",
-    people: [],
+    people: ["Aurangzeb", "Muhammad Shah", "Saadat Khan", "Alivardi Khan"],
     theme: "States",
     diagram: "network",
     description:
-      "After Aurangzeb’s death in 1707, provincial governors and regional powers gained greater control over revenue and military resources.",
-    background: "Imperial institutions persisted even as effective authority shifted.",
+      "Aurangzeb’s death in 1707 set off a succession struggle. Over the following decades, governors in Bengal, Awadh and the Deccan gained greater control over revenue, appointments and troops while continuing to operate within an imperial system of titles and offices.",
+    background:
+      "Regional rulers relied on arrangements with landholders, bankers and military commanders. Bengal, Awadh and Hyderabad developed out of Mughal provinces. Maratha expansion and the growth of Sikh power followed different paths.",
     consequence:
-      "New political formations developed alongside, rather than simply after, the Mughal court.",
+      "Regional powers also competed with one another. In 1751, after years of Maratha raids, Alivardi Khan reached a settlement with the Bhonsles that brought much of coastal Odisha under Maratha control.",
     evidence:
-      "Compare provincial offices and local fiscal control instead of treating every state as identically independent.",
-    significance: "Political fragmentation also involved regional state-building.",
+      "A painting from around 1730 shows Saadat Khan, governor of Awadh, among Muhammad Shah’s courtiers. A silver rupee attributed to the Murshidabad mint carries the dating formula of a later Mughal reign. Court attendance and coin legends offer different clues to how regional rulers maintained imperial ties.",
+    significance:
+      "The Mughal emperor’s authority to confer titles and offices remained valuable as political and fiscal power moved toward the regions. Cultural ties endured too. Nidha Mal took his Delhi court training to Lucknow, where he continued working in a Mughal style.",
     limits:
-      "1707 was not the formal end of the Mughal dynasty or an instant collapse across India.",
-    sources: ["regional"],
-    locator: "Crisis of the empire and emergence of new states",
+      "1707 marks a succession crisis within the continuing Mughal dynasty. The pace of change varied by region. A court scene or coin legend alone cannot establish who collected taxes, commanded troops or controlled a given territory.",
+    sources: [
+      "regional",
+      "regional-ramusack",
+      "regional-abbott",
+      "regional-odisha",
+      "regional-court-painting",
+    ],
+    locator: "NCERT chapter 8; Ramusack, chapter 2; Abbott on imperial recognition; Odisha Review on the 1751 settlement",
     related: ["provincial-courts", "maratha-expansion", "nadir-delhi"],
-    image:
-      "Add separately dated regional maps with uncertainty and the distinction between nominal and effective authority.",
   },
   {
     id: "provincial-courts",
@@ -1382,27 +1388,32 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     end: 1740,
     civilization: "Mughal successor states",
     region: "Bengal, Awadh and Hyderabad",
-    people: ["Murshid Quli Khan", "Saadat Khan", "Asaf Jah"],
+    people: ["Murshid Quli Khan", "Saadat Khan", "Asaf Jah I", "Safdar Jang"],
     theme: "Economy",
     diagram: "coin",
     description:
-      "Provincial rulers consolidated authority by controlling revenue, appointments and armed forces while retaining elements of Mughal political language.",
+      "Three Mughal provincial offices became bases for regional rule. Murshid Quli Khan became governor of Bengal in 1717, Saadat Khan took office in Awadh in 1722, and Nizam-ul-Mulk Asaf Jah I secured control of the Deccan in 1724.",
     background:
-      "Bengal, Awadh and Hyderabad followed distinct paths. Hyderabad emerged as an autonomous regional power after 1724.",
+      "Murshid Quli Khan shifted Bengal’s capital from Dhaka to Murshidabad and reorganised land-revenue collection. In Awadh, Saadat Khan made agreements with some zamindars and pressed others for higher payments. Asaf Jah I ruled his Deccan territories from Aurangabad.",
     consequence:
-      "Courts, bankers and revenue intermediaries became important to the operation of these states.",
+      "Revenue contractors and bankers such as the Jagat Seths became influential in Bengal. In Awadh, Saadat Khan’s nephew and son-in-law Safdar Jang succeeded him in 1739 and sought imperial confirmation of the governorship.",
     evidence:
-      "Administrative titles and coin legends may acknowledge an emperor even when practical authority rests in a province.",
-    significance: "Sovereignty could be layered rather than simply present or absent.",
+      "A Persian inscription at Katra Masjid dates the building to 1137 AH (1724–25 CE), anchoring Murshid Quli Khan’s patronage in the new capital. The later portraits of Saadat Khan and Asaf Jah I show how the two founders were remembered.",
+    significance:
+      "These rulers adapted Mughal offices and revenue practices to build regional power. An imperial title could still carry weight even when provincial rulers increasingly controlled appointments, taxation and troops.",
     limits:
-      "1710–1740 is a comparative window, not a shared founding date. Each province needs its own detailed chronology.",
-    sources: ["successor"],
-    locator: "Regional polities: Bengal, Awadh and Hyderabad",
+      "The 1710–1740 window compares three different trajectories. Hyderabad names the state that developed from the Deccan governorship. The city of Hyderabad became its capital in 1763, after Asaf Jah I’s reign.",
+    sources: [
+      "successor",
+      "provincial-administration",
+      "provincial-murshid-quli",
+      "provincial-katra",
+      "provincial-awadh",
+      "provincial-faruqui",
+      "provincial-deccan-court",
+    ],
+    locator: "IGNOU unit 22 on provincial administration, the Katra inscription and studies of the Awadh and Deccan courts",
     related: ["regional-successor-states", "plassey-1757", "buxar-1764"],
-    image:
-      "Add coins or provincial documents with ruler, mint, year, archive reference and translation.",
-    research:
-      "Add separate Bengal, Awadh, Hyderabad, Mysore, Jat and Rajput sequences with verified appointments, treaties and fiscal evidence.",
   },
   {
     id: "maratha-expansion",
@@ -1411,24 +1422,32 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     end: 1761,
     civilization: "Maratha",
     region: "Deccan, western, central and northern India",
-    people: ["Baji Rao I"],
+    people: ["Shahu", "Baji Rao I", "Chimaji Appa", "Balaji Baji Rao"],
     theme: "States",
     diagram: "network",
     description:
-      "Maratha power expanded beyond its western Deccan base during the eighteenth century.",
-    background: "Campaigning and revenue claims connected distant regions to Maratha leaders.",
-    consequence: "Tributary demands brought resources but also resistance and rival alliances.",
-    evidence: "Directly administered territory must be distinguished from areas paying tribute.",
-    significance: "A map of influence is not necessarily a map of uniform rule.",
+      "Shahu appointed Baji Rao I as Peshwa in 1720. From their western Deccan base, Maratha forces campaigned in Malwa, Gujarat and Bundelkhand. Baji Rao raided Delhi in 1737, and his brother Chimaji Appa took the Portuguese fort at Vasai in 1739.",
+    background:
+      "Pune became a centre of Peshwa power. Campaigns also pursued revenue claims such as chauth, commonly a quarter of assessed land revenue, and sardeshmukhi, a further levy. In Malwa, taxation and administration developed gradually through arrangements with local power holders.",
+    consequence:
+      "Shahu appointed Baji Rao’s son Balaji Baji Rao, known as Nanasaheb, in 1740. Maratha forces reached Lahore in 1758, while houses such as the Holkars, Shindes, Gaekwads and Bhonsles built their own regional bases. Defeat at Panipat in 1761 checked the northern expansion.",
+    evidence:
+      "In a 1739 letter to Chimaji Appa, Baji Rao discussed the unfinished campaign at Vasai and requested reinforcements in response to Nadir Shah’s invasion. The letter records his priorities while campaigns were unfolding. Vasai itself is shown in a print published around 1820.",
+    significance:
+      "Maratha expansion brought together campaigning, diplomacy and revenue collection. The Peshwas depended on regional commanders whose authority and interests could diverge from Pune’s.",
     limits:
-      "1720–1761 is an expansion window. The defeat at Panipat did not erase all Maratha institutions or later political activity.",
-    sources: ["regional"],
-    locator: "The Marathas: expansion, tribute and administration",
+      "The 1720–1761 window ends at Panipat. Maratha institutions and political activity continued beyond it. A campaign’s reach, a claim to tribute and routine administration each describe a different kind of control.",
+    sources: [
+      "regional",
+      "maratha-gordon-expansion",
+      "maratha-gordon-administration",
+      "maratha-gordon-malwa",
+      "maratha-expansion-daftar",
+      "maratha-expansion-vasai",
+      "maratha-expansion-punjab",
+    ],
+    locator: "Gordon, chapters 5–6 and the Malwa study. Peshwa Daftar, vol. 15, letter no. 71. Vasai heritage by-laws, section 3.3.",
     related: ["shivaji-coronation", "maratha-fort-networks", "panipat-1761"],
-    image:
-      "Add a sourced map that separately marks direct rule, tribute and campaigns at named dates.",
-    research:
-      "Add detailed evidence for Tarabai, Shahu, the Peshwas and regional Maratha houses; preserve their competing claims and changing alliances.",
   },
   {
     id: "jaipur-1727",
@@ -1441,21 +1460,20 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     theme: "Cities",
     diagram: "town",
     description:
-      "Sawai Jai Singh II founded Jaipur in 1727 on a plain, with an organised street grid and major intersections known as chaupars.",
+      "Sawai Jai Singh II founded Jaipur in 1727 as the new Kachhwaha capital, succeeding Amber. The new site on the plain allowed broad market streets and planned neighbourhoods. Vidyadhar Bhattacharya advised on the design.",
     background:
-      "Its planning brought together architectural ideas and practical arrangements for markets, workshops, residences and temples.",
+      "Main streets divided the walled city into sectors called chowkris. Large public squares called chaupars formed at major junctions. Each sector contained smaller lanes and courtyard houses, and the layout adapted to local terrain.",
     consequence:
-      "The city developed as a commercial and artisanal centre, connecting royal planning with everyday urban production.",
+      "The state built shops, houses and temples along the main streets and encouraged merchants to settle. Consistent shopfronts gave the bazaars a recognisable street form. Johri Bazaar became one of the city’s principal market streets.",
     evidence:
-      "Street organisation and frontage patterns preserve evidence of the planned city, though the present fabric includes later changes.",
-    significance: "Regional state-building also produced new cities and commercial infrastructure.",
+      "The 1914 Baedeker plan shows the grid, named quarters and the palace precinct. A 1907 stereograph looks down Johri Bazaar. Read the two together to see how a broad avenue served both trade and movement.",
+    significance:
+      "Jaipur shows how a regional court could organise a capital around commerce. Its planned streets brought royal buildings, markets, workshops, temples and housing into the same urban system.",
     limits:
-      "1727 is the foundation date, not the completion date of every building. Later monuments must not be placed in the founding scene.",
-    sources: ["jaipur"],
-    locator: "Foundation, grid plan and commercial purpose",
+      "1727 dates the foundation. The map and street photograph record a city that had developed over nearly two centuries. Hawa Mahal was built in 1799, and the surviving bazaar façades reflect several phases of construction.",
+    sources: ["jaipur", "jaipur-icomos", "jaipur-street-pattern", "jaipur-baedeker", "jaipur-hawa-mahal"],
+    locator: "ICOMOS evaluation, city plan and trading purpose. Compare the 1914 plan with the 1907 stereograph.",
     related: ["jaipur-observatory", "regional-successor-states"],
-    image:
-      "Add a licensed early plan or aerial photograph with later additions identified; do not use the later Hawa Mahal as a 1727 building.",
   },
   {
     id: "jaipur-observatory",
@@ -1468,24 +1486,27 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     theme: "Science",
     diagram: "weights",
     description:
-      "Completed in 1734, Jai Singh II’s Jaipur observatory brought monumental instruments into the practice of naked-eye positional astronomy.",
+      "In the mid-1730s, Jai Singh II’s Jaipur observatory used monumental instruments to track the Sun and measure the positions of celestial bodies.",
     background:
-      "Masonry instruments translated geometrical principles into large structures for observing celestial positions.",
+      "The Samrat Yantra reads local solar time from a shadow. The Jai Prakash maps celestial positions onto two complementary bowls. The Rama Yantra measures height and direction in the sky using a central post and graduated surfaces.",
     consequence:
-      "The observatory supported astronomical tables and exchange among different scholarly traditions.",
+      "Astronomers used repeated observations to update astronomical tables, forecast eclipses and establish Jaipur’s local time.",
     evidence:
-      "UNESCO identifies around twenty principal fixed instruments and emphasises their architectural and instrumental innovations.",
+      "The surviving instruments show how astronomical measurements were built into architecture. At the Jai Prakash Yantra, gaps in each bowl let observers enter, and each bowl supplies the measuring surfaces missing from the other.",
     significance:
       "Scientific work depended on patronage, calculation, construction and repeated observation.",
     limits:
-      "1734 marks the reported completion, not the date of every instrument or later restoration. These were positional instruments, not telescopes.",
-    sources: ["astronomy", "astronomyDate"],
-    locator: "UNESCO: instruments and observation; Rajasthan Tourism: completion in 1734",
+      "Rajasthan Tourism gives 1734 as the completion date. ICOMOS places peak construction around 1734–35 and records work continuing until 1738. Later restorations replaced some graduated surfaces with marble.",
+    sources: [
+      "astronomy",
+      "astronomyDate",
+      "astronomyIcomos",
+      "astronomySamrat",
+      "astronomyJaiPrakash",
+      "astronomyRama",
+    ],
+    locator: "ICOMOS evaluation, pp. 107–110; Barry Perlus’s instrument guides",
     related: ["jaipur-1727", "aryabhata-499", "brahmagupta-628"],
-    image:
-      "Add a licensed photograph or measured drawing of an identified instrument, with scale and an explanation of what it measures.",
-    research:
-      "Add instrument-specific dates and a sourced worked observation before displaying numerical accuracy claims.",
   },
   {
     id: "nadir-delhi",
@@ -1498,21 +1519,20 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     theme: "States",
     diagram: "network",
     description:
-      "Nadir Shah’s invading army defeated Mughal forces at Karnal in 1739. The subsequent occupation and sack of Delhi inflicted severe violence and removed immense wealth.",
+      "Nadir Shah defeated Muhammad Shah’s Mughal army at Karnal in February 1739. His forces then occupied Delhi, and on 22 March he ordered a massacre that killed thousands of residents.",
     background:
-      "The campaign connected military ambitions and demands for revenue with weaknesses in Mughal defence and coordination.",
+      "Nadir’s army crossed the Indus and advanced through Lahore and Sirhind towards Karnal. After the Mughal defeat, Muhammad Shah accompanied Nadir to Delhi.",
     consequence:
-      "The invasion damaged imperial prestige and resources without immediately abolishing the Mughal throne.",
+      "Nadir seized much of the imperial treasury, including the Peacock Throne and the Koh-i-Noor diamond. He restored Muhammad Shah to the throne before leaving Delhi in May.",
     evidence:
-      "Accounts differ in their emphases and numerical estimates; the sequence of invasion, defeat, occupation and plunder should remain distinct.",
-    significance: "The event exposed the vulnerability of the imperial centre.",
+      "Anand Ram Mukhlis’s Tazkira records the occupation from a Mughal Indian perspective. The Met identifies the subject of its portrait of Muzaffar Ali Khan as the governor of Ajmer, who died at Karnal.",
+    significance:
+      "The loss of people, wealth and military prestige weakened Delhi’s ability to enforce its authority as regional powers were already gaining autonomy.",
     limits:
-      "This entry concerns the invasion’s impact in India, not a general history of Iran. Unverified casualty and treasure totals are omitted.",
-    sources: ["nadir"],
-    locator: "Nader Shah and India: Karnal and Delhi, 1739",
+      "Accounts give different figures for deaths and the value of the loot. Fraser’s 1742 map supplies regional geography, while the sequence of the march comes from written accounts.",
+    sources: ["nadir", "nadir-tucker", "nadir-mukhlis", "nadir-fraser", "nadir-muzaffar"],
+    locator: "Iranica on the invasion; Mukhlis, Tazkira, pp. 76–98; Fraser’s 1742 foldout; Met object 2009.317",
     related: ["shahjahanabad", "regional-successor-states"],
-    image:
-      "Add a dated account or map of the invasion route with provenance; label later battle paintings as retrospective.",
   },
   {
     id: "colachel-1741",
@@ -1521,25 +1541,24 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     exact: true,
     civilization: "Travancore",
     region: "Colachel, present-day Tamil Nadu; southern Travancore",
-    people: ["Marthanda Varma"],
+    people: ["Marthanda Varma", "Eustachius de Lannoy"],
     theme: "States",
     diagram: "water",
     description:
-      "Travancore’s forces under Marthanda Varma defeated the Dutch at Colachel in 1741.",
+      "In August 1741, Marthanda Varma’s forces forced a Dutch East India Company (VOC) garrison to surrender at Colachel after a siege. Monsoon conditions and shortages hampered the garrison’s resupply by sea.",
     background:
-      "Marthanda Varma expanded the kingdom that had developed from Venad, incorporating neighbouring territories.",
+      "Travancore expanded from Venad into neighbouring territories. When Marthanda Varma moved against a Dutch ally, the VOC intervened to protect its regional alliances and access to the pepper trade.",
     consequence:
-      "The victory illustrates that European commercial and military expansion faced effective opposition from Indian states.",
+      "Colachel weakened the VOC’s military position. Travancore and the Company later negotiated terms, including the 1753 agreement at Mavelikkara. Eustachius de Lannoy left VOC service during the campaign and later commanded Travancore’s Udayagiri Fort.",
     evidence:
-      "The Thiruvananthapuram municipal history places the battle within Travancore’s wider consolidation.",
-    significance: "Southern Indian state formation continued on its own regional trajectory.",
+      "Historian Mark de Lannoy cites a weaver named Rengas’s account of Colachel’s capture preserved in the VOC archives. The victory pillar shows how the event is commemorated in the town today.",
+    significance:
+      "Travancore used military force and diplomacy to strengthen its position on a coast where Indian rulers and European companies competed for trade.",
     limits:
-      "This was a specific regional victory, not the expulsion of all European traders from India. The present state boundary is a modern orientation label.",
-    sources: ["travancore"],
-    locator: "Marthanda Varma and the Battle of Colachel",
+      "Accounts give different dates for the surrender. Dutch commercial activity continued after the defeat.",
+    sources: ["travancore", "colachel-campaign", "colachel-mavelikkara", "colachel-udayagiri"],
+    locator: "Mark de Lannoy, pp. 147–150, including the VOC reference to Rengas’s account; Alexander on the 1753 treaty",
     related: ["company-trading-networks", "regional-successor-states"],
-    image:
-      "Add a sourced coastal map or a licensed photograph of the memorial, clearly identifying it as commemorative.",
   },
   {
     id: "plassey-1757",
@@ -1547,25 +1566,25 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     start: 1757,
     exact: true,
     civilization: "Bengal and the East India Company",
-    region: "Palashi (Plassey), Bengal",
+    region: "Palashi (Plassey), on the Bhagirathi River, present-day West Bengal",
     people: ["Siraj ud-Daulah", "Robert Clive", "Mir Jafar"],
     theme: "States",
     diagram: "network",
     description:
-      "The Company defeated Siraj ud-Daulah at Plassey in 1757 with support from conspirators within Bengal’s political establishment.",
-    background: "Commercial disputes and court rivalries shaped the confrontation.",
+      "On 23 June 1757, the East India Company defeated Nawab Siraj ud-Daulah at Palashi. Mir Mardan and Mohanlal fought for the nawab, while forces under Mir Jafar and other commanders stood aside.",
+    background:
+      "Disputes over Company trade privileges and fortifications helped drive the fighting around Calcutta. Company officials then negotiated secretly with Mir Jafar and other figures at the Bengal court to replace Siraj.",
     consequence:
-      "Mir Jafar became nawab, increasing Company influence over Bengal’s government and resources.",
+      "Mir Jafar became nawab with Company backing. The agreement promised compensation for losses in Calcutta, rights over land south of the city and restrictions on French commercial activity.",
     evidence:
-      "The outcome depended on alliances and non-participation as well as battlefield force.",
-    significance: "Commercial power was becoming political intervention.",
+      "The printed treaty preserves the terms of the political bargain. A London Magazine plan and Francis Hayman’s painting show how British audiences encountered the story after the battle.",
+    significance:
+      "The Company used a military victory and a court alliance to influence who governed Bengal and to secure financial and territorial concessions.",
     limits:
-      "1757 did not establish Company rule over all India or complete Bengal’s administrative takeover.",
-    sources: ["company"],
-    locator: "The Battle of Plassey",
+      "The nawab’s government continued after Plassey. The Company’s acquisition of the Diwani, or revenue rights, followed separately in 1765.",
+    sources: ["company", "plassey-palashi", "plassey-treaty", "plassey-hayman"],
+    locator: "Banglapedia on the battle and negotiations; treaty articles II–XI, printed p. 7; National Portrait Gallery NPG 5263",
     related: ["company-trading-networks", "provincial-courts", "buxar-1764"],
-    image:
-      "Add a sourced battle plan or contemporary document; avoid unsupported troop and casualty diagrams.",
   },
   {
     id: "panipat-1761",
@@ -1574,22 +1593,24 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     exact: true,
     civilization: "Maratha and north Indian powers",
     region: "Panipat, Haryana",
-    people: ["Ahmad Shah Abdali", "Sadashivrao Bhau"],
+    people: ["Ahmad Shah Abdali", "Sadashivrao Bhau", "Vishwasrao", "Najib ud-Daula", "Shuja ud-Daula"],
     theme: "States",
     diagram: "network",
     description:
-      "Ahmad Shah Abdali’s forces defeated the Maratha army under Sadashivrao Bhau at Panipat in 1761.",
-    background: "The conflict followed Maratha expansion into northern India.",
-    consequence: "The defeat severely disrupted Maratha military power and leadership.",
-    evidence: "The district history records the opposing commanders and outcome.",
-    significance: "Regional alliances mattered to the balance of power.",
+      "On 14 January 1761, Ahmad Shah Durrani, also known as Abdali, defeated the Maratha army led by Sadashivrao Bhau at Panipat. Durrani’s coalition included the Rohilla leader Najib ud-Daula and Shuja ud-Daula, the nawab of Awadh.",
+    background:
+      "Maratha forces took Delhi and captured the supply post at Kunjpura in 1760. Durrani crossed the Yamuna and blocked the Maratha camp’s access to supplies. After weeks near Panipat, the Marathas came out to fight amid severe shortages.",
+    consequence:
+      "Sadashivrao Bhau and Vishwasrao, the peshwa’s son, were killed. The defeat disrupted Maratha leadership and weakened its hold on revenue and territory, followed by a recovery over the next decade.",
+    evidence:
+      "Kashi Raj Pandit, who served Shuja ud-Daula, described the shortages and the decision to leave camp. A Faizabad-style drawing made around 1770 gives a separate visual interpretation.",
+    significance:
+      "The outcome shows how regional alliances and access to food and reinforcements shaped a campaign far from the Maratha army’s home base.",
     limits:
-      "The battle did not itself transfer India to British rule. Avoid treating later Company expansion as an inevitable immediate result.",
-    sources: ["panipat"],
-    locator: "Third Battle of Panipat",
+      "Accounts disagree on casualties. The drawing and Kala Amb memorial reflect how the battle was represented and remembered. The later expansion of Company rule followed a separate course.",
+    sources: ["panipat", "panipat-third", "panipat-kashi-raj", "panipat-campaign", "panipat-recovery", "panipat-kala-amb"],
+    locator: "Panipat District; Kashi Raj Pandit, pp. 17–35; Gordon, chapter 7",
     related: ["maratha-expansion", "plassey-1757"],
-    image:
-      "Add a verified campaign map and distinguish documented movements from later reconstructions.",
   },
   {
     id: "buxar-1764",
@@ -1598,23 +1619,31 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     exact: true,
     civilization: "Bengal, Awadh and Mughal authority",
     region: "Buxar, Bihar",
-    people: ["Mir Qasim", "Shuja ud-Daulah", "Shah Alam II"],
+    people: ["Mir Qasim", "Shuja ud-Daulah", "Shah Alam II", "Hector Munro"],
     theme: "States",
     diagram: "network",
     description:
-      "Company forces defeated the coalition of Mir Qasim, Shuja ud-Daulah and Shah Alam II at Buxar in 1764.",
+      "In October 1764, East India Company troops under Hector Munro defeated the coalition formed by Mir Qasim, Shuja ud-Daulah of Awadh and Mughal emperor Shah Alam II at Buxar on the Ganges.",
     background:
-      "Conflict had continued after Plassey over political authority and commercial privileges.",
+      "Mir Qasim moved his capital to Munger and challenged Company officials’ use of duty-free passes for private trade. He abolished inland duties for all merchants. Fighting escalated in 1763, and he sought allies after losing Bengal.",
     consequence:
-      "The victory strengthened the Company’s position in the negotiations that followed.",
-    evidence: "Distinguish the military event from the subsequent grant of revenue authority.",
-    significance: "Buxar linked Bengal’s conflict to wider north Indian politics.",
-    limits: "The battle occurred in 1764; the Diwani grant followed in 1765.",
-    sources: ["company", "buxar"],
-    locator: "Mir Qasim, Buxar and Company expansion; university course section on Buxar",
+      "The victory strengthened the Company’s position in negotiations. On 16 August 1765, Shuja ud-Daulah, Bengal nawab Najm ud-Daulah and the Company concluded a peace treaty at Allahabad.",
+    evidence:
+      "The British Library catalogues a battle plan and description in the Champion papers. De Cosson’s later map shows Buxar’s river setting. The printed Allahabad treaty identifies the parties to the peace.",
+    significance:
+      "A conflict over trade and authority in Bengal became a confrontation involving Awadh and the Mughal emperor, with consequences for who could collect revenue across the region.",
+    limits:
+      "Sources give both 22 and 23 October for the battle. The 1765 peace treaty and the emperor’s separate grant of revenue rights followed the fighting.",
+    sources: [
+      "company",
+      "buxar",
+      "buxar-mir-qasim",
+      "buxar-banglapedia",
+      "buxar-champion",
+      "buxar-allahabad",
+    ],
+    locator: "Banglapedia on Mir Qasim; British Library IOR/H/198, p. 97 and pp. 99–107; treaty No. XXI, printed p. 50",
     related: ["plassey-1757", "diwani-1765"],
-    image:
-      "Add a sourced battle-location map or treaty-related document with archive reference and translation.",
   },
   {
     id: "diwani-1765",
@@ -1627,24 +1656,20 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     theme: "Economy",
     diagram: "seal",
     description:
-      "In 1765 the Company received the Diwani, or revenue-administration rights, for Bengal, Bihar and Orissa from the Mughal emperor.",
+      "On 12 August 1765 at Allahabad, Mughal emperor Shah Alam II appointed the East India Company diwan of Bengal, Bihar and Orissa. The office gave the Company authority over revenue administration.",
     background:
-      "Military victories had strengthened its bargaining position. The grant connected a trading company directly to the fiscal resources of an extensive territory.",
+      "After Buxar, Robert Clive negotiated with Shah Alam II. The settlement gave the emperor a claim to an annual payment of 26 lakh rupees and gave the Company access to provincial revenues.",
     consequence:
-      "Revenue could now help finance export purchases and the Company’s growing commitments, changing its relationship with producers and local authorities.",
+      "The Company could use revenue to buy goods for export and finance its administration and military. It initially worked through Indian deputies while the nawab’s government retained the nizamat, or civil administration. The Company took direct charge of revenue administration in 1772.",
     evidence:
-      "NCERT contrasts the likely modest setting of the grant with a later grand painting commissioned to commemorate it.",
+      "The National Archives of India catalogues an English copy of the farman. A printed English version names the Company as diwan. Benjamin West’s painting shows how a later British commission commemorated the grant.",
     significance:
-      "This is a clear bridge from early modern political competition to the next chapter’s history of colonial rule.",
+      "Tax revenue gave the Company a new source of money for trade and military power. That change tied its commercial interests to the administration of land and revenue.",
     limits:
-      "The historical revenue designation is not a modern state map or proof of uniform control. Mughal and regional institutions continued after 1765.",
-    sources: ["diwani"],
-    locator: "The Company Becomes the Diwan; Revenue for the Company",
+      "Bengal, Bihar and Orissa are historical revenue designations. The grant described legal authority, while actual control varied across the region.",
+    sources: ["diwani", "diwani-banglapedia", "diwani-farman-print", "diwani-singh"],
+    locator: "Farmans Nos. XVII–XIX, printed pp. 45–48; National Archives Home Public Consultations, 9 September 1765, No. 2",
     related: ["buxar-1764", "agrarian-production"],
-    image:
-      "Add a verified Diwani document or licensed later commemorative painting, with its actual creation date and purpose.",
-    research:
-      "Continue in the Colonial Era chapter with revenue administration, the Bengal famine, resistance and changing land settlements, using separately verified records.",
   },
   {
     id: "panipat-1556",
@@ -1715,25 +1740,23 @@ export const earlyModernRecords: readonly EarlyModernRecord[] = [
     end: 1707,
     civilization: "Maratha",
     region: "Western Deccan, Satara and Panhala",
-    people: ["Tarabai", "Rajaram"],
+    people: ["Tarabai", "Rajaram", "Shivaji II", "Aurangzeb", "Shahu"],
     theme: "States",
     diagram: "seal",
     description:
-      "After Rajaram’s death in 1700, Tarabai exercised leadership during the continuing struggle against Mughal forces.",
+      "After Rajaram died in 1700, Tarabai took charge of the Maratha government as regent for their young son, Shivaji II. She sustained resistance as Aurangzeb’s forces besieged forts in the western Deccan.",
     background:
-      "War required coordination among commanders, forts and revenue resources. The Satara Gazetteer treats her regency as a distinct phase of Maratha history.",
+      "The Mughals captured Satara in 1700. Tarabai worked with ministers such as Ramchandrapant Amatya and entrusted oversight of forts to Parashuram Trimbak. The Satara Gazetteer records that she moved to Panhala in 1705 and that Maratha forces recovered Satara the following year.",
     consequence:
-      "Her authority helped sustain resistance; later succession disputes brought further changes to Maratha politics.",
+      "After Aurangzeb died in 1707, Shahu, son of Sambhaji, was released from Mughal captivity and challenged Shivaji II’s claim. Shahu gained the advantage at Khed and took the throne at Satara in 1708. Tarabai later re-established her base at Panhala and Kolhapur.",
     evidence:
-      "The gazetteer records her movement to Panhala in 1705 and the importance of ministers and commanders alongside royal leadership.",
+      "The Kolhapur Gazetteer summarises a letter dated 17 September 1707 in which Tarabai argued that Rajaram had founded a new state and that Shahu had no claim to it. This reported argument reveals how she defended her son’s succession.",
     significance:
-      "Maratha resilience involved women’s authority and institutional continuity after a ruler’s death.",
+      "Tarabai’s regency shows how a royal woman could exercise executive authority through ministers, military commanders and a network of forts. The rivalry with Shahu shows how quickly those allegiances could shift when the succession was contested.",
     limits:
-      "1700–1707 is the selected wartime phase, not Tarabai’s entire political career. The gazetteer’s older narrative should be compared with contemporary documents for detailed claims.",
-    sources: ["tarabai"],
-    locator: "Tarabai’s Regency, 1700–1707",
+      "The timeline covers the wartime phase of Tarabai’s longer political career. The gazetteer paraphrases her 1707 letter. The gallery contains an 1894 photograph of Panhala and an illustration published in 1929, both made long after the regency.",
+    sources: ["tarabai", "tarabai-eaton", "tarabai-kolhapur-gazetteer", "tarabai-persian-letters"],
+    locator: "Satara Gazetteer, ‘Tarabai’s Regency, 1700–1707’; Eaton, pp. 177–202; Kolhapur Gazetteer, ‘Shivaji II’",
     related: ["shivaji-coronation", "maratha-expansion", "aurangzeb-reign"],
-    image:
-      "Add a verified letter, seal or site photograph; identify later portraits and commemorative paintings explicitly.",
   },
 ];

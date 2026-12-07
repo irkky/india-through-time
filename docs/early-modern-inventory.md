@@ -54,18 +54,18 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Bijapur and Golconda: annexation without an end to war](#deccan-annexations)                | 1686–1687           |      4 | —      |
 | [The Khalsa: a new form of Sikh collective identity](#khalsa-1699)                           | 1699                |      3 | —      |
 | [Remembering Chand Bibi in Deccani painting](#chand-bibi-memory)                             | 1700 (approx.)      |      3 | —      |
-| [Tarabai: leadership during the Maratha–Mughal wars](#tarabai-regency)                       | 1700–1707 (approx.) |      0 | —      |
-| [After 1707: authority shifts toward the regions](#regional-successor-states)                | 1707–1761 (approx.) |      0 | —      |
-| [Bengal, Awadh and Hyderabad: provincial states take shape](#provincial-courts)              | 1710–1740 (approx.) |      0 | —      |
-| [Maratha expansion under the Peshwas](#maratha-expansion)                                    | 1720–1761 (approx.) |      1 | —      |
-| [Jaipur: a planned commercial capital](#jaipur-1727)                                         | 1727                |      1 | —      |
-| [Jantar Mantar: astronomy built in stone](#jaipur-observatory)                               | 1734                |      1 | —      |
-| [1739: invasion, Karnal and the sack of Delhi](#nadir-delhi)                                 | 1739                |      0 | —      |
-| [Colachel: Travancore defeats Dutch forces](#colachel-1741)                                  | 1741                |      1 | —      |
-| [Plassey: Company intervention in Bengal’s politics](#plassey-1757)                          | 1757                |      1 | —      |
-| [Third Panipat: a major Maratha defeat](#panipat-1761)                                       | 1761                |      0 | —      |
-| [Buxar: a coalition defeated by the Company](#buxar-1764)                                    | 1764                |      0 | —      |
-| [1765: revenue rights and the transition to Company rule](#diwani-1765)                      | 1765                |      1 | —      |
+| [Tarabai: leadership during the Maratha–Mughal wars](#tarabai-regency)                       | 1700–1707 (approx.) |      2 | —      |
+| [After 1707: authority shifts toward the regions](#regional-successor-states)                | 1707–1761 (approx.) |      3 | —      |
+| [Bengal, Awadh and Hyderabad: provincial states take shape](#provincial-courts)              | 1710–1740 (approx.) |      3 | —      |
+| [Maratha expansion under the Peshwas](#maratha-expansion)                                    | 1720–1761 (approx.) |      4 | —      |
+| [Jaipur: a planned commercial capital](#jaipur-1727)                                         | 1727                |      4 | —      |
+| [Jantar Mantar: astronomy built in stone](#jaipur-observatory)                               | 1734                |      4 | —      |
+| [1739: invasion, Karnal and the sack of Delhi](#nadir-delhi)                                 | 1739                |      3 | —      |
+| [Colachel: Travancore defeats Dutch forces](#colachel-1741)                                  | 1741                |      4 | —      |
+| [Plassey: Company intervention in Bengal’s politics](#plassey-1757)                          | 1757                |      4 | —      |
+| [Third Panipat: a major Maratha defeat](#panipat-1761)                                       | 1761                |      3 | —      |
+| [Buxar: a coalition defeated by the Company](#buxar-1764)                                    | 1764                |      4 | —      |
+| [1765: revenue rights and the transition to Company rule](#diwani-1765)                      | 1765                |      4 | —      |
 
 <a id="calicut-1498"></a>
 
@@ -1190,17 +1190,20 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `tarabai-regency`
 - Dates: 1700–1707 CE (approximate topic window)
 - Region: Western Deccan, Satara and Panhala
-- Date note: Approximate topic window; not an exact date for every development. 1700–1707 is the selected wartime phase, not Tarabai’s entire political career. The gazetteer’s older narrative should be compared with contemporary documents for detailed claims.
+- Date note: 1700–1707 covers Tarabai’s wartime regency. The discussion of Shahu’s enthronement in 1708 and the later Kolhapur base explains how the rivalry continued beyond that window.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
 
-### Still to add
+1. **Tarabai, Queen of Kolhapur.** Illustration published in H. George Franks’s *The Story of Ichalkaranji* in 1929. The preface credits Chitra Shala Press for supplying the image. Public domain. [Image record](https://commons.wikimedia.org/wiki/File:Maharani_Tarabai_of_Kolhapur.jpg) · [Book scan](https://upload.wikimedia.org/wikisource/en/3/3d/Story_of_Ichalkaranji.pdf)
+2. **Tin Darwaza at Panhala Fort, 1894.** Archival photograph by an unidentified photographer, Lee-Warner Collection, British Library Photo 2/8(36). Public Domain Mark 1.0. [Image record](https://commons.wikimedia.org/wiki/File:Teen_darwaza_panhala.jpg) · [British Library catalogue](https://searcharchives.bl.uk/catalog/041-003037484)
 
-- `ADD_TARABAI_REGENCY_EVIDENCE`: Add a verified letter, seal or site photograph; identify later portraits and commemorative paintings explicitly.
+### Further evidence to add
 
-**Reading guidance:** The regency needs dated documentary evidence of authority and campaigns. A portrait made later should be presented as commemoration. Do not assign a fort or palace photograph to Tarabai merely because it is associated with the wider Maratha state.
+- `RESEARCH_TARABAI_REGENCY_DOCUMENT` — Seek a rights-cleared facsimile of a dated 1700–1707 letter or order, ideally the 17 September 1707 letter discussed in the Kolhapur Gazetteer. Record the repository, shelfmark or edition page, language, sender, and recipient. Include a checked transcription or translation and the scan’s reuse terms.
 
-**Sources:** [Satara Gazetteer: Tarabai’s Regency, 1700–1707](https://gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/SATARA/his_muslim_rule.html)
+**Reading guidance** Compare the 1929 representation with the 1894 photograph of a site linked to the regency by the Satara Gazetteer. The Kolhapur Gazetteer’s summary of a September 1707 letter gives readers a way to examine Tarabai’s argument for her son’s claim.
+
+**Sources** [Richard M. Eaton, *A Social History of the Deccan*, chapter 8](https://doi.org/10.1017/CHOL9780521254847.010) · [Satara Gazetteer](https://gazetteers.maharashtra.gov.in/Satara/english/SDGrevised/2%20HISTORY.pdf#page=46) · [Kolhapur Gazetteer](https://www.gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/KOLHAPUR/his_maratha.html) · [*Tarabai Papers*, catalogue record](https://cir.nii.ac.jp/crid/2120307889735935104)
 
 <a id="regional-successor-states"></a>
 
@@ -1209,17 +1212,22 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `regional-successor-states`
 - Dates: 1707–1761 CE (approximate topic window)
 - Region: Bengal, Awadh, Hyderabad and other regions
-- Date note: Approximate topic window; not an exact date for every development. 1707 was not the formal end of the Mughal dynasty or an instant collapse across India.
+- Date note: 1707 marks the beginning of a succession struggle. Regional shifts in revenue, military power and authority unfolded over different timescales within the 1707–1761 topic window.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
 
-### Still to add
+1. **Muhammad Shah receives four courtiers**, c. 1730. Attributed to Chitarman II. The Delhi court scene includes Saadat Khan of Awadh. Bodleian Library, MS. Douce Or. a.3, fol. 14r. Public Domain Mark 1.0. [Image record](https://commons.wikimedia.org/wiki/File:Chitarman_II%2C_Emperor_Muhammad_Shah_with_four_courtiers%2C_smoking_huqqah%2C_ca._1730%2C_Bodleian_Library%2C_University_of_Oxford.jpg) · [The Met catalogue, no. 74](https://resources.metmuseum.org/resources/metpublications/pdf/Wonder_of_the_Age_Master_Painters_of_India_1100_1900.pdf#page=146)
+2. **Prince and Ladies in a Garden**, mid-eighteenth century. Painted in Lucknow by Nidha Mal, formerly a painter at Muhammad Shah’s court. The Met, 2001.302. CC0. [Museum record](https://www.metmuseum.org/art/collection/search/454049)
+3. **Murshidabad silver rupee**, attributed to c. 1751. The source identifies it as a Bengal issue in Ahmad Shah Bahadur’s name. This photograph shows the side with the regnal formula. Billjones94, CC0. [Image record](https://commons.wikimedia.org/wiki/File:Silver_Rupee_struck_during_the_tenure_of_Bengal_Nawab_Alivardi_Khan_in_Murshidabad_mint%2C_in_the_name_of_Mughal_emperor_Ahmad_Shah_Bahadur%2C_photographed_in_West_Bengal%2C_India%2C_September_18%2C_2024.jp.jpg)
 
-- `ADD_REGIONAL_SUCCESSOR_STATES_EVIDENCE`: Add separately dated regional maps with uncertainty and the distinction between nominal and effective authority.
+### Further evidence to add
 
-**Reading guidance:** Use separately dated regional evidence instead of a single map implying that Mughal authority vanished everywhere in 1707. Formal allegiance, appointment, revenue control and military power can point to different relationships.
+- `ADD_REGIONAL_SUCCESSOR_STATES_EVIDENCE` — Seek rights-cleared historical maps or a sourced teaching map with separate dates, named regions and a legend for imperial appointments, revenue control and campaigns. Show uncertain or disputed boundaries explicitly.
+- `RESEARCH_MURSHIDABAD_RUPEE_BOTH_FACES` — Seek a rights-cleared record with both sides of a comparable dated Murshidabad rupee, a collection reference and an attributed reading of the ruler, mint and regnal year.
 
-**Sources:** [Eighteenth-Century Political Formations](https://ncert.nic.in/textbook/pdf/gess108.pdf)
+**Reading guidance** Compare imperial ceremony in the Delhi painting, the movement of a painter to Lucknow and the use of a Mughal regnal formula in Bengal. Each gives a different view of continuing ties between the regions and the imperial court.
+
+**Sources** [NCERT, *Eighteenth-Century Political Formations*](https://ncert.nic.in/textbook/pdf/gess108.pdf) · [Barbara N. Ramusack, *Princely states prior to 1800*](https://doi.org/10.1017/CHOL9780521267274.003) · [Nicholas J. Abbott, *A Mulk of One’s Own*](https://doi.org/10.1017/S0165115320000303) · [Sudarsan Pradhan, *History of Cuttack City*](https://magazines.odisha.gov.in/orissareview/2019/Dec/engpdf/or-december_2019.pdf#page=38)
 
 <a id="provincial-courts"></a>
 
@@ -1228,18 +1236,22 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `provincial-courts`
 - Dates: 1710–1740 CE (approximate topic window)
 - Region: Bengal, Awadh and Hyderabad
-- Date note: Approximate topic window; not an exact date for every development. 1710–1740 is a comparative window, not a shared founding date. Each province needs its own detailed chronology.
+- Date note: This window compares Bengal’s governorship in 1717, Awadh’s in 1722 and Asaf Jah I’s consolidation in the Deccan in 1724. The gallery follows the order of the regions in the title. The captions give the separate dates of the building, photograph and portraits.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
 
-### Still to add
+1. **Bengal · Katra Masjid, Murshidabad.** Modern photograph of the mosque and tomb complex built by Murshid Quli Khan. Banglapedia dates the construction inscription to 1137 AH (1724–25 CE). SanchariBhattacharyya, CC BY-SA 4.0. [Photograph](https://commons.wikimedia.org/wiki/File:Katra_masjid_front.jpg) · [Banglapedia](https://en.banglapedia.org/index.php?title=Katra_Mosque%2C_Murshidabad)
+2. **Awadh · Saadat Khan Burhan-ul-Mulk.** Posthumous portrait dated 1760, attributed to Lucknow. Unidentified artist. Public Domain Mark 1.0. [Image record](https://commons.wikimedia.org/wiki/File:Burhan_ul_Mulk_Sa%27adat_Khan.jpg)
+3. **Hyderabad · Asaf Jah I.** Posthumous portrait, Hyderabad, c. 1800–10. Unidentified artist. Public Domain Mark 1.0. [Image record](https://commons.wikimedia.org/wiki/File:Asaf_Jah_I_of_Hyderabad.jpg)
 
-- `ADD_PROVINCIAL_COURTS_EVIDENCE`: Add coins or provincial documents with ruler, mint, year, archive reference and translation.
-- `RESEARCH_PLACEHOLDER_PROVINCIAL_COURTS`: Add separate Bengal, Awadh, Hyderabad, Mysore, Jat and Rajput sequences with verified appointments, treaties and fiscal evidence.
+### Further evidence to add
 
-**Reading guidance:** Coins and documents can retain imperial titles while provincial rulers exercise substantial power. Each specimen needs its own mint, date and reading. A later palace from one city cannot represent Bengal, Awadh and Hyderabad together.
+- `ADD_PROVINCIAL_COURTS_EVIDENCE` — Seek rights-cleared facsimiles of dated appointment or revenue documents, or photographs of both sides of a dated coin from one of these provinces. Record the issuing authority, place, date, collection reference and checked reading or translation.
+- `RESEARCH_PLACEHOLDER_PROVINCIAL_COURTS` — Further comparative work can document key appointments, treaties and fiscal changes in separate regional sequences, including the related histories of Mysore, the Jats and the Rajputs.
 
-**Sources:** [The Eighteenth Century, Block 4](https://www.egyankosh.ac.in/bitstream/123456789/66568/1/Block-4.pdf)
+**Reading guidance** Use the mosque to discuss building patronage in Murshidabad and the two later portraits to discuss how courts remembered their founders. Use the administrative sources for the comparison of appointments and revenue collection.
+
+**Sources** [IGNOU, *Eighteenth-Century Successor States*](https://egyankosh.ac.in/bitstream/123456789/22064/1/Unit-22.pdf) · [Banglapedia, *Murshid Quli Khan*](https://en.banglapedia.org/index.php?title=Murshid_Quli_Khan) · [Nicholas J. Abbott, Awadh’s nawabi](https://doi.org/10.1017/S0026749X22000178) · [Munis D. Faruqui, *At Empire’s End*](https://doi.org/10.1017/S0026749X07003290) · [The Met, *Divine Pleasures*](https://resources.metmuseum.org/resources/metpublications/pdf/Divine_Pleasures.pdf#page=94)
 
 <a id="maratha-expansion"></a>
 
@@ -1248,22 +1260,23 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `maratha-expansion`
 - Dates: 1720–1761 CE (approximate topic window)
 - Region: Deccan, western, central and northern India
-- Date note: Approximate topic window; not an exact date for every development. 1720–1761 is an expansion window. The defeat at Panipat did not erase all Maratha institutions or later political activity.
+- Date note: The comparative window begins with Baji Rao I’s appointment in 1720 and ends at Panipat in 1761. Maratha political activity continued after the defeat.
 
-### Available images
+### Gallery order
 
-- [Shaniwar Wada, Pune](<https://commons.wikimedia.org/wiki/File:Shaniwar_wada_(pune).jpg>) — `/assets/images/early-modern/researched/shaniwar-wada.jpg`
-  - The Peshwa residence gives a place-based context for eighteenth-century Maratha power. Surviving gateways and ruins are not a map of direct rule, tribute or campaigns, and the complex changed after this timeline window. Modern photograph: 2021-12-13. Reproduced without further cropping.
-  - Credit: Samrudhi shelagaonkar / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+1. **Shaniwar Wada, Pune.** Existing photograph of the Peshwa residence, taken by Samrudhi shelagaonkar on 13 December 2021. CC BY-SA 4.0. [Image record](<https://commons.wikimedia.org/wiki/File:Shaniwar_wada_(pune).jpg>)
+2. **Baji Rao I on horseback.** Eighteenth-century Mughal-school portrait at the Raja Dinkar Kelkar Museum, photographed by Amit20081980 on 25 January 2020. CC BY-SA 4.0. [Image and licence](https://commons.wikimedia.org/wiki/File:Bajirao_I_-_Indian_ruler.jpg) · [Portrait context](https://www.theindianportrait.com/artwork/thorale-bajirao-1700-1740/)
+3. **Baji Rao’s letter to Chimaji Appa, 31 March 1739.** Marathi in Modi script, reproduced as facsimile no. 71 in G. S. Sardesai’s 1931 edition of the *Peshwa Daftar*, vol. 15. Public-domain manuscript facsimile. [Image record](https://commons.wikimedia.org/wiki/File:Facsimile_of_the_handwriting_of_Bajirao_Ballal_%281720-40%29.jpg) · [Edition scan](https://archive.org/details/dli.granth.90701/page/n550/mode/1up)
+4. **Vasai Fort in a lithograph, c. 1820.** Rudolph Ackermann after Captain James Barton, British Library, P158. Public domain. [Image record](https://commons.wikimedia.org/wiki/File:%27Basseen_Fort%27%2C_by_Captain_James_Barton%2C_London%2C_c.1820.jpg)
 
-### Still to add
+### Further evidence to add
 
-- `ADD_MARATHA_EXPANSION_EVIDENCE`: Add a sourced map that separately marks direct rule, tribute and campaigns at named dates.
-- `RESEARCH_PLACEHOLDER_MARATHA_EXPANSION`: Add detailed evidence for Tarabai, Shahu, the Peshwas and regional Maratha houses; preserve their competing claims and changing alliances.
+- `ADD_MARATHA_EXPANSION_EVIDENCE` — Add a sourced map with dated layers and separate symbols for campaigns, tribute claims and direct administration. Show uncertain boundaries.
+- `RESEARCH_PLACEHOLDER_MARATHA_EXPANSION` — Find a checked transcription and translation of letter no. 71, along with dated records of revenue settlements and competing claims among the Peshwas and regional Maratha houses. See the separate Tarabai entry for the earlier regency and Shahu’s succession challenge.
 
-**Reading guidance:** Pune's surviving palace complex supplies a centre of power, not the limits of Maratha territory. A campaign route, a tribute claim and direct administration must have different symbols on any future map.
+**Reading guidance** The Pune photograph locates a seat of government. The portrait presents Baji Rao as a mounted warrior, while the letter records a decision during the 1739 campaigns. The lithograph shows Vasai decades after its capture.
 
-**Sources:** [Eighteenth-Century Political Formations](https://ncert.nic.in/textbook/pdf/gess108.pdf) · [Shaniwar Wada, Pune: image record and provenance](<https://commons.wikimedia.org/wiki/File:Shaniwar_wada_(pune).jpg>) · [Shaniwar Wada](https://www.incredibleindia.gov.in/en/maharashtra/pune/shaniwar-wada)
+**Sources** [NCERT, *Eighteenth-Century Political Formations*](https://ncert.nic.in/textbook/pdf/gess108.pdf) · [Stewart Gordon, *Baji Rao I’s northern expansion*](https://doi.org/10.1017/CHOL9780521268837.007) · [Gordon, *Conquest to administration*](https://doi.org/10.1017/CHOL9780521268837.008) · [Gordon, *The Slow Conquest*](https://doi.org/10.1017/S0026749X00013202) · [National Monuments Authority, Vasai heritage by-laws](https://www.nma.gov.in/showfile.php?lang=2&level=2&lid=2073&ls_id=1670&nma_type=0#page=11) · [Incredible India, Shaniwar Wada](https://www.incredibleindia.gov.in/en/maharashtra/pune/shaniwar-wada)
 
 <a id="jaipur-1727"></a>
 
@@ -1272,21 +1285,22 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `jaipur-1727`
 - Dates: 1727 CE
 - Region: Jaipur, Rajasthan
-- Date note: Calendar date or conventional political span. 1727 is the foundation date, not the completion date of every building. Later monuments must not be placed in the founding scene.
+- Date note: 1727 dates the foundation. The founder’s portrait dates to c. 1725, while the photograph and map show the city in 1907 and 1914. Hawa Mahal dates to 1799.
 
-### Available images
+### Gallery order
 
-- [Decorated portal in Jaipur City Palace](https://commons.wikimedia.org/wiki/File:Portal,_Pitam_Niwas_Chowk,_City_Palace,_Jaipur,_20191218_1000_9059.jpg) — `/assets/images/early-modern/researched/jaipur-palace.jpg`
-  - A detail of the surviving palace complex, which accumulated additions after Jaipur's foundation in 1727. Do not date this particular decoration to the founding year or treat it as a city-plan view. Modern photograph: 2019-12-18 10:00:01. Reproduced without further cropping.
-  - Credit: Jakub Hałun / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+1. **Decorated portal in Jaipur City Palace.** Existing 2019 photograph by Jakub Hałun. CC BY-SA 4.0. [Image record](https://commons.wikimedia.org/wiki/File:Portal,_Pitam_Niwas_Chowk,_City_Palace,_Jaipur,_20191218_1000_9059.jpg)
+2. **Jaipur street plan in Baedeker’s handbook, 1914.** The inset names quarters and shows the street grid and palace precinct. Public Domain Mark 1.0. [Image record](https://commons.wikimedia.org/wiki/File:Jaipur_1914.jpg) · [Baedeker map collection](https://maps.lib.utexas.edu/maps/historical/baedeker_indien_1914.html)
+3. **Johri Bazaar in a 1907 stereograph.** H. C. White Co., Library of Congress, LC-DIG-stereo-1s26886. Both views and the mount are preserved. Public-domain publication with no known restrictions according to the Library of Congress. [Catalogue and rights](https://www.loc.gov/pictures/collection/stereo/item/2020681628/)
+4. **Sawai Jai Singh II on horseback, c. 1725.** British Museum, 1941,0712,0.8. Public Domain Mark 1.0. [Image record](https://commons.wikimedia.org/wiki/File:1_Maharaja_Sawai_Jai_Singh_II_ca_1725_Jaipur._British_museum.jpg)
 
-### Still to add
+### Further evidence to add
 
-- `ADD_JAIPUR_1727_EVIDENCE`: Add a historical street-grid plan with survey date, legend and later additions identified; the palace detail does not show the founding city layout.
+- `ADD_JAIPUR_EARLY_PLAN` — Seek a rights-cleared eighteenth-century plan or surveyed drawing with a collection reference, date, scale and labelled streets. The 1914 map documents the inherited grid at a later date.
 
-**Reading guidance:** A decorated palace portal is a detail within a city that developed after its foundation. The street grid requires a plan or aerial view. Later monuments and surface colours should not be silently projected back to 1727.
+**Reading guidance** Compare the plan’s named quarters and broad streets with the activity visible in the stereograph. The modern portal photograph shows one detail of the palace complex. The portrait provides a contemporary representation of the founder.
 
-**Sources:** [Jaipur City, Rajasthan](https://whc.unesco.org/en/list/1605/) · [Decorated portal in Jaipur City Palace: image record and provenance](https://commons.wikimedia.org/wiki/File:Portal,_Pitam_Niwas_Chowk,_City_Palace,_Jaipur,_20191218_1000_9059.jpg)
+**Sources** [UNESCO, Jaipur City](https://whc.unesco.org/en/list/1605/) · [ICOMOS nomination evaluation](https://whc.unesco.org/document/176193) · [Funo, Yamamoto and Pant, *Space Formation of Jaipur City*](https://doi.org/10.3130/jaabe.1.261) · [Rajasthan Tourism, Hawa Mahal](https://www.tourism.rajasthan.gov.in/jaipur.html)
 
 <a id="jaipur-observatory"></a>
 
@@ -1295,22 +1309,30 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `jaipur-observatory`
 - Dates: 1734 CE
 - Region: Jaipur, Rajasthan
-- Date note: Calendar date or conventional political span. 1734 marks the reported completion, not the date of every instrument or later restoration. These were positional instruments, not telescopes.
+- Date note: Rajasthan Tourism gives 1734 as the completion date. ICOMOS places peak construction around 1734–35, with work continuing until 1738. Some graduated surfaces were replaced by marble during later restorations.
 
 ### Available images
 
 - [Masonry instruments at Jantar Mantar, Jaipur](https://commons.wikimedia.org/wiki/File:20191218_Jantar_Mantar,_Jaipur_0906_8983_DxO.jpg) — `/assets/images/early-modern/researched/jantar-mantar.jpg`
   - These fixed structures supported naked-eye astronomical observation. They are instruments, not merely monumental sculpture. A working explanation needs an identified instrument, orientation and scale; the photograph is not a measured drawing. Modern photograph: 2019-12-18 09:06:46. Reproduced without further cropping.
   - Credit: Jakub Hałun / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [Samrat Yantra: the curved time scale](https://commons.wikimedia.org/wiki/File:Samrat_yantra_hour_minute_time_scale_engraved_on_marble_stone_at_jantar_mantar_%2CJaipur_India.jpg) — `/assets/images/early-modern/researched/jaipur-observatory-samrat-scale.jpg`
+  - At Jaipur’s Samrat Yantra, the shadow cast by the sloping edge of the triangular wall moves over a curved scale marked in hours and minutes. The scale reads local apparent solar time. Photograph from 13 November 2017. Resized without cropping.
+  - Credit: Swapnil.Karambelkar / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Jai Prakash Yantra: a bowl that maps the sky](https://commons.wikimedia.org/wiki/File:Prakash_Yantra_Jantar_Mantar_Jaipur.jpg) — `/assets/images/early-modern/researched/jaipur-observatory-jai-prakash.jpg`
+  - One of the paired hemispherical bowls at Jaipur. A shadow cast by a small plate suspended at the centre falls on the marked bowl and gives the Sun’s position. The gaps let observers enter, and the companion bowl supplies the segments missing here. Photograph from 23 November 2022. Resized without cropping.
+  - Credit: Prof Ranga Sai / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Rama Yantra: measuring height and direction](https://commons.wikimedia.org/wiki/File:Ram_Yantra_from_inside.JPG) — `/assets/images/early-modern/researched/jaipur-observatory-rama-yantra.jpg`
+  - The interior of one of the Rama Yantra’s paired cylinders at Jaipur. The instrument uses a central post and scales on the floor and wall to measure a celestial object’s altitude above the horizon and its azimuth, or compass direction. Photograph from 29 March 2013. Reproduced from a resized copy without cropping.
+  - Credit: Arjuncm3 / Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
 ### Still to add
 
-- `ADD_JAIPUR_OBSERVATORY_EVIDENCE`: Add an instrument-labelled measured drawing with orientation, scale and a worked observation from an authoritative source, to complement the modern photograph.
-- `RESEARCH_PLACEHOLDER_JAIPUR_OBSERVATORY`: Add instrument-specific dates and a sourced worked observation before displaying numerical accuracy claims.
+- `ADD_JAIPUR_OBSERVATORY_WORKED_OBSERVATION` — Add a rights-cleared measured drawing of one identified Jaipur instrument with orientation and scale, plus a documented observation with inputs and a recorded reading.
 
-**Reading guidance:** Ask what each instrument measures and how its orientation makes that measurement possible. A photograph cannot supply the scale or observation time required for a worked example. Avoid calling every curved surface a sundial.
+**Reading guidance:** Follow the Samrat’s shadow across the time scale. Find the gaps and graduated segments in the Jai Prakash bowl. Compare those surfaces with the Rama Yantra’s cylindrical wall, which helps measure a celestial object’s direction and height.
 
-**Sources:** [The Jantar Mantar, Jaipur](https://whc.unesco.org/en/list/1338/) · [Jantar Mantar and its History](https://www.tourism.rajasthan.gov.in/jantar-mantar.html) · [Masonry instruments at Jantar Mantar, Jaipur: image record and provenance](https://commons.wikimedia.org/wiki/File:20191218_Jantar_Mantar,_Jaipur_0906_8983_DxO.jpg)
+**Sources** [UNESCO World Heritage listing](https://whc.unesco.org/en/list/1338/) · [Rajasthan Tourism](https://www.tourism.rajasthan.gov.in/jantar-mantar.html) · [ICOMOS evaluation, pp. 107–110](https://whc.unesco.org/document/152416) · Barry Perlus’s guides to the [Samrat Yantra](https://jantarmantar.org/learn/observatories/instruments/samrat/index.html), [Jai Prakash](https://jantarmantar.org/learn/observatories/instruments/jaiPrakash/index.html) and [Rama Yantra](https://jantarmantar.org/learn/observatories/instruments/rama/index.html)
 
 <a id="nadir-delhi"></a>
 
@@ -1319,17 +1341,27 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `nadir-delhi`
 - Dates: 1739 CE
 - Region: Karnal and Delhi
-- Date note: Calendar date or conventional political span. This entry concerns the invasion’s impact in India, not a general history of Iran. Unverified casualty and treasure totals are omitted.
+- Date note: The battle at Karnal took place in February, the Delhi massacre on 22 March, and Nadir Shah’s departure from Delhi in May. Casualty and plunder estimates vary by account.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+- [The Mughal Empire in James Fraser’s 1742 history](https://wellcomecollection.org/works/cmx5ss5u) — `/assets/images/early-modern/researched/nadir-delhi-fraser-map-1742.jpg`
+  - This foldout was published three years after the invasion in the second edition of James Fraser’s history. It locates Delhi and shows the wider geography of the Mughal Empire. Read it alongside the written itinerary to follow the march. Wellcome Collection, b30502214, scan 0018. Resized without cropping.
+  - Credit: Published in James Fraser’s The History of Nadir Shah (London, 1742) / Wellcome Collection. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Muzaffar Ali Khan, a Mughal governor killed at Karnal](https://www.metmuseum.org/art/collection/search/456966) — `/assets/images/early-modern/researched/nadir-delhi-muzaffar-ali-khan.jpg`
+  - This portrait of the governor of Ajmer is dated around 1730 and attributed to Rai Kalyan Das, also known as Chitarman II. The Met records that Muzaffar Ali Khan served Muhammad Shah and was killed at Karnal in 1739. The portrait predates the battle. The Met, 2009.317. Reproduced without cropping.
+  - Credit: Attributed to Rai Kalyan Das (Chitarman II) / The Metropolitan Museum of Art, Purchase, Friends of Islamic Art Gifts, 2009. [Public Domain / The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Nadir Shah in an Indian album portrait](https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F1907.256/) — `/assets/images/early-modern/researched/nadir-delhi-nadir-shah-freer.jpg`
+  - The Smithsonian dates this painting made in India to the mid-eighteenth century. The album leaf shows how an Indian artist represented Nadir Shah around the period of the invasion. Its catalogue date is too broad to assign the portrait to a specific encounter in 1739. Freer Gallery of Art, F1907.256. Reproduced without cropping.
+  - Credit: Unidentified artist / Smithsonian National Museum of Asian Art, Freer Gallery of Art, gift of Charles Lang Freer. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 ### Still to add
 
-- `ADD_NADIR_DELHI_EVIDENCE`: Add a dated account or map of the invasion route with provenance; label later battle paintings as retrospective.
+- `ADD_NADIR_DELHI_ROUTE_MAP` — Add a rights-cleared route map that cites its itineraries and labels any disputed stops or dates. The 1742 foldout provides geographic context.
 
-**Reading guidance:** Contemporary testimony and later retellings should be distinguished when discussing the invasion and violence. Unsupported casualty totals and treasure valuations are not converted into charts. A route map still needs a dated source.
+**Reading guidance:** Locate Delhi on the 1742 foldout and follow the march through the written accounts. Use the portrait of Muzaffar Ali Khan to identify one person who died at Karnal. Read Mukhlis for an Indian account of the occupation and the violence in Delhi.
 
-**Sources:** [India: relations in the Afsharid and Zand periods](https://www.iranicaonline.org/articles/india-vii-relations-the-afsharid-and-zand-periods/)
+**Sources** [Encyclopaedia Iranica on the 1739 campaign](https://www.iranicaonline.org/articles/india-vii-relations-the-afsharid-and-zand-periods/) · [Ernest Tucker’s comparison of accounts](https://www.cambridge.org/core/journals/iranian-studies/article/abs/1739-history-self-and-other-in-afsharid-iran-and-mughal-india/477FF0A13F36639475034C9873636A09) · [Anand Ram Mukhlis’s Tazkira, translated extracts](https://archive.org/details/in.ernet.dli.2015.22817/page/n114/mode/1up) · [Fraser’s 1742 history](https://wellcomecollection.org/works/cmx5ss5u)
 
 <a id="colachel-1741"></a>
 
@@ -1338,21 +1370,30 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `colachel-1741`
 - Dates: 1741 CE
 - Region: Colachel, present-day Tamil Nadu; southern Travancore
-- Date note: Calendar date or conventional political span. This was a specific regional victory, not the expulsion of all European traders from India. The present state boundary is a modern orientation label.
+- Date note: Mark de Lannoy places the VOC garrison’s surrender in August 1741. Accounts differ on the exact date. The later agreement at Mavelikkara dates to 1753.
 
 ### Available images
 
 - [Courtyard at Padmanabhapuram Palace](https://commons.wikimedia.org/wiki/File:Homappura_Padmanabhapuram_Palace_Mar24_A7C_10133.jpg) — `/assets/images/early-modern/researched/padmanabhapuram.jpg`
   - The former Travancore capital provides a courtly context for Marthanda Varma's reign. The palace has multiple building phases; this is neither the battlefield at Colachel nor a depiction of the Dutch surrender. Modern photograph: 2024-03-24 11:26:53. Reproduced without further cropping.
   - Credit: Timothy A. Gonsalves / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [Colachel Victory Pillar](https://commons.wikimedia.org/wiki/File:Victory_Pillar_Colachal.jpg) — `/assets/images/early-modern/researched/colachel-victory-pillar.jpg`
+  - The pillar commemorates Travancore’s victory at Colachel in 1741. Its modern surroundings show how the battle is remembered in the town today. Photograph from 1 June 2018. Resized without cropping.
+  - Credit: SAJEEVJINO / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [The Malabar coast from Surat to Cape Comorin](https://commons.wikimedia.org/wiki/File:AMH-5606-NA_Map_of_the_coast_of_Malabar,_from_Suratte_to_Cape_Comorin.jpg) — `/assets/images/early-modern/researched/colachel-malabar-coast-chart.jpg`
+  - This Dutch chart, made between 1650 and 1700, follows India’s western coast from Surat to Cape Comorin, now Kanniyakumari. It shows the maritime setting in which the VOC operated before the Colachel campaign. The chart predates the siege. Atlas of Mutual Heritage image 5606. Reproduced without cropping.
+  - Credit: Unidentified mapmaker / Nationaal Archief, via Atlas of Mutual Heritage and Wikimedia Commons. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [De Lannoy’s tomb at Udayagiri Fort](https://commons.wikimedia.org/wiki/File:Udayagiri_Fort_De_Lennoy_tomb-Kanyakumari-Tamil_Nadu-IMG_0494.jpg) — `/assets/images/early-modern/researched/colachel-de-lannoy-tomb.jpg`
+  - Eustachius de Lannoy served Travancore after leaving the VOC. He later commanded Udayagiri Fort, where he and members of his family were buried in the chapel. The graves document his later connection to Travancore. Photograph from 27 August 2014. Resized without cropping.
+  - Credit: Adsamarnalkar / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ### Still to add
 
-- `ADD_COLACHEL_1741_EVIDENCE`: Add a sourced coastal battle-location map or documented Colachel memorial photograph; the palace view supplies Travancore context only.
+- `ADD_COLACHEL_1741_SIEGE_PLAN` — Add a rights-cleared archival plan or a sourced reconstruction locating the garrison, the landing area and any documented siege positions. State the uncertainty around particular locations.
 
-**Reading guidance:** The palace view explains Travancore's court setting, not the coastal battle. A future map should locate Colachel and identify the relevant campaign chronology. Do not depict the Dutch defeat as the end of all European activity in India.
+**Reading guidance:** Follow the chart to Cape Comorin for coastal context. Use the victory pillar to discuss remembrance and De Lannoy’s tomb to discuss military service after the conflict. The written accounts establish the siege sequence and explain how Travancore and the VOC continued to negotiate.
 
-**Sources:** [City History](https://tmc.lsgkerala.gov.in/en/city-history-0) · [Courtyard at Padmanabhapuram Palace: image record and provenance](https://commons.wikimedia.org/wiki/File:Homappura_Padmanabhapuram_Palace_Mar24_A7C_10133.jpg) · [Padmanabhapuram Palace](https://kanniyakumari.nic.in/tspot_pp/)
+**Sources** [Thiruvananthapuram city history](https://tmc.lsgkerala.gov.in/en/city-history-0) · [Mark de Lannoy on the siege and VOC records](https://www.kaowarsom.be/documents/PUBLICATIONS/SHIPPING_FACTORIES_COLONIZATION.pdf#page=151) · [P. C. Alexander on the 1753 agreement](https://ignca.gov.in/Asi_data/2082.pdf#page=71) · [Kanniyakumari District on Udayagiri Fort](https://kanniyakumari.nic.in/udayagiri-fort/) · [Padmanabhapuram Palace](https://kanniyakumari.nic.in/tspot_pp/)
 
 <a id="plassey-1757"></a>
 
@@ -1360,22 +1401,31 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 
 - ID: `plassey-1757`
 - Dates: 1757 CE
-- Region: Palashi (Plassey), Bengal
-- Date note: Calendar date or conventional political span. 1757 did not establish Company rule over all India or complete Bengal’s administrative takeover.
+- Region: Palashi (Plassey), on the Bhagirathi River, present-day West Bengal
+- Date note: The battle took place on 23 June 1757. Mir Jafar became nawab afterward. The Company’s acquisition of revenue rights followed in 1765.
 
 ### Available images
 
 - [Memorial near the Plassey battlefield](https://commons.wikimedia.org/wiki/File:The_Monument_of_Battle_of_Plassey_03.jpg) — `/assets/images/early-modern/researched/plassey-memorial.jpg`
   - A later commemorative monument photographed in 2019. A memorial marks how a battle is remembered; it is not a contemporary battle plan or evidence for troop numbers and casualties. Photograph: 2019-01-17 09:51:05. Reproduced without further cropping.
   - Credit: Indrajit Das / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [Plassey battlefield plan, published around 1760](https://commons.wikimedia.org/wiki/File:Plassey1757max.jpg) — `/assets/images/early-modern/researched/plassey-london-magazine-plan.jpg`
+  - A hand-coloured plan published in the London Magazine around 1760. It places the formations beside the river and explains them in a keyed legend. The plan shows how a British publication presented the battle after the event. Reproduced without cropping.
+  - Credit: Unidentified engraver / London Magazine, via Wikimedia Commons. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Mir Jafar’s 1757 agreement with the Company](https://upload.wikimedia.org/wikipedia/commons/b/b3/A_collection_of_treaties_and_engagements_with_the_native_princes_and_states_of_Asia_%28IA_collectionoftrea01beng%29.pdf#page=35) — `/assets/images/early-modern/researched/plassey-mir-jafar-treaty.jpg`
+  - An 1812 English printing of clauses from Mir Jafar’s 1757 agreement. Articles on French trading posts, compensation for Calcutta losses and Company jurisdiction south of Calcutta show what the bargain promised. The page records the terms in a later publication. Rendered from the complete scan of printed page 7, PDF page 35.
+  - Credit: E. Cox and Son, printers to the East India Company, London, 1812 / Duke University Libraries, digitized by Internet Archive. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Hayman imagines Clive meeting Mir Jafar](https://commons.wikimedia.org/wiki/File:Lord_Clive_meeting_with_Mir_Jafar_after_the_Battle_of_Plassey.jpg) — `/assets/images/early-modern/researched/plassey-hayman-clive-mir-jafar.jpg`
+  - Francis Hayman painted this design around 1760 for a larger work that imagined the aftermath of Plassey. The National Portrait Gallery identifies Clive, Mir Jafar and Mir Jafar’s son Mir Miran. Hayman had never visited India. National Portrait Gallery, NPG 5263.
+  - Credit: Francis Hayman / National Portrait Gallery, London, via Wikimedia Commons. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
 
 ### Still to add
 
-- `ADD_PLASSEY_1757_EVIDENCE`: Add a sourced battle plan or contemporary document; avoid unsupported troop and casualty diagrams.
+- `ADD_PLASSEY_1757_TREATY_MANUSCRIPT` — Add a rights-cleared facsimile of an authenticated 1757 treaty manuscript, with its archive reference, text and translation. The gallery includes the later printed English version.
 
-**Reading guidance:** The memorial makes later remembrance visible. The battle's political arrangements and commercial consequences need documents, not inferences from the monument. Troop counts and casualty figures require explicit sources before visual comparison.
+**Reading guidance:** Find the river and troop formations on the London Magazine plan. Compare articles IV and IX of the printed agreement to see what Mir Jafar promised about compensation and land. Use the painting and memorial to discuss how the battle was represented afterward.
 
-**Sources:** [From Trade to Territory](https://ncert.nic.in/textbook/pdf/hess202.pdf) · [Memorial near the Plassey battlefield: image record and provenance](https://commons.wikimedia.org/wiki/File:The_Monument_of_Battle_of_Plassey_03.jpg)
+**Sources** [NCERT, From Trade to Territory](https://ncert.nic.in/textbook/pdf/hess202.pdf) · [Banglapedia, Palashi, The Battle of](https://en.banglapedia.org/index.php?title=Palashi,_The_Battle_of) · [Treaty with Jaffier Ally Khan, 1757, printed p. 7](https://upload.wikimedia.org/wikipedia/commons/b/b3/A_collection_of_treaties_and_engagements_with_the_native_princes_and_states_of_Asia_%28IA_collectionoftrea01beng%29.pdf#page=35) · [National Portrait Gallery, NPG 5263](https://www.npg.org.uk/collections/search/portrait/mw01347)
 
 <a id="panipat-1761"></a>
 
@@ -1384,17 +1434,27 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `panipat-1761`
 - Dates: 1761 CE
 - Region: Panipat, Haryana
-- Date note: Calendar date or conventional political span. The battle did not itself transfer India to British rule. Avoid treating later Company expansion as an inevitable immediate result.
+- Date note: Panipat District dates the battle to 14 January 1761. The campaign and encampments began in 1760. Estimates of deaths differ across accounts.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+- [Third Panipat in a Faizabad-style drawing](https://commons.wikimedia.org/wiki/File:The_Third_battle_of_Panipat_13_January_1761.jpg) — `/assets/images/early-modern/researched/panipat-1761-faizabad-drawing.jpg`
+  - An unidentified artist drew the battle around 1770. Persian labels identify principal figures, and arcs of artillery frame the scene. The drawing presents a later interpretation of the battle. The source filename gives 13 January. Panipat District dates the battle to 14 January 1761. Re-encoded without cropping.
+  - Credit: Unidentified Faizabad-style artist / British Library, via Wikimedia Commons. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Kashi Raj Pandit on the Maratha camp’s shortages](https://archive.org/details/india.history.resource.88835/page/n47/mode/1up) — `/assets/images/early-modern/researched/panipat-1761-kashi-raj-p30.jpg`
+  - Kashi Raj Pandit wrote from the perspective of Shuja ud-Daula’s camp. This page describes shortages and Sadashivrao Bhau’s decision to bring his army out to fight. It is from the 1926 edition of James Brown’s English translation of the Persian account, printed page 30. Rendered from the full page with the digitizer’s watermark retained.
+  - Credit: Kashi Raj Pandit, translated by James Brown and edited by H. G. Rawlinson / Oxford University Press, 1926; National Library of India scan via Internet Archive. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Kala Amb: a memorial to Third Panipat](https://commons.wikimedia.org/wiki/File:Kala_Amb_Obelisk.JPG) — `/assets/images/early-modern/researched/panipat-1761-kala-amb-obelisk.jpg`
+  - The memorial in Kala Amb Park, near Panipat, marks the place where local tradition says Sadashivrao Bhau fell. The photograph documents how the battle is remembered at the site. Photographed 18 December 2009. Resized without cropping.
+  - Credit: Ramesh lalwani / Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
 ### Still to add
 
-- `ADD_PANIPAT_1761_EVIDENCE`: Add a verified campaign map and distinguish documented movements from later reconstructions.
+- `ADD_PANIPAT_1761_CAMPAIGN_MAP` — Add a rights-cleared map that cites the movements through Delhi, Kunjpura and the Yamuna crossings, and marks uncertain camp sites and supply routes.
 
-**Reading guidance:** A map should distinguish the approach campaign, supply routes and battlefield positions. Later memorials or heroic paintings cannot independently verify deployment details. The outcome should not be equated with an immediate end to Maratha power.
+**Reading guidance:** Read Kashi Raj Pandit’s account of shortages before the battle. Compare his perspective from Shuja ud-Daula’s camp with the later artist’s rendering and the local tradition remembered at Kala Amb. Use Gordon’s account to follow how Maratha power recovered.
 
-**Sources:** [History: the battles of Panipat](https://panipat.gov.in/history/)
+**Sources** [Panipat District on the third battle](https://panipat.gov.in/third-battle/) · [Kashi Raj Pandit’s account, printed p. 30](https://archive.org/details/india.history.resource.88835/page/n47/mode/1up) · [Indus Maps campaign itinerary](https://indusmaps.org/journeys/ahmad-shah-durrani-and-panipat/) · [Stewart Gordon on Maratha recovery](https://www.cambridge.org/core/books/abs/marathas-16001818/centripetal-forces-17601803/03E6720C34850790B20DE4B05C034591) · [Panipat District on Kala Amb Park](https://panipat.gov.in/tourist-place/the-kala-amb-park/)
 
 <a id="buxar-1764"></a>
 
@@ -1403,17 +1463,30 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `buxar-1764`
 - Dates: 1764 CE
 - Region: Buxar, Bihar
-- Date note: Calendar date or conventional political span. The battle occurred in 1764; the Diwani grant followed in 1765.
+- Date note: Banglapedia’s Mir Qasim entry gives 22 October 1764. Its Colonial Period entry and the British Library catalogue give 23 October. The peace treaty between Awadh, Bengal and the Company was signed on 16 August 1765.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+- [Buxar and Chausa on a 1910 map](https://commons.wikimedia.org/wiki/File:Map_of_Buxar_and_its_Battle.jpg) — `/assets/images/early-modern/researched/buxar-1764-de-cosson-map.jpg`
+  - A. F. C. de Cosson marks the site of the 1764 Battle of Buxar and the separate 1539 Battle of Chausa. The map was published in 1910 and includes roads and railway infrastructure from the later landscape. Reproduced without cropping.
+  - Credit: A. F. C. de Cosson / Bengal: Past and Present, vol. 6, via Wikimedia Commons. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Shuja ud-Daulah, nawab of Awadh](https://commons.wikimedia.org/wiki/File:Tilly_Kettle_-_Shuja-ud-daula,_Nawab_of_Oudh_-_Google_Art_Project.jpg) — `/assets/images/early-modern/researched/buxar-1764-shuja-ud-daulah-kettle.jpg`
+  - Tilly Kettle painted the nawab of Awadh in 1772, eight years after Buxar. Shuja ud-Daulah led the coalition’s military effort and made peace with the Company in 1765. Yale Center for British Art, B1976.7.48. Resized without cropping.
+  - Credit: Tilly Kettle / Yale Center for British Art, Paul Mellon Collection, via Wikimedia Commons. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Hector Munro and an unidentified attendant](https://commons.wikimedia.org/wiki/File:Sir_Hector_Munro_by_David_Martin.jpg) — `/assets/images/early-modern/researched/buxar-1764-hector-munro-martin.jpg`
+  - David Martin painted the Company commander in Britain in 1785. The cannon bears a faint inscription recalling his victories at Buxar and Pondicherry. The National Portrait Gallery gives Caesar as a possible name for the attendant. National Portrait Gallery, NPG 1433. Resized without cropping.
+  - Credit: David Martin / National Portrait Gallery, London, via Wikimedia Commons. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Peace at Allahabad, 16 August 1765](https://upload.wikimedia.org/wikipedia/commons/b/b3/A_collection_of_treaties_and_engagements_with_the_native_princes_and_states_of_Asia_%28IA_collectionoftrea01beng%29.pdf#page=78) — `/assets/images/early-modern/researched/buxar-1764-allahabad-treaty-p50.jpg`
+  - The opening page of the peace treaty between Shuja ud-Daulah of Awadh, Najm ud-Daulah of Bengal and the East India Company. The first article sets out the peace terms. This is the 1812 printing, printed page 50. The Diwani grant was a separate instrument. Rendered from the complete scanned page.
+  - Credit: E. Cox and Son, printers to the East India Company, London, 1812 / Duke University Libraries, digitized by Internet Archive. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
 
 ### Still to add
 
-- `ADD_BUXAR_1764_EVIDENCE`: Add a sourced battle-location map or treaty-related document with archive reference and translation.
+- `ADD_BUXAR_1764_CHAMPION_PLAN` — Add a rights-cleared scan of the contemporary plan catalogued as British Library IOR/H/198, p. 97, or of C. E. A. W. Oldham’s 1926 reproduction. Include the legend and identify which edition was used.
 
-**Reading guidance:** The battle and the subsequent negotiations are distinct stages. A treaty image must identify the document, parties and date rather than use a generic seal. Keep the 1765 Diwani grant in its own entry.
+**Reading guidance:** Use de Cosson’s map to locate Buxar beside the Ganges. Read the portraits as later representations of two opposing commanders. The first page of the Allahabad treaty identifies the parties and the date of the peace agreement.
 
-**Sources:** [From Trade to Territory](https://ncert.nic.in/textbook/pdf/hess202.pdf) · [Struggle for Supremacy: Expansion and Consolidation of Colonial Rule](https://ide.rgu.ac.in/docs/UG_HisIII.pdf)
+**Sources** [Banglapedia, Mir Qasim](https://en.banglapedia.org/index.php?title=Mir_Qasim) · [Banglapedia, Colonial Period](https://en.banglapedia.org/index.php?title=Colonial_Period) · [British Library, Champion papers](https://searcharchives.bl.uk/catalog/040-000004238) · [Allahabad treaty, printed p. 50](https://upload.wikimedia.org/wikipedia/commons/b/b3/A_collection_of_treaties_and_engagements_with_the_native_princes_and_states_of_Asia_%28IA_collectionoftrea01beng%29.pdf#page=78) · [Yale’s portrait of Shuja ud-Daulah](https://artsandculture.google.com/asset/shuja-ud-daula-nawab-of-oudh-0003/TwFQgZBmH5oigw) · [National Portrait Gallery, NPG 1433](https://www.npg.org.uk/collections/search/portrait/mw04577/Sir-Hector-Munro-and-an-unknown-man-servant-possibly-named-Caesar) · [NCERT, From Trade to Territory](https://ncert.nic.in/textbook/pdf/hess202.pdf) · [Rajiv Gandhi University course material](https://ide.rgu.ac.in/docs/UG_HisIII.pdf)
 
 <a id="diwani-1765"></a>
 
@@ -1422,19 +1495,27 @@ Additional reading covers the campaign, the development of Old Goa, the mint and
 - ID: `diwani-1765`
 - Dates: 1765 CE
 - Region: Bengal, Bihar and Orissa (historical revenue designation)
-- Date note: Calendar date or conventional political span. The historical revenue designation is not a modern state map or proof of uniform control. Mughal and regional institutions continued after 1765.
+- Date note: Shah Alam II’s grant dates to 12 August 1765. The Company initially administered revenues through Indian deputies and took direct charge in 1772. The named provinces are historical revenue designations.
 
 ### Available images
 
 - [The Diwani grant, imagined by Benjamin West c. 1818](https://commons.wikimedia.org/wiki/File:Shah_%27Alam_conveying_the_grant_of_the_Diwani_to_Lord_Clive.jpg) — `/assets/images/early-modern/researched/diwani-west.jpg`
   - British Library Foster 29, a later version commissioned around 1818 of West's earlier painting. It represents the 1765 grant from a subsequent British imperial perspective. It is not an eyewitness image or a facsimile of the grant itself. Reproduced without further cropping.
   - Credit: Benjamin West / Wikimedia Commons. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+- [The Bengal Diwani grant in English translation](https://upload.wikimedia.org/wikipedia/commons/b/b3/A_collection_of_treaties_and_engagements_with_the_native_princes_and_states_of_Asia_%28IA_collectionoftrea01beng%29.pdf#page=73) — `/assets/images/early-modern/researched/diwani-1765-bengal-farman-p45.jpg`
+  - The 1812 treaty collection prints an English translation of Shah Alam II’s Bengal farman of 12 August 1765. It grants the office of diwan to the Company. The companion grants for Bihar and Orissa follow on pages 46–48. Rendered from the full scan of printed page 45.
+  - Credit: Shah Alam II, decree; E. Cox and Son, London, 1812 / Duke University Libraries, digitized by Internet Archive. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Shah Alam II in a Mughal court portrait](https://commons.wikimedia.org/wiki/File:Khairullah,_Emperor_Shah_Alam_II_on_the_Peacock_Throne,_1801_LACMA.jpg) — `/assets/images/early-modern/researched/diwani-1765-shah-alam-khairullah.jpg`
+  - Khairullah Musawir painted the emperor in Delhi in 1801. The Mughal court portrait shows how Shah Alam II was represented decades after the grant. It offers a courtly perspective alongside Benjamin West’s later British commission. LACMA, M.77.78. Re-encoded from a resized copy without cropping.
+  - Credit: Khairullah Musawir / Los Angeles County Museum of Art, Indian Art Special Purpose Fund, via Wikimedia Commons. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
+- [Rennell’s map of the Ganges and Bengal, 1786](https://commons.wikimedia.org/wiki/File:1786_-_A_map_of_Bengal,_Bahar,_Oude_%26_Allahabad_-_James_Rennell_-_William_Faden.jpg) — `/assets/images/early-modern/researched/diwani-1765-rennell-bengal-map-1786.jpg`
+  - James Rennell’s map, published by William Faden in 1786, traces the Ganges through Bengal and Bihar and includes Awadh and Allahabad. It shows how a former Company surveyor represented the region two decades after the grant. Its colours and labels reflect late-eighteenth-century cartography. Resized without cropping.
+  - Credit: James Rennell, cartographer; William Faden, publisher / David Rumsey Map Collection, via Wikimedia Commons. [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/).
 
 ### Still to add
 
-- `ADD_DIWANI_1765_EVIDENCE`: Add a rights-cleared facsimile of the Diwani farman with archive reference, exact date, original text and translation; the supplied c. 1818 painting is a later representation.
-- `RESEARCH_PLACEHOLDER_DIWANI_1765`: Continue in the Colonial Era chapter with revenue administration, the Bengal famine, resistance and changing land settlements, using separately verified records.
+- `ADD_DIWANI_1765_PERSIAN_FARMAN` — Add a rights-cleared facsimile of an authenticated Persian farman, with its own archival reference, transcription and translation. The National Archives catalogue identifies an English copy. The gallery uses the 1812 printed English version.
 
-**Reading guidance:** The painting was made around 1818, decades after the grant, and reflects subsequent imperial commemoration. Compare it with the National Archives reference to the dated grant. A staged painted handover is not the original legal document.
+**Reading guidance:** Find the date and the office of diwan in the English printing. Compare the two court images and use Rennell’s map to locate the region. Continue into the Colonial Era chapter for later changes to revenue administration, land settlements and resistance.
 
-**Sources:** [Ruling the Countryside](https://ncert.nic.in/textbook/pdf/hess203.pdf) · [The Diwani grant, imagined by Benjamin West c. 1818: image record and provenance](https://commons.wikimedia.org/wiki/File:Shah_%27Alam_conveying_the_grant_of_the_Diwani_to_Lord_Clive.jpg) · [Foster 29: West's later representation of the Diwani grant](https://searcharchives.bl.uk/catalog/032-003264600) · [Our Heritage: English copy of the farman of 12 August 1765](https://nationalarchives.nic.in/sites/default/files/2026-01/34.%20Our%20Heritage.pdf)
+**Sources** [NCERT, Ruling the Countryside](https://ncert.nic.in/textbook/pdf/hess203.pdf) · [Banglapedia, Diwani](https://en.banglapedia.org/index.php?title=Diwani) · [Sonal Singh, Social Scientist](https://socialscientistindia.org/micro-history-lost-in-a-global-narrative-revisiting-the-grant-of-the-diwani-to-the-english-east-india-company/) · [National Archives of India, Home Public Consultations, 9 September 1765, No. 2](https://nationalarchives.nic.in/sites/default/files/2026-01/34.%20Our%20Heritage.pdf#page=5) · [Farmans Nos. XVII–XIX, printed pp. 45–48](https://upload.wikimedia.org/wikipedia/commons/b/b3/A_collection_of_treaties_and_engagements_with_the_native_princes_and_states_of_Asia_%28IA_collectionoftrea01beng%29.pdf#page=73) · [British Library, Foster 29](https://searcharchives.bl.uk/catalog/032-003264600) · [LACMA, M.77.78](https://collections.lacma.org/object/30881)
