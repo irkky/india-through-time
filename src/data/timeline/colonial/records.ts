@@ -18,76 +18,6 @@ type Row = [
 ];
 const rows: Row[] = [
   [
-    "colonial-education-1835",
-    1835,
-    null,
-    "English education and the politics of knowledge",
-    "British India",
-    "Education",
-    "education",
-    "The 1835 education policy prioritised English learning in government-supported education.",
-    "Orientalist and Anglicist officials disputed which knowledge should receive support.",
-    "Language and curricula became instruments of administration and social mobility.",
-    "Official policy did not describe every indigenous school or every student's experience.",
-    "A dated schoolbook or policy extract alongside an Indian educational response.",
-  ],
-  [
-    "colonial-girls-education",
-    1848,
-    null,
-    "Girls' education: the Phules' work in Pune",
-    "Pune, Maharashtra",
-    "Education",
-    "reform",
-    "Jyotirao and Savitribai Phule opened a school for girls in Pune in 1848.",
-    "Gender and caste restrictions limited access to learning.",
-    "Schooling became a practical challenge to entrenched social exclusion.",
-    "This entry does not claim that girls' education began everywhere with one school.",
-    "A verified school record or credited photograph of the associated historic site.",
-  ],
-  [
-    "colonial-punjab-1849",
-    1848,
-    1849,
-    "Anglo-Sikh war and the annexation of Punjab",
-    "Punjab",
-    "States",
-    "punjab",
-    "The second Anglo-Sikh war ended with British annexation of Punjab in 1849.",
-    "Conflict followed the unstable settlement after the first war.",
-    "The Sikh kingdom lost sovereignty and Punjab entered Company administration.",
-    "Military museum accounts should be compared with Punjabi sources and civilian histories.",
-    "A dated treaty, Punjab map or Sikh object with documented provenance.",
-  ],
-  [
-    "colonial-railway-1853",
-    1853,
-    null,
-    "Bombay to Thane: passenger rail begins",
-    "Mumbai and Thane",
-    "Technology",
-    "railway",
-    "A passenger railway opened between Bori Bunder and Thane on 16 April 1853.",
-    "Railways connected growing port cities and their hinterlands.",
-    "The network reshaped travel and the movement of goods.",
-    "This milestone concerns passenger service, not every earlier industrial rail experiment.",
-    "An authenticated early railway image or ticket; distinguish it from later station buildings.",
-  ],
-  [
-    "colonial-wood-despatch",
-    1854,
-    null,
-    "Wood's Despatch: an educational framework",
-    "British India",
-    "Education",
-    "education",
-    "Wood's Despatch of 1854 proposed a broader administrative framework for education.",
-    "Officials linked education to government, commerce and the formation of subjects.",
-    "The policy encouraged education departments, teacher training and university development.",
-    "Implementation and access varied; policy intentions are not enrolment statistics.",
-    "A facsimile of the Despatch or dated university and teacher-training records.",
-  ],
-  [
     "colonial-santhal-hul",
     1855,
     1856,
@@ -640,8 +570,148 @@ const satiProhibition: ColonialRecord = {
   related: ["colonial-widow-remarriage", "colonial-girls-education"],
 };
 
+const englishEducation: ColonialRecord = {
+  id: "colonial-education-1835",
+  start: 1835,
+  exact: true,
+  title: "English education and the politics of knowledge",
+  region: "British India",
+  theme: "Education",
+  civilization: "India under colonial rule",
+  people: ["Thomas Babington Macaulay", "William Bentinck", "Rammohun Roy", "William Adam"],
+  diagram: "oral",
+  description:
+    "On 2 February 1835, Thomas Babington Macaulay argued for using Company education funds to teach European literature and science through English. On 7 March, Governor-General William Bentinck in Council issued a resolution that gave English education priority in public spending.",
+  background:
+    "Officials debated whether education funds should support institutions teaching Sanskrit and Arabic or be redirected to English education. Indian thinkers also shaped the debate. In 1823, Rammohun Roy wrote to Lord Amherst urging investment in mathematics, natural philosophy, chemistry and anatomy.",
+  consequence:
+    "The resolution redirected patronage while continuing stipends for existing professors and students at institutions supervised by the Committee of Public Instruction. It ended new student stipends at those institutions. Bengali and other forms of local instruction continued, as William Adam’s survey documents.",
+  evidence:
+    "Read the Minute for Macaulay’s rationale, then the resolution for the funding decision and its exceptions. Compare Roy’s proposed curriculum with Adam’s account of families pooling fees and providing space for a Bengali school at Dharail.",
+  significance:
+    "The resolution made language and curriculum part of how the colonial state distributed educational opportunity. Roy’s appeal and the Dharail school show how Indians pursued education through public advocacy and local support.",
+  limits:
+    "The Minute states Macaulay’s position. The resolution concerns government patronage, with provisions for existing institutions. Adam’s account describes one school and its supporters within a survey of Nattore, so it offers a local case.",
+  scope: "1835 dates the Minute and Bentinck’s resolution. Roy’s letter dates to 1823, and Adam’s Dharail account appeared in his second report, printed in 1836.",
+  sources: ["educationMinute", "educationResolution", "educationRoy", "educationAdam", "educationDebates", "education"],
+  locator: "Macaulay’s Minute, 2 February 1835. Bentinck’s resolution, 7 March 1835, Sharp document 32. Roy, English Works, vol. II, p. 327. Adam’s second report, 1868 collection, p. 95.",
+  related: ["colonial-sati-1829", "colonial-girls-education"],
+};
+
+const girlsEducation: ColonialRecord = {
+  id: "colonial-girls-education",
+  start: 1848,
+  exact: true,
+  title: "Girls' education: the Phules' work in Pune",
+  region: "Pune, Maharashtra",
+  theme: "Education",
+  civilization: "India under colonial rule",
+  people: ["Savitribai Phule", "Jyotirao Phule", "Mukta Salve"],
+  diagram: "oral",
+  description:
+    "Savitribai and Jyotirao Phule began a school for girls in Pune in 1848. Bhide Wada is associated with that early work. After an interruption, their girls’ school work resumed in 1851, with Savitribai teaching and serving as headmistress in the expanding initiative.",
+  background:
+    "Gender and caste restricted access to schooling. Missionaries and other educators had already opened girls’ schools in western India. The Phules’ programme challenged caste exclusion as well as restrictions on girls’ education.",
+  consequence:
+    "In 1852 the Phules and their associates pursued a related school initiative for children from the Mahar and Mang communities. In 1855, their pupil Mukta Salve published a Marathi essay describing caste discrimination and the barriers to learning that her communities faced.",
+  evidence:
+    "Read Salve’s essay for a pupil’s account of caste and access to learning. Compare it with page 24 of the Education Commission report, which identifies Jyotirao in connection with the 1851 school.",
+  significance:
+    "The schools challenged entrenched social exclusion through access to learning. Salve’s essay shows how a pupil could use literacy to make her own arguments about caste in print.",
+  limits:
+    "The 1883 report looks back on the 1851 school and gives little detail about teachers or pupils. Salve’s essay offers one pupil’s perspective. The Bhide Wada photograph documents the site in 2021.",
+  scope: "1848 dates the start of the Phules’ girls’ school work in Pune. The girls’ schools resumed in 1851, Salve’s essay appeared in 1855, and the commission report was printed in 1883.",
+  sources: ["phule", "phuleLecture", "phuleSchoolHistory", "phuleBhideWada", "phuleSalve", "phuleCommission"],
+  locator: "Hari Narake, ‘Dnyanjyoti Savitribai Phule’, pp. 12–13. Gyanodaya, 15 February and 1 March 1855. Report of the Indian Education Commission, 1883, p. 24, section 29.",
+  related: ["colonial-education-1835", "colonial-widow-remarriage"],
+};
+
+const punjabAnnexation: ColonialRecord = {
+  id: "colonial-punjab-1849",
+  start: 1848,
+  end: 1849,
+  exact: true,
+  title: "Anglo-Sikh war and the annexation of Punjab",
+  region: "Punjab",
+  theme: "States",
+  civilization: "India under colonial rule",
+  people: ["Duleep Singh", "Maharani Jind Kaur", "Diwan Mulraj", "Sher Singh Attariwala", "Lord Dalhousie"],
+  diagram: "network",
+  description:
+    "A revolt at Multan in 1848 widened into the Second Anglo-Sikh War. The battle at Chillianwala on 13 January 1849 was inconclusive and costly. Company forces won a decisive victory at Gujrat on 21 February. The East India Company annexed Punjab on 29 March 1849.",
+  background:
+    "After the First Anglo-Sikh War, the 1846 settlements expanded British control over the Lahore court while the young Duleep Singh remained maharaja. The removal of his mother, Maharani Jind Kaur, from power deepened tensions. In April 1848 the killing of two British officers in Multan precipitated an uprising associated with Diwan Mulraj.",
+  consequence:
+    "The terms required Duleep Singh to give up sovereignty on behalf of himself and his successors. They provided for the confiscation of Lahore state property, the surrender of the Koh-i-Noor to Queen Victoria, and a pension. Company administration replaced the Lahore kingdom’s government.",
+  evidence:
+    "Use William Allen’s 1849 map to locate the campaign region. Compare the lithograph’s view of Chillianwala with the written terms from Lahore, especially the clauses on sovereignty and state property.",
+  significance:
+    "Annexation ended the sovereignty of the Lahore kingdom and extended direct Company rule across Punjab. The terms show how the Company used a military victory to transfer political authority and control over state property.",
+  limits:
+    "The lithograph follows a British officer’s sketch and focuses on one regiment’s charge. The printed terms give the official clauses, while the map represents nineteenth-century geography and political boundaries. Punjabi and civilian accounts are needed to understand how the war and annexation were experienced locally.",
+  scope: "1848–1849 dates the Second Anglo-Sikh War and its settlement. Multan, Chillianwala, Gujrat and Lahore are in present-day Pakistan. The historical Punjab extended across areas now in India and Pakistan.",
+  sources: ["punjab", "punjabLahoreCourt", "punjabGrewal", "punjabAnnexationTerms", "punjabAnnexationProclamation"],
+  locator: "National Army Museum, Second Sikh War. C. U. Aitchison, A Collection of Treaties, Engagements, and Sunnuds, vol. II, no. LXVIII, pp. 271–272. Annexation proclamation, 29 March 1849.",
+  related: [],
+};
+
+const bombayThaneRailway: ColonialRecord = {
+  id: "colonial-railway-1853",
+  start: 1853,
+  exact: true,
+  title: "Bombay to Thane: passenger rail begins",
+  region: "Mumbai and Thane",
+  theme: "Technology",
+  civilization: "India under colonial rule",
+  people: [],
+  diagram: "network",
+  description:
+    "On 16 April 1853, the Great Indian Peninsula Railway ran its ceremonial opening train from Bori Bunder in Bombay to Thane, about 34 kilometres away. Regular public service began on Monday, 18 April.",
+  background:
+    "The railway was built by a private company under a colonial system that guaranteed returns to investors. The line began at a temporary terminus at Bori Bunder and crossed low ground around Sion. Railway construction connected the port with its inland markets.",
+  consequence:
+    "The extension from Thane to Kalyan opened on 1 May 1854. It required viaducts across Thane Creek and tunnels inland. As the network expanded, railways changed how people travelled and how goods moved between inland markets and Bombay’s port.",
+  evidence:
+    "Compare the three fare classes and advertised stops in the timetable with the June 1853 engravings of the line. The later photographs show the infrastructure that helped carry the railway beyond the original route.",
+  significance:
+    "The opening introduced scheduled passenger rail on the Bombay–Thane route. The timetable shows what passengers could plan around: departures, intermediate stops and different fares for the same trip.",
+  limits:
+    "This milestone concerns regular public passenger service. Earlier experimental and industrial lines had operated elsewhere. The timetable is a modern rendition of a period notice. The press engravings and later photographs show different kinds of evidence for the route and its expansion.",
+  scope: "16 April 1853 dates the inaugural run. The published notice advertised regular services from 18 April. Victoria Terminus, now Chhatrapati Shivaji Maharaj Terminus, was built decades after the temporary Bori Bunder station.",
+  sources: ["railwayGazetteer", "railwayOpeningPress", "railwayPublicNotice", "railwayOpeningDates", "railwayGuarantees", "railwayBoriBunder", "railway"],
+  locator: "The Illustrated London News, 4 June 1853, vol. 22, no. 625, pp. 436–438. Bombay Times passenger notice, 8 April 1853. Maharashtra State Gazetteers, Greater Bombay District, Communication.",
+  related: ["colonial-terminus"],
+};
+
+const woodDespatch: ColonialRecord = {
+  id: "colonial-wood-despatch",
+  start: 1854,
+  exact: true,
+  title: "Wood's Despatch: an educational framework",
+  region: "British India",
+  theme: "Education",
+  civilization: "India under colonial rule",
+  people: ["Charles Wood"],
+  diagram: "oral",
+  description:
+    "On 19 July 1854, the East India Company’s Court of Directors sent Despatch No. 49 to the Governor-General of India in Council. Associated with Charles Wood, president of the Board of Control, it proposed a system from elementary schools to universities, with education departments, inspection, teacher training and grants for eligible schools.",
+  background:
+    "The despatch carried forward the colonial aim of spreading European knowledge. It gave Indian languages a role in broadening elementary instruction and relied on English for advanced study of European literature and science. It also called for support for girls’ education, which Indian educators and philanthropists were already pursuing.",
+  consequence:
+    "Universities were incorporated at Calcutta, Bombay and Madras in 1857. The Calcutta act placed examinations and degrees at the centre of the new institution. In Bengal, a later government report recorded a mix of grants, model vernacular schools and support for existing local schools.",
+  evidence:
+    "Read the despatch for the proposals, then look at Calcutta’s incorporation act for powers the legislature actually granted. Compare both with the 1867 report’s account of elementary schools in Bengal.",
+  significance:
+    "Government gained new ways to shape schooling through inspection, funding and examinations. The despatch’s distinction between languages of instruction mattered in practice. In Odisha, the shortage of Odia-speaking teachers and suitable textbooks became part of a dispute over which language schools should use.",
+  limits:
+    "The despatch records policy intentions. The Bengal figures cover specific schools and districts reported to officials. Access and teaching conditions varied by region and community, and the university photograph shows later building work in Bombay.",
+  scope: "19 July 1854 dates the despatch. The university acts followed in 1857. The 1867 report looks back on early implementation, and Bombay’s Convocation Hall was completed in 1874.",
+  sources: ["education", "woodDespatchText", "woodDespatchFramework", "woodCalcuttaAct", "woodSchoolReport", "woodLanguagePractice", "woodBombayHall"],
+  locator: "Despatch No. 49, 19 July 1854. Act II of 1857, 24 January, in The Calcutta University Calendar, 1867–68, p. 2. A. M. Monteath, Note on the State of Education in India, §§151–156.",
+  related: ["colonial-education-1835", "colonial-girls-education"],
+};
+
 const links: Record<string, string[]> = {
-  "colonial-girls-education": ["colonial-education-1835", "colonial-widow-remarriage"],
   "colonial-awadh-1856": ["colonial-rebellion-1857"],
   "colonial-rebellion-1857": ["colonial-crown-1858", "colonial-santhal-hul"],
   "colonial-crown-1858": ["colonial-rebellion-1857", "colonial-act-1919"],
@@ -651,7 +721,6 @@ const links: Record<string, string[]> = {
   "colonial-transfer-1946": ["colonial-act-1935", "colonial-independence-1947"],
 };
 const people: Record<string, string[]> = {
-  "colonial-girls-education": ["Savitribai Phule", "Jyotirao Phule"],
   "colonial-widow-remarriage": ["Ishwarchandra Vidyasagar"],
   "colonial-birsa": ["Birsa Munda"],
   "colonial-bourne-photography": ["Samuel Bourne"],
@@ -697,7 +766,7 @@ const condensedRecords: ColonialRecord[] = rows.map(
     evidence: limits,
     significance: consequence,
     limits,
-    sources: id === "colonial-girls-education" ? ["phule"] : [source],
+    sources: [source],
     locator: title,
     related: links[id] ?? [],
     image,
@@ -714,5 +783,10 @@ export const colonialRecords: readonly ColonialRecord[] = [
   paikaRebellion,
   marathaDefeat,
   satiProhibition,
+  englishEducation,
+  girlsEducation,
+  punjabAnnexation,
+  bombayThaneRailway,
+  woodDespatch,
   ...condensedRecords,
 ];

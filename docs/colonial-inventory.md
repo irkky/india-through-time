@@ -18,6 +18,16 @@ Section 139 update, 8 December 2026. The Third Anglo-Maratha War now has four im
 
 Section 140 update, 8 December 2026. The sati prohibition gallery now has three images, bringing the Colonial Era inventory to **24 illustrated galleries** and **48 distinct local images**.
 
+Section 141 update, 8 December 2026. The English education gallery has four public-domain document scans, bringing the Colonial Era inventory to **25 illustrated galleries** and **52 distinct local images**.
+
+Section 142 update, 8 December 2026. The Phules’ Pune gallery has three images, bringing the Colonial Era inventory to **25 illustrated galleries** and **54 distinct local images**.
+
+Section 143 update, 8 December 2026. The annexation of Punjab gallery has three images, bringing the Colonial Era inventory to **26 illustrated galleries** and **57 distinct local images**.
+
+Section 144 update, 8 December 2026. The Bombay–Thane gallery has four images, bringing the Colonial Era inventory to **26 illustrated galleries** and **60 distinct local images**.
+
+Section 145 update, 8 December 2026. Wood’s Despatch gallery has four images, bringing the Colonial Era inventory to **27 illustrated galleries** and **64 distinct local images**.
+
 Video update, 4 November 2026: **34 selected on-demand publisher videos** now accompany all five periods and 36 entries. The six earlier archive/heritage references remain available. See the [video guide](colonial-videos.md) for sources, scope notes and remaining focused-video requests.
 
 See the [authoring guide](colonial-india-content.md), [new media manifest](colonial-researched-media-manifest.json) and [original Met manifest](colonial-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
@@ -38,11 +48,11 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Paika rebellion: resistance in Odisha](#colonial-paika-1817)                                | 1817                |      4 | Published |
 | [Maratha defeat and the expansion of Company supremacy](#colonial-maratha-1818)              | 1817–1818           |      4 | Published |
 | [Sati prohibition and contested social reform](#colonial-sati-1829)                          | 1829                |      3 | Published |
-| [English education and the politics of knowledge](#colonial-education-1835)                  | 1835                |      0 | —         |
-| [Girls' education: the Phules' work in Pune](#colonial-girls-education)                      | 1848                |      1 | —         |
-| [Anglo-Sikh war and the annexation of Punjab](#colonial-punjab-1849)                         | 1848–1849           |      0 | —         |
-| [Bombay to Thane: passenger rail begins](#colonial-railway-1853)                             | 1853                |      1 | Publisher |
-| [Wood's Despatch: an educational framework](#colonial-wood-despatch)                         | 1854                |      0 | —         |
+| [English education and the politics of knowledge](#colonial-education-1835)                  | 1835                |      4 | Published |
+| [Girls' education: the Phules' work in Pune](#colonial-girls-education)                      | 1848                |      3 | —         |
+| [Anglo-Sikh war and the annexation of Punjab](#colonial-punjab-1849)                         | 1848–1849           |      3 | —         |
+| [Bombay to Thane: passenger rail begins](#colonial-railway-1853)                             | 1853                |      4 | Publisher |
+| [Wood's Despatch: an educational framework](#colonial-wood-despatch)                         | 1854                |      4 | —         |
 | [Santhal Hul: land, debt and self-rule](#colonial-santhal-hul)                               | 1855–1856           |      1 | —         |
 | [Widow remarriage: law and social opposition](#colonial-widow-remarriage)                    | 1856                |      0 | —         |
 | [Awadh annexation: grievances before rebellion](#colonial-awadh-1856)                        | 1856                |      1 | —         |
@@ -280,18 +290,22 @@ Compare Roy’s dialogue with the prohibition and reporting duties in the regula
 - ID: `colonial-education-1835`
 - Dates: 1835 CE
 - Region: British India
-- Date note: Calendar date or conventional political span. Official policy did not describe every indigenous school or every student's experience.
+- Date note: Macaulay’s Minute was dated 2 February 1835. Bentinck’s resolution followed on 7 March 1835. Roy’s letter predates both, and Adam’s second report was printed in 1836.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+- [Macaulay’s case for English education](https://upload.wikimedia.org/wikipedia/commons/f/fb/Macaula_y%CA%BCs_minutes_on_education_in_India%2C_written_in_the_years_1835%2C_1836_and_1837_%28IA_dli.csl.7615%29.pdf#page=110) — `/assets/images/colonial/researched/education-1835-macaulay-minute-woodrow-p108.jpg`
+- [Bentinck’s education resolution, 7 March 1835](https://nawababdullatif.com/wp-content/uploads/2025/01/Sharp_Selections_From_Educational_Records_India_part_1_1781-1839_old_series.pdf#page=143) — `/assets/images/colonial/researched/education-1835-bentinck-resolution-sharp-p130.jpg`
+- [Rammohun Roy’s proposed curriculum, 1823](https://rarebooksocietyofindia.org/book_archive/196174216674_10151378258591675.pdf#page=339) — `/assets/images/colonial/researched/education-1835-roy-letter-amherst-p327.jpg`
+- [How families supported a Bengali school at Dharail](https://archive.org/download/adamsreportsonve00adam/adamsreportsonve00adam.pdf#page=155) — `/assets/images/colonial/researched/education-1835-adam-dharail-school-p95.jpg`
 
 ### Still to add
 
-- `ADD_COLONIAL_EDUCATION_1835_EVIDENCE`: A dated schoolbook or policy extract alongside an Indian educational response.
-- `RESEARCH_PLACEHOLDER_COLONIAL_EDUCATION_1835`: Add a translated primary document and regional scholarship for English education and the politics of knowledge; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_EDUCATION_1835_CLASSROOM_BOOK` — A reuse-cleared schoolbook, exercise or teacher’s record from the 1830s with a documented link to a named school in British India. Record its language, date, institution, shelfmark and a transcription or translation of the selected page.
 
-**Reading guidance:** The requested page should identify the Minute and its date, with a short transcription rather than a decorative quotation. Distinguish a policy argument about state support from the varied languages and institutions through which Indians continued to learn.
+Read the Minute for the case made for English and the March resolution for the change in government spending. Roy’s letter proposes subjects for a new curriculum, while Adam documents families contributing funds and space for an existing Bengali school.
 
-**Sources:** [Civilising the Native, Educating the Nation](https://ncert.nic.in/textbook/pdf/hess206.pdf)
+[NCERT, Civilising the Native, Educating the Nation](https://ncert.nic.in/textbook/pdf/hess206.pdf) · [British Library catalogue for Sharp’s collection](https://searcharchives.bl.uk/catalog/040-000155862) · [British Library catalogue for Adam’s reports](https://searcharchives.bl.uk/catalog/040-000155883) · [Routledge, Colonial Education and India](https://www.routledge.com/Colonial-Education-in-India-1781-1945/KNayar/p/book/9780815380610)
 
 <a id="colonial-girls-education"></a>
 
@@ -300,22 +314,23 @@ Compare Roy’s dialogue with the prohibition and reporting duties in the regula
 - ID: `colonial-girls-education`
 - Dates: 1848 CE
 - Region: Pune, Maharashtra
-- Date note: Calendar date or conventional political span. This entry does not claim that girls' education began everywhere with one school.
+- Date note: 1848 marks the start of the Phules’ girls’ school work in Pune. The work resumed in 1851, Salve’s essay appeared in 1855, and the commission report was published in 1883.
 
-### Available images
+### Gallery order
 
 - [Bhide Wada, photographed in 2021](https://commons.wikimedia.org/wiki/File:Bhide_Vada.jpg) — `/assets/images/colonial/researched/bhide-wada.jpg`
   - A modern view of the Pune site associated with the Phules' girls' school. It records the site in 2021, not the classroom in 1848; later memorial redevelopment must not be confused with this photograph. Photograph: 2021-09-29 09:40:02. Reproduced without further cropping.
   - Credit: Rohanpawar1812 / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- `girls-education-mukta-salve-gyanodaya-1855.jpg` shows the original Marathi page from the 15 February 1855 issue. The public-domain image reproduces the period page. Forward Press separately hosts Braj Ranjan Mani’s English translation. [Gyanodaya page and translation](https://www.forwardpress.in/2020/02/165-years-ago-first-female-dalit-writer-wrote-about-the-grief-of-the-mangs-and-the-mahars/)
+- `girls-education-hunter-report-p24.jpg` shows section 29, which refers to the 1851 school. The public-domain page is credited to the La Trobe Collection, State Library of Victoria. [Report of the Indian Education Commission, p. 24](https://nktnce.ac.in/wp-content/uploads/2022/06/indian-education-commission_1882_hunter-commission-report-final.pdf#page=26)
 
 ### Still to add
 
-- `ADD_COLONIAL_GIRLS_EDUCATION_EVIDENCE`: A verified school record or credited photograph of the associated historic site.
-- `RESEARCH_PLACEHOLDER_COLONIAL_GIRLS_EDUCATION`: Add a translated primary document and regional scholarship for Girls' education: the Phules' work in Pune; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_GIRLS_EDUCATION_1852_SCHOOL_APPLICATION`. Add a reuse-cleared scan of Jyotirao Phule’s 5 February 1852 school funding application, with the archive reference and a credited transcription or translation.
 
-**Reading guidance:** The 2021 photograph locates Bhide Wada before later redevelopment. Its shops and weathered facade are modern evidence, not an image of the 1848 classroom. School records and accounts of teachers and pupils would better establish everyday educational experience.
+**Reading guidance.** Use the photograph to locate Bhide Wada before redevelopment. Compare Salve’s account of barriers to learning with the scope and omissions of the commission’s account of the 1851 school.
 
-**Sources:** [Savitribai Phule and girls' education](https://www.ncert.nic.in/dgs/pdf/KGBV-HistoryENGLISH.pdf) · [Bhide Wada, photographed in 2021: image record and provenance](https://commons.wikimedia.org/wiki/File:Bhide_Vada.jpg)
+**Further reading.** [NCERT on Savitribai Phule and girls’ education](https://www.ncert.nic.in/dgs/pdf/KGBV-HistoryENGLISH.pdf) · [Hari Narake on the early school records](https://www.ncert.nic.in/pdf/publication/otherpublications/Memorial-Lectures-Series/FINAL%20COVER%20OF%20SAVIRTIBAI%20PHULE.pdf#page=14) · [Tschurenev and Mhaskar on education and anti-caste organising](https://doi.org/10.1080/00309230.2021.1920986) · [The Indian Express on Bhide Wada and the memorial project](https://indianexpress.com/article/cities/pune/police-pmc-demolishes-bhide-wada-structure-jyotiba-phules-school-memorial-9055005/)
 
 <a id="colonial-punjab-1849"></a>
 
@@ -324,18 +339,21 @@ Compare Roy’s dialogue with the prohibition and reporting duties in the regula
 - ID: `colonial-punjab-1849`
 - Dates: 1848–1849 CE
 - Region: Punjab
-- Date note: Calendar date or conventional political span. Military museum accounts should be compared with Punjabi sources and civilian histories.
+- Date note: The revolt at Multan began in 1848. Chillianwala and Gujrat were fought in January and February 1849, and the annexation followed on 29 March 1849.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. `punjab-1849-allen-campaign-map.jpg` places the war in the Punjab river country using period boundaries and place names. [William Allen’s 1849 map and public-domain record](https://commons.wikimedia.org/wiki/File:Map_of_the_Punjab_and_Sikh_territory_(of_the_Sikh_Empire),_by_William_Allen,_1849_(20516_1H).jpg)
+2. `punjab-1849-chillianwala-lithograph.jpg` depicts the 24th Regiment’s charge through the perspective of a British officer’s sketch. [National Army Museum catalogue and rights record](https://collection.nam.ac.uk/detail.php?acc=1971-02-33-109-1)
+3. `punjab-1849-annexation-terms-p271.jpg` reproduces the opening page of the terms in Aitchison’s 1863 collection. The terms continue on page 272. [Page scan](https://upload.wikimedia.org/wikipedia/commons/6/62/A_Collection_Of_Treaties%2C_Engagemnts%2C_And_Sunnuds_Vol-ii_%28IA_in.ernet.dli.2015.174283%29.pdf#page=284) · [Public-domain record](https://commons.wikimedia.org/wiki/File:A_Collection_Of_Treaties%2C_Engagemnts%2C_And_Sunnuds_Vol-ii_%28IA_in.ernet.dli.2015.174283%29.pdf)
 
 ### Still to add
 
-- `ADD_COLONIAL_PUNJAB_1849_EVIDENCE`: A dated treaty, Punjab map or Sikh object with documented provenance.
-- `RESEARCH_PLACEHOLDER_COLONIAL_PUNJAB_1849`: Add a translated primary document and regional scholarship for Anglo-Sikh war and the annexation of Punjab; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_PUNJAB_1849_LOCAL_ACCOUNT`. Add a dated, reuse-cleared Punjabi account of the 1848–49 war or its immediate aftermath, with archive reference and a credited English translation. A civilian or Lahore court account would offer a perspective the campaign print and official terms give little space to.
 
-**Reading guidance:** An annexation document and dated campaign map would provide complementary evidence. Keep the Sikh kingdom's historical territory separate from present-day Punjab and national boundaries. Unidentified battle paintings should not be used as eyewitness records.
+**Reading guidance.** Locate the campaign on Allen’s map, then compare the print’s focus on a single regiment with the terms on sovereignty and state property. The proclamation supplies the Company’s public justification for annexation.
 
-**Sources:** [Second Sikh War](https://www.nam.ac.uk/explore/second-sikh-war)
+**Sources.** [National Army Museum campaign history](https://www.nam.ac.uk/explore/second-sikh-war) · [Priya Atwal on the Lahore court and British intervention](https://academic.oup.com/book/31929/chapter-abstract/267635895) · [J. S. Grewal on the Sikh Empire](https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A) · [Annexation proclamation, 29 March 1849](https://upload.wikimedia.org/wikipedia/commons/7/73/Annals_of_India_for_the_year_1848_-_An_outline_of_the_principal_events_which_have_occurred_in_the_British_dominions_in_India_from_1st_January_1848_to_the_end_of_the_second_Seikh_war_in_March_%28IA_dli.ministry.09248%29.pdf#page=104)
 
 <a id="colonial-railway-1853"></a>
 
@@ -344,24 +362,24 @@ Compare Roy’s dialogue with the prohibition and reporting duties in the regula
 - ID: `colonial-railway-1853`
 - Dates: 1853 CE
 - Region: Mumbai and Thane
-- Date note: Calendar date or conventional political span. This milestone concerns passenger service, not every earlier industrial rail experiment.
+- Date note: The inaugural train ran on 16 April 1853, and regular public service began on 18 April. The line reached Kalyan on 1 May 1854.
 
-### Available images
+### Gallery order
 
-- [Laying rails on the Bhore Ghaut, c. 1855-62](<https://commons.wikimedia.org/wiki/File:On_the_Bhore_Ghaut_-_Laying_down_the_Rails_(12599620393).jpg>) — `/assets/images/colonial/researched/bhore-ghaut.jpg`
-  - William Johnson; Southern Methodist University, DeGolyer Library. The photograph shows construction after the opening of the Bombay-Thane passenger service. Workers and the difficult terrain belong in the railway story; this is not a photograph of the first train in 1853. Reproduced without further cropping.
-  - Credit: William Johnson; Southern Methodist University, Central University Libraries, DeGolyer Library / Wikimedia Commons. [No restrictions](https://www.flickr.com/commons/usage/).
+1. `railway-1853-passenger-timetable.jpg` is a modern digital rendition of the 8 April 1853 notice, with the advertised stops, departure times and fares. [Wikimedia Commons, CC0 1.0](https://commons.wikimedia.org/wiki/File:Early_GIPR_Railway_Timetable%2C_Bombay_Times_8-4-1853.jpg)
+2. `railway-1853-bombay-thane-engravings.jpg` shows four original route engravings from the opening report, extracted with their labels from the public-domain newspaper page. [The Illustrated London News, 4 June 1853, p. 437](https://archive.org/details/sim_illustrated-london-news_1853-06-04_22_625/page/437/mode/1up)
+3. `railway-1853-thane-smaller-viaduct.jpg` shows William Johnson’s albumen photograph of Thane and an early railway viaduct, c. 1855–62. [DeGolyer Library, no known copyright restrictions](https://www.flickr.com/photos/smu_cul_digitalcollections/12671597053/)
+4. `bhore-ghaut.jpg` is the existing William Johnson photograph of later construction, c. 1855–62. [DeGolyer Library and Wikimedia Commons, no known copyright restrictions](<https://commons.wikimedia.org/wiki/File:On_the_Bhore_Ghaut_-_Laying_down_the_Rails_(12599620393).jpg>)
 
 **[Watch the film](https://whc.unesco.org/en/list/944/video/)** — Modern heritage footage of later mountain railways. Compare engineering and terrain with the earlier Bombay-Thane line; this is not footage of the 1853 opening. External viewing only; no video file is redistributed.
 
 ### Still to add
 
-- `ADD_COLONIAL_RAILWAY_1853_EVIDENCE`: An authenticated early railway image or ticket; distinguish it from later station buildings.
-- `RESEARCH_PLACEHOLDER_COLONIAL_RAILWAY_1853`: Add a translated primary document and regional scholarship for Bombay to Thane: passenger rail begins; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_RAILWAY_1853_ORIGINAL_TICKET`. If available, add a reuse-cleared scan of an original 1853 passenger ticket or inaugural invitation with a catalogue reference and confirmed date.
 
-**Reading guidance:** The Bhore Ghaut photograph shows later railway construction, not the first Bombay-Thane train. Look for the viaduct, scaffolding and the scale of labour within the landscape. A dated 1853 timetable or inauguration record is still needed for the opening journey.
+**Reading guidance.** Compare what passengers could plan from the timetable with the stations and earthworks shown in the opening report. Use the later photographs to follow the engineering and labour involved in extending the line.
 
-**Sources:** [Chhatrapati Shivaji Maharaj Terminus](https://artsandculture.google.com/partner/chhatrapati-shivaji-maharaj-terminus) · [Laying rails on the Bhore Ghaut, c. 1855-62: image record and provenance](<https://commons.wikimedia.org/wiki/File:On_the_Bhore_Ghaut_-_Laying_down_the_Rails_(12599620393).jpg>) · [Watch: Mountain Railways of India](https://whc.unesco.org/en/list/944/video/)
+**Sources.** [Maharashtra State Gazetteers](https://www.gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/greater_bombay/communication.html) · [Railway Administration Report, opening dates](https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/18165/GIPE-015980-Contents.pdf?isAllowed=y&sequence=2#page=195) · [World Heritage nomination dossier on Bori Bunder](https://whc.unesco.org/uploads/nominations/945rev.pdf#page=158) · [Indian Railways on Chhatrapati Shivaji Maharaj Terminus](https://artsandculture.google.com/partner/chhatrapati-shivaji-maharaj-terminus)
 
 <a id="colonial-wood-despatch"></a>
 
@@ -370,18 +388,22 @@ Compare Roy’s dialogue with the prohibition and reporting duties in the regula
 - ID: `colonial-wood-despatch`
 - Dates: 1854 CE
 - Region: British India
-- Date note: Calendar date or conventional political span. Implementation and access varied; policy intentions are not enrolment statistics.
+- Date note: Despatch No. 49 was issued on 19 July 1854. The university acts followed in 1857. The Bengal report was printed in 1867, and Bombay’s Convocation Hall was completed in 1874.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. `wood-despatch-1854-opening.jpg` shows the date, issuing authority and first paragraphs of the despatch in a later parliamentary reprint. [Despatch facsimile and public-domain record](https://commons.wikimedia.org/wiki/File:The_despatch_of_1854_-_general_education_in_India_(IA_dli.ministry.01649).pdf)
+2. `wood-despatch-calcutta-incorporation-1857.jpg` shows the 1857 act’s preamble in the public-domain university calendar printed in 1867. [Calcutta University Calendar, p. 2](https://upload.wikimedia.org/wikipedia/commons/8/8a/The_Calcutta_University_Calendar_1867-68_%28IA_dli.bengal.10689.2035%29.pdf#page=18)
+3. `wood-despatch-bengal-school-report-1867.jpg` shows official reporting on elementary schooling in Bengal, including measures reported for May 1858. [A. M. Monteath’s public-domain report](https://upload.wikimedia.org/wikipedia/commons/5/52/Note_On_The_State_Of_Education_In_India_%281865-66%29_%28IA_in.ernet.dli.2015.195832%29.pdf#page=50)
+4. `wood-despatch-bombay-convocation-hall.jpg` is a public-domain photograph from the 1870s. The hall was funded by Sir Cowasji Jehangir and completed in 1874. [Wikimedia Commons photograph](https://commons.wikimedia.org/wiki/File:Bombay_University_Convocation_Hall_in_the_1870s.jpg) · [University of York, fig. 11](https://pantheons-st-pauls.york.ac.uk/monument/sir-henry-frere/2/)
 
 ### Still to add
 
-- `ADD_COLONIAL_WOOD_DESPATCH_EVIDENCE`: A facsimile of the Despatch or dated university and teacher-training records.
-- `RESEARCH_PLACEHOLDER_COLONIAL_WOOD_DESPATCH`: Add a translated primary document and regional scholarship for Wood's Despatch: an educational framework; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_WOOD_DESPATCH_TEACHER_TRAINING_RECORD`. Add a reuse-cleared register, syllabus or report from a named teacher-training school in the 1850s or 1860s, with a catalogue reference and dated evidence of local implementation.
 
-**Reading guidance:** Compare the 1854 despatch with the 1835 policy discussion and later institutional records. A university building photographed today does not demonstrate when a proposal took effect. Retain the document date, issuing authority and the passage being interpreted.
+**Reading guidance.** Compare the despatch’s proposals with the Calcutta act’s legal provisions and the Bengal report’s local figures. Read the Bombay photograph as evidence of later university building and philanthropy.
 
-**Sources:** [Civilising the Native, Educating the Nation](https://ncert.nic.in/textbook/pdf/hess206.pdf)
+**Sources.** [Civilising the Native, Educating the Nation](https://ncert.nic.in/textbook/pdf/hess206.pdf) · [Despatch transcription](https://en.wikisource.org/wiki/The_Despatch_of_1854,_on_General_Education_in_India) · [Banglapedia overview](https://en.banglapedia.org/index.php?title=Wood%E2%80%99s_Education_Despatch) · [Pritipuspa Mishra on Odia and language policy](https://www.cambridge.org/core/books/language-and-the-making-of-modern-india/vernacular-publics-a-modern-odia-readership-imagined/BA2E7698E7A461622B18BCC258041DB0)
 
 <a id="colonial-santhal-hul"></a>
 

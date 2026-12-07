@@ -17,15 +17,15 @@ export const colonialVisualNotes: Readonly<Record<string, string>> = {
   "colonial-sati-1829":
     "Read how Roy’s dialogue presents opposing arguments about scripture. Find section II of the regulation for the prohibition, then sections III and IV for reporting and prosecution. The portrait identifies Roy, and the two printed pages show how reform and law were argued and recorded.",
   "colonial-education-1835":
-    "The requested page should identify the Minute and its date, with a short transcription rather than a decorative quotation. Distinguish a policy argument about state support from the varied languages and institutions through which Indians continued to learn.",
+    "Follow Macaulay’s argument for English, then find the funding priority and the provision for existing stipends in Bentinck’s resolution. Compare the subjects Roy wanted taught with the way families supported Bengali instruction at Dharail.",
   "colonial-girls-education":
-    "The 2021 photograph locates Bhide Wada before later redevelopment. Its shops and weathered facade are modern evidence, not an image of the 1848 classroom. School records and accounts of teachers and pupils would better establish everyday educational experience.",
+    "Use the 2021 photograph to locate Bhide Wada before redevelopment. Read Mukta Salve’s essay alongside the commission’s account of the 1851 school. The essay records a pupil’s own argument, and the 1883 report gives an official retrospective account with little detail about classroom life.",
   "colonial-punjab-1849":
-    "An annexation document and dated campaign map would provide complementary evidence. Keep the Sikh kingdom's historical territory separate from present-day Punjab and national boundaries. Unidentified battle paintings should not be used as eyewitness records.",
+    "Trace the campaign region on Allen’s 1849 map, then compare the lithograph’s focus on the 24th Regiment at Chillianwala with the written annexation terms. Read clause one for the loss of sovereignty and clause three for the transfer of the Koh-i-Noor. The linked proclamation gives the Company’s public justification for annexation.",
   "colonial-railway-1853":
-    "The Bhore Ghaut photograph shows later railway construction, not the first Bombay-Thane train. Look for the viaduct, scaffolding and the scale of labour within the landscape. A dated 1853 timetable or inauguration record is still needed for the opening journey.",
+    "Use the timetable to trace the advertised stops and compare fares for the same journey. Find Byculla and Sion in the 1853 engravings, then look for the viaduct at Thane and the workers and scaffolding at Bhore Ghaut. The two photographs document later railway works.",
   "colonial-wood-despatch":
-    "Compare the 1854 despatch with the 1835 policy discussion and later institutional records. A university building photographed today does not demonstrate when a proposal took effect. Retain the document date, issuing authority and the passage being interpreted.",
+    "Locate the date and issuing authority on the despatch. Compare its proposals with the Calcutta act’s emphasis on examinations and degrees. The Bengal report tracks grants, schools and pupils, while the Bombay photograph shows a university building completed two decades after the policy was issued.",
   "colonial-santhal-hul":
     "The 1856 newspaper illustration presents a search through a village from the colonial press's viewpoint. Its language and composition require criticism; it is neither a photograph nor testimony by Santhal participants. Pair it with community histories and locally grounded evidence.",
   "colonial-widow-remarriage":

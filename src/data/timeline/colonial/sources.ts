@@ -6,6 +6,31 @@ const entries = {
     "NCERT",
     "https://www.ncert.nic.in/dgs/pdf/KGBV-HistoryENGLISH.pdf",
   ],
+  phuleLecture: [
+    "Dnyanjyoti Savitribai Phule",
+    "Hari Narake, in NCERT’s Savitribai Phule First Memorial Lecture booklet, pp. 12–13",
+    "https://www.ncert.nic.in/pdf/publication/otherpublications/Memorial-Lectures-Series/FINAL%20COVER%20OF%20SAVIRTIBAI%20PHULE.pdf#page=14",
+  ],
+  phuleSchoolHistory: [
+    "Wake up for education",
+    "Jana Tschurenev and Sumeet Mhaskar, Paedagogica Historica, 2021",
+    "https://doi.org/10.1080/00309230.2021.1920986",
+  ],
+  phuleBhideWada: [
+    "Bhide Wada and the Pune memorial project",
+    "The Indian Express, December 2023",
+    "https://indianexpress.com/article/cities/pune/police-pmc-demolishes-bhide-wada-structure-jyotiba-phules-school-memorial-9055005/",
+  ],
+  phuleSalve: [
+    "About the Grief of the Mangs and the Mahars",
+    "Mukta Salve, Gyanodaya, 1855. Original page and Braj Ranjan Mani’s English translation via Forward Press",
+    "https://www.forwardpress.in/2020/02/165-years-ago-first-female-dalit-writer-wrote-about-the-grief-of-the-mangs-and-the-mahars/",
+  ],
+  phuleCommission: [
+    "Report of the Indian Education Commission, section 29",
+    "Government of India, Calcutta, 1883, p. 24. La Trobe Collection, State Library of Victoria",
+    "https://nktnce.ac.in/wp-content/uploads/2022/06/indian-education-commission_1882_hunter-commission-report-final.pdf#page=26",
+  ],
   rural: ["Ruling the Countryside", "NCERT", "https://ncert.nic.in/textbook/pdf/hess203.pdf"],
   permanentProclamation: [
     "Permanent Settlement proclamation, 22 March 1793, articles I–III",
@@ -208,15 +233,120 @@ const entries = {
     "NCERT",
     "https://ncert.nic.in/textbook/pdf/hess206.pdf",
   ],
+  woodDespatchText: [
+    "Education Despatch No. 49, 19 July 1854",
+    "East India Company Court of Directors. Transcription of the General Council on Education in India reprint.",
+    "https://en.wikisource.org/wiki/The_Despatch_of_1854,_on_General_Education_in_India",
+  ],
+  woodDespatchFramework: [
+    "Wood’s Education Despatch",
+    "Banglapedia, Asiatic Society of Bangladesh",
+    "https://en.banglapedia.org/index.php?title=Wood%E2%80%99s_Education_Despatch",
+  ],
+  woodCalcuttaAct: [
+    "Act to establish and incorporate a university at Calcutta, 1857",
+    "Act II of 1857, reprinted in The Calcutta University Calendar, 1867–68, p. 2",
+    "https://upload.wikimedia.org/wikipedia/commons/8/8a/The_Calcutta_University_Calendar_1867-68_%28IA_dli.bengal.10689.2035%29.pdf#page=18",
+  ],
+  woodSchoolReport: [
+    "Elementary schools in Bengal",
+    "A. M. Monteath, Note on the State of Education in India, 1865–66, Calcutta, 1867, §§151–156",
+    "https://upload.wikimedia.org/wikipedia/commons/5/52/Note_On_The_State_Of_Education_In_India_%281865-66%29_%28IA_in.ernet.dli.2015.195832%29.pdf#page=50",
+  ],
+  woodLanguagePractice: [
+    "Vernacular Publics: A Modern Odia Readership Imagined",
+    "Pritipuspa Mishra, Language and the Making of Modern India, Cambridge University Press",
+    "https://www.cambridge.org/core/books/language-and-the-making-of-modern-india/vernacular-publics-a-modern-odia-readership-imagined/BA2E7698E7A461622B18BCC258041DB0",
+  ],
+  woodBombayHall: [
+    "University of Mumbai Convocation Hall",
+    "Tata Trusts, history of the hall and its restoration",
+    "https://tatatrusts.org/our-work/arts-and-culture/conservation/restoration-and-upgradation-of-the-convocation-hall-university-of-mumbai",
+  ],
+  educationMinute: [
+    "Macaulay’s Minute on education, 2 February 1835",
+    "Thomas Babington Macaulay, collected by H. Woodrow, Baptist Mission Press, 1862, p. 108",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fb/Macaula_y%CA%BCs_minutes_on_education_in_India%2C_written_in_the_years_1835%2C_1836_and_1837_%28IA_dli.csl.7615%29.pdf#page=110",
+  ],
+  educationResolution: [
+    "Bentinck’s education resolution, 7 March 1835",
+    "Bureau of Education, H. Sharp, ed., Selections from Educational Records, part I, 1920, document 32",
+    "https://nawababdullatif.com/wp-content/uploads/2025/01/Sharp_Selections_From_Educational_Records_India_part_1_1781-1839_old_series.pdf#page=143",
+  ],
+  educationRoy: [
+    "Rammohun Roy’s letter to Lord Amherst, 11 December 1823",
+    "Rammohun Roy, English Works, edited by Jogendra Chunder Ghose, vol. II, 1901, p. 327",
+    "https://rarebooksocietyofindia.org/book_archive/196174216674_10151378258591675.pdf#page=339",
+  ],
+  educationAdam: [
+    "How families supported a village school at Dharail",
+    "William Adam, second report on education in Bengal, printed in 1836, collected by James Long, 1868, p. 95",
+    "https://archive.org/download/adamsreportsonve00adam/adamsreportsonve00adam.pdf#page=155",
+  ],
+  educationDebates: [
+    "Colonial Education and India, 1781–1945, Volume I",
+    "Pramod K. Nayar, ed., Routledge",
+    "https://www.routledge.com/Colonial-Education-in-India-1781-1945/KNayar/p/book/9780815380610",
+  ],
   punjab: [
     "Second Sikh War",
     "National Army Museum",
     "https://www.nam.ac.uk/explore/second-sikh-war",
   ],
+  punjabLahoreCourt: [
+    "The Boy-King, the Rebel Queen and the British Empire",
+    "Priya Atwal, Royals and Rebels, Oxford University Press",
+    "https://academic.oup.com/book/31929/chapter-abstract/267635895",
+  ],
+  punjabGrewal: [
+    "The Sikh empire (1799–1849)",
+    "J. S. Grewal, The Sikhs of the Punjab, Cambridge University Press",
+    "https://www.cambridge.org/core/books/abs/sikhs-of-the-punjab/sikh-empire-17991849/F392B4CF5D691DA781A20C00CCF5DC2A",
+  ],
+  punjabAnnexationTerms: [
+    "Terms imposed on Maharaja Duleep Singh, 29 March 1849",
+    "C. U. Aitchison, A Collection of Treaties, Engagements, and Sunnuds, vol. II, no. LXVIII, pp. 271–272",
+    "https://upload.wikimedia.org/wikipedia/commons/6/62/A_Collection_Of_Treaties%2C_Engagemnts%2C_And_Sunnuds_Vol-ii_%28IA_in.ernet.dli.2015.174283%29.pdf#page=284",
+  ],
+  punjabAnnexationProclamation: [
+    "Annexation proclamation, 29 March 1849",
+    "Governor-General of India, reprinted in Annals of India for the year 1848, pp. 81–82",
+    "https://upload.wikimedia.org/wikipedia/commons/7/73/Annals_of_India_for_the_year_1848_-_An_outline_of_the_principal_events_which_have_occurred_in_the_British_dominions_in_India_from_1st_January_1848_to_the_end_of_the_second_Seikh_war_in_March_%28IA_dli.ministry.09248%29.pdf#page=104",
+  ],
   railway: [
     "Chhatrapati Shivaji Maharaj Terminus",
     "Indian Railways, Google Arts & Culture",
     "https://artsandculture.google.com/partner/chhatrapati-shivaji-maharaj-terminus",
+  ],
+  railwayGazetteer: [
+    "Railways in Greater Bombay",
+    "Maharashtra State Gazetteers, Greater Bombay District, Communication",
+    "https://www.gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/greater_bombay/communication.html",
+  ],
+  railwayOpeningPress: [
+    "Opening of the First Railway in India",
+    "The Illustrated London News, 4 June 1853, vol. 22, no. 625, pp. 436–438",
+    "https://archive.org/details/sim_illustrated-london-news_1853-06-04_22_625/page/436/mode/1up",
+  ],
+  railwayPublicNotice: [
+    "The 8 April 1853 notice advertising public passenger service",
+    "The Times of India archive feature, quoting the original Bombay Times advertisement",
+    "https://timesofindia.indiatimes.com/news/Indias-1st-train-When-Sahib-Sindh-Sultan-blew-steam/toi175yrsarticleshow/19717248.cms",
+  ],
+  railwayOpeningDates: [
+    "Great Indian Peninsula Railway public opening dates",
+    "Railway Administration Report for 1895–96, appendices, p. clxxviii. Gokhale Institute digital archive.",
+    "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/18165/GIPE-015980-Contents.pdf?isAllowed=y&sequence=2#page=195",
+  ],
+  railwayGuarantees: [
+    "Investor returns to Indian railway companies in the age of high imperialism",
+    "Journal of Institutional Economics, Cambridge University Press",
+    "https://www.cambridge.org/core/journals/journal-of-institutional-economics/article/extractive-institutions-investor-returns-to-indian-railway-companies-in-the-age-of-high-imperialism/91B7BFAB12B66F7840CAAB4E39AA410A",
+  ],
+  railwayBoriBunder: [
+    "From temporary Bori Bunder station to Victoria Terminus",
+    "Chhatrapati Shivaji Terminus World Heritage nomination dossier",
+    "https://whc.unesco.org/uploads/nominations/945rev.pdf#page=158",
   ],
   countryside: [
     "Colonialism and the Countryside",
