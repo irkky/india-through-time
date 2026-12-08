@@ -18,76 +18,6 @@ type Row = [
 ];
 const rows: Row[] = [
   [
-    "colonial-santhal-hul",
-    1855,
-    1856,
-    "Santhal Hul: land, debt and self-rule",
-    "Damin-i-Koh and neighbouring eastern districts",
-    "Resistance",
-    "countryside",
-    "Santhal communities rose against moneylenders, zamindars and colonial authority in 1855–1856.",
-    "Expanding settlement brought exploitation and pressure on land.",
-    "Rebellion was followed by repression and the creation of Santhal Pargana.",
-    "Official reports reflect administrative interests; include Santhal memory and scholarship.",
-    "An archival map and a credited Santhal community source with translation.",
-  ],
-  [
-    "colonial-widow-remarriage",
-    1856,
-    null,
-    "Widow remarriage: law and social opposition",
-    "British India",
-    "Society",
-    "reform",
-    "Legislation legalised Hindu widow remarriage in 1856.",
-    "Ishwarchandra Vidyasagar used textual argument and campaigning to support reform.",
-    "Legal permission challenged established restrictions but faced resistance.",
-    "The law did not automatically produce widespread acceptance or economic independence.",
-    "A legal facsimile and a reform pamphlet rather than an unidentified woman's portrait.",
-  ],
-  [
-    "colonial-awadh-1856",
-    1856,
-    null,
-    "Awadh annexation: grievances before rebellion",
-    "Awadh, present-day Uttar Pradesh",
-    "States",
-    "rebellion",
-    "The Company annexed Awadh in 1856, claiming misgovernment.",
-    "Annexation disrupted courtly patronage and established political relationships.",
-    "Grievances among soldiers, landholders and rural communities fed the crisis of 1857.",
-    "Misgovernment was the colonial justification, not a neutral explanation accepted by all.",
-    "An Awadh proclamation or dated Lucknow plan with source and translation.",
-  ],
-  [
-    "colonial-rebellion-1857",
-    1857,
-    1858,
-    "1857: soldiers and civilians challenge Company rule",
-    "North and central India",
-    "Resistance",
-    "rebellion",
-    "Sepoys rebelled at Meerut on 10 May 1857 and reached Delhi the next day. Civilian uprisings joined the military revolt.",
-    "Military grievances intersected with annexation, land and religious anxieties.",
-    "British reconquest involved extensive violence and reprisals.",
-    "Participation and aims differed by region; neither a cartridge-only account nor a uniform uprising explains the whole rebellion.",
-    "A dated rebel proclamation, with Hindi, Urdu or Persian transcription and translation.",
-  ],
-  [
-    "colonial-crown-1858",
-    1858,
-    null,
-    "Crown rule replaces Company government",
-    "British India and princely states",
-    "Government",
-    "crown",
-    "The Government of India Act transferred Company government to the British Crown in 1858.",
-    "The rebellion forced a fundamental reorganisation of imperial authority.",
-    "A secretary of state in Britain and the viceroy in India administered the new system.",
-    "Crown rule coexisted with princely states; indirect rule was not sovereignty for all residents.",
-    "The Act and Queen Victoria's proclamation, clearly distinguishing their functions.",
-  ],
-  [
     "colonial-indigo-1859",
     1859,
     1860,
@@ -711,17 +641,155 @@ const woodDespatch: ColonialRecord = {
   related: ["colonial-education-1835", "colonial-girls-education"],
 };
 
+const santhalHul: ColonialRecord = {
+  id: "colonial-santhal-hul",
+  start: 1855,
+  end: 1856,
+  exact: true,
+  title: "Santhal Hul: land, debt and self-rule",
+  region: "Damin-i-Koh and neighbouring eastern districts",
+  theme: "Resistance",
+  civilization: "Indian resistance and communities",
+  people: ["Sidhu Murmu", "Kanhu Murmu", "Chand Murmu", "Bhairab Murmu"],
+  diagram: "network",
+  description:
+    "In 1855, Santal communities rose against moneylenders, zamindars and East India Company authority. Sidhu and Kanhu Murmu and their brothers Chand and Bhairab helped lead the Hul, or uprising. The gathering at Bhognadih in present-day Jharkhand is commemorated on 30 June.",
+  background:
+    "Company officials encouraged Santal families to settle and cultivate land in the Damin-i-Koh near the Rajmahal Hills. As cultivation expanded, revenue demands, high-interest debts and pressure from landlords put families’ control of that land at risk.",
+  consequence:
+    "Company forces suppressed the uprising by early 1856. Act XXXVII received assent on 22 December 1855, during the suppression. It removed specified tracts from much of the ordinary Bengal legal system and placed them under specially appointed officers in the district that became the Santal Parganas.",
+  evidence:
+    "Read the act for the changes in colonial administration and the later map for the district’s geography. Raya Soren’s account based on Chotrae Desmanjhi’s oral history brings a Santal perspective from Bhognadih into the record.",
+  significance:
+    "The Hul confronted the institutions that controlled land, credit and justice. Its leaders asserted Santal political authority, and Santal accounts also give religious meaning to their call to rise. The revolt remains part of public memory through Hul Diwas.",
+  limits:
+    "The illustrated newspaper and the act reflect British institutions and use colonial language. The story told by Chotrae Desmanjhi was recorded later and preserves a local perspective. Sources differ on the exact opening date and the scale of casualties.",
+  scope: "1855–1856 covers the uprising and its suppression. The act was passed in December 1855. The 1905 map shows the later district and its railways.",
+  sources: ["countryside", "hulDistrictHistory", "hulAndersen", "hulCarrin", "hulCommunityAccount", "hulParganasAct", "hulRemembrance"],
+  locator: "Act XXXVII of 1855, preamble, clauses I–II and schedule. Endangered Archives Programme, EAP1300/1/6. NCERT, Colonialism and the Countryside, discussion of Santal settlement and the Hul.",
+  related: ["colonial-paika-1817", "colonial-rebellion-1857"],
+};
+
+const widowRemarriage: ColonialRecord = {
+  id: "colonial-widow-remarriage",
+  start: 1856,
+  exact: true,
+  title: "Widow remarriage: law and social opposition",
+  region: "British India",
+  theme: "Society",
+  civilization: "India under colonial rule",
+  people: ["Ishwarchandra Vidyasagar", "Radhakanta Deb", "Kalimati Devi", "Pandita Ramabai"],
+  diagram: "network",
+  description:
+    "Act XV of 1856 received the Governor-General’s assent on 25 July. It removed a Hindu woman’s previous marriage or betrothal to a deceased person as a ground for invalidating her new marriage or treating its children as illegitimate.",
+  background:
+    "Custom varied across caste communities and regions. In Bengal, Ishwarchandra Vidyasagar published two Bengali tracts in 1855 and petitioned for a change in the law, drawing on Sanskrit texts as well as the hardships of widowhood. Radhakanta Deb and other petitioners opposed the bill on grounds of religious law and established custom.",
+  consequence:
+    "Section II ended specified maintenance and inheritance interests in a late husband’s estate upon remarriage. Section V preserved other property rights subject to the Act’s exceptions. Kalimati Devi’s marriage to Sris Chandra Vidyaratna in Calcutta on 7 December 1856 was an early public example under the Act.",
+  evidence:
+    "Compare Vidyasagar’s Bengali tract with the March 1856 counter-petition reprinted by Subal Chandra Mitra. Read sections I, II and V together, then turn to Pandita Ramabai’s later account of how age and family circumstances shaped the treatment of high-caste widows.",
+  significance:
+    "The Act changed what courts would recognise. The estate provisions show how the decision to remarry could affect a widow’s material support, while family and community pressure continued to shape her choices.",
+  limits:
+    "Petitions document organised public positions. The Act records legal rules, and one public marriage gives only a local example. Ramabai’s account was published in 1887 and focuses on high-caste Hindu women.",
+  scope: "1856 dates the Act and Kalimati Devi’s remarriage. Vidyasagar’s Bengali tracts first appeared in 1855. The gallery includes an 1884 edition of his work and a 1902 reprint of the opposition petition.",
+  sources: ["reform", "widowRemarriageAct", "widowVidyasagar", "widowMitra", "widowKalimati", "widowNair", "widowRamabai"],
+  locator: "Act XV of 1856, preamble and sections I, II and V. Subal Chandra Mitra, Isvar Chandra Vidyasagar, 1902, chapter XVI, pp. 309 and 318. Pandita Ramabai, The High-Caste Hindu Woman, 1887, chapter V, p. 70.",
+  related: ["colonial-sati-1829", "colonial-girls-education"],
+};
+
+const awadhAnnexation: ColonialRecord = {
+  id: "colonial-awadh-1856",
+  start: 1856,
+  exact: true,
+  title: "Awadh annexation: grievances before rebellion",
+  region: "Awadh, present-day Uttar Pradesh",
+  theme: "States",
+  civilization: "India under colonial rule",
+  people: ["Wajid Ali Shah", "James Outram", "Lord Dalhousie"],
+  diagram: "network",
+  description:
+    "On 7 February 1856 the East India Company took over the government of Awadh. Wajid Ali Shah had refused to sign the treaty put before him by the British Resident, James Outram. Governor-General Lord Dalhousie’s administration justified annexation by alleging misgovernment. A published reply in the king’s name challenged the charges and the Company’s reading of its treaty obligations.",
+  background:
+    "Under the 1801 treaty, Awadh ceded extensive territory to the Company and became more dependent on its military support. The kingdom retained its own ruler, court and administration in Lucknow until 1856. The annexation displaced Wajid Ali Shah, who left for Calcutta, and disrupted court patronage and employment.",
+  consequence:
+    "The Company’s first revenue settlement of 1856–57 bypassed many taluqdars, or estate holders, by dealing directly with village proprietors. Loss of villages and heavy assessments fuelled disaffection in parts of the countryside. Many Bengal Army sepoys came from Awadh and had family ties to those communities.",
+  evidence:
+    "Compare Outram’s report of taking charge with the translated reply from the king printed beneath it. A contemporary critic quotes the proclamation’s claim to permanent rule. The earlier rupee shows the authority under which coinage was issued in Lucknow before annexation.",
+  significance:
+    "The removal of the king, changes to land revenue and the close ties between sepoys and villages help explain how the rebellion of 1857 spread through Awadh.",
+  limits:
+    "Official correspondence and the court’s rebuttal present competing accounts of the takeover. Neither gives a district-by-district picture of how rural households experienced it. Beato’s gateway photograph records the aftermath of the later fighting in Lucknow.",
+  scope: "1856 dates the annexation. The first revenue settlement continued into 1857, and the fighting in Awadh extended into 1858.",
+  sources: ["rebellion", "awadhParliamentaryPapers", "awadhProclamationExcerpt", "awadhRoyalReply", "awadhMukherjee", "awadhCole"],
+  locator: "Oude: Papers Relating to, 1856, pp. 291–292, Outram’s 7 February dispatch and sub-enclosure A. Dacoitee in Excelsis, p. 143, quotes the proclamation.",
+  related: ["colonial-rebellion-1857"],
+};
+
+const rebellion1857: ColonialRecord = {
+  id: "colonial-rebellion-1857",
+  start: 1857,
+  end: 1858,
+  exact: true,
+  title: "1857: soldiers and civilians challenge Company rule",
+  region: "North and central India",
+  theme: "Resistance",
+  civilization: "Indian resistance and communities",
+  people: ["Bahadur Shah Zafar", "Begum Hazrat Mahal", "Lakshmibai", "Nana Sahib", "Kunwar Singh"],
+  diagram: "network",
+  description:
+    "Bengal Army sepoys rebelled at Meerut on 10 May 1857 and entered Delhi the next day. They sought the support of Mughal emperor Bahadur Shah Zafar, who became the symbolic head of the rebellion. Some soldiers were joined by townspeople and villagers, and distinct centres of resistance formed across northern and central India.",
+  background:
+    "Reports that new rifle cartridges were greased with cow and pig fat sharpened fears of religious interference. Service grievances, the annexation of states and disputes over land revenue also fed resistance. In Awadh, Begum Hazrat Mahal acted as regent for Birjis Qadr. Other centres included Kanpur under Nana Sahib, Jhansi under Lakshmibai and the Shahabad district of Bihar, where Kunwar Singh led resistance.",
+  consequence:
+    "British forces retook Delhi in September 1857 and Lucknow in March 1858. The fighting and reprisals killed civilians as well as combatants. Bahadur Shah Zafar was tried and exiled to Rangoon. Parliament transferred the Company’s governing powers to the British Crown in 1858.",
+  evidence:
+    "The Azamgarh Proclamation appealed to different groups, including landholders, merchants, artisans and religious figures. The gallery shows a page from the nineteenth-century English reprint. Compare its promises with the atlas map’s choice of centres and the photographs of Zafar in custody and the damaged Lucknow Residency.",
+  significance:
+    "A military revolt became a wider challenge to Company rule where soldiers and civilians found common cause. Alliances and aims varied across regions, and some Indian rulers and troops supported the British. The uprising and its suppression reshaped who governed British India.",
+  limits:
+    "The proclamation offers one rebel appeal, and its authorship is debated. The 1912 atlas follows a military focus. The two photographs document captivity and damage after fighting, leaving much of civilian participation outside the frame.",
+  scope: "1857–1858 covers the main phase of the rebellion and the transfer to Crown rule. Some resistance and suppression continued into 1859.",
+  sources: ["rebellion", "rebellionProclamation", "rebellionMukherjee", "rebellionBender", "rebellionHazratMahal", "rebellionBihar"],
+  locator: "Charles Ball, The History of the Indian Mutiny, vol. II, pp. 630–632. English text published in the Delhi Gazette on 29 September 1857. Getty accession 2007.26.204.1. Wellcome image 574503i.",
+  related: ["colonial-awadh-1856", "colonial-crown-1858", "colonial-santhal-hul"],
+};
+
+const crownTransfer: ColonialRecord = {
+  id: "colonial-crown-1858",
+  start: 1858,
+  exact: true,
+  title: "Crown rule replaces Company government",
+  region: "British India and princely states",
+  theme: "Government",
+  civilization: "India under colonial rule",
+  people: ["Queen Victoria", "Lord Canning", "Begum Hazrat Mahal"],
+  diagram: "oral",
+  description:
+    "The Government of India Act received royal assent on 2 August 1858. It transferred the East India Company’s governing powers to the British Crown. In Britain, a secretary of state exercised those powers with a fifteen-member Council of India. Lord Canning remained governor-general and was named the first viceroy.",
+  background:
+    "The uprising of 1857–58 prompted Parliament to reorganise imperial government. The statute transferred power. On 1 November 1858, the proclamation published at Allahabad (now Prayagraj) announced the change to India’s princes, chiefs and people. Authorities distributed the proclamation in several languages.",
+  consequence:
+    "The Crown pledged to honour existing treaties with Indian princes and to refrain from interference in its subjects’ religious belief and worship. It offered clemency after the uprising on specified terms. Princely states continued alongside directly administered territories. In Awadh, Begum Hazrat Mahal challenged the proclamation and asked why the Crown had not restored the kingdom.",
+  evidence:
+    "Read the Act’s opening transfer clauses alongside the proclamation’s promises about treaties, worship and the law. Follow the English text across both pages of the 1859 reprint. In 1879, the Amrita Bazar Patrika cited the proclamation to challenge unequal criminal jurisdiction for Indians and Europeans.",
+  significance:
+    "The transfer put Company territories under direct Crown government. It also gave Indian readers public pledges they could cite when challenging colonial policy.",
+  limits:
+    "The royal pledges describe what the government promised. They leave open how officials treated people in practice. Hazrat Mahal’s response and the later newspaper editorial give two distinct Indian critiques. The photographs document colonial Calcutta and belong to the period around the transfer.",
+  scope: "1858 dates the Act and the proclamation. The cited reprint appeared in 1859 and the newspaper editorial in 1879.",
+  sources: ["crown", "crownAct1858", "crownProclamationEnglish", "crownProclamationUrdu", "rebellionHazratMahal", "crownPatrika1879"],
+  locator: "21 & 22 Vict. c. 106, sections I–III and VII. Proclamation of 1 November 1858, reprinted in George Dodd, pp. 623–624. Amrita Bazar Patrika, 8 May 1879, The Criminal Procedure Code.",
+  related: ["colonial-rebellion-1857", "colonial-act-1919"],
+};
+
 const links: Record<string, string[]> = {
-  "colonial-awadh-1856": ["colonial-rebellion-1857"],
-  "colonial-rebellion-1857": ["colonial-crown-1858", "colonial-santhal-hul"],
-  "colonial-crown-1858": ["colonial-rebellion-1857", "colonial-act-1919"],
   "colonial-indigo-1859": ["colonial-permanent-settlement", "colonial-deccan-riots"],
   "colonial-rowlatt": ["colonial-jallianwala", "colonial-noncooperation"],
   "colonial-salt-1930": ["colonial-noncooperation", "colonial-quit-india"],
   "colonial-transfer-1946": ["colonial-act-1935", "colonial-independence-1947"],
 };
 const people: Record<string, string[]> = {
-  "colonial-widow-remarriage": ["Ishwarchandra Vidyasagar"],
   "colonial-birsa": ["Birsa Munda"],
   "colonial-bourne-photography": ["Samuel Bourne"],
   "colonial-jallianwala": ["Reginald Dyer"],
@@ -788,5 +856,10 @@ export const colonialRecords: readonly ColonialRecord[] = [
   punjabAnnexation,
   bombayThaneRailway,
   woodDespatch,
+  santhalHul,
+  widowRemarriage,
+  awadhAnnexation,
+  rebellion1857,
+  crownTransfer,
   ...condensedRecords,
 ];

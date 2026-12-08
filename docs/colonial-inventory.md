@@ -28,6 +28,16 @@ Section 144 update, 8 December 2026. The Bombay–Thane gallery has four images,
 
 Section 145 update, 8 December 2026. Wood’s Despatch gallery has four images, bringing the Colonial Era inventory to **27 illustrated galleries** and **64 distinct local images**.
 
+Section 146 update, 8 December 2026. The Santhal Hul gallery has four images, bringing the Colonial Era inventory to **27 illustrated galleries** and **67 distinct local images**.
+
+Section 147 update, 8 December 2026. The widow remarriage gallery has four images, bringing the Colonial Era inventory to **28 illustrated galleries** and **71 distinct local images**.
+
+Section 148 update, 8 December 2026. Three new assets join the existing Awadh gallery, bringing the Colonial Era inventory to **28 illustrated galleries** and **74 distinct local images**.
+
+Section 149 update, 8 December 2026. Three new assets join the existing 1857 uprising gallery, bringing the Colonial Era inventory to **28 illustrated galleries** and **77 distinct local images**.
+
+Section 150 update, 8 December 2026. Four documentary images join the existing Crown rule gallery, bringing the Colonial Era inventory to **28 illustrated galleries** and **81 distinct local images**.
+
 Video update, 4 November 2026: **34 selected on-demand publisher videos** now accompany all five periods and 36 entries. The six earlier archive/heritage references remain available. See the [video guide](colonial-videos.md) for sources, scope notes and remaining focused-video requests.
 
 See the [authoring guide](colonial-india-content.md), [new media manifest](colonial-researched-media-manifest.json) and [original Met manifest](colonial-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
@@ -53,11 +63,11 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Anglo-Sikh war and the annexation of Punjab](#colonial-punjab-1849)                         | 1848–1849           |      3 | —         |
 | [Bombay to Thane: passenger rail begins](#colonial-railway-1853)                             | 1853                |      4 | Publisher |
 | [Wood's Despatch: an educational framework](#colonial-wood-despatch)                         | 1854                |      4 | —         |
-| [Santhal Hul: land, debt and self-rule](#colonial-santhal-hul)                               | 1855–1856           |      1 | —         |
-| [Widow remarriage: law and social opposition](#colonial-widow-remarriage)                    | 1856                |      0 | —         |
-| [Awadh annexation: grievances before rebellion](#colonial-awadh-1856)                        | 1856                |      1 | —         |
-| [1857: soldiers and civilians challenge Company rule](#colonial-rebellion-1857)              | 1857–1858           |      1 | —         |
-| [Crown rule replaces Company government](#colonial-crown-1858)                               | 1858                |      3 | Publisher |
+| [Santhal Hul: land, debt and self-rule](#colonial-santhal-hul)                               | 1855–1856           |      4 | —         |
+| [Widow remarriage: law and social opposition](#colonial-widow-remarriage)                    | 1856                |      4 | —         |
+| [Awadh annexation: grievances before rebellion](#colonial-awadh-1856)                        | 1856                |      4 | Published |
+| [1857: soldiers and civilians challenge Company rule](#colonial-rebellion-1857)              | 1857–1858           |      4 | Published |
+| [Crown rule replaces Company government](#colonial-crown-1858)                               | 1858                |      7 | Publisher |
 | [Indigo revolt: cultivators refuse coercive production](#colonial-indigo-1859)               | 1859–1860           |      1 | —         |
 | [Photography: framing India for colonial audiences](#colonial-bourne-photography)            | 1863–1870 (approx.) |      2 | Publisher |
 | [Deccan riots: debt and agrarian protest](#colonial-deccan-riots)                            | 1875                |      0 | —         |
@@ -412,22 +422,22 @@ Read the Minute for the case made for English and the March resolution for the c
 - ID: `colonial-santhal-hul`
 - Dates: 1855–1856 CE
 - Region: Damin-i-Koh and neighbouring eastern districts
-- Date note: Calendar date or conventional political span. Official reports reflect administrative interests; include Santhal memory and scholarship.
+- Date note: 1855–1856 covers the uprising and its suppression. Hul Diwas honours the Bhognadih gathering on 30 June. Act XXXVII received assent on 22 December 1855.
 
-### Available images
+### Gallery order
 
-- [The Santhal Hul through the colonial illustrated press](https://commons.wikimedia.org/wiki/File:Searching_for_rebel_Santhals_-_ILN_1856.jpg) — `/assets/images/colonial/researched/santhal-press.jpg`
-  - Published in The Illustrated London News, 23 February 1856. This scene of a search for rebels represents a British newspaper's framing of the uprising; it is not a photograph or a participant's account. The historical caption uses the colonial spelling Santhal. Reproduced without further cropping.
-  - Credit: The Illustrated London News; engraver unidentified / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Searching_for_rebel_Santhals_-_ILN_1856.jpg#Licensing).
+1. `santhal-hul-rajmahal-hills-1855.jpg` shows a view of the hills from the Ganges in the 6 October 1855 issue. [The Illustrated London News engraving and public-domain record](https://commons.wikimedia.org/wiki/File:The_Rajmahal_hills_(Country_of_the_Santhals),_Sketched_from_the_Ganges_-_ILN_1855.jpg)
+2. `santhal-hul-parganas-act-1855.jpg` shows the opening page of the December act. [Legislative Council scan](https://upload.wikimedia.org/wikipedia/commons/1/1b/The_Acts_of_Legislative_Council_of_India_in_1855.pdf#page=193) · [India Code transcription](https://www.indiacode.nic.in/repealedfileopen?rfilename=A1855-37.pdf)
+3. `santhal-press.jpg` is the existing 23 February 1856 engraving of a village search, reproduced without further cropping. It shows how the colonial press framed the suppression. [The Illustrated London News engraving and public-domain record](https://commons.wikimedia.org/wiki/File:Searching_for_rebel_Santhals_-_ILN_1856.jpg)
+4. `santhal-hul-parganas-map-1905.jpg` locates Damin-i-Koh in the later district, with roads, railways and boundaries as published in 1905. [Stanford’s map and source record](https://commons.wikimedia.org/wiki/File:Santal_Parganas.jpg)
 
 ### Still to add
 
-- `ADD_COLONIAL_SANTHAL_HUL_EVIDENCE`: An archival map and a credited Santhal community source with translation.
-- `RESEARCH_PLACEHOLDER_COLONIAL_SANTHAL_HUL`: Add a translated primary document and regional scholarship for Santhal Hul: land, debt and self-rule; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_SANTHAL_HUL_COMMUNITY_SCAN`. Add a scan of a Santal-authored or community-held account with confirmed reuse permission and a credited translation. Raya Soren’s text is linked as a reading source. The British Library collection record and the Commons upload show different reuse terms for the scan. [British Library collection record](https://searcharchives.bl.uk/catalog/032-004468565) · [Commons file record](https://commons.wikimedia.org/wiki/File:Chotrae_Desmanjhi.pdf)
 
-**Reading guidance:** The 1856 newspaper illustration presents a search through a village from the colonial press's viewpoint. Its language and composition require criticism; it is neither a photograph nor testimony by Santhal participants. Pair it with community histories and locally grounded evidence.
+**Reading guidance.** Compare the press’s framing of the region and its people with the changes enacted in the law. Read the linked account based on Chotrae Desmanjhi’s oral history for a Santal perspective from Bhognadih.
 
-**Sources:** [Colonialism and the Countryside](https://sathee.iitk.ac.in/sathee-railway-exams/student-corner/ncert-books/class-12/themes-in-indian-history/chapter-09-colonialism-and-the-countryside-exploring-official-archives/) · [The Santhal Hul through the colonial illustrated press: image record and provenance](https://commons.wikimedia.org/wiki/File:Searching_for_rebel_Santhals_-_ILN_1856.jpg)
+**Sources.** [NCERT, Colonialism and the Countryside](https://sathee.iitk.ac.in/sathee-railway-exams/student-corner/ncert-books/class-12/themes-in-indian-history/chapter-09-colonialism-and-the-countryside-exploring-official-archives/) · [Sahibganj district history](https://sahibganj.nic.in/history/) · [Peter B. Andersen, The Santal Rebellion 1855–1856](https://doi.org/10.4324/b23196) · [Marine Carrin on Santal heritage and representation](https://doi.org/10.1017/S0026749X2100024X) · [Raya Soren’s account, Endangered Archives Programme](https://eap.bl.uk/archive-file/EAP1300-1-6)
 
 <a id="colonial-widow-remarriage"></a>
 
@@ -436,18 +446,22 @@ Read the Minute for the case made for English and the March resolution for the c
 - ID: `colonial-widow-remarriage`
 - Dates: 1856 CE
 - Region: British India
-- Date note: Calendar date or conventional political span. The law did not automatically produce widespread acceptance or economic independence.
+- Date note: Vidyasagar published his first tracts in 1855. The counter-petition is dated 17 March 1856, the Act received assent on 25 July, and Kalimati Devi remarried in Calcutta on 7 December.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. `widow-remarriage-vidyasagar-bengali-tract.jpg` shows the 1884 title page of Vidyasagar’s Bengali argument, first published in 1855. [Sixth edition and public-domain record](https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B9_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%9A%E0%A6%B2%E0%A6%BF%E0%A6%A4_%E0%A6%B9%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%89%E0%A6%9A%E0%A6%BF%E0%A6%A4_%E0%A6%95%E0%A6%BF_%E0%A6%A8%E0%A6%BE_%E0%A6%8F%E0%A6%A4%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%B7%E0%A6%AF%E0%A6%BC%E0%A6%95_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%AC_-_%E0%A6%88%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0_%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%97%E0%A6%B0_%28%E0%A7%A7%E0%A7%AE%E0%A7%AE%E0%A7%AA%29.pdf)
+2. `widow-remarriage-radhakanta-counter-petition.jpg` shows the closing page of the March 1856 petition as reprinted in Subal Chandra Mitra’s 1902 biography, p. 309. [Page scan and transcription](https://en.wikisource.org/wiki/Page:Isvar_Chandra_Vidyasagar,_a_story_of_his_life_and_work.djvu/352)
+3. `widow-remarriage-act-xv-1856.jpg` shows the opening page of the Act, including the assent date and first section. Section II continues on the next page of the original scan. [India Code facsimile](https://indiacode.gov.in/server/api/core/bitstreams/4637628f-61de-4205-b6dc-0c1f4eb6f87d/content)
+4. `widow-remarriage-ramabai-widowhood.jpg` shows p. 70 of Pandita Ramabai’s 1887 account and her discussion of how family circumstances shaped widows’ social treatment. [Public-domain edition](https://upload.wikimedia.org/wikipedia/commons/0/0e/The_high-caste_Hindu_woman_(IA_highcastehinduwo00ramaiala).pdf#page=110)
 
 ### Still to add
 
-- `ADD_COLONIAL_WIDOW_REMARRIAGE_EVIDENCE`: A legal facsimile and a reform pamphlet rather than an unidentified woman's portrait.
-- `RESEARCH_PLACEHOLDER_COLONIAL_WIDOW_REMARRIAGE`: Add a translated primary document and regional scholarship for Widow remarriage: law and social opposition; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_WIDOW_REMARRIAGE_KALIMATI_PRIMARY_RECORD`. Add a reuse-cleared contemporary account of Kalimati Devi’s marriage with the publication date and archive reference, ideally a Bengali newspaper account with a credited English translation.
 
-**Reading guidance:** A facsimile of the 1856 act would establish its provisions, while petitions and personal accounts would illuminate debate and experience. A portrait of a reformer alone cannot demonstrate widows' choices or how social practice changed.
+**Reading guidance.** Compare Vidyasagar’s position with the opposition petition. Read sections I, II and V together to understand marriage validity and property rights. Use Ramabai’s later account to examine social conditions beyond the legislative debate.
 
-**Sources:** [Women, Caste and Reform](https://ncert.nic.in/textbook/pdf/hess207.pdf)
+**Sources.** [NCERT, Women, Caste and Reform](https://ncert.nic.in/textbook/pdf/hess207.pdf) · [Brian A. Hatcher’s translation of Vidyasagar’s tracts](https://cup.columbia.edu/book/hindu-widow-marriage/9780231526609/) · [Janaki Nair on family and colonial law](https://www.cambridge.org/core/books/women-and-colonial-law/family-forms-sexualities-and-reconstituted-patriarchies/4315CD7148686E1A1E819BF7CCF8699C) · [Mitra’s account of Kalimati Devi’s remarriage](https://en.wikisource.org/wiki/Page:Isvar_Chandra_Vidyasagar,_a_story_of_his_life_and_work.djvu/361)
 
 <a id="colonial-awadh-1856"></a>
 
@@ -456,22 +470,22 @@ Read the Minute for the case made for English and the March resolution for the c
 - ID: `colonial-awadh-1856`
 - Dates: 1856 CE
 - Region: Awadh, present-day Uttar Pradesh
-- Date note: Calendar date or conventional political span. Misgovernment was the colonial justification, not a neutral explanation accepted by all.
+- Date note: Outram’s dispatch dates the takeover to 7 February 1856. The first British revenue settlement continued into 1857.
 
-### Available images
+### Gallery order
 
-- [Lucknow Residency entrance after the rebellion](https://commons.wikimedia.org/wiki/File:Lucknow,_India_-_the_Lucknow_Residency_in_ruins_due_to_damage_caused_during_the_Indian_Rebellion_-_an_entrance_gate._Felice_Beato,_ca._1858._V0037675.jpg) — `/assets/images/colonial/researched/lucknow-gate.jpg`
-  - Felice Beato, c. 1858; Wellcome 574503i. This photograph shows damage after the fighting. It is neither an image of the 1856 annexation nor a photograph taken during combat. Its colonial viewpoint should be compared with rebel proclamations and local testimony. Reproduced without further cropping.
-  - Credit: Felice Beato / Wellcome Collection / Wikimedia Commons. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+1. **Wajid Ali Shah’s silver rupee.** Both faces of the coin minted at Lucknow in AH 1267 (1850–51 CE). Rani nurmai / CoinIndia / Wikimedia Commons. `awadh-wajid-ali-shah-rupee.jpg`. [Image record](https://commons.wikimedia.org/wiki/File:Rupee_of_Wajid_Ali_Shah_of_Awadh.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+2. **Outram’s dispatch and the king’s reply, 1856.** Printed p. 292 records the handover of offices in Lucknow and includes an English translation of the king’s reply about the treaty. British parliamentary papers / Digital Library of India / Internet Archive / Wikimedia Commons. `awadh-outram-dispatch-kings-reply-1856.jpg`. [Facsimile](https://upload.wikimedia.org/wikipedia/commons/0/04/Oude_Paper_Relating_To._%28IA_dli.ministry.04930%29.pdf#page=303) · [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/)
+3. **The annexation proclamation quoted in a contemporary critique.** The opening of p. 143 quotes the proclamation issued on 7 February 1856. Attributed to Samuel Lucas, published by J. R. Taylor / Internet Archive / Wikimedia Commons. `awadh-annexation-proclamation-excerpt-1857.jpg`. [Facsimile](https://upload.wikimedia.org/wikipedia/commons/f/f3/Dacoitee_in_excelsis%3B_or%2C_The_spoliation_of_Oude%2C_faithfully_recounted_%28IA_dacoiteeinexcels00lucarich%29.pdf#page=147) · [Public-domain record](https://commons.wikimedia.org/wiki/File:Dacoitee_in_excelsis;_or,_The_spoliation_of_Oude,_faithfully_recounted_(IA_dacoiteeinexcels00lucarich).pdf#Licensing)
+4. **Lucknow Residency entrance after the rebellion.** Existing photograph of damage from the 1857–58 fighting, by Felice Beato, c. 1858. Wellcome Collection, 574503i / Wikimedia Commons. `lucknow-gate.jpg`. [Image record](https://commons.wikimedia.org/wiki/File:Lucknow,_India_-_the_Lucknow_Residency_in_ruins_due_to_damage_caused_during_the_Indian_Rebellion_-_an_entrance_gate._Felice_Beato,_ca._1858._V0037675.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ### Still to add
 
-- `ADD_COLONIAL_AWADH_1856_EVIDENCE`: An Awadh proclamation or dated Lucknow plan with source and translation.
-- `RESEARCH_PLACEHOLDER_COLONIAL_AWADH_1856`: Add a translated primary document and regional scholarship for Awadh annexation: grievances before rebellion; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_AWADH_1856_ISSUED_PROCLAMATION` — Add a reuse-cleared facsimile of the full proclamation issued on 7 February 1856. Include an archive reference and the language of that copy. The parliamentary volume labels its two preparatory versions as drafts, and the gallery includes a contemporary quotation from the issued text.
 
-**Reading guidance:** The Lucknow gateway was photographed after the 1857-58 fighting. It helps locate the later consequences of conflict in annexed Awadh, but it does not depict the 1856 annexation. An annexation proclamation remains the more direct missing evidence.
+**Reading guidance.** Compare the dispatch and the king’s translated reply, then follow Mukherjee’s research to trace how the new land settlement affected the countryside. The Library of Congress explains the longer rebuttal published in the king’s name.
 
-**Sources:** [Rebels and the Raj](https://ncert.nic.in/textbook/pdf/lehs302.pdf) · [Lucknow Residency entrance after the rebellion: image record and provenance](https://commons.wikimedia.org/wiki/File:Lucknow,_India_-_the_Lucknow_Residency_in_ruins_due_to_damage_caused_during_the_Indian_Rebellion_-_an_entrance_gate._Felice_Beato,_ca._1858._V0037675.jpg)
+**Sources.** [NCERT, Rebels and the Raj](https://ncert.nic.in/textbook/pdf/lehs302.pdf) · [Library of Congress, Wajid Ali Shah’s reply](https://blogs.loc.gov/international-collections/2021/08/highlighting-the-treasures-of-the-naqvi-collection-a-typewritten-urdu-translation-of-wajid-ali-shahs-reply-to-the-blue-book/) · [Rudrangshu Mukherjee, The Rebellion in Awadh, 1857–58](https://ora.ox.ac.uk/objects/uuid%3A0adc4519-d341-491f-ba72-955983cadfb2) · [Juan R. I. Cole, Roots of North Indian Shi‘ism](https://publishing.cdlib.org/ucpressebooks/public/book/roots-of-north-indian-shi-ism-in-iran-and-iraq-religion-and-state-in-awadh-1722-1859.html)
 
 <a id="colonial-rebellion-1857"></a>
 
@@ -480,22 +494,22 @@ Read the Minute for the case made for English and the March resolution for the c
 - ID: `colonial-rebellion-1857`
 - Dates: 1857–1858 CE
 - Region: North and central India
-- Date note: Calendar date or conventional political span. Participation and aims differed by region; neither a cartridge-only account nor a uniform uprising explains the whole rebellion.
+- Date note: The main phase began at Meerut on 10 May 1857. The timeline includes the 1858 transfer to Crown rule. Some resistance and suppression continued into 1859.
 
-### Available images
+### Gallery order
 
-- [Lucknow Residency entrance after the rebellion](https://commons.wikimedia.org/wiki/File:Lucknow,_India_-_the_Lucknow_Residency_in_ruins_due_to_damage_caused_during_the_Indian_Rebellion_-_an_entrance_gate._Felice_Beato,_ca._1858._V0037675.jpg) — `/assets/images/colonial/researched/lucknow-gate.jpg`
-  - Felice Beato, c. 1858; Wellcome 574503i. This photograph shows damage after the fighting. It is neither an image of the 1856 annexation nor a photograph taken during combat. Its colonial viewpoint should be compared with rebel proclamations and local testimony. Reproduced without further cropping.
-  - Credit: Felice Beato / Wellcome Collection / Wikimedia Commons. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+1. **Centres of the uprising on a 1912 atlas map.** The Cambridge Modern History Atlas marks centres of the uprising and transport routes. Cambridge University Press and Stanford’s Geographical Establishment / Perry-Castañeda Library Map Collection / Wikimedia Commons. `rebellion-1857-cambridge-atlas-map.jpg`. [Map record](https://commons.wikimedia.org/wiki/File:Indian_Rebellion_of_1857.jpg) · [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/)
+2. **Azamgarh Proclamation in a nineteenth-century English reprint.** Page 632 includes appeals to artisans and religious figures. The English text begins at the foot of p. 630, citing the *Delhi Gazette* of 29 September 1857. Charles Ball / Uttarpara Jaykrishna Public Library / Digital Library of India / Internet Archive. `rebellion-1857-azamgarh-proclamation.jpg`. [Full English reprint, pp. 630–632](https://archive.org/details/in.ernet.dli.2015.501808/page/n693/mode/1up) · [Public-domain catalogue record](https://archive.org/details/in.ernet.dli.2015.501808)
+3. **Bahadur Shah Zafar in captivity, Delhi, 1858.** Albumen silver print, Getty accession 2007.26.204.1. The Getty’s Open Content record credits Robert C. Tytler and possibly Charles Shepherd. The Commons catalogue uses an earlier Beato attribution. `rebellion-1857-bahadur-shah-zafar-captive.jpg`. [Getty Open Content record](https://artsandculture.google.com/asset/the-last-great-mogul-bahadur-shah-ii-son-of-akbar-shah-ii-grandson-of-shah-alum-ii-great-grandson-of-arurangzeb-titular-king-of-delhi-robert-c-tytler/FAGbITlGCW2MIg?hl=en) · [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/)
+4. **Lucknow Residency entrance after the rebellion.** Existing photograph of damage after the fighting, by Felice Beato, c. 1858. Wellcome Collection, 574503i / Wikimedia Commons. `lucknow-gate.jpg`. [Image record](https://commons.wikimedia.org/wiki/File:Lucknow,_India_-_the_Lucknow_Residency_in_ruins_due_to_damage_caused_during_the_Indian_Rebellion_-_an_entrance_gate._Felice_Beato,_ca._1858._V0037675.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ### Still to add
 
-- `ADD_COLONIAL_REBELLION_1857_EVIDENCE`: A dated rebel proclamation, with Hindi, Urdu or Persian transcription and translation.
-- `RESEARCH_PLACEHOLDER_COLONIAL_REBELLION_1857`: Add a translated primary document and regional scholarship for 1857: soldiers and civilians challenge Company rule; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_REBELLION_1857_ORIGINAL_LANGUAGE_PROCLAMATION` — Add a reuse-cleared scan of a dated rebel proclamation in its original language, with archive reference, transcription and an English translation. The gallery currently shows a page from a published English version.
 
-**Reading guidance:** Beato's damaged Residency gateway records an aftermath around 1858. The camera did not capture the battle itself. Compare this selected urban view with regional evidence, rebel proclamations and civilian accounts before treating Lucknow as representative of the whole uprising.
+**Reading guidance.** Locate Meerut, Delhi, Lucknow and Jhansi on the atlas map. Compare the proclamation’s promises to different groups with the more limited view of the uprising offered by the photographs.
 
-**Sources:** [Rebels and the Raj](https://ncert.nic.in/textbook/pdf/lehs302.pdf) · [Lucknow Residency entrance after the rebellion: image record and provenance](https://commons.wikimedia.org/wiki/File:Lucknow,_India_-_the_Lucknow_Residency_in_ruins_due_to_damage_caused_during_the_Indian_Rebellion_-_an_entrance_gate._Felice_Beato,_ca._1858._V0037675.jpg)
+**Sources.** [NCERT, Rebels and the Raj](https://ncert.nic.in/textbook/pdf/lehs302.pdf) · [Rudrangshu Mukherjee on the Azimgarh Proclamation](https://doi.org/10.4324/9780203733387-2) · [Jill C. Bender, The 1857 Indian Uprising and the British Empire](https://www.cambridge.org/core/books/1857-indian-uprising-and-the-british-empire/introduction/218060F5B244D7EFD2B829A169FD41CC) · [Royal Collection Trust, Hazrat Mahal and the Awadh regency](https://www.rct.uk/collection/publications/eastern-encounters/wajid-ali-shah-receives-hazrat-mahal) · [Bihar State Archives, records on Kunwar Singh](https://archives.bihar.gov.in/independenceday/)
 
 <a id="colonial-crown-1858"></a>
 
@@ -504,9 +518,9 @@ Read the Minute for the case made for English and the March resolution for the c
 - ID: `colonial-crown-1858`
 - Dates: 1858 CE
 - Region: British India and princely states
-- Date note: Calendar date or conventional political span. Crown rule coexisted with princely states; indirect rule was not sovereignty for all residents.
+- Date note: The Act received royal assent on 2 August 1858. The proclamation was published at Allahabad (now Prayagraj) on 1 November. The gallery also includes a reprint from 1859 and an editorial from 1879.
 
-### Available images
+### Gallery order
 
 - [[Statue of Lord Hardinge, Governor General of India]](https://www.metmuseum.org/art/collection/search/287614) — `/assets/images/colonial/met-287614.jpg`
   - 1858–61. Albumen silver print. The Met, 2005.100.491.1 (15a). Photograph by an unknown maker, 1858-61. A monument to an earlier governor-general, not a portrait of the ruler appointed in 1858 or a photograph of the transfer of power. Reproduced without cropping.
@@ -517,17 +531,20 @@ Read the Minute for the case made for English and the March resolution for the c
 - [Queen Victoria's proclamation, 1858](https://commons.wikimedia.org/wiki/File:Image_victoria_proclamation1858c.JPG) — `/assets/images/colonial/researched/proclamation-1858.jpg`
   - A reduced reproduction of the proclamation associated with the transfer to Crown rule. The surviving image is not a substitute for a readable complete text. Distinguish the proclamation's promises from the Government of India Act and from later implementation. Reproduced without further cropping.
   - Credit: British Crown proclamation; reproduction via Moving Here archive / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Image_victoria_proclamation1858c.JPG#Licensing).
+- **Government of India Act, 2 August 1858.** Opening page of chapter 106 in the Queen’s Printer collection, p. 386. UK Parliament / Eyre and Spottiswoode / Internet Archive. `crown-1858-government-of-india-act.jpg`. [Public-domain facsimile](https://archive.org/details/acollectionpubl20britgoog/page/n408/mode/1up)
+- **Queen Victoria’s proclamation, opening of the English text.** George Dodd’s 1859 reprint, p. 623. British Crown / W. and R. Chambers / Internet Archive. `crown-1858-proclamation-opening.jpg`. [Public-domain facsimile](https://archive.org/details/historyofindianr00doddrich/page/n648/mode/1up)
+- **Queen Victoria’s proclamation, pledges and conditional amnesty.** Dodd’s reprint continues on p. 624, followed by Canning’s separate notice. `crown-1858-proclamation-pledges.jpg`. [Public-domain facsimile](https://archive.org/details/historyofindianr00doddrich/page/n649/mode/1up)
+- **An Indian newspaper invokes the Crown’s pledge, 1879.** The *Amrita Bazar Patrika* quoted the proclamation in an editorial on unequal criminal jurisdiction. `crown-1858-amrita-bazar-patrika-1879.jpg`. [Issue scan and public-domain record](https://commons.wikimedia.org/wiki/File:Amrita_Bazar_Patrika_(Weekly)_(08_May_1879).pdf)
 
 **[Watch the film](https://www.britishcouncil.in/india-on-film/)** — Choose the 1926 Belvedere garden-party film on the publisher's page. Commissioned by Lord Irwin, it records an elite ceremonial gathering decades after 1858; it does not depict the transfer to Crown government or everyday life across India. External viewing only; no video file is redistributed.
 
 ### Still to add
 
-- `ADD_COLONIAL_CROWN_1858_EVIDENCE`: Add a readable transcription or higher-resolution authorised scan of the proclamation, identifying the copy and archive. The existing reduced reproduction and urban photographs do not replace a complete documentary reading.
-- `RESEARCH_PLACEHOLDER_COLONIAL_CROWN_1858`: Add a translated primary document and regional scholarship for Crown rule replaces Company government; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_CROWN_1858_HAZRAT_MAHAL_REPLY` — Add a reuse-cleared full facsimile of Begum Hazrat Mahal’s reply with a transcription and translation. The Royal Collection Trust cites National Archives of India, Foreign Political Consultations, 31 December 1858, no. 3022. [Royal Collection Trust](https://www.rct.uk/collection/publications/eastern-encounters/wajid-ali-shah-receives-hazrat-mahal)
 
-**Reading guidance:** Move from colonial monuments to the printed proclamation. The 1858 statute transferred government; the proclamation communicated royal promises. Neither promises on paper nor an elite monument proves equal treatment in practice. Open the source reproduction for small text.
+**Reading guidance.** Compare the statute’s opening transfer clauses with the promises made in the proclamation. Then read how the *Amrita Bazar Patrika* used those promises in 1879 to challenge unequal jurisdiction.
 
-**Sources:** [Government of the Raj 1858–1914](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/government-of-the-raj-1858-1914/) · [[Statue of Lord Hardinge, Governor General of India]: image record and provenance](https://www.metmuseum.org/art/collection/search/287614) · [[The Maidan from Government House During the Rains]: image record and provenance](https://www.metmuseum.org/art/collection/search/287684) · [Queen Victoria's proclamation, 1858: image record and provenance](https://commons.wikimedia.org/wiki/File:Image_victoria_proclamation1858c.JPG) · [Government of India Act 1858](https://www.legislation.gov.uk/ukpga/Vict/21-22/106/pdfs/ukpga_18580106_en.pdf) · [Watch: Scenes at His Excellency the Viceroy's Garden Party at Belvedere (1926)](https://www.britishcouncil.in/india-on-film/)
+**Sources.** [UK Parliament, Government of the Raj](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/government-of-the-raj-1858-1914/) · [Government of India Act 1858 as enacted](https://www.legislation.gov.uk/ukpga/Vict/21-22/106/contents/enacted) · [Full English proclamation transcription](https://www.gutenberg.org/cache/epub/53360/pg53360-images.html#Page_623) · [Brannon D. Ingram, The Queen’s Urdu](https://doi.org/10.1017/S1060150323000736)
 
 <a id="colonial-indigo-1859"></a>
 

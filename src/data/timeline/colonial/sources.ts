@@ -198,6 +198,36 @@ const entries = {
     "https://www.incredibleindia.gov.in/en/maharashtra/pune/vishrambaug-wada",
   ],
   reform: ["Women, Caste and Reform", "NCERT", "https://ncert.nic.in/textbook/pdf/hess207.pdf"],
+  widowRemarriageAct: [
+    "Act XV of 1856 on Hindu widow remarriage",
+    "Legislative Council of India. Assent dated 25 July 1856. India Code facsimile.",
+    "https://indiacode.gov.in/server/api/core/bitstreams/4637628f-61de-4205-b6dc-0c1f4eb6f87d/content",
+  ],
+  widowVidyasagar: [
+    "Hindu Widow Marriage",
+    "Ishvarchandra Vidyasagar’s Bengali tracts, translated and annotated by Brian A. Hatcher, Columbia University Press",
+    "https://cup.columbia.edu/book/hindu-widow-marriage/9780231526609/",
+  ],
+  widowMitra: [
+    "Petitions and debate on Hindu widow remarriage",
+    "Subal Chandra Mitra, Isvar Chandra Vidyasagar, 1902, chapter XVI, including the 17 March 1856 counter-petition",
+    "https://en.wikisource.org/wiki/Isvar_Chandra_Vidyasagar,_a_story_of_his_life_and_work/Chapter_16",
+  ],
+  widowKalimati: [
+    "Kalimati Devi’s remarriage, 7 December 1856",
+    "Subal Chandra Mitra, Isvar Chandra Vidyasagar, 1902, p. 318",
+    "https://en.wikisource.org/wiki/Page:Isvar_Chandra_Vidyasagar,_a_story_of_his_life_and_work.djvu/361",
+  ],
+  widowNair: [
+    "Family Forms, Sexualities and Reconstituted Patriarchies",
+    "Janaki Nair, Women and Colonial Law, Cambridge University Press",
+    "https://www.cambridge.org/core/books/women-and-colonial-law/family-forms-sexualities-and-reconstituted-patriarchies/4315CD7148686E1A1E819BF7CCF8699C",
+  ],
+  widowRamabai: [
+    "Widowhood",
+    "Pandita Ramabai Sarasvati, The High-Caste Hindu Woman, Philadelphia, 1887, chapter V",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0e/The_high-caste_Hindu_woman_(IA_highcastehinduwo00ramaiala).pdf#page=109",
+  ],
   satiRegulation: [
     "Bengal Regulation XVII of 1829, prohibition and enforcement",
     "Governor-General in Council, reprinted in The General Baptist Repository and Missionary Observer, 1830, pp. 279–280",
@@ -348,16 +378,116 @@ const entries = {
     "Chhatrapati Shivaji Terminus World Heritage nomination dossier",
     "https://whc.unesco.org/uploads/nominations/945rev.pdf#page=158",
   ],
+  hulDistrictHistory: [
+    "Bhognadih and the Santhal Hul",
+    "Sahibganj district, Government of Jharkhand",
+    "https://sahibganj.nic.in/history/",
+  ],
+  hulAndersen: [
+    "The Santal Rebellion 1855–1856: The Call of Thakur",
+    "Peter B. Andersen, Routledge, on colonial records and Santal memories",
+    "https://doi.org/10.4324/b23196",
+  ],
+  hulCarrin: [
+    "Santal indigenous knowledge, cultural heritage, and the politics of representation",
+    "Marine Carrin, Modern Asian Studies, on Santal accounts and the Hul",
+    "https://doi.org/10.1017/S0026749X2100024X",
+  ],
+  hulCommunityAccount: [
+    "Chotrae Desmanjhi Reak’ Katha",
+    "Raya Soren, based on Chotrae Desmanjhi’s oral history. 1986 edition, Endangered Archives Programme, EAP1300/1/6.",
+    "https://eap.bl.uk/archive-file/EAP1300-1-6",
+  ],
+  hulParganasAct: [
+    "Sonthal Parganas Act, 1855",
+    "Legislative Council of India, Act XXXVII of 1855. Text via India Code.",
+    "https://www.indiacode.nic.in/repealedfileopen?rfilename=A1855-37.pdf",
+  ],
+  hulRemembrance: [
+    "Hul Diwas: remembering the Santal rebellion",
+    "Abhishek Angad, The Indian Express, on commemoration and differing dates",
+    "https://indianexpress.com/article/explained/explained-history/hul-diwas-remembering-the-santal-rebellion-against-the-british-8696023/",
+  ],
   countryside: [
     "Colonialism and the Countryside",
     "NCERT / IIT Kanpur SATHEE",
     "https://sathee.iitk.ac.in/sathee-railway-exams/student-corner/ncert-books/class-12/themes-in-indian-history/chapter-09-colonialism-and-the-countryside-exploring-official-archives/",
   ],
   rebellion: ["Rebels and the Raj", "NCERT", "https://ncert.nic.in/textbook/pdf/lehs302.pdf"],
+  rebellionProclamation: [
+    "Azamgarh Proclamation, English text",
+    "Delhi Gazette, 29 September 1857, reprinted by Charles Ball in The History of the Indian Mutiny, vol. II, pp. 630–632.",
+    "https://archive.org/details/in.ernet.dli.2015.501808/page/n693/mode/1up",
+  ],
+  rebellionMukherjee: [
+    "The Azimgarh Proclamation and Some Questions on the Revolt of 1857",
+    "Rudrangshu Mukherjee, The Year of Blood. Authorship, audiences and grievances in the North-Western Provinces.",
+    "https://doi.org/10.4324/9780203733387-2",
+  ],
+  rebellionBender: [
+    "The 1857 Indian Uprising and the British Empire",
+    "Jill C. Bender, Cambridge University Press. The outbreak, regional spread and British response.",
+    "https://www.cambridge.org/core/books/1857-indian-uprising-and-the-british-empire/introduction/218060F5B244D7EFD2B829A169FD41CC",
+  ],
+  rebellionHazratMahal: [
+    "Hazrat Mahal and the Awadh regency",
+    "Royal Collection Trust. The regency for Birjis Qadr and Hazrat Mahal’s response to the transfer of power.",
+    "https://www.rct.uk/collection/publications/eastern-encounters/wajid-ali-shah-receives-hazrat-mahal",
+  ],
+  rebellionBihar: [
+    "Archival records of the uprising in Bihar",
+    "Bihar State Archives. Includes 1858 correspondence on Kunwar Singh and the Shahabad estates.",
+    "https://archives.bihar.gov.in/independenceday/",
+  ],
+  awadhParliamentaryPapers: [
+    "Oude: Papers Relating to",
+    "1856 parliamentary papers, pp. 291–292. Outram’s dispatch and the translated royal reply.",
+    "https://upload.wikimedia.org/wikipedia/commons/0/04/Oude_Paper_Relating_To._%28IA_dli.ministry.04930%29.pdf#page=302",
+  ],
+  awadhProclamationExcerpt: [
+    "Dacoitee in Excelsis, or The Spoliation of Oude",
+    "Samuel Lucas, attributed, c. 1857, p. 143. Contemporary critique quoting the issued proclamation.",
+    "https://upload.wikimedia.org/wikipedia/commons/f/f3/Dacoitee_in_excelsis%3B_or%2C_The_spoliation_of_Oude%2C_faithfully_recounted_%28IA_dacoiteeinexcels00lucarich%29.pdf#page=147",
+  ],
+  awadhRoyalReply: [
+    "Wajid Ali Shah’s Reply to the Blue Book",
+    "Charlotte Giles and Megan Eaton Robb, Library of Congress. The 1856 rebuttal and its later Urdu translation.",
+    "https://blogs.loc.gov/international-collections/2021/08/highlighting-the-treasures-of-the-naqvi-collection-a-typewritten-urdu-translation-of-wajid-ali-shahs-reply-to-the-blue-book/",
+  ],
+  awadhMukherjee: [
+    "The Rebellion in Awadh, 1857–58",
+    "Rudrangshu Mukherjee, University of Oxford doctoral thesis. Land settlements and the spread of resistance.",
+    "https://ora.ox.ac.uk/objects/uuid%3A0adc4519-d341-491f-ba72-955983cadfb2",
+  ],
+  awadhCole: [
+    "Roots of North Indian Shi‘ism in Iran and Iraq",
+    "Juan R. I. Cole, University of California Press. Awadh’s court and the Company’s growing influence.",
+    "https://publishing.cdlib.org/ucpressebooks/public/book/roots-of-north-indian-shi-ism-in-iran-and-iraq-religion-and-state-in-awadh-1722-1859.html",
+  ],
   crown: [
     "Government of the Raj 1858–1914",
     "UK Parliament",
     "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/government-of-the-raj-1858-1914/",
+  ],
+  crownAct1858: [
+    "Government of India Act 1858, as enacted",
+    "UK legislation archive, 21 & 22 Vict. c. 106. The transfer and the new governing offices.",
+    "https://www.legislation.gov.uk/ukpga/Vict/21-22/106/contents/enacted",
+  ],
+  crownProclamationEnglish: [
+    "Queen Victoria’s proclamation, full English transcription",
+    "Proclamation of 1 November 1858, reprinted in George Dodd, 1859, pp. 623–624. Transcription by Project Gutenberg.",
+    "https://www.gutenberg.org/cache/epub/53360/pg53360-images.html#Page_623",
+  ],
+  crownProclamationUrdu: [
+    "The Queen’s Urdu",
+    "Brannon D. Ingram, Victorian Literature and Culture. The proclamation’s translations, religious pledges and reception.",
+    "https://doi.org/10.1017/S1060150323000736",
+  ],
+  crownPatrika1879: [
+    "The Criminal Procedure Code",
+    "Amrita Bazar Patrika, 8 May 1879. An Indian editorial invokes the 1858 pledge to challenge unequal jurisdiction.",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0d/Amrita_Bazar_Patrika_%28Weekly%29_%2808_May_1879%29.pdf#page=4",
   ],
   bourne: [
     "Views of India and the Himalayas",

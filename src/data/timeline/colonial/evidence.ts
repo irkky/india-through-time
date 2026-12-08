@@ -27,15 +27,15 @@ export const colonialVisualNotes: Readonly<Record<string, string>> = {
   "colonial-wood-despatch":
     "Locate the date and issuing authority on the despatch. Compare its proposals with the Calcutta act’s emphasis on examinations and degrees. The Bengal report tracks grants, schools and pupils, while the Bombay photograph shows a university building completed two decades after the policy was issued.",
   "colonial-santhal-hul":
-    "The 1856 newspaper illustration presents a search through a village from the colonial press's viewpoint. Its language and composition require criticism; it is neither a photograph nor testimony by Santhal participants. Pair it with community histories and locally grounded evidence.",
+    "Locate the Rajmahal Hills on the later district map. Compare the 1855 act’s administrative language with the colonial press’s depiction of a village search. Follow the link to Raya Soren’s account to read about the Hul through the oral history of Chotrae Desmanjhi.",
   "colonial-widow-remarriage":
-    "A facsimile of the 1856 act would establish its provisions, while petitions and personal accounts would illuminate debate and experience. A portrait of a reformer alone cannot demonstrate widows' choices or how social practice changed.",
+    "Compare Vidyasagar’s tract and the opposition petition, then read the Act’s provisions on marriage and property. Section II continues on the next page of the linked facsimile. Ramabai’s later writing provides a perspective on widowhood across different family circumstances.",
   "colonial-awadh-1856":
-    "The Lucknow gateway was photographed after the 1857-58 fighting. It helps locate the later consequences of conflict in annexed Awadh, but it does not depict the 1856 annexation. An annexation proclamation remains the more direct missing evidence.",
+    "Read the royal reply at the foot of page 292 beside Outram’s account of the takeover. Compare those exchanges with the contemporary pamphlet’s quotation from the proclamation. Use the revenue-settlement research to examine grievances beyond the court. The Residency photograph dates to the aftermath of the 1857–58 fighting.",
   "colonial-rebellion-1857":
-    "Beato's damaged Residency gateway records an aftermath around 1858. The camera did not capture the battle itself. Compare this selected urban view with regional evidence, rebel proclamations and civilian accounts before treating Lucknow as representative of the whole uprising.",
+    "Find Meerut, Delhi, Lucknow and Jhansi on the 1912 atlas map. Read the Azamgarh Proclamation’s appeal to artisans and religious figures on p. 632, then open pp. 630–632 to compare the appeals to other groups. The photographs show Zafar in custody and the Residency after the fighting.",
   "colonial-crown-1858":
-    "Move from colonial monuments to the printed proclamation. The 1858 statute transferred government; the proclamation communicated royal promises. Neither promises on paper nor an elite monument proves equal treatment in practice. Open the source reproduction for small text.",
+    "Compare the opening of the Act with the two pages of the proclamation in the 1859 reprint. Find the pledge of impartial protection in the left column on p. 624, then see how the Amrita Bazar Patrika invoked the proclamation in its 1879 discussion of criminal jurisdiction. Open the full English transcription for searchable text.",
   "colonial-indigo-1859":
     "Simpson's later factory view reveals processing vats, transport and workers. It does not show the 1859-60 resistance itself. The image is a watercolour dated 1863, despite a conflicting Commons description of an 1867 print; keep that distinction visible.",
   "colonial-bourne-photography":
@@ -230,8 +230,6 @@ export const colonialAdditionalImageNeeds: Readonly<Record<string, string>> = {
     "Add a dated expedition account or equipment diagram with a source identifying the porters and photographic process; the two photographs already supply landscape and architecture comparisons.",
   "colonial-terminus":
     "Add a sourced original plan or a credited detail showing Indian stone carving, with construction and photography dates. Day and night facade views are already supplied.",
-  "colonial-crown-1858":
-    "Add a readable transcription or higher-resolution authorised scan of the proclamation, identifying the copy and archive. The existing reduced reproduction and urban photographs do not replace a complete documentary reading.",
   "colonial-congress-1885":
     "Add an archival delegate list or reliably numbered identification key for the 1885 group photograph, with source and permission.",
 };
