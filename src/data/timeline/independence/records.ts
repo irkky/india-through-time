@@ -17,19 +17,6 @@ type Row = [
 ];
 const rows: Row[] = [
   [
-    "home-rule",
-    1916,
-    1917,
-    "Home Rule: organising for Indian self-government",
-    "Madras and other Indian centres",
-    ["Annie Besant", "Bal Gangadhar Tilak"],
-    "Home Rule leagues organised campaigns for Indian self-government in 1916; Besant established her league in Madras in September.",
-    "Reading rooms, pamphlets, newspapers and public discussions made constitutional demands accessible beyond annual political meetings. Besant's internment in 1917 prompted protests.",
-    "Home Rule sought self-government within the empire. It should not be equated with the later demand for complete independence.",
-    "https://ebooks.inflibnet.ac.in/icp01/chapter/home-rule-movement/",
-    "INFLIBNET: Home Rule Movement",
-  ],
-  [
     "chauri-chaura",
     1922,
     null,
@@ -132,19 +119,6 @@ const rows: Row[] = [
     "The cited Kisan Sabha history is a later organisational account with its own political standpoint. Compare it with cultivators' testimony and land-revenue records.",
     "https://kisansabha.org/aiks/resources/conference-documents/twenty-second-national-conference-of-the-all-india-kisan-sabha/",
     "All India Kisan Sabha: retrospective presidential address",
-  ],
-  [
-    "ghadar",
-    1913,
-    null,
-    "Ghadar: print and an overseas movement for Indian freedom",
-    "Indian diaspora and Punjab",
-    [],
-    "The Ghadar newspaper began publication in 1913, circulating an anti-colonial message among overseas Indians.",
-    "Migration and racial discrimination helped connect distant communities to the struggle against British rule in India.",
-    "Read the Urdu and Gurmukhi editions as political interventions, not neutral reports. Diaspora activism did not speak for every migrant.",
-    "https://cmsadmin.amritmahotsav.nic.in/district-reopsitory-detail.htm?20170=",
-    "Ministry of Culture: The First Issue of Ghadar",
   ],
   [
     "lucknow",
@@ -394,11 +368,64 @@ const rows: Row[] = [
     "Constituent Assembly Debates, 13 December 1946",
   ],
 ];
-export const independenceSources: Record<string, HistoricalSource> = Object.fromEntries(
-  rows.map((r) => [r[0], { id: `independence-source-${r[0]}`, title: r[10], url: r[9] }]),
-);
+export const independenceSources: Record<string, HistoricalSource> = {
+  ...Object.fromEntries(
+    rows.map((r) => [r[0], { id: `independence-source-${r[0]}`, title: r[10], url: r[9] }]),
+  ),
+  ghadar: {
+    id: "independence-source-ghadar",
+    title: "Ministry of Culture: The First Issue of Ghadar",
+    url: "https://cmsadmin.amritmahotsav.nic.in/district-reopsitory-detail.htm?20170=",
+  },
+  "ghadar-scholarship": {
+    id: "independence-source-ghadar-scholarship",
+    title: "Echoes of Mutiny: Race, Surveillance, and Indian Anticolonialism in North America",
+    publisher: "Seema Sohi, Oxford University Press",
+    url: "https://academic.oup.com/book/26108",
+  },
+  "ghadar-diaspora": {
+    id: "independence-source-ghadar-diaspora",
+    title: "The Ghadar Party",
+    publisher: "South Asian American Digital Archive",
+    url: "https://www.saada.org/explore/publications/tides/articles/the-ghadar-party",
+  },
+  "ghadar-print": {
+    id: "independence-source-ghadar-print",
+    title: "Ghadar di Gunj, San Francisco, 1916",
+    publisher: "Hindustan Gadar Office, University of Toronto copy",
+    url: "https://archive.org/details/ghadaradgjades02hinduoft",
+  },
+  "home-rule": {
+    id: "independence-source-home-rule",
+    title: "INFLIBNET: Home Rule Movement",
+    url: "https://ebooks.inflibnet.ac.in/icp01/chapter/home-rule-movement/",
+  },
+  "home-rule-ignou": {
+    id: "independence-source-home-rule-ignou",
+    title: "Home Rule Leagues and the national movement",
+    publisher: "Indira Gandhi National Open University",
+    url: "https://www.egyankosh.ac.in/bitstream/123456789/62820/1/Block-3.pdf#page=50",
+  },
+  "home-rule-tilak-speech": {
+    id: "independence-source-home-rule-tilak-speech",
+    title: "Home Rule Speech at Belgaum, 1 May 1916",
+    publisher: "Bal Gangadhar Tilak, His Writings and Speeches, 3rd ed., 1922, p. 104",
+    url: "https://archive.org/details/balgangadhartila00tilauoft/page/n113/mode/1up",
+  },
+  "home-rule-besant-address": {
+    id: "independence-source-home-rule-besant-address",
+    title: "The Case for India, presidential address, 26 December 1917",
+    publisher: "Annie Besant, 1918 Los Angeles edition, University of California copy",
+    url: "https://archive.org/details/caseforindiapres00besarich",
+  },
+  "home-rule-montagu": {
+    id: "independence-source-home-rule-montagu",
+    title: "Montagu restates the declaration of 20 August 1917",
+    publisher: "UK Parliament, Hansard, 6 August 1918",
+    url: "https://hansard.parliament.uk/commons/1918-08-06/debates/b94e1801-49cb-45fa-a6c0-5f015582fb6b/MrMontaguSStatement",
+  },
+};
 const related: Record<string, string[]> = {
-  "home-rule": ["freedom-lucknow", "freedom-purna-swaraj"],
   "chauri-chaura": ["colonial-noncooperation", "freedom-swaraj-party"],
   "swaraj-party": ["freedom-nehru-report"],
   vedaranyam: ["colonial-salt-1930"],
@@ -406,7 +433,6 @@ const related: Record<string, string[]> = {
   "lahore-resolution": ["colonial-transfer-1946", "colonial-independence-1947"],
   "congress-radio": ["colonial-quit-india"],
   tebhaga: ["freedom-karachi"],
-  ghadar: ["colonial-world-war-one"],
   lucknow: ["colonial-congress-1885"],
   champaran: ["colonial-indigo-1859"],
   kheda: ["freedom-bardoli"],
@@ -418,8 +444,6 @@ const related: Record<string, string[]> = {
   objectives: ["colonial-independence-1947"],
 };
 const connections: Record<string, string> = {
-  "home-rule":
-    "The contrast with Purna Swaraj in 1929 helps trace how demands changed from self-government within the empire to complete independence.",
   "chauri-chaura":
     "Suspension sharpened disagreement about political methods; the next year's Swarajist strategy redirected some Congress activity into councils.",
   "swaraj-party":
@@ -436,8 +460,6 @@ const connections: Record<string, string> = {
     "Broadcasting reveals the technical and organisational work that sustained communication after the arrest of national leaders.",
   tebhaga:
     "The demand gives concrete agrarian meaning to debates about economic freedom; political independence did not itself settle tenancy disputes.",
-  ghadar:
-    "Print connected overseas organising to India. Read this beside the First World War entry to place revolutionary networks in their wartime setting.",
   lucknow:
     "The pact provides a point of comparison for later disputes about minority safeguards, separate electorates and constitutional proposals.",
   champaran:
@@ -478,8 +500,6 @@ const connections: Record<string, string> = {
     "The proposal links the freedom struggle to constitution-making. The republic and the Constitution's commencement belong to a later chapter.",
 };
 const imageSubjects: Record<string, string> = {
-  "home-rule": "A dated Home Rule League leaflet or a 1916-17 issue of New India",
-  ghadar: "A scan of the first Ghadar issue, with edition language and publication date",
   lucknow: "The 1916 Congress-League agreement or a securely identified session photograph",
   champaran: "A 1917 inquiry document, tenant petition or contemporary district photograph",
   kheda: "A 1918 revenue petition or documented campaign photograph",
@@ -515,38 +535,119 @@ const imageSubjects: Record<string, string> = {
     "A 1946-47 sharecroppers' leaflet, crop-share document or securely identified Bengal photograph",
   objectives: "The Constituent Assembly debate page for 13 December 1946",
 };
-export const independenceRecords: readonly (Omit<EarlyModernRecord, "sources"> & {
+type IndependenceRecord = Omit<EarlyModernRecord, "sources"> & {
   image: string;
   sources: string[];
-})[] = rows.map(([key, start, end, title, region, people, description, background, limits]) => ({
-  id: `freedom-${key}`,
-  start,
-  ...(end === null ? {} : { end }),
+};
+
+const ghadar: IndependenceRecord = {
+  id: "freedom-ghadar",
+  start: 1913,
   exact: true,
-  title,
-  region,
-  people,
-  civilization:
-    key === "mahad" || key === "poona-pact"
-      ? "Dalit rights and representation"
-      : key === "vaikom"
-        ? "Travancore social movements"
-        : "Indian freedom movements",
-  theme: ["karachi", "objectives", "nehru-report", "poona-pact"].includes(key)
-    ? "Government"
-    : "Resistance",
-  diagram: ["karachi", "objectives", "nehru-report", "poona-pact"].includes(key)
-    ? ("oral" as const)
-    : ("network" as const),
-  description,
-  background,
-  consequence: connections[key] ?? background,
-  evidence: limits,
-  significance: connections[key] ?? background,
-  limits,
-  sources: [key],
-  locator: title,
-  related: related[key] ?? [],
-  image: `${imageSubjects[key] ?? `A securely dated document for ${title}`}. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.`,
-  research: `Add regional testimony and a translated contemporary document for ${title}; distinguish contemporary evidence from later remembrance.`,
-}));
+  title: "Ghadar: print and an overseas movement for Indian freedom",
+  region: "Indian diaspora and Punjab",
+  people: ["Sohan Singh Bhakna", "Har Dayal", "Kartar Singh Sarabha"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "The Hindustani Association of the Pacific Coast began publishing Ghadar from the Yugantar Ashram in San Francisco. The first Urdu issue appeared on 1 November 1913, followed by a Punjabi edition in Gurmukhi script on 9 December.",
+  background:
+    "Indian migrants on the Pacific Coast organised amid racial discrimination and immigration restrictions. Farmworkers, students and other supporters helped sustain the press. Sohan Singh Bhakna served as president, Har Dayal contributed early writing, and Kartar Singh Sarabha helped run the printing operation.",
+  consequence:
+    "Readers and supporters carried the paper to India and other diaspora communities despite colonial restrictions on its circulation. During the First World War, some members returned to India and took part in an unsuccessful attempt to organise an uprising in 1915. Arrests and prosecutions followed.",
+  evidence:
+    "Compare the early Punjabi front page and the March 1914 Urdu issue with the illustration from the 1916 poetry anthology Ghadar di Gunj. The pages show how the movement used a weekly newspaper and collected verse to reach readers.",
+  significance:
+    "Printing outside British India gave organisers room to argue openly for Indian independence. Their work connected opposition to British rule with migrant experiences of racial exclusion in North America.",
+  limits:
+    "The party’s publications present its own arguments and priorities. They give evidence of how organisers addressed readers, while the extent of readership and support requires other records. The later Urdu issue and the 1916 anthology have separate publication dates.",
+  scope:
+    "1913 dates the newspaper’s launch. The gallery also includes material published in 1914 and 1916.",
+  sources: ["ghadar", "ghadar-scholarship", "ghadar-diaspora", "ghadar-print"],
+  locator:
+    "Ghadar, Punjabi edition, 23 December 1913, and Urdu edition, vol. 1, no. 22. Ghadar di Gunj, 1916.",
+  related: ["colonial-world-war-one"],
+  image:
+    "A dated, reuse-cleared facsimile of the first Urdu issue of 1 November 1913, with an archive reference and a checked transcription or translation.",
+};
+
+const homeRule: IndependenceRecord = {
+  id: "freedom-home-rule",
+  start: 1916,
+  end: 1917,
+  exact: true,
+  title: "Home Rule: organising for Indian self-government",
+  region: "Madras and other Indian centres",
+  people: ["Annie Besant", "Bal Gangadhar Tilak", "Jawaharlal Nehru"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "Bal Gangadhar Tilak launched his Home Rule League at Belgaum in April 1916. Annie Besant launched a separate league from Madras in September. Both sought Indian self-government within the British Empire.",
+  background:
+    "During the First World War, the leagues used local branches, public meetings and pamphlets to keep the constitutional campaign active between Congress sessions. Besant advocated Home Rule in New India and Commonweal. In Allahabad, Nehru reported that the league office had opened a public reading room and book depot.",
+  consequence:
+    "The Madras government interned Besant, B. P. Wadia and George Arundale in June 1917. Protests followed, and the three were released in September. Besant presided over the December Congress session in Calcutta, becoming the first woman to hold that office.",
+  evidence:
+    "Tilak’s May 1916 Belgaum speech explains what swaraj meant in this campaign. Besant’s published plea and her December 1917 Congress address show how she made the case for self-government. Nehru’s letter describes the practical work of a local league office.",
+  significance:
+    "The leagues made campaigning for self-government a year-round activity. In August 1917, Edwin Montagu announced a British policy of progressively developing responsible government in India. The declaration set a direction while leaving the timing and extent of change to British authorities.",
+  limits:
+    "Speeches and pamphlets document what leaders argued for. Branch records are needed to establish who participated in different places. The Home Rule demand belongs to an earlier phase than the Congress commitment to complete independence in 1929.",
+  scope:
+    "1916–1917 covers the launch of both leagues, the internments and Besant’s Calcutta Congress presidency.",
+  sources: [
+    "home-rule",
+    "home-rule-ignou",
+    "home-rule-tilak-speech",
+    "home-rule-besant-address",
+    "home-rule-montagu",
+  ],
+  locator:
+    "Tilak, Home Rule Speech at Belgaum, 1 May 1916, 1922 edition, p. 104. Besant, Calcutta presidential address, 26 December 1917.",
+  related: ["freedom-lucknow", "freedom-purna-swaraj"],
+  image:
+    "A reuse-cleared 1916–1917 issue of New India or a dated leaflet issued by a local Home Rule League branch. Include its date, publisher and archive reference.",
+};
+
+const condensedRecords: IndependenceRecord[] = rows.map(
+  ([key, start, end, title, region, people, description, background, limits]) => ({
+    id: `freedom-${key}`,
+    start,
+    ...(end === null ? {} : { end }),
+    exact: true,
+    title,
+    region,
+    people,
+    civilization:
+      key === "mahad" || key === "poona-pact"
+        ? "Dalit rights and representation"
+        : key === "vaikom"
+          ? "Travancore social movements"
+          : "Indian freedom movements",
+    theme: ["karachi", "objectives", "nehru-report", "poona-pact"].includes(key)
+      ? "Government"
+      : "Resistance",
+    diagram: ["karachi", "objectives", "nehru-report", "poona-pact"].includes(key)
+      ? ("oral" as const)
+      : ("network" as const),
+    description,
+    background,
+    consequence: connections[key] ?? background,
+    evidence: limits,
+    significance: connections[key] ?? background,
+    limits,
+    sources: [key],
+    locator: title,
+    related: related[key] ?? [],
+    image: `${imageSubjects[key] ?? `A securely dated document for ${title}`}. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.`,
+    research: `Add regional testimony and a translated contemporary document for ${title}; distinguish contemporary evidence from later remembrance.`,
+  }),
+);
+
+export const independenceRecords: readonly IndependenceRecord[] = [
+  ghadar,
+  homeRule,
+  ...condensedRecords,
+];

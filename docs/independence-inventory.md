@@ -2,6 +2,10 @@
 
 Reviewed **30 October 2026**. **29 entries**, **130 evidence sections**, **17 illustrated galleries**, **19 distinct local images** (17 newly researched and two existing images), and **five external film guides**. The 12 entries without suitable images retain specific acquisition requests; all 29 entries retain an additional evidence tag.
 
+Section 158 update, 9 December 2026. The Ghadar gallery now has four images, bringing the chapter to **22 distinct local images** across **17 illustrated galleries**.
+
+Section 160 update, 9 December 2026. Three archival scans join the Home Rule gallery, bringing the chapter to **25 distinct local images** across **17 illustrated galleries**.
+
 See the [authoring guide](independence-movement-content.md), [new media manifest](independence-researched-media-manifest.json) and [original photo manifest](independence-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
 
 ## How to complete a tag
@@ -12,8 +16,8 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 
 | Entry                                                                                    | Date (CE) | Images | Film      |
 | ---------------------------------------------------------------------------------------- | --------- | -----: | --------- |
-| [Ghadar: print and an overseas movement for Indian freedom](#freedom-ghadar)             | 1913      |      1 | —         |
-| [Home Rule: organising for Indian self-government](#freedom-home-rule)                   | 1916–1917 |      1 | —         |
+| [Ghadar: print and an overseas movement for Indian freedom](#freedom-ghadar)             | 1913      |      4 | Published |
+| [Home Rule: organising for Indian self-government](#freedom-home-rule)                   | 1916–1917 |      4 | Published |
 | [Lucknow Pact: cooperation and representation](#freedom-lucknow)                         | 1916      |      0 | —         |
 | [Champaran: investigation becomes resistance](#freedom-champaran)                        | 1917      |      1 | —         |
 | [Ahmedabad: mill workers and the wage dispute](#freedom-ahmedabad)                       | 1918      |      0 | —         |
@@ -49,22 +53,24 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 - ID: `freedom-ghadar`
 - Dates: 1913 CE
 - Region: Indian diaspora and Punjab
-- Date note: Calendar date or conventional political span. Read the Urdu and Gurmukhi editions as political interventions, not neutral reports. Diaspora activism did not speak for every migrant.
+- Date note: The first Urdu issue appeared on 1 November 1913 and the Punjabi edition began on 9 December. Later gallery items illustrate how the press developed.
 
 ### Available images
 
 - [Ghadar: Punjabi issue of 23 December 1913](https://commons.wikimedia.org/wiki/File:Front-page_of_the_second_issue_of_the_Punjabi_edition_of_%27Ghadar%27,_a_Ghadar_Party_newspaper,_23_December_1913_issue.jpg) — `/assets/images/independence/researched/ghadar-1913.jpg`
   - A handwritten Punjabi front page dated 23 December 1913 in the catalogue. This is a later issue, not the first Urdu issue of 1 November. The languages, scripts and publication dates must remain distinct. Reproduced without further cropping.
   - Credit: Ghadar Party / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Front-page_of_the_second_issue_of_the_Punjabi_edition_of_%27Ghadar%27,_a_Ghadar_Party_newspaper,_23_December_1913_issue.jpg#Licensing).
+- **Ghadar: Urdu issue of 28 March 1914.** Volume 1, issue 22 reports the March 1914 arrest of Har Dayal. The masthead identifies the Urdu edition and the San Francisco imprint. This issue appeared several months after the newspaper’s November 1913 launch. `ghadar-urdu-issue-22-1914.jpg`. [Source](https://commons.wikimedia.org/wiki/File:Hindustan_Ghadar_article_detailing_arrest_of_Lala_Hardayal_(March_24,_1914).jpg) · [Reuse status](https://commons.wikimedia.org/wiki/File:Hindustan_Ghadar_article_detailing_arrest_of_Lala_Hardayal_(March_24,_1914).jpg#Licensing)
+- **Har Dayal in Lala Lajpat Rai’s Young India.** Lala Lajpat Rai’s book Young India published this portrait in 1916. Har Dayal was an early organiser and contributor to Ghadar. The date of the original sitting is unverified. `ghadar-har-dayal-young-india-1916.jpg`. [Source](https://commons.wikimedia.org/wiki/File:Hardayal_from_%22Young_India;_an_interpretation_and_a_history_of_the_nationalist_movement_from_within%22_(1916)_(14781991012).jpg) · [Reuse status](https://commons.wikimedia.org/wiki/File:Hardayal_from_%22Young_India;_an_interpretation_and_a_history_of_the_nationalist_movement_from_within%22_(1916)_(14781991012).jpg#Licensing)
+- **An illustration from Ghadar di Gunj.** From the 1916 San Francisco edition of Ghadar di Gunj, a collection of political verse. The allegorical illustration shows how the press used images as well as poetry. The scan was converted from PNG to JPEG without cropping. `ghadar-di-gunj-frontispiece-1916.jpg`. [Source](https://commons.wikimedia.org/wiki/File:Ghadar_Di_Goonj.png) · [Reuse status](https://commons.wikimedia.org/wiki/File:Ghadar_Di_Goonj.png#Licensing)
 
 ### Still to add
 
-- `ADD_FREEDOM_GHADAR_EVIDENCE`: Add the first Urdu issue of 1 November 1913 and a checked transcription/translation. The displayed Punjabi issue of 23 December is a different issue; preserve its language and date.
-- `RESEARCH_PLACEHOLDER_FREEDOM_GHADAR`: Add regional testimony and a translated contemporary document for Ghadar: print and an overseas movement for Indian freedom; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_GHADAR_EVIDENCE` — Locate a reuse-cleared facsimile of the first Urdu issue dated 1 November 1913 and add a checked transcription or translation. The Center for Research Libraries lists microfilm spanning 1913–1917. Confirm the exact issue against the masthead before adding it. [CRL holdings list](https://www.crl.edu/sites/default/files/d6/attachments/pages/sampholds-news12.pdf#page=34)
 
-**Reading guidance:** Read the Gurmukhi masthead, the handwritten columns and the San Francisco address together. This 23 December Punjabi issue is not the first Urdu issue. It makes the newspaper tangible, while a transcription and translation would be needed to establish the exact arguments on the page.
+Compare the Punjabi and Urdu issues by script, date and masthead. The 1916 portrait identifies an early organiser, while the illustrated anthology page shows how the press used verse alongside newspaper reporting.
 
-**Sources:** [Ministry of Culture: The First Issue of Ghadar](https://cmsadmin.amritmahotsav.nic.in/district-reopsitory-detail.htm?20170=) · [Ghadar: Punjabi issue of 23 December 1913: image record and provenance](https://commons.wikimedia.org/wiki/File:Front-page_of_the_second_issue_of_the_Punjabi_edition_of_%27Ghadar%27,_a_Ghadar_Party_newspaper,_23_December_1913_issue.jpg) · [Ghadar: newspaper editions and diaspora organisation](https://guides.lib.berkeley.edu/echoes-of-freedom/ghadar)
+Read the images alongside accounts of Indian migrant organising, racial exclusion and colonial surveillance. [UC Berkeley Library](https://guides.lib.berkeley.edu/echoes-of-freedom/ghadar) · [Seema Sohi, Echoes of Mutiny](https://academic.oup.com/book/26108) · [South Asian American Digital Archive](https://www.saada.org/explore/publications/tides/articles/the-ghadar-party) · [Punjabi University, Encyclopaedia of Sikhism](https://eos.learnpunjabi.org/GHADR%20MOVEMENT.html)
 
 <a id="freedom-home-rule"></a>
 
@@ -73,7 +79,7 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 - ID: `freedom-home-rule`
 - Dates: 1916–1917 CE
 - Region: Madras and other Indian centres
-- Date note: Calendar date or conventional political span. Home Rule sought self-government within the empire. It should not be equated with the later demand for complete independence.
+- Date note: 1916–1917 covers the launch of both leagues, the internments and Besant’s Calcutta Congress presidency.
 
 ### Available images
 
@@ -81,14 +87,17 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
   - Hollinger & Rockey, c. 1897; Library of Congress LC-USZ62-103990. This portrait predates the Home Rule leagues by almost two decades. It identifies a campaign leader, not a 1916 meeting or a Home Rule leaflet. Reproduced without further cropping.
   - Credit: Hollinger & Rockey / Library of Congress / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Annie_Besant,_LoC.jpg#Licensing).
 
+- **Annie Besant’s India: A Nation.** The title page of the London and New York edition catalogued to 1916. The subtitle makes Besant’s demand for Indian self-government explicit. The page also credits C. P. Ramaswami Aiyar with the foreword. `home-rule-besant-india-a-nation-1916.jpg`. [Source](https://commons.wikimedia.org/wiki/File:India-_a_nation;_a_plea_for_self-government_(IA_indianationpleaf00besa).pdf?page=5) · [Public-domain status](https://commons.wikimedia.org/wiki/File:India-_a_nation;_a_plea_for_self-government_(IA_indianationpleaf00besa).pdf#Licensing)
+- **Tilak’s Home Rule speech at Belgaum.** Tilak opens by asking what swaraj means and why Indians should demand it. The speech was delivered on 1 May 1916 and is shown here on page 104 of the 1922 third edition of His Writings and Speeches. `home-rule-tilak-belgaum-speech-1916.jpg`. [Source](https://archive.org/details/balgangadhartila00tilauoft/page/n113/mode/1up) · [Public-domain status](https://copyright.gov/history/copyright-exhibit/lifecycle/)
+- **Besant addresses the Calcutta Congress.** In the opening of her 26 December 1917 address, Besant recalls how supporters responded to her internment. This scan is page 1 of the 1918 Los Angeles edition of The Case for India. `home-rule-besant-calcutta-address-1917.jpg`. [Source](https://commons.wikimedia.org/wiki/File:The_case_for_India_-_presidential_address_to_the_Indian_National_Congress_at_its_thirty-second_annual_session,_Calcutta,_December_26,_1917_(IA_caseforindiapres00besarich).pdf?page=5) · [Public-domain status](https://commons.wikimedia.org/wiki/File:The_case_for_India_-_presidential_address_to_the_Indian_National_Congress_at_its_thirty-second_annual_session,_Calcutta,_December_26,_1917_(IA_caseforindiapres00besarich).pdf#Licensing)
+
 ### Still to add
 
-- `ADD_FREEDOM_HOME_RULE_EVIDENCE`: Add a 1916-17 leaflet or New India page, with edition, date and rights. The c. 1897 Besant portrait and linked 1917 letter supply context but do not fulfil this document request.
-- `RESEARCH_PLACEHOLDER_FREEDOM_HOME_RULE`: Add regional testimony and a translated contemporary document for Home Rule: organising for Indian self-government; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_HOME_RULE_EVIDENCE` — Add a reuse-cleared 1916–1917 issue of *New India* or a dated notice issued by a local Home Rule League branch. Include the date, publisher and archive reference. [Home Rule Series catalogue lead](https://www.jstor.org/stable/saoa.crl.30177049)
 
-**Reading guidance:** Besant's portrait was made around 1897, well before the 1916 leagues. Compare the likeness with Nehru's 1917 letter about branches, membership and a reading room. Organisation, publishing and local meetings explain the campaign more fully than a leader's portrait alone.
+Compare Tilak’s speech and Besant’s published arguments with Nehru’s September 1917 letter. The letter records a reading room and book depot in Allahabad and shows the work needed to run a local branch.
 
-**Sources:** [INFLIBNET: Home Rule Movement](https://ebooks.inflibnet.ac.in/icp01/chapter/home-rule-movement/) · [Annie Besant: portrait, c. 1897: image record and provenance](https://commons.wikimedia.org/wiki/File:Annie_Besant,_LoC.jpg) · [The Home Rule League: letter published 6 September 1917](https://nehruarchive.in/documents/the-home-rule-league-6-september-1917-15z2l) · [Annie Besant: c. 1897 portrait catalogue](https://www.loc.gov/pictures/item/91786293/)
+Read the league records alongside the history of the two organisations and the British government’s statement on constitutional change. [INFLIBNET](https://ebooks.inflibnet.ac.in/icp01/chapter/home-rule-movement/) · [IGNOU](https://www.egyankosh.ac.in/bitstream/123456789/62820/1/Block-3.pdf#page=50) · [The Nehru Archive](https://nehruarchive.in/documents/the-home-rule-league-6-september-1917-15z2l) · [Hansard, Montagu’s statement](https://hansard.parliament.uk/commons/1918-08-06/debates/b94e1801-49cb-45fa-a6c0-5f015582fb6b/MrMontaguSStatement)
 
 <a id="freedom-lucknow"></a>
 

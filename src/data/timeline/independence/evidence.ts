@@ -1,9 +1,9 @@
 import type { HistoricalSource } from "@/types/history";
 export const independenceVisualNotes: Readonly<Record<string, string>> = {
   "freedom-ghadar":
-    "Read the Gurmukhi masthead, the handwritten columns and the San Francisco address together. This 23 December Punjabi issue is not the first Urdu issue. It makes the newspaper tangible, while a transcription and translation would be needed to establish the exact arguments on the page.",
+    "Compare the mastheads on the December 1913 Punjabi issue and the March 1914 Urdu issue. Both point to the San Francisco press. The Har Dayal portrait identifies a contributor, and the illustrated page from Ghadar di Gunj shows another form of political publishing.",
   "freedom-home-rule":
-    "Besant's portrait was made around 1897, well before the 1916 leagues. Compare the likeness with Nehru's 1917 letter about branches, membership and a reading room. Organisation, publishing and local meetings explain the campaign more fully than a leader's portrait alone.",
+    "Compare the title page of India: A Nation with Tilak’s Belgaum speech and Besant’s Calcutta address. Then read Nehru’s letter for the branch membership records, reading room and book depot that helped turn public arguments into sustained organising.",
   "freedom-lucknow":
     "The agreement and its proposed electoral arrangements are the essential evidence. A photograph labelled only as a Congress meeting would not establish who negotiated the pact or which provisions were accepted. Retain the exact 1916 document, signatories and publication context when adding an image.",
   "freedom-champaran":
@@ -68,6 +68,12 @@ export const independenceAdditionalSources: Readonly<Record<string, readonly His
         url: "https://guides.lib.berkeley.edu/echoes-of-freedom/ghadar",
         publisher: "University of California, Berkeley Library",
       },
+      {
+        id: "freedom-ghadar-encyclopaedia",
+        title: "Ghadr Movement",
+        url: "https://eos.learnpunjabi.org/GHADR%20MOVEMENT.html",
+        publisher: "Encyclopaedia of Sikhism, Punjabi University, Patiala",
+      },
     ],
     "freedom-home-rule": [
       {
@@ -117,7 +123,7 @@ export const independenceAdditionalSources: Readonly<Record<string, readonly His
 export const independenceReadingNotes: Readonly<Record<string, { title: string; text: string }>> = {
   "freedom-ghadar": {
     title: "Two languages, different first issues",
-    text: "The Berkeley Library chronology distinguishes the first Urdu issue on 1 November 1913 from the Punjabi edition beginning on 9 December. The displayed 23 December front page belongs to the Punjabi sequence. The San Francisco press connected migrant workers and students to the struggle against British rule in India; publication abroad does not make this unrelated foreign history.",
+    text: "The Berkeley Library dates the Urdu launch to 1 November 1913 and the Punjabi launch to 9 December. The two gallery copies are from later in their respective sequences. Use the masthead, issue number and date together before assigning a page to either launch.",
   },
   "freedom-home-rule": {
     title: "A reading room and a network of branches",
@@ -192,8 +198,6 @@ export const independenceVideoGuides: Readonly<
   },
 };
 export const independenceAdditionalImageNeeds: Readonly<Record<string, string>> = {
-  "freedom-ghadar":
-    "Add the first Urdu issue of 1 November 1913 and a checked transcription/translation. The displayed Punjabi issue of 23 December is a different issue; preserve its language and date.",
   "freedom-rani-regiment":
     "Acquire permission and precise dating for Ashoka Archives, Lakshmi Sahgal collection, LS Photographs No. 121 (guard of honour), or an identified NLB recruitment/training photograph. Confirm creator, participants, place and reuse terms; do not substitute fictional drama stills.",
   "freedom-congress-radio":
@@ -206,6 +210,4 @@ export const independenceAdditionalImageNeeds: Readonly<Record<string, string>> 
     "Add an authenticated prison letter or trial document and separately identified material for Rajguru and Sukhdev. The 1929 portrait of Bhagat Singh must not substitute for all three participants.",
   "freedom-karachi":
     "Add a dated facsimile of the 1931 resolution with edition, page and reuse permission. The session photograph and mixed-date film do not replace the document.",
-  "freedom-home-rule":
-    "Add a 1916-17 leaflet or New India page, with edition, date and rights. The c. 1897 Besant portrait and linked 1917 letter supply context but do not fulfil this document request.",
 };
