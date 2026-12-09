@@ -38,6 +38,26 @@ Section 149 update, 8 December 2026. Three new assets join the existing 1857 upr
 
 Section 150 update, 8 December 2026. Four documentary images join the existing Crown rule gallery, bringing the Colonial Era inventory to **28 illustrated galleries** and **81 distinct local images**.
 
+Section 151 update, 9 December 2026. Three assets join the Indigo Revolt gallery, bringing the Colonial Era inventory to **28 illustrated galleries** and **84 distinct local images**.
+
+Section 152 update, 9 December 2026. Three assets join the colonial photography gallery, bringing the Colonial Era inventory to **28 illustrated galleries** and **87 distinct local images**.
+
+Section 153 update, 9 December 2026. Three public-domain scans for the Deccan riots bring the Colonial Era inventory to **29 illustrated galleries** and **90 distinct local images**.
+
+Section 154 update, 9 December 2026. Four images join the existing Victoria Terminus gallery, bringing the Colonial Era inventory to **29 illustrated galleries** and **94 distinct local images**.
+
+Section 155 update, 9 December 2026. Three public-domain images join the first Congress gallery, bringing the Colonial Era inventory to **29 illustrated galleries** and **97 distinct local images**.
+
+Section 156 update, 9 December 2026. Four public-domain images for Birsa Munda bring the Colonial Era inventory to **30 illustrated galleries** and **101 distinct local images**.
+
+Section 157 update, 9 December 2026. Three public-domain images join the Bengal partition gallery, bringing the Colonial Era inventory to **30 illustrated galleries** and **104 distinct local images**.
+
+Section 158 update, 9 December 2026. Four archival photographs join the First World War gallery, bringing the Colonial Era inventory to **30 illustrated galleries** and **108 distinct local images**.
+
+Section 159 update, 9 December 2026. Three archival facsimiles open a Rowlatt legislation gallery, bringing the Colonial Era inventory to **31 illustrated galleries** and **111 distinct local images**.
+
+Section 160 update, 9 December 2026. Three archival images join the Jallianwala Bagh gallery, bringing the Colonial Era inventory to **31 illustrated galleries** and **114 distinct local images**.
+
 Video update, 4 November 2026: **34 selected on-demand publisher videos** now accompany all five periods and 36 entries. The six earlier archive/heritage references remain available. See the [video guide](colonial-videos.md) for sources, scope notes and remaining focused-video requests.
 
 See the [authoring guide](colonial-india-content.md), [new media manifest](colonial-researched-media-manifest.json) and [original Met manifest](colonial-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
@@ -68,16 +88,16 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Awadh annexation: grievances before rebellion](#colonial-awadh-1856)                        | 1856                |      4 | Published |
 | [1857: soldiers and civilians challenge Company rule](#colonial-rebellion-1857)              | 1857–1858           |      4 | Published |
 | [Crown rule replaces Company government](#colonial-crown-1858)                               | 1858                |      7 | Publisher |
-| [Indigo revolt: cultivators refuse coercive production](#colonial-indigo-1859)               | 1859–1860           |      1 | —         |
-| [Photography: framing India for colonial audiences](#colonial-bourne-photography)            | 1863–1870 (approx.) |      2 | Publisher |
-| [Deccan riots: debt and agrarian protest](#colonial-deccan-riots)                            | 1875                |      0 | —         |
-| [Bombay's terminus: Indian craft in imperial infrastructure](#colonial-terminus)             | 1878–1888           |      2 | Publisher |
-| [Indian National Congress: a new political platform](#colonial-congress-1885)                | 1885                |      1 | —         |
-| [Birsa Munda: land, community and resistance](#colonial-birsa)                               | 1895–1900 (approx.) |      0 | —         |
-| [Partition of Bengal and the Swadeshi response](#colonial-bengal-partition)                  | 1905                |      1 | —         |
-| [Indian soldiers and labour in the First World War](#colonial-world-war-one)                 | 1914–1918           |      1 | Publisher |
-| [Rowlatt legislation: emergency powers in peacetime](#colonial-rowlatt)                      | 1919                |      0 | —         |
-| [Jallianwala Bagh: colonial violence at Amritsar](#colonial-jallianwala)                     | 1919                |      1 | —         |
+| [Indigo revolt: cultivators refuse coercive production](#colonial-indigo-1859)               | 1859–1860           |      4 | Published |
+| [Photography: framing India for colonial audiences](#colonial-bourne-photography)            | 1863–1870 (approx.) |      5 | Publisher |
+| [Deccan riots: debt and agrarian protest](#colonial-deccan-riots)                            | 1875                |      3 | —         |
+| [Bombay's terminus: Indian craft in imperial infrastructure](#colonial-terminus)             | 1878–1888           |      6 | Publisher |
+| [Indian National Congress: a new political platform](#colonial-congress-1885)                | 1885                |      4 | —         |
+| [Birsa Munda: land, community and resistance](#colonial-birsa)                               | 1895–1900 (approx.) |      4 | —         |
+| [Partition of Bengal and the Swadeshi response](#colonial-bengal-partition)                  | 1905                |      4 | —         |
+| [Indian soldiers and labour in the First World War](#colonial-world-war-one)                 | 1914–1918           |      5 | Publisher |
+| [Rowlatt legislation: emergency powers in peacetime](#colonial-rowlatt)                      | 1919                |      3 | Published |
+| [Jallianwala Bagh: colonial violence at Amritsar](#colonial-jallianwala)                     | 1919                |      4 | Published |
 | [Government of India Act: limited political participation](#colonial-act-1919)               | 1919                |      0 | —         |
 | [Non-cooperation: withdrawing support from colonial institutions](#colonial-noncooperation)  | 1920–1922           |      0 | —         |
 | [Salt protest: an everyday necessity becomes political](#colonial-salt-1930)                 | 1930                |      1 | —         |
@@ -553,22 +573,24 @@ Read the Minute for the case made for English and the March resolution for the c
 - ID: `colonial-indigo-1859`
 - Dates: 1859–1860 CE
 - Region: Bengal
-- Date note: Calendar date or conventional political span. The movement's chronology is distinct from Gandhi's later Champaran campaign.
+- Date note: The timeline covers the outbreak in 1859 and the 1860 inquiry. Resistance continued in parts of Bengal into the early 1860s.
 
-### Available images
+### Gallery order
 
 - [Indigo factory, Bengal: a published representation](https://commons.wikimedia.org/wiki/File:Indigo-factory_Bengal4.jpg) — `/assets/images/colonial/researched/indigo-factory.jpg`
   - William Simpson, Indigo factory, Bengal, watercolour, 1863 (British Library WD 1017). The downloaded Commons record calls this the 1867 chromolithograph, but the visible signed watercolour corresponds to WD 1017. It postdates the 1859-60 revolt. Vats, transport and labour are visible; the orderly composition does not establish fair working conditions. Reproduced without cropping.
   - Credit: William Simpson / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Indigo-factory_Bengal4.jpg#Licensing).
+- **Cutting indigo in Bengal, 1860.** Colesworthy Grant’s engraving of workers harvesting the crop, from *Rural Life in Bengal*, p. 116. The title page dates this copy to 1860. Archaeological Survey of India, Central Archaeological Library 9351 / Wikimedia Commons. `indigo-1859-grant-cutting-the-plant.jpg`. [Scan of p. 116](https://upload.wikimedia.org/wikipedia/commons/3/3f/Rural_life_in_Bengal_%28IA_in.gov.ignca.9351%29.pdf#page=132) · [Public-domain record](https://commons.wikimedia.org/wiki/File:Rural_life_in_Bengal_(IA_in.gov.ignca.9351).pdf)
+- **Ashley Eden’s evidence before the Indigo Commission, 1860.** Printed p. 4 of the 21 July hearing, where Eden describes cattle seizures in the Aurungabad subdivision of Murshidabad. Bengal Indigo Commission / Columbia University Libraries microfilm / Internet Archive. `indigo-1859-commission-eden-testimony.jpg`. [Scan of the testimony](https://archive.org/download/minutesofevidenc00beng/minutesofevidenc00beng.pdf#page=5) · [Public-domain record](https://commons.wikimedia.org/wiki/File:Minutes_of_evidence_taken_before_the_Indigo_Commission_in_Calcutta_(microform)_(IA_minutesofevidenc00beng).pdf)
+- **Nil Darpan, title page of the 1861 English edition.** Dinabandhu Mitra’s Bengali play appeared in 1860. The Calcutta translation credits its translator as “A Native.” C. H. Manuel / Internet Archive / Wikimedia Commons. `indigo-1859-nil-darpan-1861.jpg`. [Title-page scan](https://upload.wikimedia.org/wikipedia/commons/f/f6/Nil_Darpan_or_The_Indigo_Planting_Mirror_%28First_Edition%2C_1861%29.pdf#page=7) · [Public-domain record](https://en.wikisource.org/wiki/File:Nil_Darpan_or_The_Indigo_Planting_Mirror_(First_Edition,_1861).pdf)
 
 ### Still to add
 
-- `ADD_COLONIAL_INDIGO_1859_EVIDENCE`: An Indigo Commission page or dated factory plan, with local context.
-- `RESEARCH_PLACEHOLDER_COLONIAL_INDIGO_1859`: Add a translated primary document and regional scholarship for Indigo revolt: cultivators refuse coercive production; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_INDIGO_1859_MULLA_FACSIMILE` — Add a reuse-cleared scan of Hadji Mulla’s own testimony, 5 June 1860, *Minutes of Evidence*, vol. II, p. 67. NCERT provides a readable excerpt. The gallery includes a facsimile from Ashley Eden’s separate hearing. [NCERT, source 3](https://ncert.nic.in/textbook/pdf/hess203.pdf#page=11)
 
-**Reading guidance:** Simpson's later factory view reveals processing vats, transport and workers. It does not show the 1859-60 resistance itself. The image is a watercolour dated 1863, despite a conflicting Commons description of an 1867 print; keep that distinction visible.
+**Reading guidance.** Compare the harvest engraving and the later factory watercolour with the testimony about coercion. Read the excerpt from Hadji Mulla’s hearing to hear a cultivator’s account, and read *Nil Darpan* as a literary response.
 
-**Sources:** [Ruling the Countryside](https://ncert.nic.in/textbook/pdf/hess203.pdf) · [Indigo factory, Bengal: a published representation: image record and provenance](https://commons.wikimedia.org/wiki/File:Indigo-factory_Bengal4.jpg) · [National Archives: collections and commission reports](https://nationalarchives.nic.in/index.php/en/collection-glance) · [An Indigo Factory in Bengal: original watercolour and later print](https://nt.global.ssl.fastly.net/binaries/content/assets/website/national/pdf/abc-bulletin-autumn-2021.pdf)
+**Sources.** [NCERT, Ruling the Countryside](https://ncert.nic.in/textbook/pdf/hess203.pdf) · [Banglapedia, Indigo Resistance Movement](https://en.banglapedia.org/index.php/Indigo_Resistance_Movement) · [Prakash Kumar on indigo production in Bengal and Bihar](https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/plantation-science-improving-natural-indigo-in-colonial-india-18601913/428C51DDE5FDB86C4841FEAE9CBDD648) · [National Archives collections guide](https://nationalarchives.nic.in/index.php/en/collection-glance) · [National Trust on Simpson’s original watercolour and later print](https://nt.global.ssl.fastly.net/binaries/content/assets/website/national/pdf/abc-bulletin-autumn-2021.pdf)
 
 <a id="colonial-bourne-photography"></a>
 
@@ -577,9 +599,9 @@ Read the Minute for the case made for English and the March resolution for the c
 - ID: `colonial-bourne-photography`
 - Dates: 1863–1870 CE (approximate topic window)
 - Region: Indian cities and the Himalayas
-- Date note: Approximate topic window; not an exact date for every development. A composed view records a particular moment and perspective, not an entire society. The gallery object's own date controls its caption.
+- Date note: The approximate range covers Bourne’s years in India and the publication of his expedition accounts. Tripe’s 1858 photograph provides an earlier comparison.
 
-### Available images
+### Gallery order
 
 - [The Manirung Pass](https://www.metmuseum.org/art/collection/search/286879) — `/assets/images/colonial/researched/met-286879.jpg`
   - 1860s. Albumen silver print from glass negative. Met 2005.100.499 (99). The museum dates the photograph to the 1860s and identifies the expedition as 1866. Its production depended on porters, glass plates, chemicals and a portable darkroom. The image is a selected colonial view, not a neutral survey of every Himalayan community. Reproduced without cropping.
@@ -587,17 +609,19 @@ Read the Minute for the case made for English and the March resolution for the c
 - [The Teppa-kulam](https://www.metmuseum.org/art/collection/search/286803) — `/assets/images/colonial/researched/met-286803.jpg`
   - 1858. Albumen silver print from waxed paper negative. Met 2005.100.381.1.4. Linnaeus Tripe photographed this temple tank in 1858 as a government photographer in the Madras Presidency. Compare his architectural survey with Bourne's later Himalayan image; this is not a photograph by Bourne. Reproduced without cropping.
   - Credit: Linnaeus Tripe; The Metropolitan Museum of Art; Gilman Collection, Purchase, Cynthia Hazen Polsky Gift, 2005. [Public Domain / The Met Open Access (CC0)](https://creativecommons.org/publicdomain/zero/1.0/).
+- **Benares viewed from across the Ganges.** Late-1860s albumen print by Samuel Bourne. Los Angeles County Museum of Art, M.90.24.60. `bourne-benares-bathing-ghats.jpg`. [Image record and public-domain status](https://commons.wikimedia.org/wiki/File:Benares,_General_View_of_Bathing_Ghats_LACMA_M.90.24.60.jpg)
+- **Bourne’s expedition account, 26 November 1869.** The opening instalment in *The British Journal of Photography*, p. 570, describes the Ladakhi porters and the equipment they carried. `bourne-himalayas-journal-1869.jpg`. [Archive page](https://archive.org/details/britishjournalof16unse/page/n586/mode/1up) · [Public-domain volume](https://commons.wikimedia.org/wiki/File:The_British_journal_of_photography_(IA_britishjournalof16unse).pdf#Licensing)
+- **Hurrichund Chintamon advertises his Bombay studio, 1869.** The *Times of India Calendar and Directory*, advertisements p. 82. Asiatic Society of Mumbai, BK_00016144. `chintamon-bombay-studio-ad-1869.jpg`. [Archive page](https://upload.wikimedia.org/wikipedia/commons/9/96/The_Times_of_India_Calendar_and_Directory%2C_1869%2C_abridged_edition_%28IA_dli.granth.72169%29.pdf#page=350) · [Public-domain volume](https://commons.wikimedia.org/wiki/File:The_Times_of_India_Calendar_and_Directory,_1869,_abridged_edition_(IA_dli.granth.72169).pdf#Licensing)
 
 **[Watch the film](https://www.bfi.org.uk/features/exploring-india-film-1899-1947)** — Compare still photography with this later 1899 moving panorama, linked on the BFI page. Despite its inherited title, the BFI identifies the location as Varanasi. A catalogue title can preserve an error; this is not footage of Bourne's expedition. External viewing only; no video file is redistributed.
 
 ### Still to add
 
-- `ADD_COLONIAL_BOURNE_PHOTOGRAPHY_EVIDENCE`: Add a dated expedition account or equipment diagram with a source identifying the porters and photographic process; the two photographs already supply landscape and architecture comparisons.
-- `RESEARCH_PLACEHOLDER_COLONIAL_BOURNE_PHOTOGRAPHY`: Add a translated primary document and regional scholarship for Photography: framing India for colonial audiences; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_PHOTOGRAPHY_CHINTAMON_PORTRAIT` — Add a reuse-cleared scan of Chintamon’s Bombay group portrait, British Library Photo 1000/42(4329), or a comparably documented studio print from the 1860s. The British Library records that this print was shown in Paris in 1867 and lists the digital image as unavailable. [British Library catalogue](https://searcharchives.bl.uk/catalog/041-003131006)
 
-**Reading guidance:** Compare Bourne's mountain expedition with Tripe's temple tank. The photographs have different makers, dates and institutional settings. Their apparent clarity does not remove choices about framing, access and the people omitted from the scene.
+**Reading guidance.** Start with Bourne’s packing list to see what the porters carried. Compare the scale and viewpoints of the pass, the temple tank and the Benares riverfront. Then read Chintamon’s advertisement for the formats and subjects his studio sold.
 
-**Sources:** [Views of India and the Himalayas](https://www.metmuseum.org/art/collection/search/283165) · [The Manirung Pass: image record and provenance](https://www.metmuseum.org/art/collection/search/286879) · [The Teppa-kulam: image record and provenance](https://www.metmuseum.org/art/collection/search/286803) · [Watch: Panorama of Calcutta, India, From the River Ganges (1899)](https://www.bfi.org.uk/features/exploring-india-film-1899-1947)
+**Sources.** [The Met, Views of India and the Himalayas](https://www.metmuseum.org/art/collection/search/283165) · [Gary D. Sampson, The success of Samuel Bourne in India](https://doi.org/10.1080/03087298.1992.10442566) · [Victoria and Albert Museum, Linnaeus Tripe’s working methods](https://www.vam.ac.uk/articles/linnaeus-tripe-working-methods)
 
 <a id="colonial-deccan-riots"></a>
 
@@ -606,18 +630,19 @@ Read the Minute for the case made for English and the March resolution for the c
 - ID: `colonial-deccan-riots`
 - Dates: 1875 CE
 - Region: Western Deccan
-- Date note: Calendar date or conventional political span. Official enquiries are evidence of both rural conditions and the government's priorities.
+- Date note: The protests began at Supa on 12 May 1875 and spread into parts of Poona and Ahmednagar districts. The 1876 inquiry and the 1879 law are later responses.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+1. **Poona district map, 1885.** Supa is labelled southeast of Poona. Government Photozincographic Office, Poona. `deccan-riots-poona-district-map-1885.jpg`. [Map](https://upload.wikimedia.org/wikipedia/commons/b/be/Gazetteer_of_the_Bombay_Presidency_%28IA_cu31924070623685%29.pdf#page=16) · [Public-domain record](https://commons.wikimedia.org/wiki/File:Gazetteer_of_the_Bombay_Presidency_(IA_cu31924070623685).pdf#Licensing)
+2. **The gazetteer records the spread from Supa.** The Bombay Presidency gazetteer, vol. XVIII, part II, p. 121, describes the destruction of debt records and the spread of the protests. `deccan-riots-supa-gazetteer-1885.jpg`. [Scan](https://upload.wikimedia.org/wikipedia/commons/b/be/Gazetteer_of_the_Bombay_Presidency_%28IA_cu31924070623685%29.pdf#page=137) · [Public-domain record](https://commons.wikimedia.org/wiki/File:Gazetteer_of_the_Bombay_Presidency_(IA_cu31924070623685).pdf#Licensing)
+3. **The Deccan Agriculturists’ Relief Act, 1879.** The opening page of Act XVII records the assent date and names where most of its provisions initially applied. `deccan-agriculturists-relief-act-1879.jpg`. [Scan](https://upload.wikimedia.org/wikipedia/commons/d/d4/The_Acts_passed_by_the_Governor_General_of_India_in_Council_in_1879.pdf#page=211) · [Public-domain record](https://commons.wikimedia.org/wiki/File:The_Acts_passed_by_the_Governor_General_of_India_in_Council_in_1879.pdf#Licensing)
 
 ### Still to add
 
-- `ADD_COLONIAL_DECCAN_RIOTS_EVIDENCE`: A translated debt bond or Deccan Riots Commission extract; no invented price chart.
-- `RESEARCH_PLACEHOLDER_COLONIAL_DECCAN_RIOTS`: Add a translated primary document and regional scholarship for Deccan riots: debt and agrarian protest; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_DECCAN_RIOTS_DEBT_BOND_OR_TESTIMONY` — Add a reuse-cleared debt bond from the affected districts or a deposition from a named cultivator in the 1876 inquiry. Include the locality, date, archive reference, page and a credited translation where available. [National Archives of India collection guide](https://nationalarchives.nic.in/index.php/en/collection-glance)
 
-**Reading guidance:** The National Archives collection guide identifies the Deccan Riots Commission report of 1876. That is a route to further evidence, not a claim that its testimony has already been transcribed here. A selected deposition needs its page, speaker and administrative context.
-
-**Sources:** [Colonialism and the Countryside](https://sathee.iitk.ac.in/sathee-railway-exams/student-corner/ncert-books/class-12/themes-in-indian-history/chapter-09-colonialism-and-the-countryside-exploring-official-archives/) · [National Archives: Deccan Riots Commission report (1876)](https://nationalarchives.nic.in/index.php/en/collection-glance)
+Compare the gazetteer with the district magistrate’s account of Supa reproduced by NCERT. Read Charlesworth and Lal for different interpretations of the causes and what the official commission can tell us. [NCERT, Colonialism and the Countryside](https://ncert.nic.in/textbook/pdf/lehs301.pdf) · [Neil Charlesworth, Modern Asian Studies](https://doi.org/10.1017/S0026749X00004285) · [Vinay Lal, UCLA MANAS](https://southasia.ucla.edu/history-politics/british-india/agrarian-unrest-deccan-riots-1875/)
 
 <a id="colonial-terminus"></a>
 
@@ -626,7 +651,7 @@ Read the Minute for the case made for English and the March resolution for the c
 - ID: `colonial-terminus`
 - Dates: 1878–1888 CE
 - Region: Mumbai, Maharashtra
-- Date note: Calendar date or conventional political span. Building dates differ from the opening of the earlier Bombay–Thane passenger line.
+- Date note: Work began in 1878. The building was named for Victoria’s Golden Jubilee in 1887, and the district gazetteer records completion in May 1888. The earlier Bori Bunder station served the inaugural Bombay–Thane train in 1853.
 
 ### Available images
 
@@ -636,17 +661,18 @@ Read the Minute for the case made for English and the March resolution for the c
 - [Mumbai terminus illuminated at night](https://commons.wikimedia.org/wiki/File:Chhatrapati_Shivaji_Maharaj_Terminus_2.jpg) — `/assets/images/colonial/researched/terminus-night.jpg`
   - The modern illumination belongs to the photograph, not the nineteenth-century construction. Compare the overall facade with the detail view while separating the building's heritage role from the history of railway labour and finance. Photograph: 23 November 2022 (according to Exif data). Reproduced without further cropping.
   - Credit: Rajendra B. Aklekar / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- **The booking hall in The Building News, 1886.** Period interior print dated 22 October 1886, while the building was still under construction. `terminus-booking-hall-print-1886.jpg`. [Source and credit](https://commons.wikimedia.org/wiki/File:A_look_at_the_interior,_a_lithograph_from_%27The_Building_News%27,_1886.jpg) · [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/)
+- **Victoria Terminus in India Illustrated, c. 1905.** Early published view of the finished terminus and surrounding street. Courtesy of Special Collections, University of Houston Libraries. `terminus-india-illustrated-c1905.jpg`. [Source and credit](https://commons.wikimedia.org/wiki/File:Victoria_Terminus_GIP_Rail.jpg) · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **Inside the booking hall, 2019.** Shashank Mehendale’s 2019 photograph shows the vaults and coloured glazing above the suburban counters. `terminus-booking-hall-2019.jpg`. [Source and credit](https://commons.wikimedia.org/wiki/File:Partial_interior_view_of_the_heritage_section_and_local_trains_ticket_booking_office_of_Chhatrapati_Shivaji_Maharaj_Terminus,_Mumbai,_Maharashtra.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- **Carved animal and foliage by the booking hall.** Sailko’s 2019 close-up shows an animal carving and foliage at the junction of arches and columns. `terminus-animal-stone-carving-2019.jpg`. [Source and credit](https://commons.wikimedia.org/wiki/File:Chhatrapati_shivaji_terminus,_atrio_04_cane.jpg) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 
 **[Watch the film](https://whc.unesco.org/en/list/945/video/)** — Modern films of the surviving terminus explain its architecture and railway setting. Keep the modern recording separate from the construction period beginning in 1878. External viewing only; no video file is redistributed.
 
+Compare the print and modern photograph of the booking hall, then look closely at the carving. The contemporary account quoted in the nomination identifies Sitaram Khanderao and Madherao Janardhan and describes the involvement of the Bombay School of Art. It establishes institutional and individual roles without assigning the photographed animal carving to a particular maker. [UNESCO nomination dossier, pp. 25–27](https://whc.unesco.org/uploads/nominations/945rev.pdf#page=52) · [Smarthistory](https://smarthistory.org/shivaji-terminus-mumbai/) · [Shraddha Bhatawadekar, railway architecture in nineteenth-century Bombay](https://doi.org/10.1515/9783035626704-005)
+
 ### Still to add
 
-- `ADD_COLONIAL_TERMINUS_EVIDENCE`: Add a sourced original plan or a credited detail showing Indian stone carving, with construction and photography dates. Day and night facade views are already supplied.
-- `RESEARCH_PLACEHOLDER_COLONIAL_TERMINUS`: Add a translated primary document and regional scholarship for Bombay's terminus: Indian craft in imperial infrastructure; include author, date, archive reference and disagreements.
-
-**Reading guidance:** Compare daylight stonework with modern night lighting. These views show the later Mumbai terminus, whose construction began in 1878, not the station used for the 1853 opening service. The heritage film helps connect architectural design with Indian craftsmanship.
-
-**Sources:** [Chhatrapati Shivaji Terminus](https://whc.unesco.org/en/list/945/) · [Chhatrapati Shivaji Terminus: facade detail: image record and provenance](https://commons.wikimedia.org/wiki/File:Close-up_of_Chhatrapati_Shivaji_Terminus.jpg) · [Mumbai terminus illuminated at night: image record and provenance](https://commons.wikimedia.org/wiki/File:Chhatrapati_Shivaji_Maharaj_Terminus_2.jpg) · [Watch: Chhatrapati Shivaji Terminus](https://whc.unesco.org/en/list/945/video/)
+- `ADD_COLONIAL_TERMINUS_SIGNED_PLAN` — If a reuse-cleared scan of a signed GIPR working plan becomes available, add the drawing date, sheet title, archive reference and rights record. An original plan would show how the booking hall, offices and train shed relate spatially. [Stevens’ Terminus exhibition](https://mustansirdalvi.com/exhibitions/stevens-terminus-frederick-william-stevens-drawings-of-the-victoria-terminus-1878-1888/)
 
 <a id="colonial-congress-1885"></a>
 
@@ -655,22 +681,22 @@ Read the Minute for the case made for English and the March resolution for the c
 - ID: `colonial-congress-1885`
 - Dates: 1885 CE
 - Region: Bombay and wider India
-- Date note: Calendar date or conventional political span. Early membership did not represent all communities or the later mass movement in its entirety.
+- Date note: The published proceedings date the meeting to 28–30 December 1885, at Gokuldas Tejpal Sanskrit College, Bombay.
 
 ### Available images
 
 - [Delegates to the first Congress meeting, Bombay, 1885](https://commons.wikimedia.org/wiki/File:First_meeting_session_of_the_Indian_National_Congress_in_Bombay,_1885.jpg) — `/assets/images/colonial/researched/congress-1885.jpg`
   - The source identifies the group as delegates to the first Indian National Congress session in Bombay, 1885. The photographer is unrecorded. A formal group portrait documents a gathering, not the full social composition of later nationalist movements; individual names require a verified key. Reproduced without further cropping.
   - Credit: Unidentified photographer / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:First_meeting_session_of_the_Indian_National_Congress_in_Bombay,_1885.jpg#Licensing).
+- **Womesh Chunder Bonnerjee, first Congress president.** The 1917 reproduction identifies the sitter. The date of the sitting is unknown. `congress-1885-bonnerjee-portrait.jpg`. [Wikimedia Commons record and public-domain status](https://commons.wikimedia.org/wiki/File:WCBonnerjee.jpg)
+- **The first session’s delegate register.** Printed p. 4 of the 1905 edition records the 72 registered representatives and begins the list of names. `congress-1885-delegate-roster.jpg`. [Digital Library of India scan](https://archive.org/download/in.ernet.dli.2015.399248/2015.399248.Proceedings-Of.pdf#page=7)
+- **The first three resolutions, Bombay, 1885.** The opening summary in the public-domain 1905 edition covers an administrative inquiry, the India Council and elected representation. `congress-1885-opening-resolutions.jpg`. [Digital Library of India scan](https://archive.org/download/in.ernet.dli.2015.399248/2015.399248.Proceedings-Of.pdf#page=4)
 
 ### Still to add
 
-- `ADD_COLONIAL_CONGRESS_1885_EVIDENCE`: Add an archival delegate list or reliably numbered identification key for the 1885 group photograph, with source and permission.
-- `RESEARCH_PLACEHOLDER_COLONIAL_CONGRESS_1885`: Add a translated primary document and regional scholarship for Indian National Congress: a new political platform; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_CONGRESS_1885_PHOTO_KEY` — If an archival key becomes available, add the names with verified positions in the group photograph, an archive reference and reuse information. The published register establishes attendance.
 
-**Reading guidance:** The group photograph shows delegates at the first Congress meeting in Bombay. Do not infer individual identities without a reliable numbered key. A posed delegation portrait documents an organisation, not the full social composition of Indian political life.
-
-**Sources:** [National Movement learning activities](https://scert.delhi.gov.in/sites/default/files/SCERT/publication%2021-22/class-8_social_sciece_activity_english_medium.pdf) · [Delegates to the first Congress meeting, Bombay, 1885: image record and provenance](https://commons.wikimedia.org/wiki/File:First_meeting_session_of_the_Indian_National_Congress_in_Bombay,_1885.jpg)
+Read the register by locality, then follow the movers, seconders and supporters listed alongside the resolutions. The records show how regional associations worked together and which reforms this first meeting formally proposed. [First-session proceedings, 1905 edition](https://archive.org/details/in.ernet.dli.2015.399248) · [IGNOU, History of India VIII](https://egyankosh.ac.in/bitstream/123456789/89545/3/Unit-4.pdf#page=10) · [John R. McLane, Indian Nationalism and the Early Congress](https://www.jstor.org/stable/j.ctt13x1cv8)
 
 <a id="colonial-birsa"></a>
 
@@ -679,18 +705,20 @@ Read the Minute for the case made for English and the March resolution for the c
 - ID: `colonial-birsa`
 - Dates: 1895–1900 CE (approximate topic window)
 - Region: Chhotanagpur
-- Date note: Approximate topic window; not an exact date for every development. The range covers mobilisation through Birsa's death, not an uninterrupted battle or all Munda history.
+- Date note: The range covers Birsa’s mobilisation, the 1899–1900 Ulgulan and his death in Ranchi jail on 9 June 1900. The later tenure reforms are included as context.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+- **Birsa Munda in Roy’s 1912 book.** Roy published the portrait on p. 72. The date of the exposure is disputed. `birsa-munda-portrait-roy-1912.jpg`. [Source](https://commons.wikimedia.org/wiki/File:The_Mundas_And_Their_Country.pdf?page=98) · [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/)
+- **Birsa Munda with a colonial escort.** Roy’s p. 342 shows Birsa standing with an escort beside a tent. `birsa-munda-escort-roy-1912.jpg`. [Source](https://commons.wikimedia.org/wiki/File:The_Mundas_And_Their_Country.pdf?page=368) · [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/)
+- **Chhotanagpur in J. J. Wood’s 1902 botanical survey.** The original survey identifies the year as 1902. The map gives regional context for Ranchi and Singhbhum. `birsa-chhotanagpur-map-1902.jpg`. [Source](https://commons.wikimedia.org/wiki/File:Chhota_Nagpur_1902.jpg) · [Public domain](https://commons.wikimedia.org/wiki/File:Chhota_Nagpur_1902.jpg#Licensing)
+- **Roy on khuntkatti rights and the 1903 amendment.** Roy’s p. 344 describes a legal change that preceded the 1908 tenancy act. `birsa-khuntkatti-reforms-roy-1912.jpg`. [Source](https://commons.wikimedia.org/wiki/File:The_Mundas_And_Their_Country.pdf?page=370) · [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/)
 
 ### Still to add
 
-- `ADD_COLONIAL_BIRSA_EVIDENCE`: A verified archival record or clearly dated memorial, with community-informed interpretation.
-- `RESEARCH_PLACEHOLDER_COLONIAL_BIRSA`: Add a translated primary document and regional scholarship for Birsa Munda: land, community and resistance; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_BIRSA_MUNDARI_SONG_OR_TESTIMONY` — Add a reuse-cleared recording or transcript of a Mundari song or oral history about the Ulgulan. Include the singer or narrator, community, place, recording date, credited translation and permission. [Daniel Rycroft’s study of the photographs and their reception](https://indianfolklore.org/index.php/ifrj/issue/view/67/67)
 
-**Reading guidance:** A later statue can illustrate remembrance of Birsa Munda but should retain the sculptor, location and installation date. For the movement itself, prioritise identifiable land records, testimony and community histories; an unverified online portrait has not been substituted.
-
-**Sources:** [Tribals, Dikus and the Vision of a Golden Age](https://sathee.iitk.ac.in/ncert-books/class-08/social-science/history-our-past-3/chapter-04-tribals-dikus-and-the-vision-of-a-golden-age/)
+Compare the photographs with Rycroft’s discussion of when they were taken and how they were reused. Read Roy’s account of the 1903 amendment alongside the 1908 statute and the Tribal Welfare Research Institute’s community profile. [Tribal Welfare Research Institute, Jharkhand](https://www.trijharkhand.in/en/munda) · [Chota Nagpur Tenancy Act, 1908](https://www.indiacode.nic.in/bitstream/123456789/7796/1/the_chota_nagpur_tenancy_act%2C1908.pdf)
 
 <a id="colonial-bengal-partition"></a>
 
@@ -699,22 +727,22 @@ Read the Minute for the case made for English and the March resolution for the c
 - ID: `colonial-bengal-partition`
 - Dates: 1905 CE
 - Region: Bengal
-- Date note: Calendar date or conventional political span. Regional and community responses varied; do not confuse this partition with 1947.
+- Date note: The partition was announced on 19 July 1905 and took effect on 16 October. The reversal was announced in December 1911, with the new arrangements taking effect in 1912.
 
 ### Available images
 
 - [Eastern Bengal and Assam with Bhutan: Imperial Gazetteer map](https://commons.wikimedia.org/wiki/File:Bengal_gazetteer_1907-9.jpg) — `/assets/images/colonial/researched/bengal-gazetteer-map.jpg`
   - Imperial Gazetteer mapping published 1907-09, after the partition of Bengal in 1905. Historical administrative boundaries and names are retained; they are not present-day national borders. Read the printed legend and consult the larger source image for small labels. The map does not depict the partition of India in 1947.
   - Credit: J. G. Bartholomew / Imperial Gazetteer of India; Digital South Asia Library reproduction via Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Bengal_gazetteer_1907-9.jpg#Licensing).
+- **The Town Hall boycott resolution in Banerjea’s memoir.** The 1925 memoir reproduces the 1905 resolution and recalls how it was agreed. `bengal-swadeshi-boycott-resolution-banerjea-1925.jpg`. [Source](https://commons.wikimedia.org/wiki/File:A_Nation_in_Making.djvu?page=194) · [Public domain](https://commons.wikimedia.org/wiki/File:A_Nation_in_Making.djvu#Licensing)
+- **Bharat Mata, 1905.** The watercolour is associated with the Swadeshi movement. Victoria Memorial Hall accession RBS27ANT. `bengal-swadeshi-bharat-mata-1905.jpg`. [Source](https://commons.wikimedia.org/wiki/File:Bharat_Mata_by_Abanindranath_Tagore.jpg) · [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/)
+- **Our Swadeshi Samaj in English, April 1921.** The periodical presents an English version of Rabindranath Tagore’s Bengali address on community self-help. `bengal-swadeshi-samaj-modern-review-1921.jpg`. [Source](https://commons.wikimedia.org/wiki/File:Modern_review_1921_v29.pdf?page=452) · [Public domain](https://commons.wikimedia.org/wiki/File:Modern_review_1921_v29.pdf#Licensing)
 
 ### Still to add
 
-- `ADD_COLONIAL_BENGAL_PARTITION_EVIDENCE`: A dated 1905 administrative map and a Swadeshi publication with translation.
-- `RESEARCH_PLACEHOLDER_COLONIAL_BENGAL_PARTITION`: Add a translated primary document and regional scholarship for Partition of Bengal and the Swadeshi response; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_BENGAL_PARTITION_1905_ORDERS_OR_EASTERN_BENGAL_PRESS` — Add a reuse-cleared facsimile of the 19 July 1905 resolution or a dated eastern Bengal newspaper or petition that records a local response. Include the archive reference, publication details and a credited translation where needed. [Historic Hansard, debate on the resolution](https://api.parliament.uk/historic-hansard/commons/1905/aug/09/adjournment-under-standing-order-no-10)
 
-**Reading guidance:** The gazetteer map shows Eastern Bengal and Assam after the 1905 administrative partition. Its colonial labels and territorial categories belong to that period. It is not a map of the 1947 partition, and modern international borders must not be read back into it.
-
-**Sources:** [National Movement learning activities](https://scert.delhi.gov.in/sites/default/files/SCERT/publication%2021-22/class-8_social_sciece_activity_english_medium.pdf) · [Eastern Bengal and Assam with Bhutan: Imperial Gazetteer map: image record and provenance](https://commons.wikimedia.org/wiki/File:Bengal_gazetteer_1907-9.jpg) · [Imperial Gazetteer maps: historical atlas index](https://dsal.uchicago.edu/maps/gazetteer/)
+Compare the new province on the map with the boycott resolution, the essay and the painting. Read Sufia Ahmed’s account for the varied responses in eastern Bengal and the reasons some leaders supported the new province. [Banglapedia, Partition of Bengal](https://en.banglapedia.org/index.php?title=Partition_of_Bengal%2C_1905) · [IGNOU, Partition of Bengal and the Swadeshi Movement](https://egyankosh.ac.in/bitstream/123456789/19925/1/Unit-11.pdf) · [Victoria Memorial Hall catalogue](https://museumsofindia.gov.in/repository/record/vmh_kol-RBS27ANT-16706)
 
 <a id="colonial-world-war-one"></a>
 
@@ -723,24 +751,27 @@ Read the Minute for the case made for English and the March resolution for the c
 - ID: `colonial-world-war-one`
 - Dates: 1914–1918 CE
 - Region: India and overseas theatres
-- Date note: Calendar date or conventional political span. Recruitment figures differ by inclusion of labourers and other categories; experience was not uniform.
+- Date note: 1914–1918 covers the war years. Some Indian Labour Corps companies continued working in France into 1919.
 
 ### Available images
 
 - [Indian soldier cooking in France, c. 1914-15](https://commons.wikimedia.org/wiki/File:Indian_soldier_cooking_-_in_France_LCCN2014697839.jpg) — `/assets/images/colonial/researched/soldier-cooking.jpg`
   - Bain News Service; Library of Congress LC-DIG-ggbain-17577, dated c. 1914-15. Everyday food preparation is part of military service. The catalogue does not identify this soldier's name or unit; neither is invented here. Reproduced without further cropping.
   - Credit: Bain News Service, publisher / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Indian_soldier_cooking_-_in_France_LCCN2014697839.jpg#Licensing).
+- **Officers of the 39th Garhwal Rifles in France.** H. D. Girdwood photographed these officers on the Estaire–La Bassée road, France, on 4 August 1915. The portrait belongs to a collection commissioned by the Government of India. British Library Photo 24/(242). Resized without cropping. `wwi-garhwal-rifles-france-1915.jpg`. [Source](https://searcharchives.bl.uk/catalog/040-003041214) · [Public domain](https://commons.wikimedia.org/wiki/File:Indian_officers,_39th_Garhwalis_(Photo_24-242).jpg#Licensing)
+- **Indian sappers’ convoy in East Africa.** The IWM catalogue identifies this 1916 convoy as Indian sappers travelling toward Rufiji in German East Africa, now Tanzania. Sappers were military engineers. The convoy shows how the campaign depended on transport. IWM Q 15609. `wwi-indian-sappers-east-africa-1916.jpg`. [Source](https://www.iwm.org.uk/collections/item/object/205087850) · [Public domain](https://commons.wikimedia.org/wiki/File:The_Indian_Army_during_the_German_East_African_Campaign,_1916,_Q_15609.jpg#Licensing)
+- **Indian troops enter Baghdad.** Indian troops on New Street on 11 March 1917, the day British and Indian forces entered Baghdad. The scene places Indian Army units in the Mesopotamian campaign, in what is now Iraq. National Army Museum 1965-10-221-85. `wwi-indian-troops-baghdad-1917.jpg`. [Source](https://collection.nam.ac.uk/detail.php?acc=1965-10-221-85) · [Public domain](https://collection.nam.ac.uk/detail.php?acc=1965-10-221-85)
+- **Indian Labour Corps at a forestry camp in Normandy.** David McLellan photographed this Indian Labour Corps company in the Forest of Lyons, Normandy, on 23 January 1918. Forestry was one of several jobs assigned to Labour Corps companies in France. IWM Q 8497. `wwi-indian-labour-corps-forestry-1918.jpg`. [Source](https://commons.wikimedia.org/wiki/File:The_Indian_Labour_Corps_on_the_Western_Front_1916-1918_Q8497.jpg) · [Public domain](https://commons.wikimedia.org/wiki/File:The_Indian_Labour_Corps_on_the_Western_Front_1916-1918_Q8497.jpg#Licensing)
 
 **[Watch the film](https://film.iwmcollections.org.uk/record/1955)** — Official film made in rear areas in France in November-December 1915 and released in January 1916. Observe workshops, food and demonstrations; these selected scenes are not footage of the 1914 arrival or a complete record of frontline combat. External viewing only; no video file is redistributed.
 
 ### Still to add
 
-- `ADD_COLONIAL_WORLD_WAR_ONE_EVIDENCE`: A licensed Indian unit photograph identifying theatre, date and military or labour role.
-- `RESEARCH_PLACEHOLDER_COLONIAL_WORLD_WAR_ONE`: Add a translated primary document and regional scholarship for Indian soldiers and labour in the First World War; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_WORLD_WAR_ONE_FIRST_PERSON_ACCOUNT` — Add a dated letter or a labourer’s first-person account with cleared reuse rights. Include the archive reference and translation credit. Note any passages selected or translated by wartime censors. [British Library, reports of the Censor of Indian Mails in France](https://searcharchives.bl.uk/catalog/038-000340714)
 
-**Reading guidance:** The Library of Congress photograph brings food and daily work into a history of Indian service overseas. The catalogue dates it approximately to 1914-15; the sitter's name and unit are not established. The linked 1915 film offers a different, officially selected view.
+Compare who made and captioned the photographs. The Bain image shows daily camp work, the commissioned portrait identifies a regiment, and the Normandy photograph shows a company assigned to forestry. The British Library censorship reports preserve selected correspondence that can add some of the voices missing from the photographs.
 
-**Sources:** [British Indian Army: Soldiers of the First World War](https://www.nam.ac.uk/whats-on/british-indian-army-soldiers-first-world-war) · [Indian soldier cooking in France, c. 1914-15: image record and provenance](https://commons.wikimedia.org/wiki/File:Indian_soldier_cooking_-_in_France_LCCN2014697839.jpg) · [Indian soldier cooking in France: Bain collection](https://www.loc.gov/item/2014697839/) · [Watch: With the Indian Troops at the Front, Part I](https://film.iwmcollections.org.uk/record/1955)
+Read the campaign and labour histories alongside the archive records. [National Army Museum, British Indian Army soldiers](https://www.nam.ac.uk/whats-on/british-indian-army-soldiers-first-world-war) · [National Army Museum, Mesopotamia campaign](https://www.nam.ac.uk/explore/mesopotamia-campaign) · [Radhika Singha, Indian Labour Corps](https://encyclopedia.1914-1918-online.net/article/indian-labour-corps/) · [Responses to the War in India](https://encyclopedia.1914-1918-online.net/article/responses-to-the-war-india/) · [Library of Congress, Bain photograph](https://www.loc.gov/item/2014697839/)
 
 <a id="colonial-rowlatt"></a>
 
@@ -749,18 +780,19 @@ Read the Minute for the case made for English and the March resolution for the c
 - ID: `colonial-rowlatt`
 - Dates: 1919 CE
 - Region: British India
-- Date note: Calendar date or conventional political span. Read legal powers alongside accounts of their use; a statute alone does not show every local experience.
+- Date note: The council passed the bill on 18 March 1919 and the Governor-General assented on 21 March. The Special Laws Repeal Act repealed it in 1922.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
++- **The Rowlatt Committee proposes special trials.** The Sedition Committee proposed trials by three judges without a jury or ordinary appeal. These recommendations preceded the 1919 Act. Full-page facsimile of p. 201. `rowlatt-committee-emergency-trials-1918.jpg`. [Source](https://commons.wikimedia.org/wiki/File:Report_(IA_seditionreport00indirich).pdf?page=257) · [Public domain](https://commons.wikimedia.org/wiki/File:Report_(IA_seditionreport00indirich).pdf#Licensing)
+- **Gandhi explains the satyagraha pledge.** The opening page of Gandhi’s 11 March 1919 Allahabad speech explains how he expected people to approach the pledge. The page comes from the 1922 third edition of his Speeches and Writings. `rowlatt-gandhi-allahabad-speech-1919.jpg`. [Source](https://commons.wikimedia.org/wiki/File:Speeches_And_Writings_MKGandhi.djvu?page=533) · [Public domain](https://commons.wikimedia.org/wiki/File:Speeches_And_Writings_MKGandhi.djvu#Licensing)
+- **The Hunter inquiry records two hartal dates.** The colonial inquiry records a hartal on 30 March in Delhi and other places and wider observance on 6 April 1919. Full-page facsimile of p. 98 of the 1920 report. `rowlatt-hunter-report-hartals-1920.jpg`. [Source](https://commons.wikimedia.org/wiki/File:Disorders_Inquiry_Committee_1919-1920_(report)_Calcutta-_Superintendent_Government_Printing,_India_1920_-_ape9901.0001.001.umich.edu.pdf?page=182) · [Public domain](https://commons.wikimedia.org/wiki/File:Disorders_Inquiry_Committee_1919-1920_(report)_Calcutta-_Superintendent_Government_Printing,_India_1920_-_ape9901.0001.001.umich.edu.pdf#Licensing)
 
 ### Still to add
 
-- `ADD_COLONIAL_ROWLATT_EVIDENCE`: A dated Act extract and an Indian protest leaflet.
-- `RESEARCH_PLACEHOLDER_COLONIAL_ROWLATT`: Add a translated primary document and regional scholarship for Rowlatt legislation: emergency powers in peacetime; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_ROWLATT_GAZETTE_OR_LEAFLET` — Add a reuse-cleared facsimile of the enacted Act XI of 1919 or an original satyagraha handbill, with archive reference, date and translation credit if applicable. The gallery already includes the committee’s proposal, a printed speech and the later official inquiry. [1919 statute volume catalogue](https://www.granthsanjeevani.com/jspui/handle/123456789/185174) · [GandhiServe correspondence index](https://www.gandhiserve.net/about-mahatma-gandhi/correspondence/1919/)
 
-**Reading guidance:** Use the act's actual clauses and dated protest records to explain exceptional powers and opposition. A later memorial or an image from a different demonstration cannot establish the location or sequence of the 1919 protests.
-
-**Sources:** [Loyalty and dissent](https://www.nationalarchives.gov.uk/education/resources/loyalty-dissent/)
+Read sections 3 and 21 of the law alongside the committee’s recommendations to see how emergency provisions would be activated. Compare Gandhi’s account of the pledge with the inquiry’s account of the hartals on 30 March and 6 April. [Act XI of 1919, chapter 7](https://www.victoriainstitutions.com/books/read.php?book=lawsindia) · [Durba Ghosh, The Reforms of 1919](https://www.cambridge.org/core/books/gentlemanly-terrorists/reforms-of-1919-montaguchelmsford-the-rowlatt-act-jails-commission-and-the-royal-amnesty/D97CA2DF6D0AEBDD9AD2066DB1504C04) · [Government of India repeal record](https://www.legislative.gov.in/static/uploads/2025/06/e2ffa74dd0eec1ad1b2be30ae31053c6.pdf#page=122) · [The National Archives, Loyalty and dissent](https://www.nationalarchives.gov.uk/education/resources/loyalty-dissent/) · [Ramachandra Guha’s lecture](https://bangaloreinternationalcentre.org/video/one-hundred-years-since-the-rowlatt-satyagraha-a-talk-by-ramachandra-guha/)
 
 <a id="colonial-jallianwala"></a>
 
@@ -769,22 +801,24 @@ Read the Minute for the case made for English and the March resolution for the c
 - ID: `colonial-jallianwala`
 - Dates: 1919 CE
 - Region: Amritsar, Punjab
-- Date note: Calendar date or conventional political span. Casualty estimates differ. Later memorial photographs must not be presented as images of the shooting.
+- Date note: The massacre took place on 13 April 1919. The two inquiries reported in 1920. The entrance photograph dates to 2018.
 
 ### Available images
 
 - [Entrance to Jallianwala Bagh, photographed in 2018](https://commons.wikimedia.org/wiki/File:Jallianwala_Bagh,_Amritsar_01.jpg) — `/assets/images/colonial/researched/jallianwala-entrance.jpg`
   - A modern view of the commemorative site at Amritsar, not a photograph of the firing on 13 April 1919. Conservation and memorial features belong to later phases. The inquiry records remain essential for interpreting the event. Photograph: 2018-05-04. Reproduced without further cropping.
   - Credit: Bernard Gagnon / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
++- **Jallianwala Bagh after the massacre.** The frontispiece of the 1920 Congress inquiry shows the Bagh after the massacre, before the modern memorial was built. The printed caption is retained. The scan was rotated for reading. `jallianwala-bagh-congress-frontispiece-1920.jpg`. [Source](https://archive.org/details/reportofcommissi01indi/page/n13/mode/1up) · [Public-domain status](https://punjabia.com/articles/jallianwala-bagh-1919)
+- **The Congress inquiry’s plan of Jallianwala Bagh.** The Congress inquiry published this plan in 1920. It records the enclosure and nearby lanes. The original labels and printed scale are preserved. `jallianwala-bagh-congress-site-plan-1920.jpg`. [Source](https://archive.org/details/reportofcommissi01indi/page/n201/mode/1up) · [Public-domain status](https://commons.wikimedia.org/wiki/File:Map-of-Jallianwala-Bagh.jpg#Licensing)
+- **The Hunter inquiry assesses Dyer’s actions.** The official Disorders Inquiry Committee discusses Dyer’s justification, the use of force and whether his troops should have helped the wounded. This page records the committee’s assessment, published in 1920. `jallianwala-bagh-hunter-findings-1920.jpg`. [Source](https://commons.wikimedia.org/wiki/File:Disorders_Inquiry_Committee_1919-1920_(report)_Calcutta-_Superintendent_Government_Printing,_India_1920_-_ape9901.0001.001.umich.edu.pdf?page=131) · [Public-domain status](https://commons.wikimedia.org/wiki/File:Disorders_Inquiry_Committee_1919-1920_(report)_Calcutta-_Superintendent_Government_Printing,_India_1920_-_ape9901.0001.001.umich.edu.pdf#Licensing)
 
 ### Still to add
 
-- `ADD_COLONIAL_JALLIANWALA_EVIDENCE`: A licensed memorial photograph or a Hunter inquiry document with date and provenance.
-- `RESEARCH_PLACEHOLDER_COLONIAL_JALLIANWALA`: Add a translated primary document and regional scholarship for Jallianwala Bagh: colonial violence at Amritsar; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_JALLIANWALA_WITNESS_FACSIMILE` — Add a reuse-cleared scan of a named witness’s account, such as Ratan Devi’s statement no. 75 to the Congress inquiry about searching for her husband after the firing. Record the volume, page and translation credit where applicable. [Congress evidence volume catalogue](https://books.google.com/books?id=39QBAAAAMAAJ) · [Statement reference and context](https://punjabia.com/articles/jallianwala-bagh-1919)
 
-**Reading guidance:** The entrance photograph records the memorial site in 2018. The statue, signage and landscaping are commemorative layers, not an unchanged view of 13 April 1919. A sourced contemporary plan and separately identified testimony remain important additions.
+Use the historic photograph and plan to identify physical features of the Bagh. Compare the Congress inquiry’s evidence with the official committee’s assessment, and use the 2018 photograph to see how the site was later commemorated. The official count was 379 dead, while the Congress inquiry and later historians gave higher estimates.
 
-**Sources:** [Jallianwala Bagh massacre](https://commonslibrary.parliament.uk/research-briefings/cdp-2019-0085/) · [Entrance to Jallianwala Bagh, photographed in 2018: image record and provenance](https://commons.wikimedia.org/wiki/File:Jallianwala_Bagh,_Amritsar_01.jpg)
+Read the two inquiries alongside Tagore’s letter and later historical scholarship. [House of Commons Library briefing](https://commonslibrary.parliament.uk/research-briefings/cdp-2019-0085/) · [Congress inquiry, vol. I](https://archive.org/details/reportofcommissi01indi) · [Hunter Committee report](https://archive.org/details/ape9901.0001.001.umich.edu) · [Tagore’s letter](https://www.indiaofthepast.org/node/214) · [Kim A. Wagner, Amritsar 1919](https://yalebooks.yale.edu/book/9780300250718/amritsar-1919/)
 
 <a id="colonial-act-1919"></a>
 

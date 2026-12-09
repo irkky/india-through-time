@@ -32,6 +32,31 @@ const entries = {
     "https://nktnce.ac.in/wp-content/uploads/2022/06/indian-education-commission_1882_hunter-commission-report-final.pdf#page=26",
   ],
   rural: ["Ruling the Countryside", "NCERT", "https://ncert.nic.in/textbook/pdf/hess203.pdf"],
+  indigoCommissionMinutes: [
+    "Minutes of Evidence before the Indigo Commission, 21 July 1860",
+    "Indigo Commission, pp. 1–5. Ashley Eden’s evidence, including his account of cattle seizures.",
+    "https://archive.org/download/minutesofevidenc00beng/minutesofevidenc00beng.pdf#page=3",
+  ],
+  indigoBanglapedia: [
+    "Indigo Resistance Movement",
+    "Nurul Hossain Choudhury, Banglapedia. The movement’s chronology, geography and tactics.",
+    "https://en.banglapedia.org/index.php/Indigo_Resistance_Movement",
+  ],
+  indigoGrant: [
+    "Rural Life in Bengal",
+    "Colesworthy Grant, 1860, p. 116. Engravings of an indigo factory and workers cutting the crop.",
+    "https://upload.wikimedia.org/wikipedia/commons/3/3f/Rural_life_in_Bengal_%28IA_in.gov.ignca.9351%29.pdf#page=132",
+  ],
+  indigoNilDarpan: [
+    "Nil Darpan, or The Indigo Planting Mirror",
+    "Dinabandhu Mitra, 1861 English edition, with translator credited as A Native. Digital transcription.",
+    "https://www.gutenberg.org/cache/epub/54027/pg54027-images.html",
+  ],
+  indigoPlantations: [
+    "Plantation science: improving natural indigo in colonial India",
+    "Prakash Kumar, British Journal for the History of Science. Bengal’s decline and the industry’s expansion in Bihar.",
+    "https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/plantation-science-improving-natural-indigo-in-colonial-india-18601913/428C51DDE5FDB86C4841FEAE9CBDD648",
+  ],
   permanentProclamation: [
     "Permanent Settlement proclamation, 22 March 1793, articles I–III",
     "East India Company, reprinted in Romesh Chunder Dutt, The Economic History of India Under Early British Rule, 6th ed., pp. 93–94",
@@ -413,6 +438,21 @@ const entries = {
     "NCERT / IIT Kanpur SATHEE",
     "https://sathee.iitk.ac.in/sathee-railway-exams/student-corner/ncert-books/class-12/themes-in-indian-history/chapter-09-colonialism-and-the-countryside-exploring-official-archives/",
   ],
+  deccanRiotsGazetteer: [
+    "Poona district gazetteer on the Deccan riots",
+    "Gazetteer of the Bombay Presidency, vol. XVIII, part II, 1885, pp. 120–122",
+    "https://upload.wikimedia.org/wikipedia/commons/b/be/Gazetteer_of_the_Bombay_Presidency_%28IA_cu31924070623685%29.pdf#page=136",
+  ],
+  deccanRiotsAct: [
+    "Deccan Agriculturists’ Relief Act, XVII of 1879",
+    "Governor General of India in Council, Act XVII, opening page, p. 5",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d4/The_Acts_passed_by_the_Governor_General_of_India_in_Council_in_1879.pdf#page=211",
+  ],
+  deccanRiotsScholarship: [
+    "The Myth of the Deccan Riots of 1875",
+    "Neil Charlesworth, Modern Asian Studies 6, no. 4, 1972",
+    "https://doi.org/10.1017/S0026749X00004285",
+  ],
   rebellion: ["Rebels and the Raj", "NCERT", "https://ncert.nic.in/textbook/pdf/lehs302.pdf"],
   rebellionProclamation: [
     "Azamgarh Proclamation, English text",
@@ -494,26 +534,231 @@ const entries = {
     "The Metropolitan Museum of Art",
     "https://www.metmuseum.org/art/collection/search/283165",
   ],
+  bourneExpeditionJournal: [
+    "A Photographic Journey through the Higher Himalayas",
+    "Samuel Bourne, The British Journal of Photography, 26 November 1869, p. 570. The opening instalment describes the expedition’s equipment and porters.",
+    "https://archive.org/details/britishjournalof16unse/page/n586/mode/1up",
+  ],
+  bourneCommercialPractice: [
+    "The success of Samuel Bourne in India",
+    "Gary D. Sampson, History of Photography, 1992. Bourne’s commercial practice and the publication of his expedition accounts.",
+    "https://architexturez.net/doc/az-cf-183504",
+  ],
+  bourneTripeProcess: [
+    "Linnaeus Tripe: working methods",
+    "Victoria and Albert Museum. Paper negatives, glass negatives and the production of prints.",
+    "https://www.vam.ac.uk/articles/linnaeus-tripe-working-methods",
+  ],
+  bourneChintamonDirectory: [
+    "Hurrichund Chintamon’s Bombay studio advertisement",
+    "The Times of India Calendar and Directory, 1869, advertisements p. 82. Asiatic Society of Mumbai.",
+    "https://upload.wikimedia.org/wikipedia/commons/9/96/The_Times_of_India_Calendar_and_Directory%2C_1869%2C_abridged_edition_%28IA_dli.granth.72169%29.pdf#page=350",
+  ],
+  bourneChintamonPortrait: [
+    "Studio portrait of a group of Muslim men, Bombay",
+    "British Library, Photo 1000/42(4329). A Chintamon print shown at the Paris Exhibition of 1867.",
+    "https://searcharchives.bl.uk/catalog/041-003131006",
+  ],
   terminus: ["Chhatrapati Shivaji Terminus", "UNESCO", "https://whc.unesco.org/en/list/945/"],
+  terminusGazetteer: [
+    "Greater Bombay District Gazetteer: Victoria Terminus",
+    "Maharashtra State Gazetteers, Places",
+    "https://www.gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/greater_bombay/places.html",
+  ],
+  terminusNomination: [
+    "World Heritage nomination: the booking hall and its makers",
+    "UNESCO nomination dossier, pp. 25–27, quoting a contemporary architectural account",
+    "https://whc.unesco.org/uploads/nominations/945rev.pdf#page=52",
+  ],
+  terminusCraft: [
+    "Stevens, Khanderao and Janardhan at Chhatrapati Shivaji Terminus",
+    "Smarthistory",
+    "https://smarthistory.org/shivaji-terminus-mumbai/",
+  ],
+  terminusRailwayArchitecture: [
+    "The Image of Railway Architecture in Nineteenth-Century Bombay",
+    "Shraddha Bhatawadekar on the railway company, design and imperial representation",
+    "https://doi.org/10.1515/9783035626704-005",
+  ],
+  terminusBuildingNews: [
+    "The terminus booking hall as illustrated in 1886",
+    "The Building News, 22 October 1886",
+    "https://commons.wikimedia.org/wiki/File:A_look_at_the_interior,_a_lithograph_from_%27The_Building_News%27,_1886.jpg",
+  ],
   tribal: [
     "Tribals, Dikus and the Vision of a Golden Age",
     "NCERT / IIT Kanpur SATHEE",
     "https://sathee.iitk.ac.in/ncert-books/class-08/social-science/history-our-past-3/chapter-04-tribals-dikus-and-the-vision-of-a-golden-age/",
+  ],
+  birsaMartyrs: [
+    "Birsa Munda in the Dictionary of Martyrs",
+    "Indian Council of Historical Research and Ministry of Culture, vol. 4, pp. 76–77",
+    "https://www.culture.gov.in/files/inline-documents/Martyrs_Vol_4_06_03_2019_6.pdf#page=93",
+  ],
+  birsaRoy: [
+    "The Mundas and Their Country",
+    "Sarat Chandra Roy, 1912. Central Secretariat Library scan, with photographs and a historical account.",
+    "https://commons.wikimedia.org/wiki/File:The_Mundas_And_Their_Country.pdf",
+  ],
+  birsaPhotography: [
+    "Capturing Birsa Munda: The Virtuality of a Colonial-Era Photograph",
+    "Daniel J. Rycroft, Indian Folklore Research Journal 1, no. 4, 2004",
+    "https://indianfolklore.org/index.php/ifrj/issue/view/67/67",
+  ],
+  birsaCommunity: [
+    "Munda",
+    "Tribal Welfare Research Institute, Jharkhand, on Munda history and community life",
+    "https://www.trijharkhand.in/en/munda",
+  ],
+  birsaLand: [
+    "Indigenous Agency: Customary Rights and Tribal Protection in Eastern India, 1830–1930",
+    "Vinita Damodaran, History Workshop Journal",
+    "https://academic.oup.com/hwj/article-abstract/76/1/85/2355470",
+  ],
+  birsaTenancy: [
+    "The Chota Nagpur Tenancy Act, 1908",
+    "Bengal Act VI of 1908, consolidated text, India Code",
+    "https://www.indiacode.nic.in/bitstream/123456789/7796/1/the_chota_nagpur_tenancy_act%2C1908.pdf",
   ],
   nationalist: [
     "National Movement learning activities",
     "SCERT Delhi",
     "https://scert.delhi.gov.in/sites/default/files/SCERT/publication%2021-22/class-8_social_sciece_activity_english_medium.pdf",
   ],
+  bengalPartitionStudy: [
+    "Partition of Bengal, 1905",
+    "Sufia Ahmed, Banglapedia, Asiatic Society of Bangladesh",
+    "https://en.banglapedia.org/index.php?title=Partition_of_Bengal%2C_1905",
+  ],
+  bengalPartitionAnnulment: [
+    "Annulment of Bengal Partition",
+    "Banglapedia, Asiatic Society of Bangladesh",
+    "https://en.banglapedia.org/index.php?title=Annulment_of_Bengal_Partition",
+  ],
+  bengalSwadeshiStudy: [
+    "Partition of Bengal and the Swadeshi Movement",
+    "Indira Gandhi National Open University, Modern India, unit 11",
+    "https://egyankosh.ac.in/bitstream/123456789/19925/1/Unit-11.pdf",
+  ],
+  bengalPartitionDebate: [
+    "House of Commons debate on the Partition of Bengal, 9 August 1905",
+    "Historic Hansard, UK Parliament",
+    "https://api.parliament.uk/historic-hansard/commons/1905/aug/09/adjournment-under-standing-order-no-10",
+  ],
+  bengalBoycottMemoir: [
+    "The Boycott and ‘Swadeshi’ Movement",
+    "Surendranath Banerjea, A Nation in Making (1925), chapter 19",
+    "https://en.wikisource.org/wiki/A_Nation_in_Making/Chapter_19",
+  ],
+  bengalTagoreEssay: [
+    "Our Swadeshi Samaj",
+    "Rabindranath Tagore, English version in The Modern Review, April 1921",
+    "https://en.wikisource.org/wiki/The_Modern_Review/Volume_29/Number_4/Our_Swadeshi_Samaj",
+  ],
+  bengalBharatMata: [
+    "Bharat Mata, 1905",
+    "Abanindranath Tagore, Victoria Memorial Hall, RBS27ANT",
+    "https://museumsofindia.gov.in/repository/record/vmh_kol-RBS27ANT-16706",
+  ],
+  congressProceedings1885: [
+    "Proceedings of the First Indian National Congress, Bombay, 28–30 December 1885",
+    "Indian National Congress, second edition, Swadesamitran Press, Madras, 1905. Digital Library of India.",
+    "https://archive.org/details/in.ernet.dli.2015.399248",
+  ],
+  congressEarlyOrganisation: [
+    "The Early Organisation of the Indian National Congress, 1885–1920",
+    "S. R. Mehrotra, India Quarterly",
+    "https://doi.org/10.1177/097492846602200401",
+  ],
+  congressMcLane: [
+    "Indian Nationalism and the Early Congress",
+    "John R. McLane, Princeton University Press",
+    "https://www.jstor.org/stable/j.ctt13x1cv8",
+  ],
+  congressFirstSession: [
+    "The moderate phase and the first Congress session",
+    "Indira Gandhi National Open University, History of India VIII",
+    "https://egyankosh.ac.in/bitstream/123456789/89545/3/Unit-4.pdf#page=10",
+  ],
   war: [
     "British Indian Army: Soldiers of the First World War",
     "National Army Museum / United Service Institution of India",
     "https://www.nam.ac.uk/whats-on/british-indian-army-soldiers-first-world-war",
   ],
+  wwiMesopotamia: [
+    "Mesopotamia campaign",
+    "National Army Museum",
+    "https://www.nam.ac.uk/explore/mesopotamia-campaign",
+  ],
+  wwiIndianLabour: [
+    "Indian Labour Corps",
+    "Radhika Singha, 1914-1918-online. International Encyclopedia of the First World War",
+    "https://encyclopedia.1914-1918-online.net/article/indian-labour-corps/",
+  ],
+  wwiHomeFront: [
+    "Responses to the War (India)",
+    "1914-1918-online. International Encyclopedia of the First World War",
+    "https://encyclopedia.1914-1918-online.net/article/responses-to-the-war-india/",
+  ],
+  wwiCensoredMail: [
+    "Reports of the Censor of Indian Mails in France",
+    "British Library, India Office Records, IOR/L/MIL/5/825–828",
+    "https://searcharchives.bl.uk/catalog/038-000340714",
+  ],
   amritsar: [
     "Jallianwala Bagh massacre",
     "House of Commons Library",
     "https://commonslibrary.parliament.uk/research-briefings/cdp-2019-0085/",
+  ],
+  amritsarCongressInquiry: [
+    "Report of the commissioners appointed by the Punjab Sub-Committee, vol. I",
+    "Indian National Congress, 1920, University of Toronto copy",
+    "https://archive.org/details/reportofcommissi01indi",
+  ],
+  amritsarHunterInquiry: [
+    "Disorders Inquiry Committee report, 1920",
+    "Government of India, University of Michigan copy",
+    "https://archive.org/details/ape9901.0001.001.umich.edu",
+  ],
+  amritsarTagore: [
+    "Rabindranath Tagore’s letter to Viceroy Chelmsford, May 1919",
+    "India of the Past, transcript of the published letter",
+    "https://www.indiaofthepast.org/node/214",
+  ],
+  amritsarWagner: [
+    "Amritsar 1919: An Empire of Fear and the Making of a Massacre",
+    "Kim A. Wagner, Yale University Press",
+    "https://yalebooks.yale.edu/book/9780300250718/amritsar-1919/",
+  ],
+  rowlattAct: [
+    "Anarchical and Revolutionary Crimes Act, Act XI of 1919",
+    "The Unrepealed General Acts, vol. VIII, transcribed by Victoria Institutions",
+    "https://www.victoriainstitutions.com/books/read.php?book=lawsindia",
+  ],
+  rowlattCommittee: [
+    "Sedition Committee report, 1918",
+    "Government of India, Gokhale Institute of Politics and Economics catalogue",
+    "https://dspace.gipe.ac.in/xmlui/handle/10973/33651",
+  ],
+  rowlattAllahabad: [
+    "Speech at Allahabad, 11 March 1919",
+    "M. K. Gandhi, Speeches and Writings, 3rd ed., 1922, Internet Archive",
+    "https://archive.org/details/speechesandwriti032213mbp/page/n532/mode/1up",
+  ],
+  rowlattInquiry: [
+    "Disorders Inquiry Committee report, 1920, p. 98",
+    "Government of India, University of Michigan copy",
+    "https://archive.org/details/ape9901.0001.001.umich.edu/page/n181/mode/1up",
+  ],
+  rowlattScholarship: [
+    "The Reforms of 1919: Montagu–Chelmsford, the Rowlatt Act, Jails Commission, and the Royal Amnesty",
+    "Durba Ghosh, Gentlemanly Terrorists, Cambridge University Press",
+    "https://www.cambridge.org/core/books/gentlemanly-terrorists/reforms-of-1919-montaguchelmsford-the-rowlatt-act-jails-commission-and-the-royal-amnesty/D97CA2DF6D0AEBDD9AD2066DB1504C04",
+  ],
+  rowlattRepeal: [
+    "Repeal status of Act XI of 1919",
+    "Legislative Department, Government of India, obsolete laws report, p. 109",
+    "https://www.legislative.gov.in/static/uploads/2025/06/e2ffa74dd0eec1ad1b2be30ae31053c6.pdf#page=122",
   ],
   dissent: [
     "Loyalty and dissent",

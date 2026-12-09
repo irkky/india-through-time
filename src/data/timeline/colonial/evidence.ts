@@ -37,25 +37,25 @@ export const colonialVisualNotes: Readonly<Record<string, string>> = {
   "colonial-crown-1858":
     "Compare the opening of the Act with the two pages of the proclamation in the 1859 reprint. Find the pledge of impartial protection in the left column on p. 624, then see how the Amrita Bazar Patrika invoked the proclamation in its 1879 discussion of criminal jurisdiction. Open the full English transcription for searchable text.",
   "colonial-indigo-1859":
-    "Simpson's later factory view reveals processing vats, transport and workers. It does not show the 1859-60 resistance itself. The image is a watercolour dated 1863, despite a conflicting Commons description of an 1867 print; keep that distinction visible.",
+    "Follow the crop from Grant’s harvest scene to the vats in Simpson’s 1863 watercolour. Compare what those pictures show with Eden’s account of cattle seizures and Hadji Mulla’s refusal to sow. The title page of Nil Darpan shows how the Bengali play was introduced to English readers.",
   "colonial-bourne-photography":
-    "Compare Bourne's mountain expedition with Tripe's temple tank. The photographs have different makers, dates and institutional settings. Their apparent clarity does not remove choices about framing, access and the people omitted from the scene.",
+    "Start with Bourne’s expedition account and find the equipment carried by Ladakhi porters. Compare the Manirung Pass and Benares prints with Tripe’s earlier temple tank. Then read Chintamon’s studio advertisement to see which photographs an Indian commercial studio offered.",
   "colonial-deccan-riots":
-    "The National Archives collection guide identifies the Deccan Riots Commission report of 1876. That is a route to further evidence, not a claim that its testimony has already been transcribed here. A selected deposition needs its page, speaker and administrative context.",
+    "Locate Supa on the district map and follow the gazetteer’s account of what happened to bonds and account papers. Compare that account with the opening of the 1879 law, which names the districts where most of its provisions first applied.",
   "colonial-terminus":
-    "Compare daylight stonework with modern night lighting. These views show the later Mumbai terminus, whose construction began in 1878, not the station used for the 1853 opening service. The heritage film helps connect architectural design with Indian craftsmanship.",
+    "Compare the booking hall’s pointed arches and patterned ceiling in the 1886 print and the 2019 photograph. The carving close-up shows how animal and foliage designs fill the space between arches and columns. The circa 1905 view places the finished building in Bombay’s streetscape.",
   "colonial-congress-1885":
-    "The group photograph shows delegates at the first Congress meeting in Bombay. Do not infer individual identities without a reliable numbered key. A posed delegation portrait documents an organisation, not the full social composition of Indian political life.",
+    "Compare the group photograph with the proceedings, which count 72 representatives and list them by place. Read the opening resolutions to see which reforms they asked the colonial government to make. The separate portrait shows the first president, Womesh Chunder Bonnerjee.",
   "colonial-birsa":
-    "A later statue can illustrate remembrance of Birsa Munda but should retain the sculptor, location and installation date. For the movement itself, prioritise identifiable land records, testimony and community histories; an unverified online portrait has not been substituted.",
+    "Compare the two photographs reproduced by Sarat Chandra Roy. In the wider view, the colonial escort and the tent are visible. Read Daniel Rycroft’s discussion of the dating, then use J. J. Wood’s map to place Ranchi and Singhbhum in the wider region.",
   "colonial-bengal-partition":
-    "The gazetteer map shows Eastern Bengal and Assam after the 1905 administrative partition. Its colonial labels and territorial categories belong to that period. It is not a map of the 1947 partition, and modern international borders must not be read back into it.",
+    "Find Dacca on the Gazetteer map, then compare Banerjea’s account of the boycott with Rabindranath Tagore’s essay on community self-help. Abanindranath Tagore’s painting shows how an artist turned the idea of the motherland into a visual symbol.",
   "colonial-world-war-one":
-    "The Library of Congress photograph brings food and daily work into a history of Indian service overseas. The catalogue dates it approximately to 1914-15; the sitter's name and unit are not established. The linked 1915 film offers a different, officially selected view.",
+    "Compare the Bain press photograph of camp cooking with the commissioned portrait of Garhwal officers and the official film. The engineers’ convoy in East Africa and the Labour Corps company in Normandy show different kinds of work. Use the archive captions to check each image’s date, place and unit.",
   "colonial-rowlatt":
-    "Use the act's actual clauses and dated protest records to explain exceptional powers and opposition. A later memorial or an image from a different demonstration cannot establish the location or sequence of the 1919 protests.",
+    "Compare the 1918 committee’s proposal for special trials with sections 3 and 21 of the enacted law. Read Gandhi’s Allahabad speech for the meaning of the pledge and the later inquiry report for the dates of the hartals. Each document answers a different question.",
   "colonial-jallianwala":
-    "The entrance photograph records the memorial site in 2018. The statue, signage and landscaping are commemorative layers, not an unchanged view of 13 April 1919. A sourced contemporary plan and separately identified testimony remain important additions.",
+    "Compare the open ground in the Congress inquiry’s frontispiece with the features marked on its site plan and the memorial entrance photographed in 2018. In the Hunter report, identify where the committee quotes Dyer and where it gives its own assessment.",
   "colonial-act-1919":
     "A comparison of reserved and transferred provincial subjects should cite the 1919 act and distinguish the central government. Do not use the visually similar opening page of the 1947 Independence Act as a substitute; that document appears at its own date.",
   "colonial-noncooperation":
@@ -76,6 +76,12 @@ export const colonialVisualNotes: Readonly<Record<string, string>> = {
 export const colonialAdditionalSources: Readonly<Record<string, readonly HistoricalSource[]>> = {
   "colonial-indigo-1859": [
     {
+      id: "colonial-indigo-1859-mulla-testimony",
+      title: "Hadji Mulla’s testimony, 5 June 1860",
+      url: "https://ncert.nic.in/textbook/pdf/hess203.pdf#page=11",
+      publisher: "NCERT, Ruling the Countryside, source 3, from the commission’s Minutes of Evidence, vol. II, p. 67",
+    },
+    {
       id: "colonial-indigo-1859-archive-guide",
       title: "National Archives: collections and commission reports",
       url: "https://nationalarchives.nic.in/index.php/en/collection-glance",
@@ -94,6 +100,12 @@ export const colonialAdditionalSources: Readonly<Record<string, readonly Histori
       title: "National Archives: Deccan Riots Commission report (1876)",
       url: "https://nationalarchives.nic.in/index.php/en/collection-glance",
       publisher: "National Archives of India",
+    },
+    {
+      id: "colonial-deccan-riots-vinay-lal",
+      title: "Agrarian Unrest: The Deccan Riots of 1875",
+      url: "https://southasia.ucla.edu/history-politics/british-india/agrarian-unrest-deccan-riots-1875/",
+      publisher: "Vinay Lal, UCLA MANAS",
     },
   ],
   "colonial-bengal-famine-1943": [
@@ -217,19 +229,28 @@ export const colonialReadingNotes: Readonly<Record<string, { title: string; text
     text: "Kanaklata Barua was killed during a flag-bearing procession at Gohpur on 20 September 1942. Her story connects Quit India to local mobilisation in Assam. The modern memorial is evidence of later public remembrance; it cannot supply the sequence of the shooting or the words of participants.",
   },
   "colonial-deccan-riots": {
-    title: "Follow the report trail",
-    text: "The National Archives collection guide lists the 1876 Deccan Riots Commission report. Use it to locate testimony about the preceding unrest, retaining the witness, question and page. The existence of a commission does not make its interpretation impartial or exhaustive.",
+    title: "Read the records from both sides of a debt dispute",
+    text: "Compare the gazetteer with the district magistrate’s account of Supa quoted in NCERT, then ask what each official document tells you about the cultivators’ reasons for destroying records. The National Archives guide points to the commission report, where a named witness’s deposition could add a different perspective.",
   },
   "colonial-indigo-1859": {
-    title: "Production and protest",
-    text: "The factory illustration makes processing visible: plants, vats, transport and labour belong to the story alongside cultivators and contracts. The National Archives lists the 1860 Indigo Commission report as a research route. Any future excerpt should identify who spoke and how the testimony was collected.",
+    title: "Who speaks in the commission record?",
+    text: "Eden describes cases he encountered as an official and answers questions from the commission. In a separate hearing on 5 June 1860, Hadji Mulla gave his own reasons for refusing to sow. NCERT reproduces part of that exchange in source 3 of Ruling the Countryside.",
+  },
+  "colonial-terminus": {
+    title: "Look past the architect’s name",
+    text: "The period account quoted in the UNESCO nomination names an assistant engineer, a works supervisor, contractors and contributors from the Bombay School of Art. Read it alongside the images to see which details can be connected to named people and which can only be attributed to a workshop or trade.",
+  },
+  "colonial-congress-1885": {
+    title: "Read across the register and the resolutions",
+    text: "The published register shows where the delegates came from. The first three resolutions show cooperation across those places: G. Subramania Iyer of Madras proposed an inquiry into Indian administration, and K. T. Telang of Bombay moved the resolution on legislative councils, which Dadabhai Naoroji supported.",
+  },
+  "colonial-birsa": {
+    title: "Read the photographs alongside Munda accounts",
+    text: "Roy published the images in 1912, after Birsa’s death. Rycroft considers evidence that the photographs could belong to the earlier arrest in 1895. He also discusses how Mundari songs and later commemorations preserve other perspectives on Birsa and his followers.",
+  },
+  "colonial-bengal-partition": {
+    title: "Compare the map, the boycott and the painting",
+    text: "The map records a colonial administrative decision. Banerjea explains why boycott appealed to organisers, Rabindranath Tagore argues for local initiative, and Abanindranath Tagore gives the motherland a visual form. Read Banglapedia alongside these sources for responses from eastern Bengal.",
   },
 };
-export const colonialAdditionalImageNeeds: Readonly<Record<string, string>> = {
-  "colonial-bourne-photography":
-    "Add a dated expedition account or equipment diagram with a source identifying the porters and photographic process; the two photographs already supply landscape and architecture comparisons.",
-  "colonial-terminus":
-    "Add a sourced original plan or a credited detail showing Indian stone carving, with construction and photography dates. Day and night facade views are already supplied.",
-  "colonial-congress-1885":
-    "Add an archival delegate list or reliably numbered identification key for the 1885 group photograph, with source and permission.",
-};
+export const colonialAdditionalImageNeeds: Readonly<Record<string, string>> = {};

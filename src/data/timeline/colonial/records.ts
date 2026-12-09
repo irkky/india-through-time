@@ -18,146 +18,6 @@ type Row = [
 ];
 const rows: Row[] = [
   [
-    "colonial-indigo-1859",
-    1859,
-    1860,
-    "Indigo revolt: cultivators refuse coercive production",
-    "Bengal",
-    "Resistance",
-    "rural",
-    "Indigo cultivators resisted planters in Bengal in 1859–1860.",
-    "Loans and coercion constrained farmers' choice of crops.",
-    "Collective refusal and public criticism challenged plantation power.",
-    "The movement's chronology is distinct from Gandhi's later Champaran campaign.",
-    "An Indigo Commission page or dated factory plan, with local context.",
-  ],
-  [
-    "colonial-bourne-photography",
-    1863,
-    1870,
-    "Photography: framing India for colonial audiences",
-    "Indian cities and the Himalayas",
-    "Culture",
-    "bourne",
-    "Samuel Bourne produced architectural and landscape photographs during his years in India.",
-    "Studios distributed selected views to collectors and distant audiences.",
-    "Photographs became influential records of places and imperial ways of seeing.",
-    "A composed view records a particular moment and perspective, not an entire society. The gallery object's own date controls its caption.",
-    "A public-domain Bourne photograph with its catalogue date and object reference.",
-  ],
-  [
-    "colonial-deccan-riots",
-    1875,
-    null,
-    "Deccan riots: debt and agrarian protest",
-    "Western Deccan",
-    "Resistance",
-    "countryside",
-    "Cultivators attacked moneylenders' records during the Deccan disturbances of 1875.",
-    "Credit and changing agricultural markets intensified disputes over debt.",
-    "The colonial state investigated the unrest through commissions and reports.",
-    "Official enquiries are evidence of both rural conditions and the government's priorities.",
-    "A translated debt bond or Deccan Riots Commission extract; no invented price chart.",
-  ],
-  [
-    "colonial-terminus",
-    1878,
-    1888,
-    "Bombay's terminus: Indian craft in imperial infrastructure",
-    "Mumbai, Maharashtra",
-    "Architecture",
-    "terminus",
-    "The Victoria Terminus building, now Chhatrapati Shivaji Maharaj Terminus, was constructed over a decade from 1878.",
-    "F. W. Stevens's design combined Gothic forms with Indian architectural references.",
-    "Indian craftspeople helped create a landmark of the expanding port and railway city.",
-    "Building dates differ from the opening of the earlier Bombay–Thane passenger line.",
-    "A licensed exterior photograph naming its photographer and capture date.",
-  ],
-  [
-    "colonial-congress-1885",
-    1885,
-    null,
-    "Indian National Congress: a new political platform",
-    "Bombay and wider India",
-    "Politics",
-    "nationalist",
-    "The Indian National Congress was founded in 1885.",
-    "Political associations and educated public debate had been expanding.",
-    "An organised platform developed for demands directed at colonial government.",
-    "Early membership did not represent all communities or the later mass movement in its entirety.",
-    "A verified first-session photograph with participant identification and reuse licence.",
-  ],
-  [
-    "colonial-birsa",
-    1895,
-    1900,
-    "Birsa Munda: land, community and resistance",
-    "Chhotanagpur",
-    "Resistance",
-    "tribal",
-    "Birsa Munda's movement challenged colonial and outsider domination in the late 1890s.",
-    "Land alienation, labour demands and threats to community life shaped discontent.",
-    "The movement linked religious renewal with resistance to exploitative authority.",
-    "The range covers mobilisation through Birsa's death, not an uninterrupted battle or all Munda history.",
-    "A verified archival record or clearly dated memorial, with community-informed interpretation.",
-  ],
-  [
-    "colonial-bengal-partition",
-    1905,
-    null,
-    "Partition of Bengal and the Swadeshi response",
-    "Bengal",
-    "Politics",
-    "nationalist",
-    "The colonial partition of Bengal in 1905 provoked opposition and the Swadeshi movement.",
-    "Administrative claims intersected with the politics of colonial control.",
-    "Boycott and support for indigenous production connected economic action with political protest.",
-    "Regional and community responses varied; do not confuse this partition with 1947.",
-    "A dated 1905 administrative map and a Swadeshi publication with translation.",
-  ],
-  [
-    "colonial-world-war-one",
-    1914,
-    1918,
-    "Indian soldiers and labour in the First World War",
-    "India and overseas theatres",
-    "War",
-    "war",
-    "Indian soldiers and non-combatants served across several theatres during the First World War.",
-    "The colonial army drew recruits from the subcontinent into an imperial conflict.",
-    "Service, casualties and wartime demands affected families and political expectations at home.",
-    "Recruitment figures differ by inclusion of labourers and other categories; experience was not uniform.",
-    "A licensed Indian unit photograph identifying theatre, date and military or labour role.",
-  ],
-  [
-    "colonial-rowlatt",
-    1919,
-    null,
-    "Rowlatt legislation: emergency powers in peacetime",
-    "British India",
-    "Government",
-    "dissent",
-    "The Rowlatt legislation extended repressive powers in 1919 and triggered widespread protest.",
-    "Wartime restrictions collided with expectations of political change.",
-    "Repression and dissent intensified the legitimacy crisis of British rule.",
-    "Read legal powers alongside accounts of their use; a statute alone does not show every local experience.",
-    "A dated Act extract and an Indian protest leaflet.",
-  ],
-  [
-    "colonial-jallianwala",
-    1919,
-    null,
-    "Jallianwala Bagh: colonial violence at Amritsar",
-    "Amritsar, Punjab",
-    "Resistance",
-    "amritsar",
-    "On 13 April 1919 troops under Reginald Dyer fired on a gathering at Jallianwala Bagh.",
-    "The crowd included protesters and people attending the Baisakhi period's gatherings.",
-    "The massacre provoked outrage and became a defining indictment of colonial coercion.",
-    "Casualty estimates differ. Later memorial photographs must not be presented as images of the shooting.",
-    "A licensed memorial photograph or a Hunter inquiry document with date and provenance.",
-  ],
-  [
     "colonial-act-1919",
     1919,
     null,
@@ -783,16 +643,299 @@ const crownTransfer: ColonialRecord = {
   related: ["colonial-rebellion-1857", "colonial-act-1919"],
 };
 
+const indigoRevolt: ColonialRecord = {
+  id: "colonial-indigo-1859",
+  start: 1859,
+  end: 1860,
+  exact: true,
+  title: "Indigo revolt: cultivators refuse coercive production",
+  region: "Bengal",
+  theme: "Resistance",
+  civilization: "Indian resistance and communities",
+  people: ["Hadji Mulla", "Dinabandhu Mitra", "Harishchandra Mukherjee", "Ashley Eden"],
+  diagram: "network",
+  description:
+    "In 1859, indigo cultivators in Bengal began refusing to sow for European planters. Nadia and Jessore were among the first districts affected. The movement spread through collective refusals and boycotts, with confrontations in some areas.",
+  background:
+    "Export demand made indigo valuable to planters. On land cultivated by ryots, or tenant cultivators, advances committed households to delivering the crop at prices set by planters. Low returns, recurring debts and pressure to sow on land suited to food crops fuelled resistance. Some village headmen and landlords backed the cultivators, and Bengali publicists drew wider attention to their grievances.",
+  consequence:
+    "The Bengal government appointed the Indigo Commission in 1860. The inquiry criticised coercion and concluded that cultivators could refuse future indigo contracts while remaining bound by existing ones. Production contracted sharply in Bengal over the following years, while indigo cultivation expanded in Bihar.",
+  evidence:
+    "Compare Grant’s engraving of the harvest with the commission’s record of Ashley Eden describing the seizure of cattle from cultivators who refused to sow. Read Hadji Mulla’s June 1860 testimony in the NCERT excerpt, then consider how Dinabandhu Mitra’s Nil Darpan brought the effects on rural households to a wider audience.",
+  significance:
+    "Collective refusal challenged the planters’ ability to dictate what cultivators grew. It also forced a public inquiry into the contracts and coercion behind the export trade.",
+  limits:
+    "Eden spoke as a colonial magistrate. Hadji Mulla’s testimony records one cultivator’s answers in the commission’s published proceedings. Nil Darpan is a drama. Grant’s engraving and Simpson’s later factory watercolour show work and equipment, leaving the conflict over land, prices and debt outside the frame.",
+  scope: "1859–1860 dates the main phase covered here and the commission inquiry. Resistance continued in parts of Bengal into the early 1860s. Gandhi’s Champaran campaign took place in Bihar in 1917.",
+  sources: ["rural", "indigoCommissionMinutes", "indigoBanglapedia", "indigoGrant", "indigoNilDarpan", "indigoPlantations"],
+  locator: "Minutes of Evidence before the Indigo Commission, 21 July 1860, p. 4. NCERT, Ruling the Countryside, source 3, reproduces Hadji Mulla’s testimony from the Minutes of Evidence, vol. II, p. 67. Colesworthy Grant, Rural Life in Bengal, p. 116. Nil Darpan, 1861 English edition.",
+  related: ["colonial-permanent-settlement", "colonial-deccan-riots"],
+};
+
+const colonialPhotography: ColonialRecord = {
+  id: "colonial-bourne-photography",
+  start: 1863,
+  end: 1870,
+  exact: false,
+  title: "Photography: framing India for colonial audiences",
+  region: "Indian cities and the Himalayas",
+  theme: "Culture",
+  civilization: "India under colonial rule",
+  people: ["Samuel Bourne", "Linnaeus Tripe", "Hurrichund Chintamon"],
+  diagram: "network",
+  description:
+    "Samuel Bourne arrived in India in 1863 and made landscape and architectural photographs for the commercial market. He undertook three Himalayan expeditions and also photographed cities such as Benares, now Varanasi. Studios sold prints that could travel far beyond the places they depicted.",
+  background:
+    "The 1866 expedition relied on Ladakhi porters who carried cameras, glass plates, chemicals, tents and supplies. Bourne used wet collodion, which required preparing and developing the plates before they dried. An earlier government photographer, Linnaeus Tripe, used a waxed paper negative for his 1858 view of the Teppa-kulam in Madurai.",
+  consequence:
+    "Commercial and government photography helped shape how distant audiences saw India. Indian photographers also marketed their own work. Hurrichund Chintamon’s 1869 Bombay advertisement offered card-mounted portraits of Indian princes, views of Bombay and photographic enlargements.",
+  evidence:
+    "Read Bourne’s account of packing for the journey, then compare the small figures in the Manirung Pass print with the scale and viewpoint of his Benares panorama. Chintamon’s advertisement reveals what a commercial studio offered to customers.",
+  significance:
+    "Reading a print alongside the records of its production and sale brings porters, photographic processes and studio audiences into the history of the image.",
+  limits:
+    "The opening instalment gives Bourne’s perspective on expedition labour and describes the Ladakhi porters collectively. Studio advertisements establish what a business offered, while sales and sitters’ experiences require other records.",
+  scope: "1863–1870 is an approximate window for Bourne’s Indian practice and the publication of his expedition accounts. Tripe’s 1858 print is included as an earlier comparison.",
+  sources: ["bourne", "bourneExpeditionJournal", "bourneCommercialPractice", "bourneTripeProcess", "bourneChintamonDirectory", "bourneChintamonPortrait"],
+  locator: "The British Journal of Photography, vol. 16, 26 November 1869, p. 570. The Times of India Calendar and Directory, 1869, advertisements p. 82. The Met 2005.100.499 (99) and 2005.100.381.1.4. LACMA M.90.24.60.",
+  related: [],
+};
+
+const deccanRiots: ColonialRecord = {
+  id: "colonial-deccan-riots",
+  start: 1875,
+  exact: true,
+  title: "Deccan riots: debt and agrarian protest",
+  region: "Western Deccan",
+  theme: "Resistance",
+  civilization: "Indian resistance and communities",
+  people: [],
+  diagram: "network",
+  description:
+    "On 12 May 1875, cultivators gathered in the market village of Supa, then in Poona district. They targeted lenders’ shops and houses, seized account books and debt bonds, and burned records. Similar protests spread across parts of Poona and Ahmednagar districts.",
+  background:
+    "Cultivators borrowed to meet land revenue payments and farm expenses. British demand for Indian cotton rose during the American Civil War. After the war, prices fell and credit became harder to obtain. Disputes over interest, accounting and court enforcement sharpened conflicts between borrowers and lenders.",
+  consequence:
+    "The Bombay government appointed a commission, which reported in 1876. The Deccan Agriculturists’ Relief Act of 1879 changed how courts handled certain debt suits and provided safeguards for some agricultural borrowers.",
+  evidence:
+    "Locate Supa on the 1885 map of Poona. The district gazetteer describes what happened to the debt records and where disturbances spread. The opening page of Act XVII shows the areas where most of its provisions first applied.",
+  significance:
+    "Account books and debt bonds could be used to press a claim in court. Destroying them was a way for cultivators to challenge debts and the power those documents gave creditors.",
+  limits:
+    "The gazetteer presents a colonial official account. Historians differ on the relative weight of land revenue, falling cotton prices and changing credit relations. The statute explains what legislators enacted. Its effects on borrowers have to be traced through court and village records.",
+  scope: "The protests began at Supa on 12 May 1875. The inquiry and 1879 law are shown as later responses.",
+  sources: ["countryside", "deccanRiotsGazetteer", "deccanRiotsAct", "deccanRiotsScholarship"],
+  locator: "Bombay Presidency Gazetteer, vol. XVIII, part II (1885), map and pp. 120–122. Deccan Agriculturists’ Relief Act, XVII of 1879, section 1.",
+  related: ["colonial-indigo-1859"],
+};
+
+const victoriaTerminus: ColonialRecord = {
+  id: "colonial-terminus",
+  start: 1878,
+  end: 1888,
+  exact: true,
+  title: "Bombay's terminus: Indian craft in imperial infrastructure",
+  region: "Mumbai, Maharashtra",
+  theme: "Architecture",
+  civilization: "India under colonial rule",
+  people: ["Frederick William Stevens", "Sitaram Khanderao", "Madherao Janardhan"],
+  diagram: "town",
+  description:
+    "Work began in 1878 on a new terminus and headquarters for the Great Indian Peninsular Railway. The building was named Victoria Terminus during the 1887 Golden Jubilee. The Bombay district gazetteer records completion in May 1888. Today it is Chhatrapati Shivaji Maharaj Terminus.",
+  background:
+    "The new complex took shape at Bori Bunder, where Bombay’s earlier railway terminal had served passengers since 1853. Frederick William Stevens’s design combined pointed arches and ribbed vaulting in the Victorian Gothic tradition with forms and ornament drawn from Indian architecture.",
+  consequence:
+    "The terminus linked the growing port city with railway routes into the interior and housed the company’s administrative offices. UNESCO inscribed the building on the World Heritage List in 2004.",
+  evidence:
+    "The 1886 interior print and a modern photograph show how the booking hall’s pointed arches, patterned vaults and carved column capitals framed an everyday railway service. A contemporary account names assistant engineer Sitaram Khanderao, supervisor Madherao Janardhan and the Bombay School of Art’s role in decorative work.",
+  significance:
+    "The building’s scale expressed the railway company’s and the colonial government’s ambitions. Its carved stone, decorative metalwork and patterned interiors also record the work of Indian craftspeople, supervisors and designers.",
+  limits:
+    "The 1886 print is an architectural illustration. The later photographs show the finished building and its subsequent use. Published records identify some contributors by name, while individual carvings usually lack secure personal attributions.",
+  scope:
+    "1878–1888 covers the main building programme. The 1887 jubilee naming and the gazetteer’s May 1888 completion date mark different milestones. The Bombay–Thane inaugural train left the earlier Bori Bunder station in 1853.",
+  sources: ["terminus", "terminusGazetteer", "terminusNomination", "terminusCraft", "terminusRailwayArchitecture", "terminusBuildingNews"],
+  locator:
+    "Maharashtra State Gazetteers, Greater Bombay District, Victoria Terminus. UNESCO nomination dossier, pp. 25–27. The Building News, 22 October 1886.",
+  related: ["colonial-railway-1853"],
+};
+
+const firstCongress: ColonialRecord = {
+  id: "colonial-congress-1885",
+  start: 1885,
+  exact: true,
+  title: "Indian National Congress: a new political platform",
+  region: "Bombay and wider India",
+  theme: "Politics",
+  civilization: "India under colonial rule",
+  people: ["Womesh Chunder Bonnerjee", "Dadabhai Naoroji", "Allan Octavian Hume"],
+  diagram: "network",
+  description:
+    "The first Indian National Congress opened on 28 December 1885 at Gokuldas Tejpal Sanskrit College in Bombay. Womesh Chunder Bonnerjee presided. Seventy-two delegates took part, and the published proceedings date the session to 28–30 December.",
+  background:
+    "Regional associations, including the Poona Sarvajanik Sabha, the Indian Association in Bengal and the Madras Mahajana Sabha, had already organised meetings and petitions. Indian political organisers and retired civil servant Allan Octavian Hume helped bring delegates from different regions together.",
+  consequence:
+    "The session adopted nine resolutions. They called for an inquiry into Indian administration, a greater elected presence in legislative councils and civil service examinations in India as well as Britain. Delegates agreed to meet next in Calcutta in December 1886.",
+  evidence:
+    "The published proceedings record who attended and what the delegates proposed. Bonnerjee’s portrait identifies the presiding officer, and the group photograph shows how the gathering was presented visually.",
+  significance:
+    "The Congress gave political workers from different regions a recurring forum for drafting shared demands and pressing them through resolutions, petitions and public debate.",
+  limits:
+    "Early delegates came mainly from educated professional and commercial circles. The roster records participants and where they came from. Identifying individuals in the group photograph requires a separate key, and the session’s composition differs from that of the mass movement that developed later.",
+  scope: "The event dates follow the published first-session proceedings, 28–30 December 1885.",
+  sources: ["congressProceedings1885", "congressEarlyOrganisation", "congressMcLane", "congressFirstSession", "nationalist"],
+  locator: "Proceedings of the First Indian National Congress, Bombay, 28–30 December 1885. Second edition, Madras, 1905.",
+  related: ["colonial-bengal-partition"],
+};
+
+const birsaMunda: ColonialRecord = {
+  id: "colonial-birsa",
+  start: 1895,
+  end: 1900,
+  exact: false,
+  title: "Birsa Munda: land, community and resistance",
+  region: "Chhotanagpur",
+  theme: "Resistance",
+  civilization: "Indian resistance and communities",
+  people: ["Birsa Munda"],
+  diagram: "network",
+  description:
+    "Birsa Munda organised followers in Chhotanagpur in the 1890s. Colonial authorities arrested him in 1895 and released him in 1897. Mobilisation intensified into the Ulgulan, or Great Tumult, in late 1899. On 9 January 1900, colonial forces fired on a gathering at Sail Rakab Hill near Dombari. Birsa was captured again and died in Ranchi jail on 9 June 1900.",
+  background:
+    "Munda founding lineages held customary claims to village land through khuntkatti tenure. Land alienation, rent and demands for unpaid labour put those claims and rural livelihoods under pressure. Birsa’s religious teachings called for community renewal and became part of a movement for Munda self-rule.",
+  consequence:
+    "Colonial authorities suppressed the uprising. Subsequent surveys and tenancy reforms addressed a longer history of land disputes in Chhotanagpur. The Chota Nagpur Tenancy Act of 1908 gave legal recognition to specified customary tenures and restricted some transfers.",
+  evidence:
+    "Sarat Chandra Roy’s 1912 book preserves early photographs of Birsa Munda. The photographs document custody and its representation, while J. J. Wood’s 1902 map locates Ranchi and Singhbhum in the wider region.",
+  significance:
+    "The Ulgulan shows how struggles over land and labour could draw strength from religious renewal and a political claim to govern one’s own community. Birsa’s followers carried that claim beyond the life of the uprising through songs and remembrance.",
+  limits:
+    "Sources differ on the circumstances of the photographs and the number killed at Sail Rakab. Roy’s book and colonial records provide particular accounts. Recorded Mundari songs and community histories preserve other perspectives on the movement.",
+  scope: "1895–1900 covers Birsa’s mobilisation and death. The uprising intensified in 1899–1900, and the 1908 law belongs to the later history of land tenure.",
+  sources: ["tribal", "birsaMartyrs", "birsaRoy", "birsaPhotography", "birsaCommunity", "birsaLand", "birsaTenancy"],
+  locator: "Sarat Chandra Roy, The Mundas and Their Country (1912), plates near pp. 72 and 342 and historical account pp. 324–343. Dictionary of Martyrs, vol. 4, pp. 76–77.",
+  related: ["colonial-santhal-hul"],
+};
+
+const bengalPartition: ColonialRecord = {
+  id: "colonial-bengal-partition",
+  start: 1905,
+  exact: true,
+  title: "Partition of Bengal and the Swadeshi response",
+  region: "Bengal",
+  theme: "Politics",
+  civilization: "India under colonial rule",
+  people: ["George Curzon", "Surendranath Banerjea", "Rabindranath Tagore", "Abanindranath Tagore"],
+  diagram: "network",
+  description:
+    "The Government of India announced Bengal’s partition on 19 July 1905 and put it into effect on 16 October. The reorganisation joined eastern and northern Bengal districts with Assam in a new province, Eastern Bengal and Assam, with its capital at Dacca, now Dhaka.",
+  background:
+    "Curzon’s government argued that the existing province was too large to administer effectively. Opponents saw the division of Bengali-speaking districts as a bid to weaken political organisation. Some Muslim leaders in eastern Bengal supported the new province, expecting greater access to public offices and education. Other Muslims opposed the division.",
+  consequence:
+    "A Calcutta Town Hall meeting on 7 August endorsed a boycott of British goods. Swadeshi organisers promoted Indian-made goods, local enterprise and national education. The government announced the reversal at the Delhi Durbar in December 1911. In 1912 the Bengali districts were reunited, while Bihar and Orissa formed a separate province and Assam was administered separately.",
+  evidence:
+    "The Gazetteer map shows the new province. Surendranath Banerjea’s memoir recalls how organisers debated the boycott. Rabindranath Tagore’s essay on community self-help and Abanindranath Tagore’s Bharat Mata show how writing and visual art expressed different strands of Swadeshi.",
+  significance:
+    "The campaign connected political protest with decisions about what to buy, how to organise schools and how to support Indian enterprises. Songs, public ceremonies and art gave the movement ways to reach people beyond formal petitions.",
+  limits:
+    "Participation differed by district, class and community. Banerjea’s memoir gives an organiser’s later recollection. The Gazetteer shows administrative boundaries inside British India. The 1947 division of Bengal belongs to a separate event.",
+  scope: "1905 dates the partition and the first phase of the Swadeshi response. Annulment was announced in 1911 and the new arrangements took effect in 1912.",
+  sources: ["bengalPartitionStudy", "bengalPartitionAnnulment", "bengalSwadeshiStudy", "bengalPartitionDebate", "bengalBoycottMemoir", "bengalTagoreEssay", "bengalBharatMata", "nationalist"],
+  locator: "Government of India resolution of 19 July 1905. Hansard, 9 August 1905. A Nation in Making (1925), chs. 18–19. Victoria Memorial Hall RBS27ANT.",
+  related: ["colonial-congress-1885"],
+};
+
+const indianFirstWorldWar: ColonialRecord = {
+  id: "colonial-world-war-one",
+  start: 1914,
+  end: 1918,
+  exact: true,
+  title: "Indian soldiers and labour in the First World War",
+  region: "India and overseas theatres",
+  theme: "War",
+  civilization: "India under colonial rule",
+  people: [],
+  diagram: "network",
+  description:
+    "Indian Army formations began arriving in France in September 1914. Soldiers and non-combatants from British India served in several theatres, including Mesopotamia and East Africa. British and Indian forces entered Baghdad in March 1917, and Indian Labour Corps units began arriving in France in June that year.",
+  background:
+    "The colonial government used existing army recruitment networks and sought additional workers as the war expanded. Recruitment practices varied by region, and pressure intensified in some districts. At home, families faced casualties, rising prices and demands for war loans.",
+  consequence:
+    "Indian Labour Corps workers loaded supplies, built infrastructure, salvaged materials and worked in forestry camps in France. Some companies remained overseas after the November 1918 armistice, with work and demobilisation continuing into 1919.",
+  evidence:
+    "The gallery shows camp cooking, an officers’ portrait, an engineers’ convoy, troops in Baghdad and a labour company in Normandy. The British Library’s censorship reports record selected correspondence to and from Indian troops in France and England.",
+  significance:
+    "Military service and labour tied households across India to an imperial war. Comparing what soldiers and labourers did shows how campaigns depended on transport and supply, and how wartime demands reshaped life at home.",
+  limits:
+    "Recruitment totals vary with the dates and categories counted, including whether they cover men raised or men deployed. Official photographs reflect what their makers chose to record. Censors selected and often translated the correspondence they reported.",
+  scope:
+    "1914–1918 covers the war years. Some Indian Labour Corps companies continued working in France into 1919.",
+  sources: ["war", "wwiMesopotamia", "wwiIndianLabour", "wwiHomeFront", "wwiCensoredMail"],
+  locator: "British Library Photo 24/(242) and IOR/L/MIL/5/825–828. IWM Q 15609 and Q 8497. National Army Museum 1965-10-221-85.",
+  related: ["colonial-rowlatt"],
+};
+
+const rowlattLegislation: ColonialRecord = {
+  id: "colonial-rowlatt",
+  start: 1919,
+  exact: true,
+  title: "Rowlatt legislation: emergency powers in peacetime",
+  region: "British India",
+  theme: "Government",
+  civilization: "India under colonial rule",
+  people: ["Mahatma Gandhi", "Sidney Rowlatt"],
+  diagram: "oral",
+  description:
+    "The Imperial Legislative Council passed the bill that became the Anarchical and Revolutionary Crimes Act on 18 March 1919. The Governor-General assented on 21 March. The Act authorised special trials without juries and preventive restrictions, including detention, under specified conditions.",
+  background:
+    "The 1918 Sedition Committee, chaired by Sidney Rowlatt, recommended emergency procedures as wartime powers under the Defence of India Act approached expiry. Indian members opposed the legislation in the council. Gandhi and the Satyagraha Sabha organised a campaign of nonviolent resistance.",
+  consequence:
+    "Gandhi called for a hartal on 6 April, with work stoppages, fasting and public meetings. Delhi and some other places observed a hartal on 30 March, before the wider mobilisation. The Act was repealed in 1922.",
+  evidence:
+    "Section 3 of Act XI sets out how special trial provisions could be activated by notification. Gandhi’s Allahabad speech explains the pledge, and the 1920 Disorders Inquiry Committee report records the two hartal dates.",
+  significance:
+    "The protests took opposition to emergency powers beyond the legislative council. Shop closures, stoppages and meetings let people in different towns take part in a common campaign.",
+  limits:
+    "The statute records what the government could authorise. Local records are needed to establish which powers officials used. Gandhi’s speech describes the movement’s aims, while the inquiry report gives a colonial account of how the protests unfolded.",
+  scope: "1919 dates the legislation and protests. The Special Laws Repeal Act repealed the statute in 1922.",
+  sources: ["rowlattAct", "rowlattCommittee", "rowlattAllahabad", "rowlattInquiry", "rowlattScholarship", "rowlattRepeal", "dissent"],
+  locator: "Act XI of 1919, sections 3 and 21. Sedition Committee report, p. 201. Disorders Inquiry Committee report, p. 98.",
+  related: ["colonial-jallianwala", "colonial-noncooperation"],
+};
+
+const jallianwalaBagh: ColonialRecord = {
+  id: "colonial-jallianwala",
+  start: 1919,
+  exact: true,
+  title: "Jallianwala Bagh: colonial violence at Amritsar",
+  region: "Amritsar, Punjab",
+  theme: "Resistance",
+  civilization: "Indian resistance and communities",
+  people: ["Reginald Dyer", "Saifuddin Kitchlew", "Satyapal", "Rabindranath Tagore"],
+  diagram: "network",
+  description:
+    "On 13 April 1919, Vaisakhi, troops under Brigadier-General Reginald Dyer fired without warning on an unarmed gathering at Jallianwala Bagh. The crowd included people attending a public meeting and visitors in Amritsar for the festival.",
+  background:
+    "On 10 April, colonial authorities arrested and removed local leaders Saifuddin Kitchlew and Satyapal amid opposition to the Rowlatt Act. Confrontations then broke out in Amritsar. On 13 April, Dyer issued a ban on public meetings that was announced in parts of the city.",
+  consequence:
+    "Hundreds were killed and many more were wounded. Rabindranath Tagore wrote to Viceroy Chelmsford in May asking to give up his knighthood in protest. The official Hunter Committee and the Indian National Congress conducted separate inquiries, with reports published in 1920.",
+  evidence:
+    "The Congress inquiry published a photograph and a measured plan of the Bagh. The Hunter report records its assessment of Dyer’s actions. The modern entrance photograph documents a later stage in the site’s commemoration.",
+  significance:
+    "The massacre deepened opposition to colonial rule. Demands for redress over the violence in Punjab became part of the case for Non-Cooperation in 1920.",
+  limits:
+    "British authorities recorded 379 deaths. Indian inquiries and later historians have offered higher estimates, and the exact toll remains uncertain. The historic photograph depicts the grounds after the massacre. The plan records physical features of the site.",
+  scope: "The massacre took place on 13 April 1919. The two inquiries published their findings in 1920.",
+  sources: ["amritsar", "amritsarCongressInquiry", "amritsarHunterInquiry", "amritsarTagore", "amritsarWagner"],
+  locator: "Congress Punjab inquiry, vol. I, frontispiece and site plan. Disorders Inquiry Committee report, pp. 44–47.",
+  related: ["colonial-rowlatt", "colonial-noncooperation"],
+};
+
 const links: Record<string, string[]> = {
-  "colonial-indigo-1859": ["colonial-permanent-settlement", "colonial-deccan-riots"],
-  "colonial-rowlatt": ["colonial-jallianwala", "colonial-noncooperation"],
   "colonial-salt-1930": ["colonial-noncooperation", "colonial-quit-india"],
   "colonial-transfer-1946": ["colonial-act-1935", "colonial-independence-1947"],
 };
 const people: Record<string, string[]> = {
-  "colonial-birsa": ["Birsa Munda"],
-  "colonial-bourne-photography": ["Samuel Bourne"],
-  "colonial-jallianwala": ["Reginald Dyer"],
   "colonial-noncooperation": ["Mahatma Gandhi"],
   "colonial-salt-1930": ["Mahatma Gandhi"],
   "colonial-quit-india": ["Mahatma Gandhi"],
@@ -815,7 +958,7 @@ const condensedRecords: ColonialRecord[] = rows.map(
     id,
     start,
     ...(end === null ? {} : { end }),
-    exact: id !== "colonial-bourne-photography" && id !== "colonial-birsa",
+    exact: true,
     title,
     region,
     theme,
@@ -861,5 +1004,15 @@ export const colonialRecords: readonly ColonialRecord[] = [
   awadhAnnexation,
   rebellion1857,
   crownTransfer,
+  indigoRevolt,
+  colonialPhotography,
+  deccanRiots,
+  victoriaTerminus,
+  firstCongress,
+  birsaMunda,
+  bengalPartition,
+  indianFirstWorldWar,
+  rowlattLegislation,
+  jallianwalaBagh,
   ...condensedRecords,
 ];
