@@ -61,8 +61,11 @@ export const colonialEvents: readonly HistoricalEvent[] = [...colonialRecords]
         ...(reading
           ? [
               {
-                ...reading,
-                sourceIds: extraSources.map((source) => source.id),
+                title: reading.title,
+                text: reading.text,
+                sourceIds: reading.sourceKeys
+                  ? reading.sourceKeys.map((key) => colonialSources[key].id)
+                  : extraSources.map((source) => source.id),
               },
             ]
           : []),

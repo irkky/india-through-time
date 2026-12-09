@@ -1,4 +1,5 @@
 import type { HistoricalSource } from "@/types/history";
+import type { colonialSources } from "./sources";
 export const colonialVisualNotes: Readonly<Record<string, string>> = {
   "colonial-bengal-famine":
     "Compare the 1769 letters, which warn of grain scarcity, with the 1772 dispatch, which looks back at collections and the pressure on surviving households. Read the opening of Anandamath as later historical fiction about the famine.",
@@ -79,7 +80,8 @@ export const colonialAdditionalSources: Readonly<Record<string, readonly Histori
       id: "colonial-indigo-1859-mulla-testimony",
       title: "Hadji Mulla’s testimony, 5 June 1860",
       url: "https://ncert.nic.in/textbook/pdf/hess203.pdf#page=11",
-      publisher: "NCERT, Ruling the Countryside, source 3, from the commission’s Minutes of Evidence, vol. II, p. 67",
+      publisher:
+        "NCERT, Ruling the Countryside, source 3, from the commission’s Minutes of Evidence, vol. II, p. 67",
     },
     {
       id: "colonial-indigo-1859-archive-guide",
@@ -219,7 +221,12 @@ export const colonialVideoGuides: Readonly<
       "Choose Kanu Gandhi's 1947 Noakhali film on the publisher's page. It follows peace work in a region now in Bangladesh, directly relevant to the history of communal violence and Partition. It is not footage of the independence ceremony or a generic refugee column.",
   },
 };
-export const colonialReadingNotes: Readonly<Record<string, { title: string; text: string }>> = {
+export const colonialReadingNotes: Readonly<
+  Record<
+    string,
+    { title: string; text: string; sourceKeys?: readonly (keyof typeof colonialSources)[] }
+  >
+> = {
   "colonial-bengal-famine-1943": {
     title: "A warning in the diplomatic record",
     text: "On 28 August 1943, Wallace Murray wrote to Cissel about starvation in Calcutta and people arriving from surrounding villages. The memorandum urged attention to rice supplies, with shipping a constraint. Read it as a dated warning and request: it does not establish that supplies were delivered or provide a reliable death total.",
@@ -239,14 +246,17 @@ export const colonialReadingNotes: Readonly<Record<string, { title: string; text
   "colonial-terminus": {
     title: "Look past the architect’s name",
     text: "The period account quoted in the UNESCO nomination names an assistant engineer, a works supervisor, contractors and contributors from the Bombay School of Art. Read it alongside the images to see which details can be connected to named people and which can only be attributed to a workshop or trade.",
+    sourceKeys: ["terminusNomination"],
   },
   "colonial-congress-1885": {
     title: "Read across the register and the resolutions",
     text: "The published register shows where the delegates came from. The first three resolutions show cooperation across those places: G. Subramania Iyer of Madras proposed an inquiry into Indian administration, and K. T. Telang of Bombay moved the resolution on legislative councils, which Dadabhai Naoroji supported.",
+    sourceKeys: ["congressProceedings1885"],
   },
   "colonial-birsa": {
     title: "Read the photographs alongside Munda accounts",
     text: "Roy published the images in 1912, after Birsa’s death. Rycroft considers evidence that the photographs could belong to the earlier arrest in 1895. He also discusses how Mundari songs and later commemorations preserve other perspectives on Birsa and his followers.",
+    sourceKeys: ["birsaRoy", "birsaPhotography", "birsaCommunity"],
   },
   "colonial-bengal-partition": {
     title: "Compare the map, the boycott and the painting",
