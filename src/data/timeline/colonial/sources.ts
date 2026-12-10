@@ -770,10 +770,75 @@ const entries = {
     "UK Parliament",
     "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/the-raj-and-independence-1914-47/",
   ],
+  act1919Statute: [
+    "Government of India Act 1919 as enacted",
+    "UK Parliament, 9 & 10 Geo. 5 c. 101, 23 December 1919",
+    "https://www.legislation.gov.uk/ukpga/Geo5/9-10/101/contents/enacted",
+  ],
+  act1919Proposals: [
+    "Summary of Constitutional Reforms for India",
+    "India Office, summary of the Montagu–Chelmsford proposals, 1918, pp. 12–13",
+    "https://commons.wikimedia.org/wiki/File:Summary_of_constitutional_reforms_for_India_-_being_proposals_of_Secretary_of_State_Montagu_and_the_Viceroy,_Lord_Chelmsford_(IA_summaryofconstit00grea).pdf?page=16",
+  ],
+  act1919Rules: [
+    "Punjab Legislative Council electoral qualifications",
+    "Schedule II of the electoral rules, in H. N. Mitra’s 1921 compilation, pp. 229–231",
+    "https://openarchive.in/docs/Collections%20of%20Statutes/The%20Govt%20Of%20India%20Act%201919%20Rules%20Thereunder%20And%20Govt%20Reports%201920%5B328p%2C1921%2CH.N.Mitra%5D.pdf#page=272",
+  ],
+  act1919Lords: [
+    "Lord Sinha of Raipur and the Government of India Act 1919",
+    "House of Lords Library, including the provincial division of subjects",
+    "https://lordslibrary.parliament.uk/research-briefings/lln-2019-0153/",
+  ],
+  act1919Franchise: [
+    "Enfranchisement, Political Participation and Political Competition: Evidence from Colonial India",
+    "IZA discussion paper, Appendix Table A1 comparing provincial voter qualifications",
+    "https://docs.iza.org/dp13476.pdf#page=35",
+  ],
+  act1919Women: [
+    "Designing for Democracy",
+    "Ornit Shani, How India Became Democratic, Cambridge University Press",
+    "https://doi.org/10.1017/9781107705722.002",
+  ],
+  act1919Opening: [
+    "Inauguration of the Indian Legislature in Delhi, 9 February 1921",
+    "Council of State Debates, Parliament of India Digital Library",
+    "https://eparlib.sansad.in/bitstream/123456789/760517/1/cosd_01_01_09-02-1921.pdf#page=7",
+  ],
   gandhi: [
     "Mahatma Gandhi and the Nationalist Movement",
     "NCERT",
     "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
+  ],
+  nonCooperationIgnou: [
+    "Non-Cooperation and Khilafat Movements, 1919–1922",
+    "Indira Gandhi National Open University, Unit 18",
+    "https://egyankosh.ac.in/bitstream/123456789/20008/1/Unit-18.pdf",
+  ],
+  nonCooperationCalcuttaSpeech: [
+    "Gandhi moves the Non-cooperation resolution at Calcutta, September 1920",
+    "M. K. Gandhi, Swaraj in One Year, Ganesh & Co., 1921",
+    "https://commons.wikimedia.org/wiki/File:Gandhi_-_Swaraj_in_one_year,_1921.pdf?page=7",
+  ],
+  nonCooperationBombayNotice: [
+    "Boycott of foreign clothes, Bombay",
+    "The Bombay Chronicle, 30 July 1921, p. 13",
+    "https://commons.wikimedia.org/wiki/File:Boycott_of_foreign_clothes.jpg",
+  ],
+  nonCooperationJamia: [
+    "History of Jamia Millia Islamia",
+    "Jamia Millia Islamia, institutional history",
+    "https://www.jmi.ac.in/About-Jamia/Profile/History/History",
+  ],
+  nonCooperationBardoli: [
+    "Congress Working Committee resolutions at Bardoli, February 1922",
+    "India in 1921–22, a report for Parliament, reproduced by the Gokhale Institute of Politics and Economics",
+    "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/21953/GIPE-000638-Contents.pdf?isAllowed=y&sequence=2#page=71",
+  ],
+  nonCooperationGandhiSuspension: [
+    "The Crime of Chauri Chaura",
+    "M. K. Gandhi, Young India, 16 February 1922",
+    "https://www.gandhipedia150.in/static/data/highlighted_pdfs_output/Ahmedabad_volume22_book_174.pdf#page=3",
   ],
   famine: [
     "Food situation in India, 1943",

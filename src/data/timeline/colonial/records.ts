@@ -18,34 +18,6 @@ type Row = [
 ];
 const rows: Row[] = [
   [
-    "colonial-act-1919",
-    1919,
-    null,
-    "Government of India Act: limited political participation",
-    "British India",
-    "Government",
-    "constitution",
-    "The 1919 Act introduced a restricted system of power-sharing and representation.",
-    "British officials retained substantial authority despite reform promises.",
-    "Provincial dyarchy divided responsibilities without granting full self-government.",
-    "Limited elections were not universal adult suffrage or independence.",
-    "A sourced diagram of reserved and transferred provincial subjects.",
-  ],
-  [
-    "colonial-noncooperation",
-    1920,
-    1922,
-    "Non-cooperation: withdrawing support from colonial institutions",
-    "Across India",
-    "Resistance",
-    "gandhi",
-    "Non-cooperation mobilised boycotts of colonial institutions and goods in the early 1920s.",
-    "Gandhi sought to turn everyday participation into pressure against British rule.",
-    "The campaign broadened political mobilisation; Gandhi suspended it after Chauri Chaura in 1922.",
-    "Participants brought varied local grievances and did not all share one programme.",
-    "A dated boycott notice or local participant account with attribution.",
-  ],
-  [
     "colonial-salt-1930",
     1930,
     null,
@@ -931,12 +903,93 @@ const jallianwalaBagh: ColonialRecord = {
   related: ["colonial-rowlatt", "colonial-noncooperation"],
 };
 
+const governmentOfIndiaAct1919: ColonialRecord = {
+  id: "colonial-act-1919",
+  start: 1919,
+  exact: true,
+  title: "Government of India Act: limited political participation",
+  region: "British India",
+  theme: "Government",
+  civilization: "India under colonial rule",
+  people: ["Edwin Montagu", "Lord Chelmsford", "Satyendra Prasanna Sinha"],
+  diagram: "oral",
+  description:
+    "The Government of India Act received royal assent on 23 December 1919. It enlarged provincial legislative councils, introduced dyarchy in the governor’s provinces and created two chambers at the centre, the Council of State and the Legislative Assembly.",
+  background:
+    "In August 1917 the British government announced a policy of gradually developing responsible government within the empire. Edwin Montagu and Viceroy Chelmsford proposed reforms in 1918. Satyendra Prasanna Sinha introduced the bill in the House of Lords in December 1919.",
+  consequence:
+    "Under provincial dyarchy, governors and their executive councils kept charge of reserved subjects such as police and land revenue. Ministers administered transferred subjects such as education, agriculture and public health, with governors able to override their advice. Elections under the new rules took place in 1920, and the central legislature was formally opened in Delhi on 9 February 1921.",
+  evidence:
+    "The Act and the rules made under it answer different questions. Sections 1 and 4 set out how provincial subjects could be transferred and how ministers would serve. Sections 17–19 establish the central chambers. Punjab’s rules show how residence, property, tax and community qualifications shaped eligibility to vote.",
+  significance:
+    "The new councils widened opportunities to question officials, debate budgets and contest elections. At the centre, the Governor-General could still override some legislative decisions. The reforms made the councils another arena for Indian politics alongside mobilisation outside them.",
+  limits:
+    "The electorate remained small. Qualifications varied by province and constituency, separate electorates continued, and women were initially excluded from the franchise. Provincial councils could later move to remove the sex disqualification. Local electoral rolls can show who actually qualified under those rules.",
+  scope:
+    "1919 dates royal assent. The electoral rules and first elections followed in 1920, with the formal central opening in 1921.",
+  sources: [
+    "constitution",
+    "act1919Statute",
+    "act1919Proposals",
+    "act1919Rules",
+    "act1919Lords",
+    "act1919Franchise",
+    "act1919Women",
+    "act1919Opening",
+  ],
+  locator:
+    "9 & 10 Geo. 5 c. 101, sections 1, 4, 17–19, 23 and 25–26. Punjab Legislative Council electoral rules, Schedule II, printed p. 230.",
+  related: ["freedom-lucknow", "colonial-noncooperation", "colonial-act-1935"],
+  image:
+    "A reuse-cleared 1920 provincial electoral roll or polling notice with its constituency, date and archive reference. A register that names voters would show how the published qualifications worked locally.",
+};
+
+const nonCooperation: ColonialRecord = {
+  id: "colonial-noncooperation",
+  start: 1920,
+  end: 1922,
+  exact: true,
+  title: "Non-cooperation: withdrawing support from colonial institutions",
+  region: "Across India",
+  theme: "Resistance",
+  civilization: "Indian resistance and communities",
+  people: ["Mahatma Gandhi", "Muhammad Ali Jauhar", "Shaukat Ali", "Lala Lajpat Rai", "Chittaranjan Das"],
+  diagram: "network",
+  description:
+    "At its special session in Calcutta in September 1920, the Indian National Congress adopted a programme of nonviolent Non-cooperation. It reaffirmed the programme at Nagpur in December. The campaign asked people to surrender official honours and boycott legislative councils, government-supported schools and colleges, law courts and foreign cloth.",
+  background:
+    "The campaign linked the demand for swaraj, or self-rule, with demands for redress after the 1919 violence in Punjab and with the Khilafat campaign over the postwar treatment of the Ottoman caliphate. Gandhi worked with Khilafat leaders including Muhammad Ali and Shaukat Ali. Nagpur also approved changes to make Congress organisation more accessible at the local level.",
+  consequence:
+    "Boycotts spurred efforts to build alternatives, including Jamia Millia Islamia, founded at Aligarh in October 1920. Following the deaths at Chauri Chaura on 4 February 1922, the Congress Working Committee met at Bardoli on 11–12 February and suspended mass civil disobedience. It called for continued work on activities such as hand-spinning and national education.",
+  evidence:
+    "Gandhi’s Calcutta speech shows how he argued for the programme while Congress was debating it. The July 1921 Bombay newspaper notice records what local organisers asked people to bring and wear at a cloth boycott event. Gandhi’s February 1922 article explains his case for suspension.",
+  significance:
+    "The campaign gave students, lawyers, traders and households ways to participate through everyday choices. People also brought local aims to it. In Awadh, peasant organising linked the call for swaraj to demands over rents and forced labour.",
+  limits:
+    "Congress resolutions describe intended action, while notices show what organisers asked people to do. Participation and motives varied by place. A Bombay notice can document one event’s arrangements, while local school or association records can show what changed for particular participants.",
+  scope:
+    "1920–1922 covers the Congress adoption and mobilisation through the suspension of mass civil disobedience in February 1922.",
+  sources: [
+    "gandhi",
+    "nonCooperationIgnou",
+    "nonCooperationCalcuttaSpeech",
+    "nonCooperationBombayNotice",
+    "nonCooperationJamia",
+    "nonCooperationBardoli",
+    "nonCooperationGandhiSuspension",
+  ],
+  locator:
+    "Swaraj in One Year, 1921, first printed page. The Bombay Chronicle, 30 July 1921, p. 13. Young India, 16 February 1922.",
+  related: ["colonial-jallianwala", "colonial-act-1919", "freedom-chauri-chaura", "freedom-swaraj-party"],
+  image:
+    "A reuse-cleared 1920–1922 student withdrawal letter, national school admission register or district volunteer record, with the place, date and archive reference.",
+};
+
 const links: Record<string, string[]> = {
   "colonial-salt-1930": ["colonial-noncooperation", "colonial-quit-india"],
   "colonial-transfer-1946": ["colonial-act-1935", "colonial-independence-1947"],
 };
 const people: Record<string, string[]> = {
-  "colonial-noncooperation": ["Mahatma Gandhi"],
   "colonial-salt-1930": ["Mahatma Gandhi"],
   "colonial-quit-india": ["Mahatma Gandhi"],
 };
@@ -1014,5 +1067,7 @@ export const colonialRecords: readonly ColonialRecord[] = [
   indianFirstWorldWar,
   rowlattLegislation,
   jallianwalaBagh,
+  governmentOfIndiaAct1919,
+  nonCooperation,
   ...condensedRecords,
 ];

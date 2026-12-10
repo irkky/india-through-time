@@ -17,32 +17,6 @@ type Row = [
 ];
 const rows: Row[] = [
   [
-    "chauri-chaura",
-    1922,
-    null,
-    "Chauri Chaura: violence and the suspension of a campaign",
-    "Gorakhpur district, Uttar Pradesh",
-    ["Mahatma Gandhi"],
-    "On 4 February 1922, a confrontation at Chauri Chaura culminated in protesters burning a police station and killing policemen.",
-    "Police firing preceded the attack. Gandhi halted the national Non-cooperation campaign in February, insisting on nonviolence.",
-    "Sources differ on casualty totals; no single total is asserted here. Separate the incident, the suspension decision and subsequent trials.",
-    "https://gorakhpur.nic.in/tourist-place/shaheed-smarak-chaurichaura/",
-    "Gorakhpur district: Chauri Chaura",
-  ],
-  [
-    "swaraj-party",
-    1923,
-    null,
-    "Swarajists: contesting colonial councils",
-    "Indian legislative councils",
-    ["Chittaranjan Das", "Motilal Nehru"],
-    "The Swaraj Party offered council participation as a political strategy after the suspension of Non-cooperation.",
-    "Congress permitted Swarajist candidates to contest the November 1923 elections, opening a different arena for anti-colonial politics.",
-    "Participation in restricted colonial councils was not universal democracy. The strategy coexisted with work outside the legislatures.",
-    "https://www.publicationsdivision.nic.in/catalog/view/theme/default/images/new_ngm_final/timeline/pages/page11.html",
-    "Publications Division: Swaraj Party",
-  ],
-  [
     "vedaranyam",
     1930,
     null,
@@ -119,58 +93,6 @@ const rows: Row[] = [
     "The cited Kisan Sabha history is a later organisational account with its own political standpoint. Compare it with cultivators' testimony and land-revenue records.",
     "https://kisansabha.org/aiks/resources/conference-documents/twenty-second-national-conference-of-the-all-india-kisan-sabha/",
     "All India Kisan Sabha: retrospective presidential address",
-  ],
-  [
-    "lucknow",
-    1916,
-    null,
-    "Lucknow Pact: cooperation and representation",
-    "Lucknow",
-    ["Muhammad Ali Jinnah", "Bal Gangadhar Tilak"],
-    "Congress and the Muslim League reached an agreement at Lucknow in December 1916.",
-    "Negotiation brought constitutional demands and questions of political representation together.",
-    "The agreement was a political coalition, not proof that all differences had disappeared. Its representative arrangements remained contested.",
-    "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/negotiating-the-lucknow-pact/B122E842D9859C1C145A20A156CE5B36",
-    "Journal of Asian Studies: Negotiating the Lucknow Pact",
-  ],
-  [
-    "champaran",
-    1917,
-    null,
-    "Champaran: investigation becomes resistance",
-    "Champaran, Bihar",
-    ["Mahatma Gandhi", "Rajkumar Shukla"],
-    "Gandhi investigated the grievances of indigo cultivators in Champaran in 1917 after approaches from local activists.",
-    "Peasants' testimony brought coercive plantation arrangements into public debate.",
-    "Local organisers and cultivators were agents of the campaign. Gandhi's arrival was not the beginning of their grievances.",
-    "https://www.gandhiheritageportal.org/chronology/event-chronology-listing/MTA%3D",
-    "Gandhi Heritage Portal: event chronology",
-  ],
-  [
-    "kheda",
-    1918,
-    null,
-    "Kheda: a campaign for revenue relief",
-    "Kheda, Gujarat",
-    ["Mahatma Gandhi", "Vallabhbhai Patel"],
-    "Peasants in Kheda withheld revenue during the 1918 satyagraha, seeking relief amid agricultural distress.",
-    "Local initiative and organised support linked rural demands with new forms of political mobilisation.",
-    "Use 1918 for the campaign. Preparations began earlier; short textbook summaries sometimes conflate those stages.",
-    "https://warwick.ac.uk/fac/arts/history/people/staff_index/dhardiman/peasant_agitations_in_kheda.pdf",
-    "David Hardiman, University of Warwick: peasant agitations in Kheda",
-  ],
-  [
-    "ahmedabad",
-    1918,
-    null,
-    "Ahmedabad: mill workers and the wage dispute",
-    "Ahmedabad, Gujarat",
-    ["Mahatma Gandhi"],
-    "Gandhi intervened in the Ahmedabad textile workers' dispute in 1918.",
-    "Industrial labour brought wage bargaining and collective action into the developing satyagraha repertoire.",
-    "Workers' aims were rooted in livelihoods; do not reduce labour history to the biography of a national leader.",
-    "https://www.gandhiserve.net/about-mahatma-gandhi/chronologies/chronology-1918/",
-    "GandhiServe: chronology of 1918",
   ],
   [
     "vaikom",
@@ -424,18 +346,197 @@ export const independenceSources: Record<string, HistoricalSource> = {
     publisher: "UK Parliament, Hansard, 6 August 1918",
     url: "https://hansard.parliament.uk/commons/1918-08-06/debates/b94e1801-49cb-45fa-a6c0-5f015582fb6b/MrMontaguSStatement",
   },
+  lucknow: {
+    id: "independence-source-lucknow",
+    title: "Negotiating the Lucknow Pact",
+    publisher: "Hugh F. Owen, The Journal of Asian Studies, 1972",
+    url: "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/negotiating-the-lucknow-pact/B122E842D9859C1C145A20A156CE5B36",
+  },
+  "lucknow-scheme": {
+    id: "independence-source-lucknow-scheme",
+    title: "Scheme of Reforms adopted at Lucknow in December 1916",
+    publisher: "A. Berriedale Keith, ed., Speeches & Documents on Indian Policy, vol. II, 1922, pp. 124–129",
+    url: "https://indiaofthepast.org/sites/indiaofthepast.org/files/pdf/1900-20/lucknowpact.pdf",
+  },
+  "lucknow-league-address": {
+    id: "independence-source-lucknow-league-address",
+    title: "Muhammad Ali Jinnah’s presidential address to the Muslim League, December 1916",
+    publisher: "Frances W. Pritchett’s annotated transcription from Jinnah’s collected speeches",
+    url: "https://franpritchett.com/00islamlinks/txt_jinnah_lucknow_1916.html",
+  },
+  "lucknow-congress-session": {
+    id: "independence-source-lucknow-congress-session",
+    title: "31st Congress session at Lucknow",
+    publisher: "Indian National Congress, archive of plenary sessions",
+    url: "https://inc.in/congress-sandesh/archives/synopsis-of-plenary-sessions-from-1885-to-2018",
+  },
+  champaran: {
+    id: "independence-source-champaran",
+    title: "Courtroom, Motihari",
+    publisher: "Gandhi Heritage Portal",
+    url: "https://gandhiheritageportal.org/gandhi_heritage_site/writeup/OQ%3D%3D",
+  },
+  "champaran-court-statement": {
+    id: "independence-source-champaran-court-statement",
+    title: "Indigo Labour in Behar: the Motihari order and Gandhi’s court statement",
+    publisher: "Mahatma Gandhi: His Life, Writings and Speeches, Ganesh & Co., 1917, appendix VI",
+    url: "https://en.wikisource.org/wiki/Mahatma_Gandhi,_his_life,_writings_and_speeches/Indigo_Labour_in_Behar_(Champaran_Enquiry)",
+  },
+  "champaran-committee": {
+    id: "independence-source-champaran-committee",
+    title: "The Champaran Agrarian Enquiry Committee and the Agrarian Act",
+    publisher: "Rajendra Prasad, Satyagraha in Champaran, chapters 17 and 19",
+    url: "https://www.mkgandhi.org/ebks/satyagraha-in-champaran.pdf#page=191",
+  },
+  "champaran-scholarship": {
+    id: "independence-source-champaran-scholarship",
+    title: "Champaran and Gandhi: Planters, Peasants and Gandhian Politics",
+    publisher: "Jacques Pouchepadass, Oxford University Press, 1999",
+    url: "https://books.google.com/books/about/Champaran_and_Gandhi.html?id=FYmGAAAAIAAJ",
+  },
+  "champaran-centenary": {
+    id: "independence-source-champaran-centenary",
+    title: "Hundred years of Champaran Satyagraha",
+    publisher: "Press Information Bureau, Government of India, 2017",
+    url: "https://www.pib.gov.in/newsite/printrelease.aspx?lang=2&reg=48&relid=160650",
+  },
+  "champaran-newspaper": {
+    id: "independence-source-champaran-newspaper",
+    title: "Champaran Enquiry Sequel, 12 January 1919",
+    publisher: "Amrita Bazar Patrika, p. 2, British Library Endangered Archives Programme",
+    url: "https://commons.wikimedia.org/wiki/File:Amrita_Bazar_Patrika_(Bi_Weekly)_(12_January_1919).pdf?page=2",
+  },
+  ahmedabad: {
+    id: "independence-source-ahmedabad",
+    title: "Chronology of 1918",
+    publisher: "GandhiServe",
+    url: "https://www.gandhiserve.net/about-mahatma-gandhi/chronologies/chronology-1918/",
+  },
+  "ahmedabad-gandhi-account": {
+    id: "independence-source-ahmedabad-gandhi-account",
+    title: "The Ahmedabad Mill Hands",
+    publisher: "M. K. Gandhi, Speeches and Writings, 3rd ed., G. A. Natesan & Co., 1922, pp. 420–426",
+    url: "https://commons.wikimedia.org/wiki/File:Speeches_And_Writings_MKGandhi.djvu?page=511",
+  },
+  "ahmedabad-strike-leaflet": {
+    id: "independence-source-ahmedabad-strike-leaflet",
+    title: "Ahmedabad Mill-hands’ Strike, Leaflet No. 5, 2 March 1918",
+    publisher: "Digital Archives of the National Law School of India University, from the Collected Works of Mahatma Gandhi",
+    url: "https://dans.nls.ac.in/items/a06a5a6e-9f4d-4e85-8615-3cd7ff216efd",
+  },
+  "ahmedabad-police-abstract": {
+    id: "independence-source-ahmedabad-police-abstract",
+    title: "Bombay Police Abstract on the Ahmedabad wage dispute, February–March 1918",
+    publisher: "Maharashtra State Gazetteers, Source Material for a History of the Freedom Movement in India, vol. III, part I",
+    url: "https://www.gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/VOL-III-PART-I/1918.pdf#page=2",
+  },
+  "ahmedabad-arbitration": {
+    id: "independence-source-ahmedabad-arbitration",
+    title: "Three Experiments in Satyagraha",
+    publisher: "Ramachandra Guha, Gandhi: The Years That Changed the World, pp. 54–58",
+    url: "https://cdn.penguin.co.uk/dam-assets/books/9780141044231/9780141044231-sample.pdf#page=78",
+  },
+  "ahmedabad-union-chronicle": {
+    id: "independence-source-ahmedabad-union-chronicle",
+    title: "Six Decades of Textile Labour Association, Ahmedabad",
+    publisher: "Textile Labour Association chronicle, Archives of Indian Labour, appendix A",
+    url: "https://indianlabourarchives.org/jspui/bitstream/20.500.14121/1794/1/Six%20Decades%20of%20Textile%20Labour%20Association%2C%20Ahmedabad%20%281917-1977%29.pdf#page=59",
+  },
+  kheda: {
+    id: "independence-source-kheda",
+    title: "Peasant Agitations in Kheda",
+    publisher: "David Hardiman, University of Warwick",
+    url: "https://warwick.ac.uk/fac/arts/history/people/staff_index/dhardiman/peasant_agitations_in_kheda.pdf",
+  },
+  "kheda-pledge": {
+    id: "independence-source-kheda-pledge",
+    title: "The Vow of Passive Resistance, Nadiad, 22 March 1918",
+    publisher: "Speeches and Writings of M. K. Gandhi, 3rd ed., 1922, pp. 199–200",
+    url: "https://commons.wikimedia.org/wiki/File:Speeches_And_Writings_MKGandhi.djvu?page=289",
+  },
+  "kheda-settlement": {
+    id: "independence-source-kheda-settlement",
+    title: "Letter to the People of Kheda, 6 June 1918",
+    publisher: "M. K. Gandhi and Vallabhbhai Patel, Collected Works of Mahatma Gandhi",
+    url: "https://www.gandhipedia150.in/static/data/highlighted_pdfs_output/Delhi_volume14_book_291.pdf#page=1",
+  },
+  "kheda-nadiad-chronology": {
+    id: "independence-source-kheda-nadiad-chronology",
+    title: "Kheda, March 1918",
+    publisher: "Gandhi Heritage Portal",
+    url: "https://www.gandhiheritageportal.org/eventcontentdetail/MjQ%3D/Mg%3D%3D",
+  },
+  "chauri-chaura": {
+    id: "independence-source-chauri-chaura",
+    title: "Gorakhpur district: Chauri Chaura",
+    url: "https://gorakhpur.nic.in/tourist-place/shaheed-smarak-chaurichaura/",
+  },
+  "chauri-chaura-appeal": {
+    id: "independence-source-chauri-chaura-appeal",
+    title: "Chauri Chaura case: original court records and Hindi translation",
+    publisher: "Allahabad High Court, Criminal Appeal No. 51 of 1923",
+    url: "https://www.allahabadhighcourt.in/jo.htm",
+  },
+  "chauri-chaura-bardoli": {
+    id: "independence-source-chauri-chaura-bardoli",
+    title: "Congress Working Committee resolutions at Bardoli",
+    publisher: "Reprinted in Government of India, India in 1921–22, pp. 343–344",
+    url: "https://ir.nbu.ac.in/bitstreams/adfcc3c6-f2fb-4ec0-827a-5a13e2a80c3c/download#page=366",
+  },
+  "chauri-chaura-gandhi": {
+    id: "independence-source-chauri-chaura-gandhi",
+    title: "The Crime of Chauri Chaura",
+    publisher: "M. K. Gandhi, Young India, 16 February 1922",
+    url: "https://www.gandhipedia150.in/static/data/highlighted_pdfs_output/Ahmedabad_volume22_book_174.pdf#page=3",
+  },
+  "chauri-chaura-hansard": {
+    id: "independence-source-chauri-chaura-hansard",
+    title: "Death Sentences (Appeals), 4 June 1923",
+    publisher: "UK Parliament, House of Commons Hansard",
+    url: "https://hansard.parliament.uk/commons/1923-06-04/debates/5c9b8a08-b2b8-42dd-917c-bd2a56ecc3ff/DeathSentences%28Appeals%29",
+  },
+  "chauri-chaura-memory": {
+    id: "independence-source-chauri-chaura-memory",
+    title: "Event, Metaphor, Memory: Chauri Chaura 1922–1992",
+    publisher: "Shahid Amin, University of California Press",
+    url: "https://www.ucpress.edu/book/9780520087804/event-metaphor-memory",
+  },
+  "swaraj-party": {
+    id: "independence-source-swaraj-party",
+    title: "Publications Division: Swaraj Party",
+    url: "https://www.publicationsdivision.nic.in/catalog/view/theme/default/images/new_ngm_final/timeline/pages/page11.html",
+  },
+  "swaraj-party-elections": {
+    id: "independence-source-swaraj-party-elections",
+    title: "India in 1923–24: election results and the second Legislative Assembly",
+    publisher: "Government of India, 1924, pp. 266–267 and 273–281",
+    url: "https://gsl.lbsnaa.gov.in/opac-tmpl/bootstrap/Books/118367.pdf#page=332",
+  },
+  "swaraj-party-manifesto": {
+    id: "independence-source-swaraj-party-manifesto",
+    title: "India: debate quoting the Swarajya Party’s election manifesto",
+    publisher: "UK Parliament, House of Lords Hansard, 26 February 1924",
+    url: "https://api.parliament.uk/historic-hansard/lords/1924/feb/26/india",
+  },
+  "swaraj-party-nehrus-motion": {
+    id: "independence-source-swaraj-party-nehrus-motion",
+    title: "Legislative Assembly Debates, 14 March 1925",
+    publisher: "Government of India Press / Parliament Digital Library",
+    url: "https://eparlib.sansad.in/bitstream/123456789/761470/1/clad_02_02_14-03-1925.pdf#page=4",
+  },
+  "swaraj-party-bengal": {
+    id: "independence-source-swaraj-party-bengal",
+    title: "Bengal Pact, 1923",
+    publisher: "Banglapedia, Asiatic Society of Bangladesh",
+    url: "https://en.banglapedia.org/index.php?title=Bengal_Pact%2C_1923",
+  },
 };
 const related: Record<string, string[]> = {
-  "chauri-chaura": ["colonial-noncooperation", "freedom-swaraj-party"],
-  "swaraj-party": ["freedom-nehru-report"],
   vedaranyam: ["colonial-salt-1930"],
   "khudai-khidmatgar": ["freedom-round-table"],
   "lahore-resolution": ["colonial-transfer-1946", "colonial-independence-1947"],
   "congress-radio": ["colonial-quit-india"],
   tebhaga: ["freedom-karachi"],
-  lucknow: ["colonial-congress-1885"],
-  champaran: ["colonial-indigo-1859"],
-  kheda: ["freedom-bardoli"],
   vaikom: ["freedom-mahad"],
   "purna-swaraj": ["colonial-salt-1930"],
   karachi: ["freedom-poona-pact"],
@@ -444,10 +545,6 @@ const related: Record<string, string[]> = {
   objectives: ["colonial-independence-1947"],
 };
 const connections: Record<string, string> = {
-  "chauri-chaura":
-    "Suspension sharpened disagreement about political methods; the next year's Swarajist strategy redirected some Congress activity into councils.",
-  "swaraj-party":
-    "Council politics adds a constitutional strand to a timeline otherwise dominated by street protest and revolutionary action.",
   vedaranyam:
     "Read alongside Dandi to see how a shared grievance produced separate regional campaigns and relied on local organisers.",
   "khudai-khidmatgar":
@@ -460,14 +557,6 @@ const connections: Record<string, string> = {
     "Broadcasting reveals the technical and organisational work that sustained communication after the arrest of national leaders.",
   tebhaga:
     "The demand gives concrete agrarian meaning to debates about economic freedom; political independence did not itself settle tenancy disputes.",
-  lucknow:
-    "The pact provides a point of comparison for later disputes about minority safeguards, separate electorates and constitutional proposals.",
-  champaran:
-    "Local agrarian investigation became part of the developing practice of satyagraha in India. Read it alongside the earlier indigo resistance.",
-  kheda:
-    "Revenue resistance linked household survival to political organisation; Bardoli offers a later Gujarat comparison, not the same campaign repeated.",
-  ahmedabad:
-    "The dispute places industrial workers and employers within a history often told through rural campaigns and national political meetings.",
   vaikom:
     "Opening access to roads challenged caste exclusion but did not mean that temple entry or social equality had been secured everywhere.",
   kakori:
@@ -500,13 +589,6 @@ const connections: Record<string, string> = {
     "The proposal links the freedom struggle to constitution-making. The republic and the Constitution's commencement belong to a later chapter.",
 };
 const imageSubjects: Record<string, string> = {
-  lucknow: "The 1916 Congress-League agreement or a securely identified session photograph",
-  champaran: "A 1917 inquiry document, tenant petition or contemporary district photograph",
-  kheda: "A 1918 revenue petition or documented campaign photograph",
-  ahmedabad: "A 1918 textile strike bulletin or securely dated mill-workers photograph",
-  "chauri-chaura":
-    "A contemporary case record; a modern memorial photograph must carry its modern date",
-  "swaraj-party": "A 1923 election leaflet or council record identifying the Swarajists",
   vaikom: "A contemporary road-access notice or dated satyagraha photograph",
   kakori: "The 1925 newspaper report or a trial document, with archive accession",
   mahad:
@@ -611,6 +693,241 @@ const homeRule: IndependenceRecord = {
     "A reuse-cleared 1916–1917 issue of New India or a dated leaflet issued by a local Home Rule League branch. Include its date, publisher and archive reference.",
 };
 
+const lucknowPact: IndependenceRecord = {
+  id: "freedom-lucknow",
+  start: 1916,
+  exact: true,
+  title: "Lucknow Pact: cooperation and representation",
+  region: "Lucknow",
+  people: ["Muhammad Ali Jinnah", "Bal Gangadhar Tilak", "Ambica Charan Mazumdar"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "In December 1916 the Indian National Congress and the All-India Muslim League adopted a joint scheme of constitutional reforms at their separate sessions in Lucknow. They called for elected majorities in the legislative councils and agreed on safeguards for representation.",
+  background:
+    "The agreement followed several years of negotiation. Ambica Charan Mazumdar presided over the Congress session and Muhammad Ali Jinnah presided over the League session. Congress accepted separate Muslim electorates in the joint scheme, under which Muslim voters would elect representatives to designated seats.",
+  consequence:
+    "The two organisations could now press a common set of demands for more elected representation and greater Indian control of government. The scheme was a proposal. The Government of India Act of 1919 introduced a different set of reforms.",
+  evidence:
+    "The scheme proposed that four-fifths of provincial council members be elected. Within the elected Indian membership, the proposed Muslim shares varied by province: one-half in Punjab, 40 per cent in Bengal and 30 per cent in the United Provinces. It also provided for certain measures introduced by non-official members that affected a community to be halted if three-quarters of that community’s members in the council opposed them.",
+  significance:
+    "The pact made legislative reform a shared demand of Congress and the League. Its province-by-province terms show how different political interests shaped the bargain over minority representation.",
+  limits:
+    "The scheme called for a broad franchise and left eligibility rules unspecified. Jinnah’s address gives a negotiator’s case for the agreement. Provincial responses differed, and the proposed shares remained contested.",
+  scope:
+    "December 1916 dates the adoption of the joint scheme at Lucknow.",
+  sources: ["lucknow", "lucknow-scheme", "lucknow-league-address", "lucknow-congress-session"],
+  locator:
+    "Keith’s 1922 documentary edition, vol. II, pp. 124–129, especially p. 125. Jinnah’s December 1916 address in the 1918 edition of his collected speeches.",
+  related: ["colonial-congress-1885", "freedom-home-rule", "colonial-act-1919"],
+  image:
+    "A reuse-cleared photograph of either December 1916 Lucknow session, with the session, date, photographer and archive reference identified.",
+};
+
+const champaran: IndependenceRecord = {
+  id: "freedom-champaran",
+  start: 1917,
+  exact: true,
+  title: "Champaran: investigation becomes resistance",
+  region: "Champaran, Bihar",
+  people: [
+    "Mahatma Gandhi",
+    "Rajkumar Shukla",
+    "Brajkishore Prasad",
+    "Rajendra Prasad",
+    "Anugrah Narayan Sinha",
+  ],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "At Rajkumar Shukla’s urging, Gandhi went to Champaran in April 1917 to investigate indigo tenants’ grievances. When the district authorities ordered him to leave, he stayed and explained his decision in the Motihari court. The prosecution was withdrawn and the inquiry continued.",
+  background:
+    "Under tinkathia, tenants could be compelled to grow indigo on three-twentieths of their holdings. As indigo became less profitable, some planters demanded payments or increased rents in exchange for release from cultivation obligations. Cultivators had already been resisting these practices before Gandhi arrived.",
+  consequence:
+    "The provincial government appointed an agrarian inquiry committee in June 1917 and made Gandhi a member. Its October report recommended ending tinkathia and addressing related charges. The Champaran Agrarian Act of 1918 gave legal effect to reforms arising from the inquiry.",
+  evidence:
+    "The printed Motihari statement records Gandhi’s reasons for staying and his willingness to accept the court’s penalty. At Motihari and Bettiah, cultivators gave accounts that Gandhi and local lawyers helped record. Those statements and the official committee’s report document different stages of the campaign.",
+  significance:
+    "Tenants and local organisers turned grievances from individual estates into a public case for reform. Champaran became an early example of satyagraha in India that combined civil disobedience with detailed fact-finding.",
+  limits:
+    "The court statement gives Gandhi’s account of his decision. To understand what cultivators experienced under different landlords, read the recorded tenant statements alongside the committee’s recommendations and the later law.",
+  scope:
+    "1917 dates the investigation, Motihari prosecution and committee report. The legislation followed in 1918.",
+  sources: [
+    "champaran",
+    "champaran-court-statement",
+    "champaran-committee",
+    "champaran-scholarship",
+    "champaran-centenary",
+    "champaran-newspaper",
+  ],
+  locator:
+    "Ganesh & Co., 1917, appendix VI. Rajendra Prasad, Satyagraha in Champaran, chapters 17 and 19.",
+  related: ["colonial-indigo-1859", "freedom-kheda"],
+  image:
+    "A reuse-cleared 1917 tenant statement from the Champaran Satyagraha Papers, with the village, date, archive reference and an accompanying transcription or translation.",
+};
+
+const ahmedabad: IndependenceRecord = {
+  id: "freedom-ahmedabad",
+  start: 1918,
+  exact: true,
+  title: "Ahmedabad: mill workers and the wage dispute",
+  region: "Ahmedabad, Gujarat",
+  people: [
+    "Mahatma Gandhi",
+    "Anasuya Sarabhai",
+    "Ambalal Sarabhai",
+    "Anandshankar Dhruva",
+  ],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "In February 1918 Ahmedabad’s textile weavers organised for higher wages after mill owners moved to end a plague bonus while prices remained high. Anasuya Sarabhai represented the workers, her brother Ambalal represented the mill owners, and Gandhi helped investigate and negotiate the wage claim.",
+  background:
+    "The owners offered a 20 per cent wage increase. The weavers backed a 35 per cent demand after their representatives examined wages and living costs. An initial effort at arbitration broke down and owners locked weavers out. Workers continued their meetings and held to the demand when the lockout was lifted.",
+  consequence:
+    "Gandhi began fasting on 15 March. On 18 March both sides accepted arbitration by Anandshankar Dhruva, and Gandhi ended the fast. The agreement provided for an interim increase of 27½ per cent from the third day back at work. Dhruva’s August award fixed the increase at 35 per cent.",
+  evidence:
+    "The strike leaflets record how organisers explained the workers’ pledge. Gandhi’s published account identifies the Sarabhais’ roles. The Bombay Police Abstract records the interim pay terms, while the August award determined the final increase.",
+  significance:
+    "The dispute brought collective wage bargaining into the practice of satyagraha. Organising among Ahmedabad’s textile workers continued after the settlement, and the Textile Labour Association dates its formal founding to 1920.",
+  limits:
+    "Gandhi’s account describes the campaign from an organiser’s perspective, and the police reports reflect official observers. Workers’ own accounts and wage records would help show how the lockout and award affected individual households.",
+  scope:
+    "1918 covers the February–March dispute and the August arbitration award.",
+  sources: [
+    "ahmedabad",
+    "ahmedabad-gandhi-account",
+    "ahmedabad-strike-leaflet",
+    "ahmedabad-police-abstract",
+    "ahmedabad-arbitration",
+    "ahmedabad-union-chronicle",
+  ],
+  locator:
+    "Gandhi, Speeches and Writings, 3rd ed., pp. 421–426. Bombay Police Abstract, 28 March 1918, para. 386.",
+  related: ["freedom-champaran", "freedom-kheda"],
+  image:
+    "A reuse-cleared original Gujarati strike leaflet, identifiable photograph of the 1918 weavers’ meetings, or mill wage record showing the award. Include the date, archive reference and creator.",
+};
+
+const kheda: IndependenceRecord = {
+  id: "freedom-kheda",
+  start: 1918,
+  exact: true,
+  title: "Kheda: a campaign for revenue relief",
+  region: "Kheda, Gujarat",
+  people: [
+    "Mahatma Gandhi",
+    "Vallabhbhai Patel",
+    "Mohanlal Pandya",
+    "Shankarlal Parikh",
+  ],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "After heavy rains damaged the 1917 harvest, cultivators in Kheda sought to postpone land revenue collection. At Nadiad on 22 March 1918, participants pledged to withhold payment. Gandhi and Vallabhbhai Patel helped organise the campaign.",
+  background:
+    "Local organisers Mohanlal Pandya and Shankarlal Parikh pressed the case before the satyagraha began. The Gujarat Sabha investigated crop conditions. The dispute turned on how officials assessed harvests and whether yields fell below the four-anna threshold, about one-quarter of normal, for full suspension that year.",
+  consequence:
+    "In early June the collector confirmed that instructions to suspend collection from cultivators judged unable to pay applied across the district. Gandhi and Patel announced the end of the campaign on 6 June and urged those who could afford to pay to do so.",
+  evidence:
+    "The March pledge explains why cultivators who could pay agreed to withhold payment alongside poorer households. The June notice describes the collector’s clarification and argues that earlier instructions for hardship relief should have been communicated to villagers.",
+  significance:
+    "Local petitioning and village organising turned a dispute about crop assessments into a coordinated campaign. Kheda was an early test of rural satyagraha in Gujarat and helped establish Patel as an organiser.",
+  limits:
+    "The relief deferred collection for people officials deemed unable to pay. Revenue remained due from those judged able to pay. Participation and enforcement varied by village, and the pledge and June notice give the campaigners’ perspective.",
+  scope:
+    "The organised satyagraha ran from March to June 1918. Village petitions and inquiries began after the poor harvest in 1917.",
+  sources: ["kheda", "kheda-pledge", "kheda-settlement", "kheda-nadiad-chronology"],
+  locator:
+    "Speeches and Writings of M. K. Gandhi, 3rd ed., pp. 199–200 and 217–219. David Hardiman, Peasant Agitations in Kheda, pp. 125–129 and 148–149.",
+  related: ["freedom-bardoli", "freedom-ahmedabad"],
+  image:
+    "A reuse-cleared original signed village petition or a 1918 assessment or suspension register naming the village and households. Include the date, archive reference and a transcription or translation.",
+};
+
+const chauriChaura: IndependenceRecord = {
+  id: "freedom-chauri-chaura",
+  start: 1922,
+  exact: true,
+  title: "Chauri Chaura: violence and the suspension of a campaign",
+  region: "Gorakhpur district, Uttar Pradesh",
+  people: ["Mahatma Gandhi"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "On 4 February 1922, police fired on a crowd during a confrontation at Chauri Chaura. Members of the crowd set fire to the police station, killing policemen and village watchmen. Gandhi pressed for the suspension of planned mass civil disobedience.",
+  background:
+    "An earlier clash between police and volunteers at Mundera bazaar helped bring volunteers from neighbouring villages to Dumri Khurd. On 4 February they marched towards Chaura police station. The Allahabad High Court examined differing accounts of what the marchers intended and how the confrontation escalated.",
+  consequence:
+    "The Congress Working Committee suspended planned mass civil disobedience at Bardoli on 12 February and curtailed several protest activities. Its resolutions continued constructive work such as recruiting Congress members and promoting hand-spinning. On 30 April 1923, the Allahabad High Court upheld 19 death sentences on appeal.",
+  evidence:
+    "The 1922 government report describes the attack from the colonial administration’s perspective. The 1923 order names Lal Mohammad and records the decision in his individual appeal. Gandhi’s Young India article explains his defence of suspension, and Shahid Amin’s study traces how villagers and public commemorations later remembered the incident.",
+  significance:
+    "A local confrontation changed the course of a national campaign and sharpened disagreement over Congress strategy. The following year, Swarajists pursued seats in colonial legislative councils.",
+  limits:
+    "Published accounts differ on casualty totals and on how they describe the crowd. The appeal record weighs evidence for criminal liability. Read it alongside local testimony and distinguish the deaths on 4 February from sentences and executions in 1923.",
+  scope:
+    "The main date is 4 February 1922. The Congress decision followed on 12 February 1922 and the High Court appeal was decided on 30 April 1923.",
+  sources: [
+    "chauri-chaura",
+    "chauri-chaura-appeal",
+    "chauri-chaura-bardoli",
+    "chauri-chaura-gandhi",
+    "chauri-chaura-hansard",
+    "chauri-chaura-memory",
+  ],
+  locator:
+    "Criminal Appeal No. 51 of 1923, 30 April 1923. Bardoli resolutions, pp. 343–344 of India in 1921–22. Young India, 16 February 1922. House of Commons, 4 June 1923.",
+  related: ["colonial-noncooperation", "freedom-swaraj-party"],
+  image:
+    "A reuse-cleared local volunteer’s letter, statement or petition linked to the Dumri Khurd gathering or the Chauri Chaura trial. Include the author, date, archive reference and a transcription or translation.",
+};
+
+const swarajParty: IndependenceRecord = {
+  id: "freedom-swaraj-party",
+  start: 1923,
+  exact: true,
+  title: "Swarajists: contesting colonial councils",
+  region: "Indian legislative councils",
+  people: ["Chittaranjan Das", "Motilal Nehru"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "Chittaranjan Das and Motilal Nehru formed the Swaraj Party in early 1923. Congress permitted council entry in September, and Swarajists won a substantial bloc in the November elections on a programme of challenging colonial government from inside the legislatures.",
+  background:
+    "After mass civil disobedience was suspended in 1922, Congress members disagreed on what to do next. At the Gaya session, Das advocated entering the councils to press for self-government from within. Supporters of the existing boycott, known as No-Changers, favoured continuing constructive work outside the councils. Congress’s September compromise allowed candidates to stand while that work continued.",
+  consequence:
+    "Motilal Nehru led the party in the Central Legislative Assembly and Das led its group in the Bengal Legislative Council. In February 1924, the Assembly passed Nehru’s amendment calling for a constitutional revision towards responsible government. Swarajists and their allies also voted against government spending demands. In Bengal, Das sought Muslim members’ cooperation through a separate provincial agreement on representation.",
+  evidence:
+    "Compare the Government of India’s account of the 1923 elections with the manifesto excerpts read in the House of Lords. The 1924 report records budget votes. In a later debate on 14 March 1925, Motilal Nehru explained why he moved to omit the Executive Council’s spending demand as a motion of censure.",
+  significance:
+    "The Swarajists used debates, amendments and budget votes to make colonial policy contested public business. Their strategy brought constitutional demands into the legislatures while other Congress workers organised outside them.",
+  limits:
+    "The franchise was restricted and the colonial executive retained powers to override some votes. Election gains show where the party gained representation within those rules. The manifesto states the party’s aims and the debate records show how members acted on them.",
+  scope:
+    "The anchor year is 1923, covering the party’s formation and first elections. The 1924 and 1925 records show how its elected members used their seats.",
+  sources: [
+    "swaraj-party",
+    "swaraj-party-elections",
+    "swaraj-party-manifesto",
+    "swaraj-party-nehrus-motion",
+    "swaraj-party-bengal",
+  ],
+  locator:
+    "India in 1923–24, pp. 266–267 and 273–281. House of Lords, 26 February 1924. Legislative Assembly, 14 March 1925, Demand No. 28.",
+  related: ["colonial-act-1919", "freedom-chauri-chaura", "freedom-nehru-report"],
+  image:
+    "A reuse-cleared original Swaraj Party election leaflet, locally circulated candidate appeal or polling notice from 1923. Include the constituency, language, date, archive reference and a transcription or translation.",
+};
+
 const condensedRecords: IndependenceRecord[] = rows.map(
   ([key, start, end, title, region, people, description, background, limits]) => ({
     id: `freedom-${key}`,
@@ -649,5 +966,11 @@ const condensedRecords: IndependenceRecord[] = rows.map(
 export const independenceRecords: readonly IndependenceRecord[] = [
   ghadar,
   homeRule,
+  lucknowPact,
+  champaran,
+  ahmedabad,
+  kheda,
+  chauriChaura,
+  swarajParty,
   ...condensedRecords,
 ];

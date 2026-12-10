@@ -58,6 +58,10 @@ Section 159 update, 9 December 2026. Three archival facsimiles open a Rowlatt le
 
 Section 160 update, 9 December 2026. Three archival images join the Jallianwala Bagh gallery, bringing the Colonial Era inventory to **31 illustrated galleries** and **114 distinct local images**.
 
+Section 167 update, 9 December 2026. Four archival images open the Government of India Act 1919 gallery, bringing the Colonial Era inventory to **32 illustrated galleries** and **118 distinct local images**.
+
+Section 168 update, 10 December 2026. Four archival images open the Non-cooperation gallery, bringing the Colonial Era inventory to **33 illustrated galleries** and **122 distinct local images**.
+
 Video update, 4 November 2026: **34 selected on-demand publisher videos** now accompany all five periods and 36 entries. The six earlier archive/heritage references remain available. See the [video guide](colonial-videos.md) for sources, scope notes and remaining focused-video requests.
 
 See the [authoring guide](colonial-india-content.md), [new media manifest](colonial-researched-media-manifest.json) and [original Met manifest](colonial-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
@@ -98,8 +102,8 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Indian soldiers and labour in the First World War](#colonial-world-war-one)                 | 1914–1918           |      5 | Publisher |
 | [Rowlatt legislation: emergency powers in peacetime](#colonial-rowlatt)                      | 1919                |      3 | Published |
 | [Jallianwala Bagh: colonial violence at Amritsar](#colonial-jallianwala)                     | 1919                |      4 | Published |
-| [Government of India Act: limited political participation](#colonial-act-1919)               | 1919                |      0 | —         |
-| [Non-cooperation: withdrawing support from colonial institutions](#colonial-noncooperation)  | 1920–1922           |      0 | —         |
+| [Government of India Act: limited political participation](#colonial-act-1919)               | 1919                |      4 | Published |
+| [Non-cooperation: withdrawing support from colonial institutions](#colonial-noncooperation)  | 1920–1922           |      4 | Published |
 | [Salt protest: an everyday necessity becomes political](#colonial-salt-1930)                 | 1930                |      1 | —         |
 | [Government of India Act: provincial autonomy with imperial limits](#colonial-act-1935)      | 1935                |      0 | —         |
 | [Quit India: mass protest and wartime repression](#colonial-quit-india)                      | 1942                |      2 | —         |
@@ -827,18 +831,22 @@ Read the two inquiries alongside Tagore’s letter and later historical scholars
 - ID: `colonial-act-1919`
 - Dates: 1919 CE
 - Region: British India
-- Date note: Calendar date or conventional political span. Limited elections were not universal adult suffrage or independence.
+- Date note: Royal assent on 23 December 1919. The first elections under the new rules followed in 1920, and the central legislature was formally opened on 9 February 1921.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. The 1918 Montagu–Chelmsford proposals for dividing provincial responsibilities, printed page 12. [Boston Public Library scan](https://commons.wikimedia.org/wiki/File:Summary_of_constitutional_reforms_for_India_-_being_proposals_of_Secretary_of_State_Montagu_and_the_Viceroy,_Lord_Chelmsford_(IA_summaryofconstit00grea).pdf?page=16)
+2. The Act’s preamble and the opening of Part I in H. N. Mitra’s 1921 compilation. [Statute reprint](https://openarchive.in/docs/Collections%20of%20Statutes/The%20Govt%20Of%20India%20Act%201919%20Rules%20Thereunder%20And%20Govt%20Reports%201920%5B328p%2C1921%2CH.N.Mitra%5D.pdf#page=29)
+3. Punjab’s qualifications for urban and rural electors, printed page 230 in the same compilation. [Electoral rules](https://openarchive.in/docs/Collections%20of%20Statutes/The%20Govt%20Of%20India%20Act%201919%20Rules%20Thereunder%20And%20Govt%20Reports%201920%5B328p%2C1921%2CH.N.Mitra%5D.pdf#page=272)
+4. Procession after the opening of the central legislature in Delhi, published as plate 8 in the 1921 official account. [University of California Libraries scan](https://archive.org/download/hisroyalhighness00arthrich/hisroyalhighness00arthrich.pdf#page=78)
 
 ### Still to add
 
-- `ADD_COLONIAL_ACT_1919_EVIDENCE`: A sourced diagram of reserved and transferred provincial subjects.
-- `RESEARCH_PLACEHOLDER_COLONIAL_ACT_1919`: Add a translated primary document and regional scholarship for Government of India Act: limited political participation; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_ACT_1919_EVIDENCE` requests a reuse-cleared provincial electoral roll or polling notice from 1920. Include the constituency, date, archive reference and reuse terms.
 
-**Reading guidance:** A comparison of reserved and transferred provincial subjects should cite the 1919 act and distinguish the central government. Do not use the visually similar opening page of the 1947 Independence Act as a substitute; that document appears at its own date.
+Compare the provincial division of powers with the arrangements for the two chambers at the centre. Then use Punjab’s schedule to see how the rules restricted who could take part in elections.
 
-**Sources:** [The Raj and independence 1914–47](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/the-raj-and-independence-1914-47/)
+[Act as enacted](https://www.legislation.gov.uk/ukpga/Geo5/9-10/101/contents/enacted) · [House of Lords Library briefing](https://lordslibrary.parliament.uk/research-briefings/lln-2019-0153/) · [Ornit Shani on voting qualifications](https://doi.org/10.1017/9781107705722.002) · [Council of State inauguration proceedings](https://eparlib.sansad.in/bitstream/123456789/760517/1/cosd_01_01_09-02-1921.pdf#page=7)
 
 <a id="colonial-noncooperation"></a>
 
@@ -847,18 +855,22 @@ Read the two inquiries alongside Tagore’s letter and later historical scholars
 - ID: `colonial-noncooperation`
 - Dates: 1920–1922 CE
 - Region: Across India
-- Date note: Calendar date or conventional political span. Participants brought varied local grievances and did not all share one programme.
+- Date note: Congress adopted the programme at Calcutta in September 1920, reaffirmed it at Nagpur in December, and suspended mass civil disobedience in February 1922.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. Gandhi’s September 1920 speech moving the resolution at Calcutta, from the 1921 edition of *Swaraj in One Year*. [University of Houston Libraries scan](https://commons.wikimedia.org/wiki/File:Gandhi_-_Swaraj_in_one_year,_1921.pdf?page=7)
+2. The Bombay cloth boycott notice, *The Bombay Chronicle*, 30 July 1921, p. 13. [Image record](https://commons.wikimedia.org/wiki/File:Boycott_of_foreign_clothes.jpg)
+3. The Congress Working Committee’s Bardoli resolutions, 11–12 February 1922. [Government report reprint, p. 343](https://ir.nbu.ac.in/bitstreams/adfcc3c6-f2fb-4ec0-827a-5a13e2a80c3c/download#page=366)
+4. Gandhi’s explanation for suspension, published in *Young India* on 16 February 1922. [Collected edition, p. 685](https://commons.wikimedia.org/wiki/File:Speeches_And_Writings_MKGandhi.djvu?page=775)
 
 ### Still to add
 
-- `ADD_COLONIAL_NONCOOPERATION_EVIDENCE`: A dated boycott notice or local participant account with attribution.
-- `RESEARCH_PLACEHOLDER_COLONIAL_NONCOOPERATION`: Add a translated primary document and regional scholarship for Non-cooperation: withdrawing support from colonial institutions; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_NONCOOPERATION_EVIDENCE` requests a reuse-cleared student withdrawal letter, national school admission register or district volunteer record from 1920–1922. Include the place, date, archive reference and reuse terms.
 
-**Reading guidance:** An identified local meeting, boycott notice or school record would show how participation worked beyond major leaders. Keep the date and place visible, and distinguish the movement's 1920 launch from later mobilisation and its 1922 suspension.
+Compare how the Calcutta speech addresses Congress delegates, how the Bombay notice addresses potential participants, and how the two February 1922 records explain the suspension.
 
-**Sources:** [Mahatma Gandhi and the Nationalist Movement](https://ncert.nic.in/textbook/pdf/lehs303.pdf)
+[NCERT on the nationalist movement](https://ncert.nic.in/textbook/pdf/lehs303.pdf) · [IGNOU on Non-cooperation and Khilafat](https://egyankosh.ac.in/bitstream/123456789/20008/1/Unit-18.pdf) · [Jamia Millia Islamia’s institutional history](https://www.jmi.ac.in/About-Jamia/Profile/History/History)
 
 <a id="colonial-salt-1930"></a>
 

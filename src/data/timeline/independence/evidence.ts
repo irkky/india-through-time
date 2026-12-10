@@ -5,17 +5,17 @@ export const independenceVisualNotes: Readonly<Record<string, string>> = {
   "freedom-home-rule":
     "Compare the title page of India: A Nation with Tilak’s Belgaum speech and Besant’s Calcutta address. Then read Nehru’s letter for the branch membership records, reading room and book depot that helped turn public arguments into sustained organising.",
   "freedom-lucknow":
-    "The agreement and its proposed electoral arrangements are the essential evidence. A photograph labelled only as a Congress meeting would not establish who negotiated the pact or which provisions were accepted. Retain the exact 1916 document, signatories and publication context when adding an image.",
+    "Compare the provincial seat shares and objection clause in the printed scheme with Jinnah’s account of the negotiations. The scheme records the terms both organisations adopted. The speech shows how Jinnah made the case for them to League delegates.",
   "freedom-champaran":
-    "The reproduced group photograph brings local organisers into view alongside Gandhi. The catalogue associates it with 1917, but a tenant petition or inquiry deposition would provide different evidence. Do not treat the portrait as a record of testimony or assign names to every figure without a key.",
+    "The photograph identifies two local organisers. Read Gandhi’s court statement for his reasons for staying, then compare it with the 1919 newspaper report about a dispute between planters. Tenant statements would show how individual cultivators described their own experiences.",
   "freedom-ahmedabad":
-    "Workers' bulletins and mill records would show the dispute more directly than a generic Gandhi portrait. An ashram image must never be captioned as a textile mill or strike meeting.",
+    "Start with Gandhi’s description of Anasuya and Ambalal Sarabhai’s roles, then compare the 1919 account of the wage demands with the official report on the March settlement. The March interim rates and Dhruva’s August award record different stages of the dispute.",
   "freedom-kheda":
-    "The 1918 Gandhi portrait supplies a human reference point. It does not show the crop assessment, revenue demands or the experiences of participating households. A petition with its village, date and signatories would help explain the campaign from the cultivators' side.",
+    "Read the March pledge for the cultivators’ demand, then compare it with the June notice on who was eligible for relief. The Gandhi portrait identifies a participant. A village register or signed petition would show how the dispute affected particular households.",
   "freedom-chauri-chaura":
-    "The memorial photograph records later public remembrance. Separate the confrontation on 4 February 1922, the subsequent suspension of Non-cooperation and the trials. Different institutional summaries give conflicting casualty figures, so an unsupported exact total is not inserted here.",
+    "Start with the memorial as evidence of later remembrance. Compare how the 1922 government report frames the confrontation with what the 1923 order records about Lal Mohammad’s appeal. Then read the Bardoli resolutions for the separate Congress decision and ask whose voices each document preserves.",
   "freedom-swaraj-party":
-    "A 1923 election notice or legislative intervention would make the council strategy visible. The correct source must distinguish restricted colonial representation from universal suffrage. A posed portrait of Das or Motilal Nehru would identify a leader, not demonstrate how the party voted.",
+    "The portrait identifies Das. Read the election page to see where the party gained seats, then compare it with the budget page to see how Swarajists used those seats. Both pages come from the colonial administration. Use the Assembly debate to read how Motilal Nehru explained the strategy himself.",
   "freedom-vaikom":
     "Compare the 1924 group portrait with the 1925 Cochin photograph. Together they show different moments during the campaign, not a single opening-day scene. The dispute concerned access to roads around the temple; road access must not be confused with unrestricted temple entry.",
   "freedom-kakori":

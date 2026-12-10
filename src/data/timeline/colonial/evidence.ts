@@ -58,9 +58,9 @@ export const colonialVisualNotes: Readonly<Record<string, string>> = {
   "colonial-jallianwala":
     "Compare the open ground in the Congress inquiry’s frontispiece with the features marked on its site plan and the memorial entrance photographed in 2018. In the Hunter report, identify where the committee quotes Dyer and where it gives its own assessment.",
   "colonial-act-1919":
-    "A comparison of reserved and transferred provincial subjects should cite the 1919 act and distinguish the central government. Do not use the visually similar opening page of the 1947 Independence Act as a substitute; that document appears at its own date.",
+    "Trace the division of provincial responsibilities from the 1918 proposal to the enacted law. Use Punjab’s schedule to see who could qualify to vote in local constituencies. The photograph shows the procession after the central legislature opened in Delhi in February 1921.",
   "colonial-noncooperation":
-    "An identified local meeting, boycott notice or school record would show how participation worked beyond major leaders. Keep the date and place visible, and distinguish the movement's 1920 launch from later mobilisation and its 1922 suspension.",
+    "Compare the case Gandhi put to Congress in September 1920 with the practical instructions in the July 1921 Bombay notice. Then read his February 1922 article alongside the Working Committee’s resolution to distinguish his argument for suspension from the committee’s decision.",
   "colonial-salt-1930":
     "The photograph is associated with the April 1930 salt campaign. Its Commons filename assigns 5 April at Dandi, whereas breaking the law there is dated 6 April. Exact day and location of this particular exposure remain unresolved; it is not presented as proof of that precise moment.",
   "colonial-act-1935":

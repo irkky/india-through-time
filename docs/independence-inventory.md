@@ -6,6 +6,18 @@ Section 158 update, 9 December 2026. The Ghadar gallery now has four images, bri
 
 Section 160 update, 9 December 2026. Three archival scans join the Home Rule gallery, bringing the chapter to **25 distinct local images** across **17 illustrated galleries**.
 
+Lucknow Pact update, 9 December 2026. Two archival scans bring the chapter to **27 distinct local images** across **18 illustrated galleries**.
+
+Champaran update, 9 December 2026. Two archival scans bring the chapter to **29 distinct local images** across **18 illustrated galleries**.
+
+Ahmedabad update, 9 December 2026. Two archival scans bring the chapter to **31 distinct local images** across **19 illustrated galleries**.
+
+Kheda update, 9 December 2026. Two archival scans bring the chapter to **33 distinct local images** across **19 illustrated galleries**.
+
+Section 169 update, 10 December 2026. Two archival scans join the Chauri Chaura gallery, bringing the chapter to **35 distinct local images** across **19 illustrated galleries**.
+
+Section 170 update, 10 December 2026. Three archival images bring the chapter to **38 distinct local images** across **20 illustrated galleries**.
+
 See the [authoring guide](independence-movement-content.md), [new media manifest](independence-researched-media-manifest.json) and [original photo manifest](independence-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
 
 ## How to complete a tag
@@ -18,12 +30,12 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | ---------------------------------------------------------------------------------------- | --------- | -----: | --------- |
 | [Ghadar: print and an overseas movement for Indian freedom](#freedom-ghadar)             | 1913      |      4 | Published |
 | [Home Rule: organising for Indian self-government](#freedom-home-rule)                   | 1916–1917 |      4 | Published |
-| [Lucknow Pact: cooperation and representation](#freedom-lucknow)                         | 1916      |      0 | —         |
-| [Champaran: investigation becomes resistance](#freedom-champaran)                        | 1917      |      1 | —         |
-| [Ahmedabad: mill workers and the wage dispute](#freedom-ahmedabad)                       | 1918      |      0 | —         |
-| [Kheda: a campaign for revenue relief](#freedom-kheda)                                   | 1918      |      1 | —         |
-| [Chauri Chaura: violence and the suspension of a campaign](#freedom-chauri-chaura)       | 1922      |      1 | —         |
-| [Swarajists: contesting colonial councils](#freedom-swaraj-party)                        | 1923      |      0 | —         |
+| [Lucknow Pact: cooperation and representation](#freedom-lucknow)                         | 1916      |      2 | Published |
+| [Champaran: investigation becomes resistance](#freedom-champaran)                        | 1917      |      3 | Published |
+| [Ahmedabad: mill workers and the wage dispute](#freedom-ahmedabad)                       | 1918      |      2 | Published |
+| [Kheda: a campaign for revenue relief](#freedom-kheda)                                   | 1918      |      3 | Published |
+| [Chauri Chaura: violence and the suspension of a campaign](#freedom-chauri-chaura)       | 1922      |      3 | Published |
+| [Swarajists: contesting colonial councils](#freedom-swaraj-party)                        | 1923      |      3 | Published |
 | [Vaikom: freedom of movement and caste exclusion](#freedom-vaikom)                       | 1924–1925 |      2 | —         |
 | [Kakori: revolutionary action and prosecution](#freedom-kakori)                          | 1925      |      0 | —         |
 | [Mahad: equal access to public water](#freedom-mahad)                                    | 1927      |      1 | —         |
@@ -106,18 +118,20 @@ Read the league records alongside the history of the two organisations and the B
 - ID: `freedom-lucknow`
 - Dates: 1916 CE
 - Region: Lucknow
-- Date note: Calendar date or conventional political span. The agreement was a political coalition, not proof that all differences had disappeared. Its representative arrangements remained contested.
+- Date note: Congress and the Muslim League adopted the joint scheme at their separate Lucknow sessions in December 1916.
 
-**Image still needed:** use the acquisition brief below.
+**Gallery order**
+
+1. Lucknow Pact: provincial representation and safeguards. Printed page 125 in Keith’s 1922 documentary edition.
+2. Jinnah on the Lucknow negotiations. Printed page 47 in the 1918 collection, with the misdated running header explained in the caption.
 
 ### Still to add
 
-- `ADD_FREEDOM_LUCKNOW_EVIDENCE`: The 1916 Congress-League agreement or a securely identified session photograph. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_LUCKNOW`: Add regional testimony and a translated contemporary document for Lucknow Pact: cooperation and representation; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_LUCKNOW_EVIDENCE` requests a reuse-cleared photograph of either December 1916 Lucknow session. Include the session, date, photographer, archive reference and reuse terms.
 
-**Reading guidance:** The agreement and its proposed electoral arrangements are the essential evidence. A photograph labelled only as a Congress meeting would not establish who negotiated the pact or which provisions were accepted. Retain the exact 1916 document, signatories and publication context when adding an image.
+Compare the seat shares for Punjab, Bengal and the United Provinces with Jinnah’s account of why Congress and the League negotiated a common scheme.
 
-**Sources:** [Journal of Asian Studies: Negotiating the Lucknow Pact](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/negotiating-the-lucknow-pact/B122E842D9859C1C145A20A156CE5B36)
+[Scheme of Reforms](https://indiaofthepast.org/sites/indiaofthepast.org/files/pdf/1900-20/lucknowpact.pdf) · [Jinnah’s Lucknow address](https://franpritchett.com/00islamlinks/txt_jinnah_lucknow_1916.html) · [Hugh F. Owen, Negotiating the Lucknow Pact](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/negotiating-the-lucknow-pact/B122E842D9859C1C145A20A156CE5B36)
 
 <a id="freedom-champaran"></a>
 
@@ -126,22 +140,23 @@ Read the league records alongside the history of the two organisations and the B
 - ID: `freedom-champaran`
 - Dates: 1917 CE
 - Region: Champaran, Bihar
-- Date note: Calendar date or conventional political span. Local organisers and cultivators were agents of the campaign. Gandhi's arrival was not the beginning of their grievances.
+- Date note: 1917 dates the investigation, Motihari prosecution and committee report. The Champaran Agrarian Act followed in 1918.
 
-### Available images
+### Gallery order
 
-- [Rajendra Prasad and Anugrah Narayan Sinha: Champaran context](https://commons.wikimedia.org/wiki/File:Dr_Rajendra_Pd._DR.Anugrah_Narayan_Sinha.jpg) — `/assets/images/independence/researched/champaran-organisers.jpg`
+1. [Rajendra Prasad and Anugrah Narayan Sinha: Champaran context](https://commons.wikimedia.org/wiki/File:Dr_Rajendra_Pd._DR.Anugrah_Narayan_Sinha.jpg) — `/assets/images/independence/researched/champaran-organisers.jpg`
   - The catalogue identifies these organisers with the 1917 Champaran campaign, citing Anugrah Abhinandan Granth (1946) through an educational institution. It is a later reproduction of an attributed campaign photograph, not the inquiry proceedings or a tenant petition. Reproduced without further cropping.
   - Credit: Unidentified photographer; reproduced in Anugrah Abhinandan Granth (1946) / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Dr_Rajendra_Pd._DR.Anugrah_Narayan_Sinha.jpg#Licensing).
+2. Gandhi’s Motihari court statement, excerpt on printed page 267 of the 1917 Ganesh & Co. edition. [Scan and public-domain record](https://commons.wikimedia.org/wiki/File:Mahatma_Gandhi,_his_life,_writings_and_speeches.djvu?page=397)
+3. The Amrita Bazar Patrika’s account of a later dispute between planters, column excerpt from page 2, 12 January 1919. [Scan and public-domain record](https://commons.wikimedia.org/wiki/File:Amrita_Bazar_Patrika_(Bi_Weekly)_(12_January_1919).pdf?page=2) · [British Library catalogue](https://searcharchives.bl.uk/catalog/040-004278401)
 
 ### Still to add
 
-- `ADD_FREEDOM_CHAMPARAN_EVIDENCE`: A 1917 inquiry document, tenant petition or contemporary district photograph. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_CHAMPARAN`: Add regional testimony and a translated contemporary document for Champaran: investigation becomes resistance; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_CHAMPARAN_EVIDENCE` requests a reuse-cleared 1917 tenant statement with the village, date, archive reference and a transcription or translation. [National Archives of India private papers inventory](https://nationalarchives.nic.in/sites/default/files/2026-01/11.Collection%20of%20Private%20Papers%20in%20NAI.pdf#page=13)
 
-**Reading guidance:** The reproduced group photograph brings local organisers into view alongside Gandhi. The catalogue associates it with 1917, but a tenant petition or inquiry deposition would provide different evidence. Do not treat the portrait as a record of testimony or assign names to every figure without a key.
+Compare Gandhi’s explanation for staying in Champaran with the committee recommendations and the later reporting on disagreements among planters.
 
-**Sources:** [Gandhi Heritage Portal: event chronology](https://www.gandhiheritageportal.org/chronology/event-chronology-listing/MTA%3D) · [Rajendra Prasad and Anugrah Narayan Sinha: Champaran context: image record and provenance](https://commons.wikimedia.org/wiki/File:Dr_Rajendra_Pd._DR.Anugrah_Narayan_Sinha.jpg)
+[Gandhi’s Motihari statement](https://en.wikisource.org/wiki/Mahatma_Gandhi,_his_life,_writings_and_speeches/Indigo_Labour_in_Behar_(Champaran_Enquiry)) · [Rajendra Prasad on the inquiry and reform](https://www.mkgandhi.org/ebks/satyagraha-in-champaran.pdf#page=191) · [Jacques Pouchepadass’s study](https://books.google.com/books/about/Champaran_and_Gandhi.html?id=FYmGAAAAIAAJ)
 
 <a id="freedom-ahmedabad"></a>
 
@@ -150,18 +165,20 @@ Read the league records alongside the history of the two organisations and the B
 - ID: `freedom-ahmedabad`
 - Dates: 1918 CE
 - Region: Ahmedabad, Gujarat
-- Date note: Calendar date or conventional political span. Workers' aims were rooted in livelihoods; do not reduce labour history to the biography of a national leader.
+- Date note: The dispute and interim settlement fall in February–March 1918. Anandshankar Dhruva announced the final award in August.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. Gandhi identifies Anasuya Sarabhai as the workers’ representative. Excerpt from printed page 426 of the 1922 collection. [Wikimedia Commons scan and rights record](https://commons.wikimedia.org/wiki/File:Speeches_And_Writings_MKGandhi.djvu?page=516)
+2. The wage dispute as reported to American readers in 1919. Printed page 49 of *India’s Silent Revolution*. [Cornell University Library scan](https://archive.org/download/cu31924031715406/cu31924031715406.pdf#page=71)
 
 ### Still to add
 
-- `ADD_FREEDOM_AHMEDABAD_EVIDENCE`: A 1918 textile strike bulletin or securely dated mill-workers photograph. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_AHMEDABAD`: Add regional testimony and a translated contemporary document for Ahmedabad: mill workers and the wage dispute; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_AHMEDABAD_EVIDENCE` requests a reuse-cleared original Gujarati leaflet, a documented photograph of the 1918 weavers’ meetings, or a mill wage record showing the award. Include the date, source and archive reference. [Archives of Indian Labour collection](https://indianlabourarchives.org/jspui/handle/20.500.14121/1752)
 
-**Reading guidance:** Workers' bulletins and mill records would show the dispute more directly than a generic Gandhi portrait. An ashram image must never be captioned as a textile mill or strike meeting.
+Compare the workers’ 35 per cent demand and owners’ 20 per cent offer with the interim rates in March and the final award in August.
 
-**Sources:** [GandhiServe: chronology of 1918](https://www.gandhiserve.net/about-mahatma-gandhi/chronologies/chronology-1918/)
+[Strike leaflet no. 5](https://dans.nls.ac.in/items/a06a5a6e-9f4d-4e85-8615-3cd7ff216efd) · [Bombay Police Abstract](https://www.gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/VOL-III-PART-I/1918.pdf#page=2) · [Ramachandra Guha on the arbitration](https://cdn.penguin.co.uk/dam-assets/books/9780141044231/9780141044231-sample.pdf#page=78)
 
 <a id="freedom-kheda"></a>
 
@@ -170,22 +187,23 @@ Read the league records alongside the history of the two organisations and the B
 - ID: `freedom-kheda`
 - Dates: 1918 CE
 - Region: Kheda, Gujarat
-- Date note: Calendar date or conventional political span. Use 1918 for the campaign. Preparations began earlier; short textbook summaries sometimes conflate those stages.
+- Date note: Village organisers began petitioning after the 1917 harvest. The satyagraha began on 22 March 1918 and ended in early June.
 
-### Available images
+### Gallery order
 
-- [Gandhi during the Kheda campaign, 1918](https://commons.wikimedia.org/wiki/File:Gandhi_Kheda_1918.jpg) — `/assets/images/independence/researched/gandhi-kheda.jpg`
+1. [Gandhi during the Kheda campaign, 1918](https://commons.wikimedia.org/wiki/File:Gandhi_Kheda_1918.jpg) — `/assets/images/independence/researched/gandhi-kheda.jpg`
   - A portrait associated with the 1918 campaign, reproduced from Judith Brown, Gandhi: Prisoner of Hope (1989), page 116. It identifies a participant; it does not show peasants withholding revenue or establish the terms of a settlement. Reproduced without further cropping.
   - Credit: Unidentified photographer / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Gandhi_Kheda_1918.jpg#Licensing).
+2. The Nadiad pledge to withhold land revenue, adopted 22 March 1918. Printed page 199 of the 1922 edition. [Scan and rights record](https://commons.wikimedia.org/wiki/File:Speeches_And_Writings_MKGandhi.djvu?page=289)
+3. Gandhi and Patel explain the Kheda settlement, issued 6 June 1918. Printed page 218 of the 1922 edition. [Scan and rights record](https://commons.wikimedia.org/wiki/File:Speeches_And_Writings_MKGandhi.djvu?page=308)
 
 ### Still to add
 
-- `ADD_FREEDOM_KHEDA_EVIDENCE`: A 1918 revenue petition or documented campaign photograph. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_KHEDA`: Add regional testimony and a translated contemporary document for Kheda: a campaign for revenue relief; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_KHEDA_EVIDENCE` requests a reuse-cleared signed village petition or a 1918 assessment or suspension register. Include the village, date, archive reference and a transcription or translation. [GandhiServe correspondence catalogue](https://www.gandhiserve.net/about-mahatma-gandhi/correspondence/1918/)
 
-**Reading guidance:** The 1918 Gandhi portrait supplies a human reference point. It does not show the crop assessment, revenue demands or the experiences of participating households. A petition with its village, date and signatories would help explain the campaign from the cultivators' side.
+Compare the collective terms of the March pledge with the instructions for individual hardship relief discussed in the June notice.
 
-**Sources:** [David Hardiman, University of Warwick: peasant agitations in Kheda](https://warwick.ac.uk/fac/arts/history/people/staff_index/dhardiman/peasant_agitations_in_kheda.pdf) · [Gandhi during the Kheda campaign, 1918: image record and provenance](https://commons.wikimedia.org/wiki/File:Gandhi_Kheda_1918.jpg)
+[David Hardiman’s study of peasant agitations in Kheda](https://warwick.ac.uk/fac/arts/history/people/staff_index/dhardiman/peasant_agitations_in_kheda.pdf) · [Gandhi Heritage Portal chronology](https://www.gandhiheritageportal.org/eventcontentdetail/MjQ%3D/Mg%3D%3D) · [Gandhi and Patel’s June notice](https://www.gandhipedia150.in/static/data/highlighted_pdfs_output/Delhi_volume14_book_291.pdf#page=1)
 
 <a id="freedom-chauri-chaura"></a>
 
@@ -194,22 +212,21 @@ Read the league records alongside the history of the two organisations and the B
 - ID: `freedom-chauri-chaura`
 - Dates: 1922 CE
 - Region: Gorakhpur district, Uttar Pradesh
-- Date note: Calendar date or conventional political span. Sources differ on casualty totals; no single total is asserted here. Separate the incident, the suspension decision and subsequent trials.
+- Date note: The clash took place on 4 February 1922. The Congress decision at Bardoli followed on 12 February, and the High Court appeal was decided on 30 April 1923.
 
 ### Available images
 
-- [Chauri Chaura: later memorial](https://commons.wikimedia.org/wiki/File:Chauri_chaura_new_photo.jpg) — `/assets/images/independence/researched/chauri-chaura-memorial.jpg`
-  - A modern memorial photograph, catalogued 15 March 2000. It records remembrance rather than the police-station attack or the subsequent trials in 1922. Reproduced without further cropping.
-  - Credit: Nitishkumarojha / Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+1. Chauri Chaura: later memorial. The catalogue dates this photograph to 15 March 2000. `chauri-chaura-memorial.jpg`. [Source](https://commons.wikimedia.org/wiki/File:Chauri_chaura_new_photo.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+2. Chauri Chaura in the Government of India’s 1922 report. Printed page 100 presents the colonial administration’s account. `chauri-chaura-government-account-1922.jpg`. [University of North Bengal scan](https://ir.nbu.ac.in/bitstreams/adfcc3c6-f2fb-4ec0-827a-5a13e2a80c3c/download#page=113).
+3. High Court order confirming Lal Mohammad’s sentence. The 1923 sheet records one outcome of the wider appeal. `chauri-chaura-lal-mohammad-order-1923.jpg`. [Allahabad High Court archive](https://www.allahabadhighcourt.in/jo.htm).
 
 ### Still to add
 
-- `ADD_FREEDOM_CHAURI_CHAURA_EVIDENCE`: A contemporary case record; a modern memorial photograph must carry its modern date. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_CHAURI_CHAURA`: Add regional testimony and a translated contemporary document for Chauri Chaura: violence and the suspension of a campaign; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_CHAURI_CHAURA_EVIDENCE` can be used for a reuse-cleared local volunteer’s letter, statement or petition linked to the Dumri Khurd gathering or to the trial. Include the author, date, archive reference and a transcription or translation.
 
-**Reading guidance:** The memorial photograph records later public remembrance. Separate the confrontation on 4 February 1922, the subsequent suspension of Non-cooperation and the trials. Different institutional summaries give conflicting casualty figures, so an unsupported exact total is not inserted here.
+**Reading guidance** — Compare the government report’s framing with the order in one defendant’s appeal and the memorial’s later account of remembrance. Read the Bardoli resolutions for the suspension of mass civil disobedience and the work Congress continued. The 19 death sentences upheld on appeal describe a judicial outcome separate from the disputed casualty totals in 1922.
 
-**Sources:** [Gorakhpur district: Chauri Chaura](https://gorakhpur.nic.in/tourist-place/shaheed-smarak-chaurichaura/) · [Chauri Chaura: later memorial: image record and provenance](https://commons.wikimedia.org/wiki/File:Chauri_chaura_new_photo.jpg)
+**Further reading** — [Gorakhpur district history](https://gorakhpur.nic.in/tourist-place/shaheed-smarak-chaurichaura/) · [Bardoli resolutions](https://ir.nbu.ac.in/bitstreams/adfcc3c6-f2fb-4ec0-827a-5a13e2a80c3c/download#page=366) · [Gandhi’s Young India article](https://www.gandhipedia150.in/static/data/highlighted_pdfs_output/Ahmedabad_volume22_book_174.pdf#page=3) · [Hansard on the appeal](https://hansard.parliament.uk/commons/1923-06-04/debates/5c9b8a08-b2b8-42dd-917c-bd2a56ecc3ff/DeathSentences%28Appeals%29) · [Shahid Amin, Event, Metaphor, Memory](https://www.ucpress.edu/book/9780520087804/event-metaphor-memory).
 
 <a id="freedom-swaraj-party"></a>
 
@@ -218,18 +235,21 @@ Read the league records alongside the history of the two organisations and the B
 - ID: `freedom-swaraj-party`
 - Dates: 1923 CE
 - Region: Indian legislative councils
-- Date note: Calendar date or conventional political span. Participation in restricted colonial councils was not universal democracy. The strategy coexisted with work outside the legislatures.
+- Date note: The timeline anchors the party’s formation and first elections in 1923. The accompanying records follow council work into 1924 and 1925.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
 
-### Still to add
+1. Chittaranjan Das, Swaraj Party co-founder. Bain News Service portrait with an uncertain sitting date. `swaraj-party-chittaranjan-das.jpg`. [Catalogue and rights record](https://commons.wikimedia.org/wiki/File:C.R._Das_LCCN2014717463.jpg).
+2. Swarajists in the 1923 council elections. Printed page 267 of the 1924 Government of India report compares outcomes across legislatures. `swaraj-party-election-results-1923.jpg`. [LBSNAA scan](https://gsl.lbsnaa.gov.in/opac-tmpl/bootstrap/Books/118367.pdf#page=332).
+3. Swarajists and the 1924 budget votes. Printed page 280 of the same report records refusals of supply and rejected spending demands. `swaraj-party-budget-votes-1924.jpg`. [LBSNAA scan](https://gsl.lbsnaa.gov.in/opac-tmpl/bootstrap/Books/118367.pdf#page=345).
 
-- `ADD_FREEDOM_SWARAJ_PARTY_EVIDENCE`: A 1923 election leaflet or council record identifying the Swarajists. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_SWARAJ_PARTY`: Add regional testimony and a translated contemporary document for Swarajists: contesting colonial councils; distinguish contemporary evidence from later remembrance.
+### Optional evidence to add
 
-**Reading guidance:** A 1923 election notice or legislative intervention would make the council strategy visible. The correct source must distinguish restricted colonial representation from universal suffrage. A posed portrait of Das or Motilal Nehru would identify a leader, not demonstrate how the party voted.
+- `ADD_FREEDOM_SWARAJ_PARTY_EVIDENCE` can be used for a reuse-cleared original campaign leaflet, candidate appeal or polling notice from the 1923 elections. Record the constituency, language, date and archive reference, and supply a transcription or translation. The Prime Ministers’ Museum and Library lists Swaraj Party papers under AICC Part I, File 38 (1923) as a lead. [Archive finding aid](https://pmml.nic.in/downloadInstitutional/249#page=9).
 
-**Sources:** [Publications Division: Swaraj Party](https://www.publicationsdivision.nic.in/catalog/view/theme/default/images/new_ngm_final/timeline/pages/page11.html)
+**Reading guidance** — The election results show the party’s reach under a restricted franchise. The budget page records its tactics in the Assembly. Read Nehru’s speech alongside the official report for his own explanation of those tactics.
+
+**Further reading** — [Publications Division overview](https://www.publicationsdivision.nic.in/catalog/view/theme/default/images/new_ngm_final/timeline/pages/page11.html) · [Election manifesto quoted in Hansard](https://api.parliament.uk/historic-hansard/lords/1924/feb/26/india) · [Legislative Assembly debate, 14 March 1925](https://eparlib.sansad.in/bitstream/123456789/761470/1/clad_02_02_14-03-1925.pdf#page=4) · [Bengal Pact](https://en.banglapedia.org/index.php?title=Bengal_Pact%2C_1923).
 
 <a id="freedom-vaikom"></a>
 
