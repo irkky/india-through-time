@@ -1313,6 +1313,8 @@ const vedaranyam: IndependenceRecord = {
     "Sources differ on the precise late-April sequence. The 30 April breach follows the Tamil Nadu textbook and South Indian History Congress account. Modern salt pans provide geographical context for the region.",
   scope: "April 1930 dates the march and the challenge to the salt law at Vedaranyam.",
   sources: ["vedaranyam", "vedaranyam-tamil", "vedaranyam-history", "vedaranyam-press"],
+  locator:
+    "Tamil Nadu history textbook, p. 127. South Indian History Congress, Vedaranyam Salt Satyagraha, PDF p. 5. Venkatraman, pp. 43–47.",
   related: ["colonial-salt-1930"],
   image:
     "A reuse-cleared Vedaranyam salt-law prosecution record or a dated Tamil-language circular from the march. Include its archive reference, date, locality and a checked transcription or translation.",
@@ -1342,6 +1344,8 @@ const chittagong: IndependenceRecord = {
     "The gallery material covers individuals and later surveillance. The 18 April raid, the fighting at Jalalabad and the 1932 events belong to separate moments.",
   scope: "18 April 1930 anchors the event in Chittagong, now Chattogram, Bangladesh. Later events provide context.",
   sources: ["chittagong", "chittagong-martyrs", "chittagong-context", "chittagong-kalpana", "chittagong-pritilata"],
+  locator:
+    "Dictionary of Martyrs, vol. 4, p. 414. IGNOU, Unit 24, PDF p. 8. Banglapedia entries on Kalpana Datta and Pritilata Waddedar.",
   related: ["colonial-salt-1930", "freedom-bhagat-singh"],
   image:
     "A reuse-cleared contemporary April 1930 newspaper report or an archive-catalogued photograph of the Chittagong group, with a date and identification of the people or place shown.",
@@ -1371,6 +1375,8 @@ const bhagatSingh: IndependenceRecord = {
     "The 1929 portrait shows Bhagat Singh alone. The newspaper reports the executions from the press’s perspective. The Hussainiwala statues record later commemoration.",
   scope: "23 March 1931 dates the executions. Earlier proceedings and later commemoration provide context.",
   sources: ["bhagat-singh", "bhagat-singh-case", "bhagat-singh-tribune", "bhagat-singh-writings", "bhagat-singh-memorial"],
+  locator:
+    "PMML finding aid, Lahore Conspiracy Case collection. The Tribune, 25 March 1931, p. 1. Bhagat Singh, To Young Political Workers, 2 February 1931.",
   related: ["freedom-chittagong", "freedom-karachi"],
   image:
     "A reuse-cleared original Lahore Conspiracy Case judgment page or prison letter, and separately catalogued primary material for Rajguru and Sukhdev. The PMML finding aid lists Sukhdev’s annotated copies of the proceedings.",
