@@ -18,6 +18,20 @@ Section 169 update, 10 December 2026. Two archival scans join the Chauri Chaura 
 
 Section 170 update, 10 December 2026. Three archival images bring the chapter to **38 distinct local images** across **20 illustrated galleries**.
 
+Section 171 update, 10 December 2026. Three archival images join the Vaikom gallery, bringing the chapter to **41 distinct local images** across **20 illustrated galleries**.
+
+Section 172 update, 10 December 2026. Three images establish the Kakori gallery, bringing the chapter to **44 distinct local images** across **21 illustrated galleries**.
+
+Section 173 update, 10 December 2026. Four images join the Mahad gallery, bringing the chapter to **48 distinct local images** across **21 illustrated galleries**.
+
+Section 174 update, 10 December 2026. Four archival scans join the Bardoli gallery, bringing the chapter to **52 distinct local images** across **21 illustrated galleries**.
+
+Section 175 update, 10 December 2026. Two archival images establish the Nehru Report gallery, bringing the chapter to **54 distinct local images** across **22 illustrated galleries**.
+
+Section 176 update, 10 December 2026. Two archival images establish the Purna Swaraj gallery, bringing the chapter to **56 distinct local images** across **23 illustrated galleries**.
+
+Sections 178–180 update, 10 December 2026. Six images join the three existing galleries, bringing the chapter to **62 distinct local images** across **23 illustrated galleries**.
+
 See the [authoring guide](independence-movement-content.md), [new media manifest](independence-researched-media-manifest.json) and [original photo manifest](independence-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
 
 ## How to complete a tag
@@ -36,15 +50,15 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Kheda: a campaign for revenue relief](#freedom-kheda)                                   | 1918      |      3 | Published |
 | [Chauri Chaura: violence and the suspension of a campaign](#freedom-chauri-chaura)       | 1922      |      3 | Published |
 | [Swarajists: contesting colonial councils](#freedom-swaraj-party)                        | 1923      |      3 | Published |
-| [Vaikom: freedom of movement and caste exclusion](#freedom-vaikom)                       | 1924–1925 |      2 | —         |
-| [Kakori: revolutionary action and prosecution](#freedom-kakori)                          | 1925      |      0 | —         |
-| [Mahad: equal access to public water](#freedom-mahad)                                    | 1927      |      1 | —         |
-| [Bardoli: organised refusal of increased revenue](#freedom-bardoli)                      | 1928      |      1 | —         |
-| [Nehru Report: drafting a constitutional alternative](#freedom-nehru-report)             | 1928      |      0 | —         |
-| [Purna Swaraj: the demand for complete independence](#freedom-purna-swaraj)              | 1929–1930 |      0 | —         |
-| [Vedaranyam: salt resistance on the Tamil coast](#freedom-vedaranyam)                    | 1930      |      2 | —         |
-| [Chittagong: an armed challenge to colonial authority](#freedom-chittagong)              | 1930      |      1 | —         |
-| [Bhagat Singh, Rajguru and Sukhdev: execution and remembrance](#freedom-bhagat-singh)    | 1931      |      1 | —         |
+| [Vaikom: freedom of movement and caste exclusion](#freedom-vaikom)                       | 1924–1925 |      5 | Published |
+| [Kakori: revolutionary action and prosecution](#freedom-kakori)                          | 1925      |      3 | Published |
+| [Mahad: equal access to public water](#freedom-mahad)                                    | 1927      |      5 | Published |
+| [Bardoli: organised refusal of increased revenue](#freedom-bardoli)                      | 1928      |      5 | Published |
+| [Nehru Report: drafting a constitutional alternative](#freedom-nehru-report)             | 1928      |      2 | Published |
+| [Purna Swaraj: the demand for complete independence](#freedom-purna-swaraj)              | 1929–1930 |      2 | Published |
+| [Vedaranyam: salt resistance on the Tamil coast](#freedom-vedaranyam)                    | 1930      |      4 | Published |
+| [Chittagong: an armed challenge to colonial authority](#freedom-chittagong)              | 1930      |      3 | Published |
+| [Bhagat Singh, Rajguru and Sukhdev: execution and remembrance](#freedom-bhagat-singh)    | 1931      |      3 | Published |
 | [Karachi Resolution: political freedom and social rights](#freedom-karachi)              | 1931      |      1 | Publisher |
 | [Khudai Khidmatgars: a closer Congress association](#freedom-khudai-khidmatgar)          | 1931      |      1 | —         |
 | [Round Table negotiations: India's future debated](#freedom-round-table)                 | 1931      |      1 | Publisher |
@@ -258,25 +272,23 @@ Compare the collective terms of the March pledge with the instructions for indiv
 - ID: `freedom-vaikom`
 - Dates: 1924–1925 CE
 - Region: Vaikom, Travancore
-- Date note: Calendar date or conventional political span. Road access and entry into the temple were different demands and outcomes. Do not describe the settlement as the end of caste exclusion.
+- Date note: The organised protest ran from 30 March 1924 to 23 November 1925. The Temple Entry Proclamation came later, on 12 November 1936.
 
 ### Available images
 
-- [Leaders associated with Vaikom Satyagraha, 1924](https://commons.wikimedia.org/wiki/File:Leaders_of_Vaikom_Satyagraha.jpg) — `/assets/images/independence/researched/vaikom-leaders.jpg`
-  - The catalogue identifies this group with the 1924 campaign. The portrait is not a photograph of a temple opening or proof that all caste restrictions ended. Individual identifications should be checked against an archival key. Reproduced without further cropping.
-  - Credit: Unidentified photographer / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Leaders_of_Vaikom_Satyagraha.jpg#Licensing).
-- [Gandhi in Cochin during the Vaikom campaign, 1925](<https://commons.wikimedia.org/wiki/File:Gandhi_in_Cochin_(during_Vaikom_Satyagraha).jpg>) — `/assets/images/independence/researched/gandhi-cochin.jpg`
-  - The catalogue dates this view to 1925. It gives later context within the 1924-25 campaign, not a photograph of its opening day. Road access and entry into the temple were different demands and outcomes. Reproduced without further cropping.
-  - Credit: Unidentified photographer / Wikimedia Commons. [Public domain](<https://commons.wikimedia.org/wiki/File:Gandhi_in_Cochin_(during_Vaikom_Satyagraha).jpg#Licensing>).
+1. Leaders associated with Vaikom Satyagraha, 1924. The catalogue associates the group portrait with the campaign. `vaikom-leaders.jpg`. [Catalogue and rights](https://commons.wikimedia.org/wiki/File:Leaders_of_Vaikom_Satyagraha.jpg).
+2. Vaikom in the Kottayam division, 1924. A Malayalam textbook map shows Vaikom beside the backwaters. `vaikom-kottayam-division-map-1924.jpg`. [Catalogue and rights](<https://commons.wikimedia.org/wiki/File:Kottayam_division_c._1920s_(Longmans).jpg>).
+3. Young India reports on Vaikom, 24 April 1924. The issue opens with Gandhi’s report, including a letter from Kesava Menon in jail. `vaikom-young-india-1924.jpg`. [Facsimile and rights](https://commons.wikimedia.org/wiki/File:Gandhi_-_Young_India,_v._6,_1924.pdf?page=143).
+4. Akali Sikh volunteers at the Vaikom campaign camp. The catalogue dates the photograph to 1924. `vaikom-akali-volunteers-1924.jpg`. [Catalogue and rights](https://commons.wikimedia.org/wiki/File:Vaikom_satyagraha-akali7.jpg).
+5. Gandhi in Cochin during the Vaikom campaign, 1925. The photograph records a later visit in a different location. `gandhi-cochin.jpg`. [Catalogue and rights](<https://commons.wikimedia.org/wiki/File:Gandhi_in_Cochin_(during_Vaikom_Satyagraha).jpg>).
 
-### Still to add
+### Optional evidence to add
 
-- `ADD_FREEDOM_VAIKOM_EVIDENCE`: Add a dated road-access order or campaign petition, with Malayalam transcription and checked translation. The photographs already supply group and 1925 visit context.
-- `RESEARCH_PLACEHOLDER_FREEDOM_VAIKOM`: Add regional testimony and a translated contemporary document for Vaikom: freedom of movement and caste exclusion; distinguish contemporary evidence from later remembrance.
+- Use `ADD_FREEDOM_VAIKOM_EVIDENCE` for a reuse-cleared 1925 Travancore road-opening order or the Satyagraha Ashram’s 23 November 1925 statement ending the protest. Include the archive reference, date, Malayalam transcription if applicable and checked translation. [Kerala government history of the settlement](https://prd.kerala.gov.in/sites/default/files/inline-files/VAIKKOM%20SATYAGRAHAM%20ENGLISH____________New.pdf#page=28).
 
-**Reading guidance:** Compare the 1924 group portrait with the 1925 Cochin photograph. Together they show different moments during the campaign, not a single opening-day scene. The dispute concerned access to roads around the temple; road access must not be confused with unrestricted temple entry.
+**Reading guidance** — Use the map to locate the campaign and the photographs to identify different kinds of participation. Read the journal page for contemporary arguments over tactics, then compare the 1925 road settlement and the separate 1936 temple-entry measure.
 
-**Sources:** [Vaikom Municipality: history](https://vaikommunicipality.lsgkerala.gov.in/en/history) · [Leaders associated with Vaikom Satyagraha, 1924: image record and provenance](https://commons.wikimedia.org/wiki/File:Leaders_of_Vaikom_Satyagraha.jpg) · [Gandhi in Cochin during the Vaikom campaign, 1925: image record and provenance](<https://commons.wikimedia.org/wiki/File:Gandhi_in_Cochin_(during_Vaikom_Satyagraha).jpg>)
+**Further reading** — [Vaikom Municipality history](https://vaikommunicipality.lsgkerala.gov.in/en/history) · [Mary Elizabeth King’s archival study](https://academic.oup.com/book/5656) · [Periyar and the Vaikom Satyagraha](https://www.cambridge.org/core/books/abs/cambridge-companion-to-periyar/periyar-and-the-vaikom-satyagraha/F80945D5236763E61A9047A9A842143D) · [1936 Temple Entry Proclamation](https://490kdbtemples.org/wp-content/uploads/2016/11/the-travancore-temple-entry-proclamation-12-11-1936.pdf#page=1).
 
 <a id="freedom-kakori"></a>
 
@@ -285,18 +297,21 @@ Compare the collective terms of the March pledge with the instructions for indiv
 - ID: `freedom-kakori`
 - Dates: 1925 CE
 - Region: Near Lucknow
-- Date note: Calendar date or conventional political span. A newspaper report reveals contemporary framing; court records and participants' writings are needed to reconstruct individual roles.
+- Date note: The train robbery took place on 9 August 1925. The principal judgment was delivered on 6 April 1927, with supplementary proceedings and executions later in 1927.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
 
-### Still to add
+1. **The Statesman reports the Kakori train robbery.** The archival page dated 11 August 1925 carries the early report in the right-hand column. `kakori-statesman-1925.jpg`. [Partition Museum catalogue](https://artsandculture.google.com/asset/newspaper-report-from-the-statesman-on-the-kakori-conspiracy-courtesy-nehru-memorial-museum-and-library/CgFh_mu4eTWzNA).
+2. **The Indian Quarterly Register reports the Kakori verdict.** Printed page 95 of the January–June 1927 volume records the principal judgment. `kakori-register-verdict-1927.jpg`. [Central Secretariat Library scan](https://archive.org/details/dli.csl.6274/page/n106/mode/1up).
+3. **Greater Noida tribute to the four Kakori defendants.** The catalogue associates the portrait display with a 2011 commemoration. `kakori-greater-noida-tribute-2011.jpg`. [Catalogue and reuse terms](https://commons.wikimedia.org/wiki/File:Kakori_Shaheed.jpg#Licensing).
 
-- `ADD_FREEDOM_KAKORI_EVIDENCE`: The 1925 newspaper report or a trial document, with archive accession. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_KAKORI`: Add regional testimony and a translated contemporary document for Kakori: revolutionary action and prosecution; distinguish contemporary evidence from later remembrance.
+### Optional evidence to add
 
-**Reading guidance:** Prioritise the identified Statesman report and trial documents. A present-day train, film still or unrelated railway robbery illustration would misrepresent the 1925 action. Newspaper language is evidence of reporting and framing, not automatically an impartial account of every participant.
+- `ADD_FREEDOM_KAKORI_EVIDENCE` can be used for a reuse-cleared original Sessions judgment, supplementary verdict or Oudh Chief Court appeal. The British Library file IOR/L/PJ/6/1910, File 2226, is an archival lead for proceedings, judgments and press extracts. [Archival bibliography](https://fmw.iza.uni-goettingen.de/de/document/download/e07f12ef82ace9cdd3583f2732fab72b.pdf/Bibliography%20Prisons%20in%20Colonial%20India_Michaela%20Dimmers.pdf#page=52).
 
-**Sources:** [Nehru Memorial Museum and Library: Statesman report](https://artsandculture.google.com/asset/newspaper-report-from-the-statesman-on-the-kakori-conspiracy-courtesy-nehru-memorial-museum-and-library/CgFh_mu4eTWzNA)
+**Reading guidance** — Compare early reporting on the robbery and Ahmad Ali’s death with the Register’s account of the wider case. The tribute shows how four defendants came to be remembered together, and Bismil’s memoir gives one participant’s perspective.
+
+**Further reading** — [Allahabad High Court’s history of the court in Avadh](https://www.allahabadhighcourt.in/event/HistoryOfTheCourtInAvadhFrom1856HKGhose.html) · [Dictionary of Martyrs: supplementary case](https://culture.gov.in/files/inline-documents/Martyrs_Vol_2_Part_I_06_03_2019_3.pdf#page=52) · [Bismil’s prison autobiography](https://www.penguin.co.in/book/a-glimpse-of-my-life/).
 
 <a id="freedom-mahad"></a>
 
@@ -305,22 +320,23 @@ Compare the collective terms of the March pledge with the instructions for indiv
 - ID: `freedom-mahad`
 - Dates: 1927 CE
 - Region: Mahad, Maharashtra
-- Date note: Calendar date or conventional political span. Dalit political demands cannot be treated as automatically identical to Congress priorities. Later dioramas are commemorations, not eyewitness images.
+- Date note: The water action was on 20 March 1927. The second conference took place in December 1927 and the Bombay High Court dismissed the appeal on 17 March 1937.
 
 ### Available images
 
-- [Mahad water-rights movement: later sculpture](https://commons.wikimedia.org/wiki/File:Bronze_sculpture_depicting_Mahad_water_moment_by_B_R_Ambedkar.png) — `/assets/images/independence/researched/mahad-memorial.png`
-  - A bronze commemorative representation photographed in December 2013. It interprets the 1927 water-rights struggle; it is not an eyewitness image of Ambedkar drinking from the tank. The source description contains broader claims that are not adopted here. Reproduced without further cropping.
-  - Credit: JAIBHIM5 / Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+1. **Mahad water-rights movement: later sculpture.** A bronze commemorative relief photographed in December 2013. `mahad-memorial.png`. [Catalogue and rights](https://commons.wikimedia.org/wiki/File:Bronze_sculpture_depicting_Mahad_water_moment_by_B_R_Ambedkar.png).
+2. **Mahad Satyagraha reception committee.** A family-archive photograph catalogued 20 March 1927. Its caption identifies Ambedkar, R. B. More and other organisers. `mahad-reception-committee-1927.jpg`. [Catalogue and rights](https://commons.wikimedia.org/wiki/File:Reception_Committee_for_Mahad_Satyagraha.jpg).
+3. **Marathi notice for the December 1927 Mahad campaign.** The flyer requests a five-rupee contribution towards travel and asks participants to wear Sabha badges. `mahad-satyagraha-flyer-1927.png`. [Scan and rights](https://commons.wikimedia.org/wiki/File:Flyer_published_before_Mahad_Satyagraha_in_1927.png).
+4. **Bombay High Court judgment on Chavdar Tank, 1937.** Printed page 1298 records the court’s reasoning on the claimed custom. `mahad-bombay-high-court-1937.jpg`. [Supreme Court of India scan](https://api.sci.gov.in/AMB/pdf/BLR%201937.pdf#page=4).
+5. **Chavdar Tank at Mahad, photographed in 2017.** A dated photograph of the water and its built surroundings. `mahad-chavdar-tank-2017.jpg`. [Catalogue and rights](https://commons.wikimedia.org/wiki/File:%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%A1%E0%A4%9A%E0%A5%87_%E0%A4%9A%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%B0_%E0%A4%A4%E0%A4%B3%E0%A5%87.jpg).
 
-### Still to add
+### Optional evidence to add
 
-- `ADD_FREEDOM_MAHAD_EVIDENCE`: A 1927 Mahad document or dated Chavdar tank photograph; label later dioramas as commemorations. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_MAHAD`: Add regional testimony and a translated contemporary document for Mahad: equal access to public water; distinguish contemporary evidence from later remembrance.
+- Use `ADD_FREEDOM_MAHAD_EVIDENCE` for a reuse-cleared facsimile of the 1924 municipal resolution, its 4 August 1927 revocation or the December 1927 interim injunction. Include an archive reference, date and checked transcription or translation. [Supreme Court chronology](https://www.sci.gov.in/centenary-of-dr-b-r-ambedkars-enrolment-as-an-advocate/).
 
-**Reading guidance:** The bronze relief is a later representation of the water-rights struggle. It cannot be dated to 1927 merely because it depicts that event. The museum record describes 20 March in its narrative but has a conflicting date field; the distinction should remain visible when working with catalogue data.
+**Reading guidance** — Compare the March committee portrait and the December flyer to see how the two gatherings were organised. The judgment addresses an exclusive-use claim about the tank. Use the independently dated campaign sources to interpret the museum catalogue’s conflicting date field.
 
-**Sources:** [Museums of India: Chavdar Tale Satyagraha](https://museumsofindia.gov.in/repository/record/avm_pun-diorama-01-674) · [Mahad water-rights movement: later sculpture: image record and provenance](https://commons.wikimedia.org/wiki/File:Bronze_sculpture_depicting_Mahad_water_moment_by_B_R_Ambedkar.png)
+**Further reading** — [Museums of India](https://museumsofindia.gov.in/repository/record/avm_pun-diorama-01-674) · [The Bombay Chronicle report](https://www.mea.gov.in/Images/attach/amb/Volume_17_01.pdf#page=49) · [Anand Teltumbde’s study and R. B. More’s account](https://www.routledge.com/MAHAD-The-Making-of-the-First-Dalit-Revolt/Teltumbde/p/book/9781032364926) · [Anupama Rao on the campaign flyers](https://content.ucpress.edu/chapters/11115.ch01.pdf#page=40).
 
 <a id="freedom-bardoli"></a>
 
@@ -329,22 +345,25 @@ Compare the collective terms of the March pledge with the instructions for indiv
 - ID: `freedom-bardoli`
 - Dates: 1928 CE
 - Region: Bardoli, Gujarat
-- Date note: Calendar date or conventional political span. Official debates present the government's assessment policy; compare them with farmers' accounts and local evidence.
+- Date note: The refusal began with the conference resolution of 12 February 1928. Settlement correspondence followed in August and the Broomfield–Maxwell report was published in 1929.
 
 ### Available images
 
-- [Gandhi and Patel associated with Bardoli, 1928](https://commons.wikimedia.org/wiki/File:Gandhi_and_Sadar_Patel_Bardoli_Satyagraha.jpg) — `/assets/images/independence/researched/bardoli-leaders.jpg`
-  - The catalogue associates this photograph with the 1928 Bardoli Satyagraha. It offers leadership context, not a record of every village, revenue assessment or negotiation. Reproduced without further cropping.
-  - Credit: Unidentified photographer / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Gandhi_and_Sadar_Patel_Bardoli_Satyagraha.jpg#Licensing).
+1. **Gandhi and Patel associated with Bardoli, 1928.** The existing leadership photograph. `bardoli-leaders.jpg`. [Catalogue and rights](https://commons.wikimedia.org/wiki/File:Gandhi_and_Sadar_Patel_Bardoli_Satyagraha.jpg#Licensing).
+2. **Bardoli conference resolution, 12 February 1928.** Printed page 36 gives the conditions for resuming payment. `bardoli-february-resolution-1928.jpg`. [Archive scan](https://commons.wikimedia.org/wiki/File:The_Story_of_Bardoli,_by_Mahadev_Desai,_Navajivan_Trust,_1929.pdf?page=50).
+3. **Desai’s account of women in the Bardoli campaign.** Printed page 138 describes participation in meetings and discussion of village conditions. `bardoli-women-campaign-account.jpg`. [Archive scan](https://commons.wikimedia.org/wiki/File:The_Story_of_Bardoli,_by_Mahadev_Desai,_Navajivan_Trust,_1929.pdf?page=156).
+4. **August 1928 settlement correspondence and inquiry announcement.** Printed page 230 reproduces the legislators’ 6 August letter and the opening terms of the inquiry. `bardoli-settlement-correspondence-1928.jpg`. [Archive scan](https://commons.wikimedia.org/wiki/File:The_Story_of_Bardoli,_by_Mahadev_Desai,_Navajivan_Trust,_1929.pdf?page=248).
+5. **What the 1929 inquiry meant for Bardoli and Chorasi.** Printed page 219 compares the additional assessments for the two talukas combined. `bardoli-inquiry-outcome-1929.jpg`. [Archive scan](https://commons.wikimedia.org/wiki/File:The_Story_of_Bardoli,_by_Mahadev_Desai,_Navajivan_Trust,_1929.pdf?page=237).
 
-### Still to add
+The four pages come from the December 1957 reprint of Mahadev Desai’s 1929 book. The reproduced resolution and settlement documents date to 1928.
 
-- `ADD_FREEDOM_BARDOLI_EVIDENCE`: A 1928 revenue assessment notice or village campaign document. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_BARDOLI`: Add regional testimony and a translated contemporary document for Bardoli: organised refusal of increased revenue; distinguish contemporary evidence from later remembrance.
+### Optional evidence to add
 
-**Reading guidance:** The photograph supplies leadership context; the parliamentary answer shows how the colonial government defended its revenue policy. Compare their different purposes. Revenue notices and village testimony would add cultivators' perspectives that neither a leadership image nor an official answer supplies.
+- Use `ADD_FREEDOM_BARDOLI_EVIDENCE` for a reuse-cleared individual assessment or forfeiture notice from a named village or a dated issue of the Satyagraha Patrika. Include the archive reference, date, village or issue number and a checked transcription or translation. [British Library file on the dispute and inquiry](https://searcharchives.bl.uk/catalog/040-000117056).
 
-**Sources:** [Hansard: No-Tax Campaign, Bardoli Taluki](https://api.parliament.uk/historic-hansard/commons/1928/jul/09/no-tax-campaign-bardoli-taluki) · [Gandhi and Patel associated with Bardoli, 1928: image record and provenance](https://commons.wikimedia.org/wiki/File:Gandhi_and_Sadar_Patel_Bardoli_Satyagraha.jpg)
+**Reading guidance** — Follow the resolution, the campaign account and the terms of inquiry in order. Compare the colonial defence in the July Hansard debate with the August correspondence. The roughly 6 percent recommendation is for Bardoli. The rupee totals on Desai’s final gallery page cover Bardoli and Chorasi together.
+
+**Further reading** — [Hansard: No-Tax Campaign, Bardoli Taluki](https://api.parliament.uk/historic-hansard/commons/1928/jul/09/no-tax-campaign-bardoli-taluki) · [Shankardass on the Bardoli reassessment](https://eprints.soas.ac.uk/33867/1/11010657.pdf#page=89) · [Broomfield–Maxwell report catalogue](https://searcharchives.bl.uk/catalog/040-000150668) · [Swarthmore campaign record](https://nvdatabase.swarthmore.edu/content/bardoli-peasants-campaign-against-government-bombay-1928).
 
 <a id="freedom-nehru-report"></a>
 
@@ -353,18 +372,20 @@ Compare the collective terms of the March pledge with the instructions for indiv
 - ID: `freedom-nehru-report`
 - Dates: 1928 CE
 - Region: All-Parties Conference
-- Date note: Calendar date or conventional political span. This was a proposal, not an enacted constitution, and it did not command universal political agreement.
+- Date note: The committee was appointed on 19 May. Motilal Nehru’s covering letter is dated 10 August. The December All-Parties Convention and the Congress session in Calcutta were separate proceedings.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. **Motilal Nehru submits the report, 10 August 1928.** Printed letter to M. A. Ansari, scan page 4, Central Secretariat Library accession AS-001020. The individually authored 1928 letter is in the public domain. `nehru-report-transmittal-letter-1928.jpg`. [Archive scan](https://archive.org/download/dli.csl.6152/6152.pdf#page=4) · [Copyright term](https://copyright.gov.in/Copyright_Act_1957/chapter_v.html).
+2. **Motilal Nehru and Subhas Chandra Bose at the Calcutta Congress.** Photograph dated 29 December 1928 in the Commons catalogue, which marks it public domain. `nehru-report-calcutta-congress-1928.jpg`. [Photograph record and rights](https://commons.wikimedia.org/wiki/File:Subhas_C._Bose_001.jpg#Summary).
 
 ### Still to add
 
-- `ADD_FREEDOM_NEHRU_REPORT_EVIDENCE`: The title page and a rights provision from the 1928 Nehru Report. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_NEHRU_REPORT`: Add regional testimony and a translated contemporary document for Nehru Report: drafting a constitutional alternative; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_NEHRU_REPORT_EVIDENCE`: A reuse-cleared page from the jointly drafted report covering rights or representation, or from the December convention proceedings showing the proposed amendments. The Motilal Nehru papers finding aid lists the convention proceedings. Record the archive reference, date, page and reuse terms. [PMML finding aid](https://pmml.nic.in/downloadIndividual/344#page=83).
 
-**Reading guidance:** Use the 1928 report itself to distinguish dominion status, rights and the proposed constitutional structure. A modern educational video can orient readers, but it is not a facsimile. The requested title page and provision should identify the edition and page number.
+**Reading guidance** — Read printed page 102 for rights, page 104 for voting and the two chambers, and page 123 for the proposed rules on electorates and reserved seats. The digitized report is linked for reading. The available reuse information establishes the basis for reproducing Motilal Nehru’s individually authored letter; the jointly drafted pages need separate clearance. [Central Secretariat Library facsimile](https://archive.org/details/dli.csl.6152).
 
-**Sources:** [CLPR Constitution of India: Nehru Report](https://www.constitutionofindia.net/historical-constitution/nehru-report-motilal-nehru1928/)
+**Sources** — [CLPR Constitution of India: Nehru Report](https://www.constitutionofindia.net/historical-constitution/nehru-report-motilal-nehru1928/) · [January circular to political organisations](https://nehruarchive.in/documents/circular-to-political-organisations-18-january-1928-kzdd2) · [Jawaharlal Nehru’s December amendment and speech](https://nehruarchive.in/documents/on-independence-27-december-1928-wd1vg) · [IGNOU on the constitutional negotiations](https://egyankosh.ac.in/bitstream/123456789/62823/3/Block-6.pdf#page=8).
 
 <a id="freedom-purna-swaraj"></a>
 
@@ -373,18 +394,20 @@ Compare the collective terms of the March pledge with the instructions for indiv
 - ID: `freedom-purna-swaraj`
 - Dates: 1929–1930 CE
 - Region: Lahore and across India
-- Date note: Calendar date or conventional political span. The political declaration did not make India legally independent in 1930. It belongs before, and helps explain, the Salt campaign.
+- Date note: Congress adopted complete independence as its goal at Lahore in December 1929. The pledge was issued on 17 January and was read publicly on 26 January 1930. The Salt Satyagraha followed in March.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. **Jawaharlal and Motilal Nehru, 1929.** Posed portrait of the Lahore Congress president-elect and his predecessor. Commons records the portrait as public domain in India. `purna-swaraj-nehru-portrait-1929.jpg`. [Photograph record and rights](https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_and_Motilal_Nehru_in_1929.jpg#Licensing).
+2. **Gandhi’s Independence Day instructions, 16 January 1930.** Original article on printed page 20 of *Young India*, scan page 28 of the 1981 facsimile. Commons records public-domain status for the 1930 work. `purna-swaraj-young-india-january-1930.jpg`. [Scanned page](https://commons.wikimedia.org/wiki/File:Gandhi_-_Young_India,_v._12,_1930.pdf?page=28) · [Rights](https://commons.wikimedia.org/wiki/File:Gandhi_-_Young_India,_v._12,_1930.pdf#Licensing).
 
 ### Still to add
 
-- `ADD_FREEDOM_PURNA_SWARAJ_EVIDENCE`: A January 1930 independence pledge leaflet or verified Lahore-session photograph. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_PURNA_SWARAJ`: Add regional testimony and a translated contemporary document for Purna Swaraj: the demand for complete independence; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_PURNA_SWARAJ_EVIDENCE`: A reuse-cleared local-language pledge leaflet distributed for 26 January 1930, or a documented photograph of a public reading that day. Record locality, language, issuing body or photographer, archive reference and reuse terms. The PMML exhibition provides leads for the pledge and observances. [Towards Purna Swaraj exhibition](https://nehruportal.nic.in/photo-gallery/exhibition-towards-purna-swaraj-lahore-congress-1929).
 
-**Reading guidance:** Keep the Lahore decision in December 1929 separate from the public pledge in January 1930 and independence in August 1947. A generic crowd or flag-raising photograph without a secure occasion is not enough. Add a dated pledge leaflet and identify its language and issuing organisation.
+**Reading guidance** — Compare the Lahore concluding address, Gandhi’s instructions in *Young India* and the pledge issued in January. These trace the adoption of complete independence as a Congress goal and the work of organising public readings. Nehru’s report of the observance gives the organisers’ perspective. Article 394 records 26 January 1950 as the constitutional commencement date. [Lahore concluding address](https://nehruarchive.in/documents/concluding-address-1-january-1930-nxnod) · [Indian Annual Register, p. 23](https://ocrdigitalfile.nvli.in/cslrepository/3902/RB491-ocr.pdf#page=24) · [Article 394, original Constitution](https://www.constitutionofindia.net/wp-content/uploads/2023/03/Original-Manuscript-of-the-Constitution-of-India_New1.pdf#page=187).
 
-**Sources:** [CLPR Constitution of India: Declaration of Purna Swaraj](https://www.constitutionofindia.net/historical-constitution/declaration-of-purna-swaraj-indian-national-congress-1930/)
+**Sources** — [CLPR Constitution of India: Declaration of Purna Swaraj](https://www.constitutionofindia.net/historical-constitution/declaration-of-purna-swaraj-indian-national-congress-1930/) · [The Independence Pledge, 17 January](https://nehruarchive.in/documents/the-independence-pledge-17-january-1930-vy59j) · [Circular to provincial Congress committees](https://nehruarchive.in/documents/circular-to-p-c-cs-17-january-1930-llnvk).
 
 <a id="freedom-vedaranyam"></a>
 
@@ -393,25 +416,26 @@ Compare the collective terms of the March pledge with the instructions for indiv
 - ID: `freedom-vedaranyam`
 - Dates: 1930 CE
 - Region: Tiruchirappalli to Vedaranyam
-- Date note: Calendar date or conventional political span. This was a distinct regional campaign, not a stop on Gandhi's Dandi route. Route maps require separately verified stopping places.
+- Date note: Volunteers left Tiruchirappalli on 13 April and arrived at Vedaranyam on 28 April 1930. The timeline follows the Tamil Nadu textbook and South Indian History Congress account for the 30 April breach. Other accounts give a different late-April sequence.
 
-### Available images
+### Gallery order
 
 - [Vedaranyam salt march, April 1930](https://commons.wikimedia.org/wiki/File:Vedaranyam_salt_march,_April_1930.jpg) — `/assets/images/independence/researched/vedaranyam-march.jpg`
   - The source identifies Rajagopalachari leading this regional salt march in April 1930. It is not Gandhi at Dandi. A route map still needs separately verified stopping places and dates. Reproduced without further cropping.
   - Credit: Unidentified photographer / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Vedaranyam_salt_march,_April_1930.jpg#Licensing).
+- **Rukmini Lakshmipathi in a 1911 group portrait.** The *Andhra Patrika* Ugadi issue pictured her before she joined the salt campaign. `vedaranyam-rukmini-andhra-patrika-1911.jpg`. [Photograph and rights](https://commons.wikimedia.org/wiki/File:Subbamma,_Srirangamma,_Rukminamma_1911.jpg#Licensing).
 - [Vedaranyam: salt satyagraha memorial](https://commons.wikimedia.org/wiki/File:%E0%AE%B5%E0%AF%87%E0%AE%A4%E0%AE%BE%E0%AE%B0%E0%AE%A3%E0%AF%8D%E0%AE%AF_%E0%AE%89%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%9A%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B0_%E0%AE%B8%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%AA%E0%AE%BF.JPG) — `/assets/images/independence/researched/vedaranyam-memorial.jpg`
   - Photographed on 24 March 2007. Compare the later memorial with the campaign photograph; the monument is not a structure documented here as standing during the 1930 march. Reproduced without further cropping.
   - Credit: Arunankapilan / Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+- **Modern salt pans at Point Calimere.** PJeganathan’s 2014 photograph supplies geographical context for the salt-producing coast. `vedaranyam-point-calimere-salt-pans-2014.jpg`. [Photograph and rights](https://commons.wikimedia.org/wiki/File:Point_calimere_salt_pans_JEG7136.jpg#Licensing).
 
 ### Still to add
 
-- `ADD_FREEDOM_VEDARANYAM_EVIDENCE`: A 1930 march photograph or salt-law prosecution record from Vedaranyam. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_VEDARANYAM`: Add regional testimony and a translated contemporary document for Vedaranyam: salt resistance on the Tamil coast; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_VEDARANYAM_EVIDENCE`: A reuse-cleared salt-law prosecution record or dated Tamil circular with locality, archive reference, and a checked transcription or translation.
 
-**Reading guidance:** Move from the April 1930 march photograph to the memorial photographed in 2007. These represent action and later remembrance. Rajagopalachari's Tamil-coast campaign was distinct from Dandi; a map must use its own documented route rather than copy Gandhi's itinerary.
+**Reading guidance** — Compare the march photograph with regional accounts of the people who housed and fed volunteers. The modern images show commemoration and coastal geography.
 
-**Sources:** [Ministry of Culture: Vedaranyam March](https://cmsadmin.amritmahotsav.nic.in/district-reopsitory-detail.htm?8219=) · [Vedaranyam salt march, April 1930: image record and provenance](https://commons.wikimedia.org/wiki/File:Vedaranyam_salt_march,_April_1930.jpg) · [Vedaranyam: salt satyagraha memorial: image record and provenance](https://commons.wikimedia.org/wiki/File:%E0%AE%B5%E0%AF%87%E0%AE%A4%E0%AE%BE%E0%AE%B0%E0%AE%A3%E0%AF%8D%E0%AE%AF_%E0%AE%89%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%9A%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B0_%E0%AE%B8%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%AA%E0%AE%BF.JPG)
+**Sources** — [Ministry of Culture](https://cmsadmin.amritmahotsav.nic.in/district-reopsitory-detail.htm?8219=) · [Tamil Nadu history textbook](https://www.textbookcorp.tn.gov.in/Books/12/Std12-Hist-EM.pdf#page=135) · [South Indian History Congress](https://journal.southindianhistorycongress.org/journals/articles/2016/SIHC_2016_V36_066.pdf#page=5) · [Study of the Tamil press](https://rjhssonline.com/AbstractView.aspx?PID=2021-12-1-8).
 
 <a id="freedom-chittagong"></a>
 
@@ -420,22 +444,23 @@ Compare the collective terms of the March pledge with the instructions for indiv
 - ID: `freedom-chittagong`
 - Dates: 1930 CE
 - Region: Chittagong, then Bengal
-- Date note: Calendar date or conventional political span. Chittagong is now in Bangladesh; its inclusion reflects the historical geography of the Indian freedom struggle.
+- Date note: The raid took place on 18 April 1930 and fighting at Jalalabad Hill followed on 22 April. Chittagong is now Chattogram, Bangladesh. The 1932 and 1933 records concern the later network.
 
-### Available images
+### Gallery order
 
 - [Surya Sen: circulated portrait](https://commons.wikimedia.org/wiki/File:Surya_Sen.jpg) — `/assets/images/independence/researched/surya-sen.jpg`
   - A reproduced portrait catalogued as published in a British police gazette in the 1930s. The underlying exposure date and photographer are unconfirmed. It is not a photograph of the armoury raid on 18 April 1930; the police circulation context matters. Reproduced without further cropping.
   - Credit: Unidentified original photographer; scan by Tanveer Islam / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Surya_Sen.jpg#Licensing).
+- **Pritilata Waddedar’s undated studio portrait.** The photograph introduces a member of the later network. `chittagong-pritilata-portrait.jpg`. [Photograph and rights](https://commons.wikimedia.org/wiki/File:Original_Archived_photo_of_Pritilata_Waddedar.jpg#Summary).
+- **Bengal police notice for Waddedar, July 1932.** A later photograph of a *Bengal Criminal Intelligence Gazette* page. The reproduction is marked CC0. `chittagong-pritilata-cid-notice-1932.jpg`. [Notice and rights](https://commons.wikimedia.org/wiki/File:Pritilata_Notice_Police.jpg#Licensing).
 
 ### Still to add
 
-- `ADD_FREEDOM_CHITTAGONG_EVIDENCE`: An April 1930 report or securely identified revolutionary group photograph. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_CHITTAGONG`: Add regional testimony and a translated contemporary document for Chittagong: an armed challenge to colonial authority; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_CHITTAGONG_EVIDENCE`: A reuse-cleared April 1930 newspaper report or an archive-catalogued group photograph with the exact date, place and identifications.
 
-**Reading guidance:** Surya Sen's circulated portrait is not an image of the armoury raid. The source describes a police-gazette reproduction from the 1930s; the original exposure date is unresolved. Police records and revolutionary accounts should be read with their different purposes in view.
+**Reading guidance** — Compare the portraits and the 1932 notice with biographical accounts. The date and purpose of the notice help distinguish the later police pursuit from the events of April 1930.
 
-**Sources:** [Ministry of Culture: Chittagong armoury raid](https://cmsadmin.amritmahotsav.nic.in/district-reopsitory-detail.htm?2556=) · [Surya Sen: circulated portrait: image record and provenance](https://commons.wikimedia.org/wiki/File:Surya_Sen.jpg)
+**Sources** — [Ministry of Culture: Chittagong armoury raid](https://cmsadmin.amritmahotsav.nic.in/district-reopsitory-detail.htm?2556=) · [Dictionary of Martyrs: Surjya Sen](https://www.culture.gov.in/files/publications_documents/Martyrs_Vol_4_06_03_2019_6.pdf#page=431) · [IGNOU](https://egyankosh.ac.in/bitstream/123456789/20043/3/Unit-24.pdf#page=8) · [Banglapedia: Waddedar](https://en.banglapedia.org/index.php?title=Waddedar,_Pritilata) · [Banglapedia: Datta](https://en.banglapedia.org/index.php?title=Datta,_Kalpana).
 
 <a id="freedom-bhagat-singh"></a>
 
@@ -444,22 +469,23 @@ Compare the collective terms of the March pledge with the instructions for indiv
 - ID: `freedom-bhagat-singh`
 - Dates: 1931 CE
 - Region: Lahore
-- Date note: Calendar date or conventional political span. Distinguish the execution date from earlier actions and trials. Their political writings deserve attention alongside martyrdom narratives.
+- Date note: 23 March 1931 dates the executions at Lahore Central Jail. The *Tribune* front page is dated 25 March. The Hussainiwala photograph documents later remembrance.
 
-### Available images
+### Gallery order
 
 - [Bhagat Singh: portrait, 1929](https://commons.wikimedia.org/wiki/File:Portrait_photograph_of_Bhagat_Singh,_1929.jpg) — `/assets/images/independence/researched/bhagat-singh.jpg`
   - A 1929 portrait reproduced by the Shahid Bhagat Singh Research Committee, Ludhiana. It predates the execution in March 1931 and is not an image taken in the condemned cell. The precise day attributed by later accounts is not asserted here. Reproduced without further cropping.
   - Credit: Unknown photographer / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Portrait_photograph_of_Bhagat_Singh,_1929.jpg#Licensing).
+- **The Tribune reports the executions, 25 March 1931.** The Lahore front page names all three men. The original newspaper page is public domain. The downloaded reproduction is credited to Eshaanbera under CC BY-SA 4.0. `lahore-tribune-executions-march-1931.jpg`. [Photograph and rights](https://commons.wikimedia.org/wiki/File:The_Tribune_news_report_of_Sardar_Bhagat_Singh%27s_execution,1931.jpg#Licensing).
+- **Hussainiwala National Martyrs Memorial.** The statues commemorate Bhagat Singh, Rajguru and Sukhdev together. Kuldeepburjbhalaike photographed them on 6 March 2026 under CC BY-SA 4.0. `hussainiwala-martyrs-memorial-2026.jpg`. [Photograph and rights](https://commons.wikimedia.org/wiki/File:Statues_of_Bhagat_Singh,_Rajguru_and_Sukhdev_at_Hussainiwala_National_Martyrs_Memorial.jpg#Licensing).
 
 ### Still to add
 
-- `ADD_FREEDOM_BHAGAT_SINGH_EVIDENCE`: Add an authenticated prison letter or trial document and separately identified material for Rajguru and Sukhdev. The 1929 portrait of Bhagat Singh must not substitute for all three participants.
-- `RESEARCH_PLACEHOLDER_FREEDOM_BHAGAT_SINGH`: Add regional testimony and a translated contemporary document for Bhagat Singh, Rajguru and Sukhdev: execution and remembrance; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_BHAGAT_SINGH_EVIDENCE`: A reuse-cleared judgment page or prison letter and individually catalogued material for Rajguru and Sukhdev. The PMML finding aid lists Sukhdev’s annotated copies of the proceedings. [Finding aid](https://pmml.nic.in/downloadNmmlManuscripts#page=486).
 
-**Reading guidance:** The portrait predates the 1931 execution. Pair its familiar public image with authenticated writings, prison correspondence and evidence about Rajguru and Sukhdev. The photograph should not make the other two men disappear from an entry that commemorates all three.
+**Reading guidance** — Compare the 1929 portrait, the March 1931 reporting, and the later memorial. Read Bhagat Singh’s address to political workers and use the PMML catalogue to trace the legal record.
 
-**Sources:** [Ministry of Culture: Dictionary of Martyrs, volume I part II](https://culture.gov.in/files/inline-documents/Martyrs_Vol_1_Part_II_06_03_2019.pdf) · [Bhagat Singh: portrait, 1929: image record and provenance](https://commons.wikimedia.org/wiki/File:Portrait_photograph_of_Bhagat_Singh,_1929.jpg)
+**Sources** — [Dictionary of Martyrs](https://culture.gov.in/files/inline-documents/Martyrs_Vol_1_Part_II_06_03_2019.pdf) · [PMML: Lahore Conspiracy Case](https://pmml.nic.in/downloadNmmlManuscripts#page=69) · [The Tribune archive](https://www.tribuneindia.com/news/archive/nation/from-the-tribune-archives-bhagat-singh-rajguru-and-sukhdev-executed-212278/) · [To Young Political Workers](https://www.marxists.org/archive/bhagat-singh/1931/02/02.htm) · [Ferozepur district memorial record](https://ferozepur.nic.in/tourist-place/the-national-martyrs-memorial-hussainiwala-border/).
 
 <a id="freedom-karachi"></a>
 

@@ -810,6 +810,36 @@ const entries = {
     "NCERT",
     "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
   ],
+  saltTaxEditorial: [
+    "Salt Tax, Young India, 27 February 1930",
+    "M. K. Gandhi, printed p. 68, University of Michigan copy",
+    "https://commons.wikimedia.org/wiki/File:Gandhi_-_Young_India,_v._12,_1930.pdf?page=84",
+  ],
+  saltIrwinLetter: [
+    "Letter to Lord Irwin, 2 March 1930",
+    "M. K. Gandhi / Bucknell University, Living Gandhi Archive",
+    "https://leaf.bucknell.edu/group/living-gandhi-archive/letter-lord-irwin-march-2-1930",
+  ],
+  saltMarchChronology: [
+    "Dandi March and India’s Freedom Struggle",
+    "Press Information Bureau, Government of India",
+    "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/mar/doc202131601.pdf",
+  ],
+  saltAfterDandi: [
+    "Post-Dandi March Events",
+    "Gandhi Heritage Portal, Sabarmati Ashram Preservation and Memorial Trust",
+    "https://www.gandhiheritageportal.org/post-dandi-march-events",
+  ],
+  saltDharasanaDispatch: [
+    "Webb Miller’s dispatch from Dharasana, 22 May 1930",
+    "United Press / New York Telegram, reprinted in the U.S. Congressional Record, 17 July 1930",
+    "https://www.govinfo.gov/content/pkg/GPO-CRECB-1930-pt1-v73/pdf/GPO-CRECB-1930-pt1-v73-9.pdf#page=11",
+  ],
+  saltPhotojournalism: [
+    "Salt and the National Imaginary: The Photojournalism of the Dandi Satyagraha",
+    "Elisa deCourcy and Miles Taylor, South Asia: Journal of South Asian Studies / ANU repository",
+    "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/b23fce1a-ab04-477f-8d6b-a071d27b02eb/content",
+  ],
   nonCooperationIgnou: [
     "Non-Cooperation and Khilafat Movements, 1919–1922",
     "Indira Gandhi National Open University, Unit 18",

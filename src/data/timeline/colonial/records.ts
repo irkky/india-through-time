@@ -18,20 +18,6 @@ type Row = [
 ];
 const rows: Row[] = [
   [
-    "colonial-salt-1930",
-    1930,
-    null,
-    "Salt protest: an everyday necessity becomes political",
-    "Gujarat and wider India",
-    "Resistance",
-    "gandhi",
-    "Gandhi's march to Dandi in 1930 challenged the colonial salt monopoly.",
-    "Salt linked taxation and government control to ordinary households.",
-    "Civil disobedience spread through varied regional actions.",
-    "The march was one part of a broader movement involving many organisers and communities.",
-    "A verified Salt March photograph identifying the date and location.",
-  ],
-  [
     "colonial-act-1935",
     1935,
     null,
@@ -985,12 +971,55 @@ const nonCooperation: ColonialRecord = {
     "A reuse-cleared 1920–1922 student withdrawal letter, national school admission register or district volunteer record, with the place, date and archive reference.",
 };
 
+const saltProtest: ColonialRecord = {
+  id: "colonial-salt-1930",
+  start: 1930,
+  exact: true,
+  title: "Salt protest: an everyday necessity becomes political",
+  region: "Gujarat and wider India",
+  people: ["Mahatma Gandhi", "Sarojini Naidu", "Abbas Tyabji"],
+  civilization: "Indian resistance and communities",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "On 12 March 1930, Gandhi left Sabarmati Ashram with 78 selected marchers. On 6 April at Dandi, he defied the colonial salt law by collecting natural salt from the shore. The action brought the demand for independence into a dispute over something every household needed.",
+  background:
+    "The colonial salt monopoly restricted the independent manufacture and collection of salt. In Young India on 27 February, Gandhi argued that the tax fell heavily on poor households. In his 2 March letter to Viceroy Lord Irwin, he set out broader grievances and gave notice of his intention to break the salt law.",
+  consequence:
+    "After Dandi, people made, collected and sold salt in defiance of the law in different parts of India. The Vedaranyam march was a separate campaign on the Tamil coast. In Gujarat, the Dharasana action went ahead after Gandhi and Abbas Tyabji were arrested. Sarojini Naidu helped lead the volunteers, and United Press correspondent Webb Miller reported police beatings at the salt works on 21 May.",
+  evidence:
+    "Gandhi’s February editorial explains his choice of salt as a focus for protest. The press photographs show how the campaign was pictured, while Miller’s dispatch records what he witnessed at Dharasana. Each source describes a different stage of the movement.",
+  significance:
+    "Salt gave people a direct way to challenge colonial authority. Local organisers adapted the protest to their own circumstances, and reporting from Dharasana brought police repression to international attention.",
+  limits:
+    "The chronology dates the breach at Dandi to 6 April. The surviving April photograph of Gandhi stooping has conflicting day-level identification. Press photographs and dispatches show selected people and places, and local records are needed to understand participation elsewhere.",
+  scope:
+    "1930 covers the preparations, the March–April Dandi march and later regional actions including Dharasana in May.",
+  sources: [
+    "gandhi",
+    "saltTaxEditorial",
+    "saltIrwinLetter",
+    "saltMarchChronology",
+    "saltAfterDandi",
+    "saltDharasanaDispatch",
+    "saltPhotojournalism",
+  ],
+  locator:
+    "Young India, 27 February 1930, p. 68. Letter to Irwin, 2 March. Gandhi Heritage Portal post-Dandi chronology. U.S. Congressional Record, 17 July 1930, pp. 218–219.",
+  related: [
+    "freedom-purna-swaraj",
+    "freedom-vedaranyam",
+    "colonial-noncooperation",
+    "colonial-quit-india",
+  ],
+  image:
+    "A reuse-cleared photograph or district record of a separate local salt action, such as a named Wadala volunteer camp or women’s salt-making group in Bombay. Include the exact locality, date, archive reference and reuse terms.",
+};
+
 const links: Record<string, string[]> = {
-  "colonial-salt-1930": ["colonial-noncooperation", "colonial-quit-india"],
   "colonial-transfer-1946": ["colonial-act-1935", "colonial-independence-1947"],
 };
 const people: Record<string, string[]> = {
-  "colonial-salt-1930": ["Mahatma Gandhi"],
   "colonial-quit-india": ["Mahatma Gandhi"],
 };
 const condensedRecords: ColonialRecord[] = rows.map(
@@ -1069,5 +1098,6 @@ export const colonialRecords: readonly ColonialRecord[] = [
   jallianwalaBagh,
   governmentOfIndiaAct1919,
   nonCooperation,
+  saltProtest,
   ...condensedRecords,
 ];

@@ -62,6 +62,8 @@ Section 167 update, 9 December 2026. Four archival images open the Government of
 
 Section 168 update, 10 December 2026. Four archival images open the Non-cooperation gallery, bringing the Colonial Era inventory to **33 illustrated galleries** and **122 distinct local images**.
 
+Section 177 update, 10 December 2026. Four archival images join the Salt protest gallery, bringing the Colonial Era inventory to **126 distinct local images** across **33 illustrated galleries**.
+
 Video update, 4 November 2026: **34 selected on-demand publisher videos** now accompany all five periods and 36 entries. The six earlier archive/heritage references remain available. See the [video guide](colonial-videos.md) for sources, scope notes and remaining focused-video requests.
 
 See the [authoring guide](colonial-india-content.md), [new media manifest](colonial-researched-media-manifest.json) and [original Met manifest](colonial-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
@@ -104,7 +106,7 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Jallianwala Bagh: colonial violence at Amritsar](#colonial-jallianwala)                     | 1919                |      4 | Published |
 | [Government of India Act: limited political participation](#colonial-act-1919)               | 1919                |      4 | Published |
 | [Non-cooperation: withdrawing support from colonial institutions](#colonial-noncooperation)  | 1920–1922           |      4 | Published |
-| [Salt protest: an everyday necessity becomes political](#colonial-salt-1930)                 | 1930                |      1 | —         |
+| [Salt protest: an everyday necessity becomes political](#colonial-salt-1930)                 | 1930                |      5 | Published |
 | [Government of India Act: provincial autonomy with imperial limits](#colonial-act-1935)      | 1935                |      0 | —         |
 | [Quit India: mass protest and wartime repression](#colonial-quit-india)                      | 1942                |      2 | —         |
 | [Bengal famine: wartime hunger and failures of relief](#colonial-bengal-famine-1943)         | 1943                |      0 | —         |
@@ -879,22 +881,23 @@ Compare how the Calcutta speech addresses Congress delegates, how the Bombay not
 - ID: `colonial-salt-1930`
 - Dates: 1930 CE
 - Region: Gujarat and wider India
-- Date note: Calendar date or conventional political span. The march was one part of a broader movement involving many organisers and communities.
+- Date note: The party left Sabarmati on 12 March. Gandhi broke the salt law at Dandi on 6 April. Dharasana was a separate protest on 21 May.
 
-### Available images
+### Gallery order
 
-- [Gandhi during the salt protest, April 1930](https://commons.wikimedia.org/wiki/File:Gandhi_at_Dandi_5_April_1930.jpg) — `/assets/images/colonial/researched/salt-protest.jpg`
-  - A widely reproduced salt-protest photograph. The Commons file labels it Dandi, 5 April; that day-level caption conflicts with sources dating the breaking of the salt law at Dandi to 6 April. The image is presented as April 1930 context, not proof of an exact day or location. The photographer remains unidentified. Reproduced without further cropping.
-  - Credit: Unidentified photographer / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Gandhi_at_Dandi_5_April_1930.jpg#Licensing).
+1. **Gandhi argues against the salt tax, 27 February 1930.** Printed page 68 of *Young India*, scan page 84 of the 1981 facsimile. Gandhi explains the burden of the tax on poor households. `salt-tax-young-india-1930.jpg`. [Scan](https://commons.wikimedia.org/wiki/File:Gandhi_-_Young_India,_v._12,_1930.pdf?page=84) · [Public-domain record](https://commons.wikimedia.org/wiki/File:Gandhi_-_Young_India,_v._12,_1930.pdf#Licensing).
+2. **Gandhi marching with companions in 1930.** Agence Meurisse press record dated 2 April in the BnF catalogue. The exact location is unspecified. `salt-march-meurisse-1930.jpg`. [BnF catalogue](https://gallica.bnf.fr/ark:/12148/btv1b9047399r) · [Public-domain record](https://commons.wikimedia.org/wiki/File:Aux_Indes_-_Ghandi,_en_marche_pour_pr%C3%AAcher_la_d%C3%A9sob%C3%A9issance_-_btv1b9047399r.jpg#Licensing).
+3. **Gandhi during the salt protest, April 1930.** Existing photograph by an unidentified photographer. Its file catalogue dates it to 5 April at Dandi. The chronology places the breach at Dandi on 6 April, and the exact day and location of this exposure remain unresolved. `salt-protest.jpg`. [Photograph and public-domain record](https://commons.wikimedia.org/wiki/File:Gandhi_at_Dandi_5_April_1930.jpg#Licensing).
+4. **Gandhi and Sarojini Naidu during the salt campaign.** Agence Meurisse press record dated 23 April. Naidu later helped lead the Dharasana action. `salt-satyagraha-gandhi-naidu-1930.jpg`. [BnF catalogue](https://gallica.bnf.fr/ark:/12148/btv1b90474800) · [Public-domain record](https://commons.wikimedia.org/wiki/File:Gandhi_et_Mme_Sarojini_Na%C3%AFdu.jpg#Licensing).
+5. **Webb Miller reports from the Dharasana salt works.** Cropped excerpt of the dispatch datelined 22 May, from the *Congressional Record* reprint of 17 July 1930, printed page 218. `dharasana-webb-miller-dispatch-1930.jpg`. [U.S. Government Publishing Office scan](https://www.govinfo.gov/content/pkg/GPO-CRECB-1930-pt1-v73/pdf/GPO-CRECB-1930-pt1-v73-9.pdf#page=11) · [Copyright term](https://www.copyright.gov/what-is-copyright/).
 
 ### Still to add
 
-- `ADD_COLONIAL_SALT_1930_EVIDENCE`: A verified Salt March photograph identifying the date and location.
-- `RESEARCH_PLACEHOLDER_COLONIAL_SALT_1930`: Add a translated primary document and regional scholarship for Salt protest: an everyday necessity becomes political; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_SALT_1930_EVIDENCE`: A reuse-cleared photograph or district record of a separate local salt action, such as a named Wadala volunteer camp or women’s salt-making group in Bombay. Record the locality, date, archive reference and reuse terms.
 
-**Reading guidance:** The photograph is associated with the April 1930 salt campaign. Its Commons filename assigns 5 April at Dandi, whereas breaking the law there is dated 6 April. Exact day and location of this particular exposure remain unresolved; it is not presented as proof of that precise moment.
+**Reading guidance** — Use *Young India* and Gandhi’s March letter to understand the choice of salt. Treat the Meurisse catalogue dates as press-record dates. Read Miller’s dispatch alongside the post-Dandi chronology for the distinct action at Dharasana. [Letter to Lord Irwin](https://leaf.bucknell.edu/group/living-gandhi-archive/letter-lord-irwin-march-2-1930) · [Post-Dandi chronology](https://www.gandhiheritageportal.org/post-dandi-march-events).
 
-**Sources:** [Mahatma Gandhi and the Nationalist Movement](https://ncert.nic.in/textbook/pdf/lehs303.pdf) · [Gandhi during the salt protest, April 1930: image record and provenance](https://commons.wikimedia.org/wiki/File:Gandhi_at_Dandi_5_April_1930.jpg) · [Dandi March: chronological context](https://bhuvan-app1.nrsc.gov.in/mhrd_ncert/help/Dandi_march.pdf)
+**Sources** — [NCERT: Mahatma Gandhi and the Nationalist Movement](https://ncert.nic.in/textbook/pdf/lehs303.pdf) · [NRSC and NCERT: Dandi March chronology](https://bhuvan-app1.nrsc.gov.in/mhrd_ncert/help/Dandi_march.pdf) · [Press Information Bureau: Dandi March and India’s Freedom Struggle](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/mar/doc202131601.pdf) · [deCourcy and Taylor on photojournalism of the Dandi Satyagraha](https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/b23fce1a-ab04-477f-8d6b-a071d27b02eb/content).
 
 <a id="colonial-act-1935"></a>
 

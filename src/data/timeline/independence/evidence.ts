@@ -17,23 +17,23 @@ export const independenceVisualNotes: Readonly<Record<string, string>> = {
   "freedom-swaraj-party":
     "The portrait identifies Das. Read the election page to see where the party gained seats, then compare it with the budget page to see how Swarajists used those seats. Both pages come from the colonial administration. Use the Assembly debate to read how Motilal Nehru explained the strategy himself.",
   "freedom-vaikom":
-    "Compare the 1924 group portrait with the 1925 Cochin photograph. Together they show different moments during the campaign, not a single opening-day scene. The dispute concerned access to roads around the temple; road access must not be confused with unrestricted temple entry.",
+    "Find Vaikom on the Malayalam map, then compare the group portraits with the contemporary Young India page and the later Cochin photograph. Ask what each source shows about the people who sustained the campaign. Read the settlement and the 1936 proclamation separately to see when road access and temple entry changed.",
   "freedom-kakori":
-    "Prioritise the identified Statesman report and trial documents. A present-day train, film still or unrelated railway robbery illustration would misrepresent the 1925 action. Newspaper language is evidence of reporting and framing, not automatically an impartial account of every participant.",
+    "Read the 1925 Statesman page for an early public account, then compare what the 1927 Register reports about the principal judgment. The tribute brings four men together in public memory. Use the dated records to distinguish the train robbery, the supplementary trial and the executions.",
   "freedom-mahad":
-    "The bronze relief is a later representation of the water-rights struggle. It cannot be dated to 1927 merely because it depicts that event. The museum record describes 20 March in its narrative but has a conflicting date field; the distinction should remain visible when working with catalogue data.",
+    "Compare the March committee portrait with the Marathi notice for December to see how the campaign was organised. The judicial opinion shows the later dispute about access. The 2017 photograph locates the tank and the bronze relief shows how the march was commemorated.",
   "freedom-bardoli":
-    "The photograph supplies leadership context; the parliamentary answer shows how the colonial government defended its revenue policy. Compare their different purposes. Revenue notices and village testimony would add cultivators' perspectives that neither a leadership image nor an official answer supplies.",
+    "Follow the February resolution, Desai’s account of women’s participation, the August inquiry announcement and the 1929 figures. The original and proposed sums on the final page combine Bardoli and Chorasi.",
   "freedom-nehru-report":
-    "Use the 1928 report itself to distinguish dominion status, rights and the proposed constitutional structure. A modern educational video can orient readers, but it is not a facsimile. The requested title page and provision should identify the edition and page number.",
+    "Start with Motilal Nehru’s August letter to M. A. Ansari, then open the digitized report in Sources. Printed page 102 lists proposed rights and page 123 discusses representation. The photograph shows the December Congress session in Calcutta, a separate occasion from the committee’s drafting meetings.",
   "freedom-purna-swaraj":
-    "Keep the Lahore decision in December 1929 separate from the public pledge in January 1930 and independence in August 1947. A generic crowd or flag-raising photograph without a secure occasion is not enough. Add a dated pledge leaflet and identify its language and issuing organisation.",
+    "Start with the 1929 portrait of the incoming and outgoing Congress presidents. Then read Gandhi’s 16 January Young India article alongside the pledge and the 17 January circular. The article and circular show how organisers prepared for the public observance on 26 January.",
   "freedom-vedaranyam":
-    "Move from the April 1930 march photograph to the memorial photographed in 2007. These represent action and later remembrance. Rajagopalachari's Tamil-coast campaign was distinct from Dandi; a map must use its own documented route rather than copy Gandhi's itinerary.",
+    "Start with the April 1930 march. The earlier group portrait introduces Rukmini Lakshmipathi. The memorial and the Point Calimere salt pans show how the campaign is remembered and where salt is produced in the region today.",
   "freedom-chittagong":
-    "Surya Sen's circulated portrait is not an image of the armoury raid. The source describes a police-gazette reproduction from the 1930s; the original exposure date is unresolved. Police records and revolutionary accounts should be read with their different purposes in view.",
+    "Compare Surya Sen’s circulated portrait with the undated studio portrait of Pritilata Waddedar and the July 1932 police notice. Check the date of each record as you move from the April 1930 uprising to the later pursuit of the network.",
   "freedom-bhagat-singh":
-    "The portrait predates the 1931 execution. Pair its familiar public image with authenticated writings, prison correspondence and evidence about Rajguru and Sukhdev. The photograph should not make the other two men disappear from an entry that commemorates all three.",
+    "Move from Bhagat Singh’s 1929 portrait to The Tribune’s report of the three executions and the later Hussainiwala memorial. Each image has a different date and purpose. Read the accompanying legal and archival references for the case itself.",
   "freedom-karachi":
     "The session photograph shows a political gathering, while the resolution sets out commitments. A crowd image cannot prove that rights had already been realised. The linked film compilation includes Karachi in 1931 and later scenes; it must not all be assigned the same date.",
   "freedom-khudai-khidmatgar":
@@ -131,11 +131,31 @@ export const independenceReadingNotes: Readonly<Record<string, { title: string; 
   },
   "freedom-bardoli": {
     title: "Reading an official defence of revenue policy",
-    text: "In the Commons on 9 July 1928, Earl Winterton defended the reassessment and described attempts to collect revenue through attachment and forfeiture. His account presents the government's position during an ongoing dispute. It should not be mistaken for a neutral verdict on cultivators' grievances or for the campaign's final settlement.",
+    text: "In the Commons on 9 July 1928, Earl Winterton defended the reassessment and described attempts to collect revenue through attachment and forfeiture. Compare his defence during the dispute with the August terms for reviewing the assessment and the inquiry’s 1929 findings.",
+  },
+  "freedom-nehru-report": {
+    title: "A shared ballot and reserved seats",
+    text: "The committee recommended joint electorates for the central lower house and provincial legislatures. Its proposal still allowed certain communities reserved seats within those electorates, including Muslims where they were a minority and non-Muslims in the North-West Frontier Province. The provincial recommendations for Punjab and Bengal differed. Read these alongside the proposals Jinnah brought to Calcutta.",
+  },
+  "freedom-purna-swaraj": {
+    title: "From a Congress resolution to local meetings",
+    text: "The January circular asked provincial committees to arrange readings of the pledge at public meetings. In Young India, Gandhi encouraged organisers to circulate leaflets and send back accurate local reports. In the Indian Annual Register, Nehru praised the meetings in Calcutta, Bombay and villages. Read that statement as the organisers’ account of turnout.",
+  },
+  "freedom-vedaranyam": {
+    title: "What sustained the march",
+    text: "The march depended on residents who offered food and shelter along the route. Compare regional accounts and Tamil press coverage to see who acted and how the authorities tried to restrict support. Sources give different dates for the late-April breach.",
+  },
+  "freedom-chittagong": {
+    title: "Reading a police record",
+    text: "The notice sought information about Waddedar in 1932. It records the priorities and language of colonial investigators. Compare it with her biography and Kalpana Datta’s chronology to separate the April 1930 uprising from later events.",
+  },
+  "freedom-bhagat-singh": {
+    title: "Trial, reporting and public memory",
+    text: "The PMML finding aid points to case papers and to proceedings annotated by Sukhdev. The newspaper records how the news reached its readers. The memorial shows how all three came to be commemorated together.",
   },
   "freedom-mahad": {
-    title: "Water rights and later protest",
-    text: "The museum narrative identifies the act of drinking water at Chavdar tank with 20 March 1927 and separately describes the burning of Manusmriti in December that year. These are distinct moments. The modern relief illustrates remembrance; the catalogue's inconsistent date field is not used to redetermine the event date.",
+    title: "Dating the campaign and its commemoration",
+    text: "The museum catalogue’s narrative dates the water action to 20 March 1927 and the Manusmriti protest to December. Its separate date field conflicts with that account. The Bombay Chronicle and the Supreme Court exhibit support the March date for the water action.",
   },
   "freedom-karachi": {
     title: "What freedom was intended to include",
@@ -204,10 +224,6 @@ export const independenceAdditionalImageNeeds: Readonly<Record<string, string>> 
     "Add an authenticated 1942 Congress Radio bulletin, trial record or original recording with archive provenance. The 1996 Usha Mehta portrait is later context, not a broadcast image.",
   "freedom-gaidinliu":
     "Add an identified 1932 imprisonment record or 1947 release document with permission and translation. The 1996 stamp supplies later remembrance, not evidence of prison conditions.",
-  "freedom-vaikom":
-    "Add a dated road-access order or campaign petition, with Malayalam transcription and checked translation. The photographs already supply group and 1925 visit context.",
-  "freedom-bhagat-singh":
-    "Add an authenticated prison letter or trial document and separately identified material for Rajguru and Sukhdev. The 1929 portrait of Bhagat Singh must not substitute for all three participants.",
   "freedom-karachi":
     "Add a dated facsimile of the 1931 resolution with edition, page and reuse permission. The session photograph and mixed-date film do not replace the document.",
 };

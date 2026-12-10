@@ -62,7 +62,7 @@ export const colonialVisualNotes: Readonly<Record<string, string>> = {
   "colonial-noncooperation":
     "Compare the case Gandhi put to Congress in September 1920 with the practical instructions in the July 1921 Bombay notice. Then read his February 1922 article alongside the Working Committee’s resolution to distinguish his argument for suspension from the committee’s decision.",
   "colonial-salt-1930":
-    "The photograph is associated with the April 1930 salt campaign. Its Commons filename assigns 5 April at Dandi, whereas breaking the law there is dated 6 April. Exact day and location of this particular exposure remain unresolved; it is not presented as proof of that precise moment.",
+    "Start with Gandhi’s February editorial, then follow the press photographs from the march to the April campaign. The photograph of Gandhi stooping has an uncertain exposure date. Webb Miller’s printed account takes the story to a different place and day, the Dharasana salt works on 21 May.",
   "colonial-act-1935":
     "Read the official 1935 statute alongside the distinction between proposed federation and implemented provincial arrangements. A document search returned the 1947 act: its title and assent date rule it out as an illustration here. A correctly identified 1935 page is still requested.",
   "colonial-quit-india":
@@ -227,6 +227,11 @@ export const colonialReadingNotes: Readonly<
     { title: string; text: string; sourceKeys?: readonly (keyof typeof colonialSources)[] }
   >
 > = {
+  "colonial-salt-1930": {
+    title: "How the salt campaign was reported",
+    text: "Gandhi presented salt as a household necessity in Young India. The Meurisse images show what a French press agency chose to distribute. At Dharasana, Webb Miller described beatings by police and distinguished some of his own observations from official and volunteer accounts. Read the full dispatch for that distinction.",
+    sourceKeys: ["saltTaxEditorial", "saltDharasanaDispatch", "saltPhotojournalism"],
+  },
   "colonial-bengal-famine-1943": {
     title: "A warning in the diplomatic record",
     text: "On 28 August 1943, Wallace Murray wrote to Cissel about starvation in Calcutta and people arriving from surrounding villages. The memorandum urged attention to rice supplies, with shipping a constraint. Read it as a dated warning and request: it does not establish that supplies were delivered or provide a reliable death total.",

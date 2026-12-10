@@ -17,19 +17,6 @@ type Row = [
 ];
 const rows: Row[] = [
   [
-    "vedaranyam",
-    1930,
-    null,
-    "Vedaranyam: salt resistance on the Tamil coast",
-    "Tiruchirappalli to Vedaranyam",
-    ["C. Rajagopalachari", "Sardar Vedaratnam"],
-    "The Vedaranyam salt march of April 1930 carried civil disobedience to the Tamil coast under Rajagopalachari's leadership.",
-    "The campaign challenged the colonial salt monopoly through a regional march, local support and the making of prohibited salt.",
-    "This was a distinct regional campaign, not a stop on Gandhi's Dandi route. Route maps require separately verified stopping places.",
-    "https://cmsadmin.amritmahotsav.nic.in/district-reopsitory-detail.htm?8219=",
-    "Ministry of Culture: Vedaranyam March",
-  ],
-  [
     "khudai-khidmatgar",
     1931,
     null,
@@ -93,110 +80,6 @@ const rows: Row[] = [
     "The cited Kisan Sabha history is a later organisational account with its own political standpoint. Compare it with cultivators' testimony and land-revenue records.",
     "https://kisansabha.org/aiks/resources/conference-documents/twenty-second-national-conference-of-the-all-india-kisan-sabha/",
     "All India Kisan Sabha: retrospective presidential address",
-  ],
-  [
-    "vaikom",
-    1924,
-    1925,
-    "Vaikom: freedom of movement and caste exclusion",
-    "Vaikom, Travancore",
-    [],
-    "The Vaikom satyagraha challenged caste restrictions on access to roads near the temple in 1924–1925.",
-    "Social equality was a distinct arena of struggle within the wider age of anti-colonial mobilisation.",
-    "Road access and entry into the temple were different demands and outcomes. Do not describe the settlement as the end of caste exclusion.",
-    "https://vaikommunicipality.lsgkerala.gov.in/en/history",
-    "Vaikom Municipality: history",
-  ],
-  [
-    "kakori",
-    1925,
-    null,
-    "Kakori: revolutionary action and prosecution",
-    "Near Lucknow",
-    ["Ram Prasad Bismil", "Ashfaqulla Khan"],
-    "Revolutionaries seized government money from a train near Kakori on 9 August 1925.",
-    "The action and subsequent prosecutions became an important episode in revolutionary opposition to British rule.",
-    "A newspaper report reveals contemporary framing; court records and participants' writings are needed to reconstruct individual roles.",
-    "https://artsandculture.google.com/asset/newspaper-report-from-the-statesman-on-the-kakori-conspiracy-courtesy-nehru-memorial-museum-and-library/CgFh_mu4eTWzNA",
-    "Nehru Memorial Museum and Library: Statesman report",
-  ],
-  [
-    "mahad",
-    1927,
-    null,
-    "Mahad: equal access to public water",
-    "Mahad, Maharashtra",
-    ["B. R. Ambedkar"],
-    "Ambedkar led the Mahad satyagraha for access to the Chavdar tank on 20 March 1927.",
-    "The struggle asserted civic equality against untouchability and exclusion from public resources.",
-    "Dalit political demands cannot be treated as automatically identical to Congress priorities. Later dioramas are commemorations, not eyewitness images.",
-    "https://museumsofindia.gov.in/repository/record/avm_pun-diorama-01-674",
-    "Museums of India: Chavdar Tale Satyagraha",
-  ],
-  [
-    "bardoli",
-    1928,
-    null,
-    "Bardoli: organised refusal of increased revenue",
-    "Bardoli, Gujarat",
-    ["Vallabhbhai Patel"],
-    "The Bardoli campaign of 1928 opposed increased land-revenue assessments through organised non-payment.",
-    "Patel's leadership depended on village coordination and sustained participation by cultivators.",
-    "Official debates present the government's assessment policy; compare them with farmers' accounts and local evidence.",
-    "https://api.parliament.uk/historic-hansard/commons/1928/jul/09/no-tax-campaign-bardoli-taluki",
-    "Hansard: No-Tax Campaign, Bardoli Taluki",
-  ],
-  [
-    "nehru-report",
-    1928,
-    null,
-    "Nehru Report: drafting a constitutional alternative",
-    "All-Parties Conference",
-    ["Motilal Nehru"],
-    "The 1928 Nehru Report proposed a constitutional framework for India with dominion status and rights guarantees.",
-    "Indian political actors sought to formulate their own answer to constitutional reform.",
-    "This was a proposal, not an enacted constitution, and it did not command universal political agreement.",
-    "https://www.constitutionofindia.net/historical-constitution/nehru-report-motilal-nehru1928/",
-    "CLPR Constitution of India: Nehru Report",
-  ],
-  [
-    "purna-swaraj",
-    1929,
-    1930,
-    "Purna Swaraj: the demand for complete independence",
-    "Lahore and across India",
-    ["Jawaharlal Nehru"],
-    "Congress adopted complete independence as its goal at Lahore in 1929; the public independence pledge followed on 26 January 1930.",
-    "The shift moved beyond demands for dominion status.",
-    "The political declaration did not make India legally independent in 1930. It belongs before, and helps explain, the Salt campaign.",
-    "https://www.constitutionofindia.net/historical-constitution/declaration-of-purna-swaraj-indian-national-congress-1930/",
-    "CLPR Constitution of India: Declaration of Purna Swaraj",
-  ],
-  [
-    "chittagong",
-    1930,
-    null,
-    "Chittagong: an armed challenge to colonial authority",
-    "Chittagong, then Bengal",
-    ["Surya Sen"],
-    "Revolutionaries attempted to seize the police and auxiliary-force armouries at Chittagong on 18 April 1930.",
-    "Armed revolutionary networks pursued a different strategy from mass civil disobedience.",
-    "Chittagong is now in Bangladesh; its inclusion reflects the historical geography of the Indian freedom struggle.",
-    "https://cmsadmin.amritmahotsav.nic.in/district-reopsitory-detail.htm?2556=",
-    "Ministry of Culture: Chittagong armoury raid",
-  ],
-  [
-    "bhagat-singh",
-    1931,
-    null,
-    "Bhagat Singh, Rajguru and Sukhdev: execution and remembrance",
-    "Lahore",
-    ["Bhagat Singh", "Shivaram Rajguru", "Sukhdev Thapar"],
-    "Bhagat Singh, Rajguru and Sukhdev were executed at Lahore on 23 March 1931.",
-    "Their prosecution and deaths became central to the memory of revolutionary anti-colonial struggle.",
-    "Distinguish the execution date from earlier actions and trials. Their political writings deserve attention alongside martyrdom narratives.",
-    "https://culture.gov.in/files/inline-documents/Martyrs_Vol_1_Part_II_06_03_2019.pdf",
-    "Ministry of Culture: Dictionary of Martyrs, volume I part II",
   ],
   [
     "karachi",
@@ -530,23 +413,305 @@ export const independenceSources: Record<string, HistoricalSource> = {
     publisher: "Banglapedia, Asiatic Society of Bangladesh",
     url: "https://en.banglapedia.org/index.php?title=Bengal_Pact%2C_1923",
   },
+  vaikom: {
+    id: "independence-source-vaikom",
+    title: "Vaikom Municipality: history",
+    url: "https://vaikommunicipality.lsgkerala.gov.in/en/history",
+  },
+  "vaikom-kerala-history": {
+    id: "independence-source-vaikom-kerala-history",
+    title: "Vaikkom Satyagraham",
+    publisher: "Information and Public Relations Department, Government of Kerala",
+    url: "https://prd.kerala.gov.in/sites/default/files/inline-files/VAIKKOM%20SATYAGRAHAM%20ENGLISH____________New.pdf",
+  },
+  "vaikom-scholarship": {
+    id: "independence-source-vaikom-scholarship",
+    title: "Gandhian Nonviolent Struggle and Untouchability in South India",
+    publisher: "Mary Elizabeth King, Oxford University Press",
+    url: "https://academic.oup.com/book/5656",
+  },
+  "vaikom-gandhi": {
+    id: "independence-source-vaikom-gandhi",
+    title: "Vaikom Satyagraha",
+    publisher: "M. K. Gandhi, Young India, 1 May 1924, in the Collected Works",
+    url: "https://www.gandhipedia150.in/static/data/highlighted_pdfs_output/satyagraha_volume23_book_382.pdf#page=5",
+  },
+  "vaikom-periyar": {
+    id: "independence-source-vaikom-periyar",
+    title: "Periyar and the Vaikom Satyagraha",
+    publisher: "Cambridge Companion to Periyar",
+    url: "https://www.cambridge.org/core/books/abs/cambridge-companion-to-periyar/periyar-and-the-vaikom-satyagraha/F80945D5236763E61A9047A9A842143D",
+  },
+  "vaikom-proclamation": {
+    id: "independence-source-vaikom-proclamation",
+    title: "Temple Entry Proclamation, 12 November 1936",
+    publisher: "Travancore Devaswom Archives",
+    url: "https://490kdbtemples.org/wp-content/uploads/2016/11/the-travancore-temple-entry-proclamation-12-11-1936.pdf#page=1",
+  },
+  kakori: {
+    id: "independence-source-kakori",
+    title: "The Statesman report on the Kakori train robbery, 11 August 1925",
+    publisher: "The Statesman / Nehru Memorial Museum and Library / Partition Museum",
+    url: "https://artsandculture.google.com/asset/newspaper-report-from-the-statesman-on-the-kakori-conspiracy-courtesy-nehru-memorial-museum-and-library/CgFh_mu4eTWzNA",
+  },
+  "kakori-court-history": {
+    id: "independence-source-kakori-court-history",
+    title: "History of the Court in Avadh from 1856",
+    publisher: "H. K. Ghose, Allahabad High Court",
+    url: "https://www.allahabadhighcourt.in/event/HistoryOfTheCourtInAvadhFrom1856HKGhose.html",
+  },
+  "kakori-trial-report": {
+    id: "independence-source-kakori-trial-report",
+    title: "The Kakori Conspiracy Case",
+    publisher: "The Indian Quarterly Register, January–June 1927, vol. I",
+    url: "https://archive.org/details/dli.csl.6274/page/n106/mode/1up",
+  },
+  "kakori-ashfaqulla": {
+    id: "independence-source-kakori-ashfaqulla",
+    title: "Dictionary of Martyrs: Ashfaqullah Khan and the supplementary case",
+    publisher: "Indian Council of Historical Research / Ministry of Culture",
+    url: "https://culture.gov.in/files/inline-documents/Martyrs_Vol_2_Part_I_06_03_2019_3.pdf#page=52",
+  },
+  "kakori-executions": {
+    id: "independence-source-kakori-executions",
+    title: "Hanged for Patriotism: The Kakori Martyrs",
+    publisher: "National Book Trust, India",
+    url: "https://www.nbtindia.gov.in/writereaddata/freebooks/pdf/Hanged%20for%20Petriotism.pdf#page=41",
+  },
+  "kakori-bismil-memoir": {
+    id: "independence-source-kakori-bismil-memoir",
+    title: "A Glimpse of My Life: Autobiography of the Indian Revolutionary Ram Prasad ‘Bismil’",
+    publisher: "Translated by Awadhesh Tripathi, Vintage Books",
+    url: "https://www.penguin.co.in/book/a-glimpse-of-my-life/",
+  },
+  mahad: {
+    id: "independence-source-mahad",
+    title: "Museums of India: Chavdar Tale Satyagraha",
+    url: "https://museumsofindia.gov.in/repository/record/avm_pun-diorama-01-674",
+  },
+  "mahad-campaign": {
+    id: "independence-source-mahad-campaign",
+    title: "Mahad Satyagraha: Right to Access Public Water, 1927",
+    publisher: "Supreme Court of India, centenary of Dr. B. R. Ambedkar’s enrolment as an advocate",
+    url: "https://www.sci.gov.in/centenary-of-dr-b-r-ambedkars-enrolment-as-an-advocate/",
+  },
+  "mahad-chronicle": {
+    id: "independence-source-mahad-chronicle",
+    title: "Mahad Conference: report by The Bombay Chronicle",
+    publisher: "Reprinted in Dr. Babasaheb Ambedkar: Writings and Speeches, vol. 17, part I",
+    url: "https://www.mea.gov.in/Images/attach/amb/Volume_17_01.pdf#page=49",
+  },
+  "mahad-judgment": {
+    id: "independence-source-mahad-judgment",
+    title: "Narhari Damodar Vaidya v. Bhimrao Ramji Ambedkar, 17 March 1937",
+    publisher: "Bombay High Court, Bombay Law Reporter, vol. XXXIX, pp. 1295–1299",
+    url: "https://api.sci.gov.in/AMB/pdf/BLR%201937.pdf",
+  },
+  "mahad-more": {
+    id: "independence-source-mahad-more",
+    title: "Mahad: The Making of the First Dalit Revolt, with R. B. More’s account",
+    publisher: "Anand Teltumbde, Routledge",
+    url: "https://www.routledge.com/MAHAD-The-Making-of-the-First-Dalit-Revolt/Teltumbde/p/book/9781032364926",
+  },
+  "mahad-organising": {
+    id: "independence-source-mahad-organising",
+    title: "Caste Radicalism and the Making of a New Political Subject",
+    publisher: "Anupama Rao, The Caste Question, University of California Press",
+    url: "https://content.ucpress.edu/chapters/11115.ch01.pdf#page=40",
+  },
+  bardoli: {
+    id: "independence-source-bardoli",
+    title: "Hansard: No-Tax Campaign, Bardoli Taluki",
+    publisher: "UK Parliament, House of Commons, 9 July 1928",
+    url: "https://api.parliament.uk/historic-hansard/commons/1928/jul/09/no-tax-campaign-bardoli-taluki",
+  },
+  "bardoli-campaign": {
+    id: "independence-source-bardoli-campaign",
+    title: "The Story of Bardoli: the February resolution, women’s participation and settlement documents",
+    publisher: "Mahadev Desai, Navajivan Publishing House, December 1957 reprint of the 1929 book",
+    url: "https://commons.wikimedia.org/wiki/File:The_Story_of_Bardoli,_by_Mahadev_Desai,_Navajivan_Trust,_1929.pdf",
+  },
+  "bardoli-reassessment": {
+    id: "independence-source-bardoli-reassessment",
+    title: "Vallabhbhai Patel: His Role and Style in Indian Politics, 1928–1947",
+    publisher: "Rani Dhavan Shankardass, SOAS, University of London",
+    url: "https://eprints.soas.ac.uk/33867/1/11010657.pdf#page=89",
+  },
+  "bardoli-inquiry": {
+    id: "independence-source-bardoli-inquiry",
+    title: "Report of the Special Enquiry into the Second Revision Settlement of the Bardoli and Chorasi Talukas",
+    publisher: "Bombay Government, 1929 / British Library, IOR/V/27/314/209",
+    url: "https://searcharchives.bl.uk/catalog/040-000150668",
+  },
+  "bardoli-organisation": {
+    id: "independence-source-bardoli-organisation",
+    title: "Bardoli peasants campaign against the Government of Bombay, 1928",
+    publisher: "Global Nonviolent Action Database, Swarthmore College",
+    url: "https://nvdatabase.swarthmore.edu/content/bardoli-peasants-campaign-against-government-bombay-1928",
+  },
+  "nehru-report": {
+    id: "independence-source-nehru-report",
+    title: "CLPR Constitution of India: Nehru Report",
+    url: "https://www.constitutionofindia.net/historical-constitution/nehru-report-motilal-nehru1928/",
+  },
+  "nehru-report-facsimile": {
+    id: "independence-source-nehru-report-facsimile",
+    title: "All Parties Conference 1928: Report of the Committee",
+    publisher: "All India Congress Committee, Allahabad / Central Secretariat Library, AS-001020",
+    url: "https://archive.org/details/dli.csl.6152",
+  },
+  "nehru-report-circular": {
+    id: "independence-source-nehru-report-circular",
+    title: "Circular to Political Organisations, 18 January 1928",
+    publisher: "Jawaharlal Nehru / The Nehru Archive",
+    url: "https://nehruarchive.in/documents/circular-to-political-organisations-18-january-1928-kzdd2",
+  },
+  "nehru-report-debate": {
+    id: "independence-source-nehru-report-debate",
+    title: "On Independence, 27 December 1928",
+    publisher: "Jawaharlal Nehru / The Nehru Archive",
+    url: "https://nehruarchive.in/documents/on-independence-27-december-1928-wd1vg",
+  },
+  "nehru-report-negotiations": {
+    id: "independence-source-nehru-report-negotiations",
+    title: "Constitutional Reforms 1921–1935",
+    publisher: "Indira Gandhi National Open University",
+    url: "https://egyankosh.ac.in/bitstream/123456789/62823/3/Block-6.pdf#page=8",
+  },
+  "purna-swaraj": {
+    id: "independence-source-purna-swaraj",
+    title: "CLPR Constitution of India: Declaration of Purna Swaraj",
+    url: "https://www.constitutionofindia.net/historical-constitution/declaration-of-purna-swaraj-indian-national-congress-1930/",
+  },
+  "purna-swaraj-lahore": {
+    id: "independence-source-purna-swaraj-lahore",
+    title: "Concluding Address at the Lahore Congress, 1 January 1930",
+    publisher: "Jawaharlal Nehru / The Nehru Archive",
+    url: "https://nehruarchive.in/documents/concluding-address-1-january-1930-nxnod",
+  },
+  "purna-swaraj-pledge": {
+    id: "independence-source-purna-swaraj-pledge",
+    title: "The Independence Pledge, issued 17 January 1930",
+    publisher: "Congress Working Committee / The Nehru Archive",
+    url: "https://nehruarchive.in/documents/the-independence-pledge-17-january-1930-vy59j",
+  },
+  "purna-swaraj-circular": {
+    id: "independence-source-purna-swaraj-circular",
+    title: "Circular to Provincial Congress Committees, 17 January 1930",
+    publisher: "Jawaharlal Nehru / The Nehru Archive",
+    url: "https://nehruarchive.in/documents/circular-to-p-c-cs-17-january-1930-llnvk",
+  },
+  "purna-swaraj-young-india": {
+    id: "independence-source-purna-swaraj-young-india",
+    title: "Independence Day, Young India, 16 January 1930",
+    publisher: "M. K. Gandhi, printed p. 20",
+    url: "https://commons.wikimedia.org/wiki/File:Gandhi_-_Young_India,_v._12,_1930.pdf?page=28",
+  },
+  "purna-swaraj-observance": {
+    id: "independence-source-purna-swaraj-observance",
+    title: "The Independence Day Celebration, The Indian Annual Register",
+    publisher: "Central Secretariat Library, January–June 1930, printed p. 23",
+    url: "https://ocrdigitalfile.nvli.in/cslrepository/3902/RB491-ocr.pdf#page=24",
+  },
+  "purna-swaraj-constitution": {
+    id: "independence-source-purna-swaraj-constitution",
+    title: "Article 394: commencement of the Constitution",
+    publisher: "Constitution of India, original manuscript via CLPR",
+    url: "https://www.constitutionofindia.net/wp-content/uploads/2023/03/Original-Manuscript-of-the-Constitution-of-India_New1.pdf#page=187",
+  },
+  vedaranyam: {
+    id: "independence-source-vedaranyam",
+    title: "Ministry of Culture: Vedaranyam March",
+    url: "https://cmsadmin.amritmahotsav.nic.in/district-reopsitory-detail.htm?8219=",
+  },
+  "vedaranyam-tamil": {
+    id: "independence-source-vedaranyam-tamil",
+    title: "The Vedaranyam Salt Satyagraha",
+    publisher: "Tamil Nadu Textbook and Educational Services Corporation",
+    url: "https://www.textbookcorp.tn.gov.in/Books/12/Std12-Hist-EM.pdf#page=135",
+  },
+  "vedaranyam-history": {
+    id: "independence-source-vedaranyam-history",
+    title: "Vedaranyam Salt Satyagraha",
+    publisher: "South Indian History Congress",
+    url: "https://journal.southindianhistorycongress.org/journals/articles/2016/SIHC_2016_V36_066.pdf#page=5",
+  },
+  "vedaranyam-press": {
+    id: "independence-source-vedaranyam-press",
+    title: "The National Tamil Press on Salt Satyagraha at Vedaranyam, 1930–1931",
+    publisher: "V. Venkatraman, Research Journal of Humanities and Social Sciences",
+    url: "https://rjhssonline.com/AbstractView.aspx?PID=2021-12-1-8",
+  },
+  chittagong: {
+    id: "independence-source-chittagong",
+    title: "Ministry of Culture: Chittagong armoury raid",
+    url: "https://cmsadmin.amritmahotsav.nic.in/district-reopsitory-detail.htm?2556=",
+  },
+  "chittagong-martyrs": {
+    id: "independence-source-chittagong-martyrs",
+    title: "Surjya Sen, Dictionary of Martyrs, vol. 4",
+    publisher: "Ministry of Culture and Indian Council of Historical Research",
+    url: "https://www.culture.gov.in/files/publications_documents/Martyrs_Vol_4_06_03_2019_6.pdf#page=431",
+  },
+  "chittagong-context": {
+    id: "independence-source-chittagong-context",
+    title: "Nationalism: The Later War Years – II",
+    publisher: "Indira Gandhi National Open University",
+    url: "https://egyankosh.ac.in/bitstream/123456789/20043/3/Unit-24.pdf#page=8",
+  },
+  "chittagong-kalpana": {
+    id: "independence-source-chittagong-kalpana",
+    title: "Datta, Kalpana",
+    publisher: "Banglapedia, Asiatic Society of Bangladesh",
+    url: "https://en.banglapedia.org/index.php?title=Datta,_Kalpana",
+  },
+  "chittagong-pritilata": {
+    id: "independence-source-chittagong-pritilata",
+    title: "Waddedar, Pritilata",
+    publisher: "Banglapedia, Asiatic Society of Bangladesh",
+    url: "https://en.banglapedia.org/index.php?title=Waddedar,_Pritilata",
+  },
+  "bhagat-singh": {
+    id: "independence-source-bhagat-singh",
+    title: "Ministry of Culture: Dictionary of Martyrs, volume I part II",
+    url: "https://culture.gov.in/files/inline-documents/Martyrs_Vol_1_Part_II_06_03_2019.pdf",
+  },
+  "bhagat-singh-case": {
+    id: "independence-source-bhagat-singh-case",
+    title: "Lahore Conspiracy Case collection",
+    publisher: "Prime Ministers’ Museum and Library manuscript finding aid",
+    url: "https://pmml.nic.in/downloadNmmlManuscripts#page=69",
+  },
+  "bhagat-singh-tribune": {
+    id: "independence-source-bhagat-singh-tribune",
+    title: "From The Tribune archives: Bhagat Singh, Rajguru and Sukhdev executed",
+    publisher: "The Tribune, Lahore front page of 25 March 1931",
+    url: "https://www.tribuneindia.com/news/archive/nation/from-the-tribune-archives-bhagat-singh-rajguru-and-sukhdev-executed-212278/",
+  },
+  "bhagat-singh-writings": {
+    id: "independence-source-bhagat-singh-writings",
+    title: "To Young Political Workers, 2 February 1931",
+    publisher: "Bhagat Singh / Marxists Internet Archive transcription",
+    url: "https://www.marxists.org/archive/bhagat-singh/1931/02/02.htm",
+  },
+  "bhagat-singh-memorial": {
+    id: "independence-source-bhagat-singh-memorial",
+    title: "The National Martyrs Memorial, Hussainiwala Border",
+    publisher: "District Ferozepur, Government of Punjab",
+    url: "https://ferozepur.nic.in/tourist-place/the-national-martyrs-memorial-hussainiwala-border/",
+  },
 };
 const related: Record<string, string[]> = {
-  vedaranyam: ["colonial-salt-1930"],
   "khudai-khidmatgar": ["freedom-round-table"],
   "lahore-resolution": ["colonial-transfer-1946", "colonial-independence-1947"],
   "congress-radio": ["colonial-quit-india"],
   tebhaga: ["freedom-karachi"],
-  vaikom: ["freedom-mahad"],
-  "purna-swaraj": ["colonial-salt-1930"],
   karachi: ["freedom-poona-pact"],
   "rani-regiment": ["freedom-ina-trials"],
   "ina-trials": ["freedom-naval-uprising"],
   objectives: ["colonial-independence-1947"],
 };
 const connections: Record<string, string> = {
-  vedaranyam:
-    "Read alongside Dandi to see how a shared grievance produced separate regional campaigns and relied on local organisers.",
   "khudai-khidmatgar":
     "The letter makes an organisational connection visible, while leaving space to study the movement's own leadership and priorities.",
   gaidinliu:
@@ -557,22 +722,6 @@ const connections: Record<string, string> = {
     "Broadcasting reveals the technical and organisational work that sustained communication after the arrest of national leaders.",
   tebhaga:
     "The demand gives concrete agrarian meaning to debates about economic freedom; political independence did not itself settle tenancy disputes.",
-  vaikom:
-    "Opening access to roads challenged caste exclusion but did not mean that temple entry or social equality had been secured everywhere.",
-  kakori:
-    "The case connects revolutionary funding, prosecution and public memory; a court label should not substitute for participants' own political arguments.",
-  mahad:
-    "Access to water makes equal citizenship tangible. The later Poona Pact raises a different question: how oppressed communities would be represented politically.",
-  bardoli:
-    "Read against Kheda to compare two revenue struggles without assuming identical grievances, participants or settlements.",
-  "nehru-report":
-    "The proposal is a useful contrast with the subsequent demand for complete independence and with later constitutional negotiations.",
-  "purna-swaraj":
-    "The January pledge preceded the Salt campaign. Its date must remain distinct from the transfer of power in August 1947.",
-  chittagong:
-    "Its timing alongside the Salt campaign shows different strategies operating simultaneously rather than one uniform national method.",
-  "bhagat-singh":
-    "Public remembrance preserved the three names together; political ideas and writings add depth beyond the moment of execution.",
   karachi:
     "The resolution treated freedom as more than a change of rulers, connecting the future state to education, work and civil rights.",
   "round-table":
@@ -589,17 +738,6 @@ const connections: Record<string, string> = {
     "The proposal links the freedom struggle to constitution-making. The republic and the Constitution's commencement belong to a later chapter.",
 };
 const imageSubjects: Record<string, string> = {
-  vaikom: "A contemporary road-access notice or dated satyagraha photograph",
-  kakori: "The 1925 newspaper report or a trial document, with archive accession",
-  mahad:
-    "A 1927 Mahad document or dated Chavdar tank photograph; label later dioramas as commemorations",
-  bardoli: "A 1928 revenue assessment notice or village campaign document",
-  "nehru-report": "The title page and a rights provision from the 1928 Nehru Report",
-  "purna-swaraj":
-    "A January 1930 independence pledge leaflet or verified Lahore-session photograph",
-  vedaranyam: "A 1930 march photograph or salt-law prosecution record from Vedaranyam",
-  chittagong: "An April 1930 report or securely identified revolutionary group photograph",
-  "bhagat-singh": "A dated prison letter or authenticated portrait with archive provenance",
   karachi: "A scan of the March 1931 Karachi Resolution on rights and economic policy",
   "poona-pact":
     "A 1932 Poona Pact document or securely dated Ambedkar photograph; do not use the undated Commons portrait without resolving its conflicting dates",
@@ -928,6 +1066,316 @@ const swarajParty: IndependenceRecord = {
     "A reuse-cleared original Swaraj Party election leaflet, locally circulated candidate appeal or polling notice from 1923. Include the constituency, language, date, archive reference and a transcription or translation.",
 };
 
+const vaikom: IndependenceRecord = {
+  id: "freedom-vaikom",
+  start: 1924,
+  end: 1925,
+  exact: true,
+  title: "Vaikom: freedom of movement and caste exclusion",
+  region: "Vaikom, Travancore",
+  people: [
+    "T. K. Madhavan",
+    "K. Kelappan",
+    "K. P. Kesava Menon",
+    "George Joseph",
+    "E. V. Ramasamy (Periyar)",
+    "Mahatma Gandhi",
+  ],
+  civilization: "Travancore social movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "On 30 March 1924, Kunjappi, Bahuleyan and Govinda Panicker approached a road near Vaikom’s Shiva temple that caste rules barred some people from using. Police arrested the three volunteers, and successive groups continued the nonviolent protest.",
+  background:
+    "T. K. Madhavan helped bring the issue before Congress at Kakinada in 1923. The Kerala Congress anti-untouchability committee then organised the Vaikom campaign. Local organisers sustained the protest through arrests and restrictions. E. V. Ramasamy, later known as Periyar, joined from the Madras Presidency, and Akali Sikh volunteers from Punjab ran a community kitchen. In November 1924 a march of caste-Hindu supporters also brought a petition to the Regent Maharani.",
+  consequence:
+    "Gandhi visited Vaikom in March 1925 and held talks with campaigners, officials and defenders of the restrictions. The campaign ended on 23 November after a compromise opened approaches on three sides while restrictions remained near the eastern approach. Travancore’s separate Temple Entry Proclamation of 12 November 1936 opened state-controlled temples to Hindus previously excluded by caste.",
+  evidence:
+    "The Malayalam map places Vaikom in the Kottayam division. The photographs record different participants and moments, including Akali volunteers and Gandhi’s later visit to Cochin. The 24 April Young India page quotes a letter from K. P. Kesava Menon in jail and shows how Gandhi argued for petitioning alongside protest. Mary Elizabeth King compares the negotiations and the limits of the settlement.",
+  significance:
+    "Vaikom made freedom to use public roads a concrete civil-rights demand against caste exclusion. Compare it with the later Mahad campaign, which challenged barriers to public water.",
+  limits:
+    "The settlement concerned routes around one temple. Access to the shrine itself and the broader abolition of caste discrimination were separate questions. The 1924 map shows the region at division scale, so it cannot identify which temple lanes were restricted.",
+  scope:
+    "The organised protest ran from 30 March 1924 to 23 November 1925. The 1936 proclamation belongs to the later history of temple entry.",
+  sources: [
+    "vaikom",
+    "vaikom-kerala-history",
+    "vaikom-scholarship",
+    "vaikom-gandhi",
+    "vaikom-periyar",
+    "vaikom-proclamation",
+  ],
+  locator:
+    "Vaikkom Satyagraham, campaign chronology and settlement. King, chapters 3–5. Young India, 24 April and 1 May 1924. Temple Entry Proclamation, 12 November 1936.",
+  related: ["freedom-mahad"],
+  image:
+    "A reuse-cleared 1925 Travancore road-opening order, or the Vaikom Satyagraha Ashram’s 23 November 1925 statement ending the protest. Include the archive reference, original date, a Malayalam transcription if applicable and a checked translation.",
+};
+
+const kakori: IndependenceRecord = {
+  id: "freedom-kakori",
+  start: 1925,
+  exact: true,
+  title: "Kakori: revolutionary action and prosecution",
+  region: "Near Lucknow",
+  people: ["Ram Prasad Bismil", "Ashfaqulla Khan", "Rajendra Nath Lahiri", "Roshan Singh"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "On 9 August 1925, members of the Hindustan Republican Association seized government money from a passenger train near Kakori to fund their revolutionary organisation. A passenger, Ahmad Ali, was shot and killed.",
+  background:
+    "The Hindustan Republican Association advocated a republic independent of British rule. The subsequent investigation reached beyond the people on the train. Prosecutors brought conspiracy charges that covered several incidents, including a separate robbery at Bamrauli in 1924.",
+  consequence:
+    "The principal Lucknow judgment was delivered on 6 April 1927. Ashfaqulla Khan was sentenced in a supplementary trial. Rajendra Nath Lahiri was executed on 17 December 1927. Ram Prasad Bismil, Ashfaqulla Khan and Roshan Singh were executed on 19 December. Other defendants received prison sentences or were acquitted.",
+  evidence:
+    "The Statesman reported the death and robbery two days after the incident. The Indian Quarterly Register later described the principal verdict and the scope of the prosecution. Bismil’s prison autobiography gives a participant’s account of the revolutionary movement and his own imprisonment.",
+  significance:
+    "The Kakori case shows how a revolutionary group sought funds and how the colonial government used a wider conspiracy prosecution in response. The four executions became a lasting focus of public remembrance.",
+  limits:
+    "Early news reports reflect what editors knew when they went to press. Later memorials group four men executed in the wider case. Individual findings differed, and Roshan Singh’s conviction included the Bamrauli robbery.",
+  scope:
+    "The timeline anchors the train robbery on 9 August 1925. The principal and supplementary proceedings and the executions belong to 1927.",
+  sources: [
+    "kakori",
+    "kakori-court-history",
+    "kakori-trial-report",
+    "kakori-ashfaqulla",
+    "kakori-executions",
+    "kakori-bismil-memoir",
+  ],
+  locator:
+    "The Statesman, 11 August 1925. The Indian Quarterly Register, vol. I, pp. 95–96. Dictionary of Martyrs, vol. 2, part I, entry for Ashfaqullah Khan.",
+  related: ["freedom-bhagat-singh"],
+  image:
+    "A reuse-cleared scan of the original 1927 Sessions judgment, supplementary verdict or Oudh Chief Court appeal. Include the court, date, archive reference and page locator.",
+};
+
+const mahad: IndependenceRecord = {
+  id: "freedom-mahad",
+  start: 1927,
+  exact: true,
+  title: "Mahad: equal access to public water",
+  region: "Mahad, Maharashtra",
+  people: ["B. R. Ambedkar", "R. B. More", "Surendranath Tipnis", "S. K. Bole"],
+  civilization: "Dalit rights and representation",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "On 20 March 1927, B. R. Ambedkar and other participants at a conference in Mahad went to Chavdar Tank and drank its water. Their action asserted the right of Dalits to use a public water source from which they had been excluded.",
+  background:
+    "S. K. Bole’s 1923 resolution in the Bombay Legislative Council called for access to public facilities. Mahad Municipality adopted an opening resolution in 1924. Local caste opposition kept access restricted in practice. R. B. More helped organise the Kolaba district conference on 19–20 March 1927, with support from local allies including Surendranath Tipnis.",
+  consequence:
+    "Dalit participants faced attacks after the March action. The municipality withdrew its opening resolution in August 1927. In December an interim injunction prevented a second visit to the tank. The conference went ahead, and participants burned a copy of the Manusmriti in protest against caste hierarchy. On 17 March 1937, the Bombay High Court dismissed the appeal seeking to exclude Dalits from the tank, finding that the claimed longstanding custom had not been proved.",
+  evidence:
+    "The Bombay Chronicle reported the March conference. The reception committee portrait and a Marathi flyer for the December mobilisation show the people and practical work behind the two gatherings. The Bombay High Court judgment records how judges assessed the claim to exclusive access.",
+  significance:
+    "Mahad turned access to public water into a demand for civic equality, backed by Dalit-led organisation. Vaikom offers a comparison in access to public roads, while the later Poona Pact concerns political representation.",
+  limits:
+    "The 1937 ruling was specific to the claim to exclude people from Chavdar Tank. Read the 1927 sources for the campaign, the 2017 photograph for the site and the relief for later public memory.",
+  scope:
+    "The timeline anchors the water action on 20 March 1927. The second conference followed in December 1927 and the High Court appeal ended on 17 March 1937.",
+  sources: ["mahad", "mahad-campaign", "mahad-chronicle", "mahad-judgment", "mahad-more", "mahad-organising"],
+  locator:
+    "Writings and Speeches, vol. 17, part I, Mahad Satyagraha. Rao, chapter 1, figure 4. Bombay Law Reporter, vol. XXXIX, pp. 1295–1299.",
+  related: ["freedom-vaikom", "freedom-poona-pact"],
+  image:
+    "A reuse-cleared facsimile of the 1924 Mahad municipal resolution, its 4 August 1927 revocation, or the December 1927 interim injunction. Include the archive reference, date and a checked transcription or translation.",
+};
+
+const bardoli: IndependenceRecord = {
+  id: "freedom-bardoli",
+  start: 1928,
+  exact: true,
+  title: "Bardoli: organised refusal of increased revenue",
+  region: "Bardoli, Gujarat",
+  people: ["Vallabhbhai Patel", "Kalyanji Mehta", "Kunverji Mehta", "Mithuben Petit", "Mahadev Desai"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "On 12 February 1928, a conference of Bardoli cultivators resolved to refuse the revised land-revenue assessment until the government accepted payment at the previous rates or agreed to an impartial inquiry. Vallabhbhai Patel led the campaign at the cultivators’ invitation.",
+  background:
+    "The Bombay government had raised the total assessment for Bardoli taluka by about 22 percent in 1927. The increase varied by village. Local organisers including Kalyanji and Kunverji Mehta helped build support after petitions failed. Volunteer camps and a daily bulletin linked the villages, and women took part in meetings and campaign work. Mithuben Petit supported organising among women. Officials seized property and forfeited land to enforce payment.",
+  consequence:
+    "The August 1928 settlement opened the way for the release of prisoners and the return of forfeited land. The Bombay government formally instituted an inquiry on 18 October. In 1929, R. S. Broomfield and R. M. Maxwell recommended a net increase of about 6 percent over the old Bardoli assessment. The neighbouring Chorasi taluka had a separate calculation.",
+  evidence:
+    "Mahadev Desai reproduces the February resolution and the August settlement correspondence and describes how women participated. His account gives the campaign’s perspective. The July Hansard debate gives the administration’s defence of its assessment and collection policy. The 1929 inquiry findings belong to the later reassessment.",
+  significance:
+    "Village organisation sustained the refusal long enough to secure a review of the assessment. Kheda offers a comparison with an earlier campaign focused on suspending collection after crop losses.",
+  limits:
+    "The percentages refer to aggregate assessments. Changes varied with village classification and land type, and cultivators, landholders and agricultural labourers had different stakes in the dispute.",
+  scope:
+    "The timeline anchors the February–August 1928 campaign. The 1927 assessment and the 1929 inquiry frame the dispute and its outcome.",
+  sources: ["bardoli", "bardoli-campaign", "bardoli-reassessment", "bardoli-inquiry", "bardoli-organisation"],
+  locator:
+    "Desai, December 1957 reprint, pp. 36, 138, 219 and 230–232. Hansard, 9 July 1928, cols. 1822–1825. Broomfield–Maxwell inquiry, 1929.",
+  related: ["freedom-kheda"],
+  image:
+    "A reuse-cleared individual assessment or forfeiture notice from a named Bardoli village, or a dated issue of the Satyagraha Patrika. Include the archive reference, date, village or issue number and a checked transcription or translation.",
+};
+
+const nehruReport: IndependenceRecord = {
+  id: "freedom-nehru-report",
+  start: 1928,
+  exact: true,
+  title: "Nehru Report: drafting a constitutional alternative",
+  region: "All-Parties Conference",
+  people: ["Motilal Nehru", "M. A. Ansari", "Jawaharlal Nehru", "Muhammad Ali Jinnah"],
+  civilization: "Indian freedom movements",
+  theme: "Government",
+  diagram: "oral",
+  description:
+    "In 1928, a committee chaired by Motilal Nehru proposed a constitution for a self-governing Indian dominion. It set out fundamental rights and a two-chamber parliament, with voting in lower-house elections open to people of either sex aged 21 or older, subject to legal disqualifications.",
+  background:
+    "As political organisations organised a boycott of the Simon Commission, the All-Parties Conference pursued an Indian-authored constitutional proposal. The conference appointed its drafting committee at Bombay on 19 May. The committee sent its report to conference president M. A. Ansari in August, and delegates discussed it at Lucknow later that month.",
+  consequence:
+    "At the December All-Parties Convention in Calcutta, Muhammad Ali Jinnah pressed for one-third Muslim representation in the central legislature and for powers left unassigned by the constitution to belong to the provinces. At the separate Calcutta Congress session, Jawaharlal Nehru argued for complete independence. Congress gave Britain until the end of 1929 to accept the report’s constitutional scheme. The report remained a proposal.",
+  evidence:
+    "Read the 1928 committee report for its proposed guarantees, including freedom of conscience, expression and peaceful assembly, and equality before the law. Then compare its separate recommendations on joint electorates and reserved seats. The December speeches and amendments show which parts of the plan remained disputed.",
+  significance:
+    "The report put concrete choices about rights, voting and the division of power into a draft Indians could debate. The following year’s demand for complete independence shifted the focus to where sovereignty should lie.",
+  limits:
+    "The committee’s proposals were one position in a wider negotiation. The draft constitution, the recommendations on representation and the amendments argued at Calcutta each record a different stage of that process.",
+  scope:
+    "1928 dates the committee report and the debates it prompted that year. The December Congress session and the All-Parties Convention were separate proceedings.",
+  sources: ["nehru-report", "nehru-report-facsimile", "nehru-report-circular", "nehru-report-debate", "nehru-report-negotiations"],
+  locator:
+    "Central Secretariat Library copy, cover, letter to M. A. Ansari, and printed pp. 101–104 and 123. The Nehru Archive, 18 January and 27 December 1928.",
+  related: ["freedom-lucknow", "freedom-purna-swaraj"],
+  image:
+    "A reuse-cleared page of the committee’s draft on rights or representation, or a page from the December 1928 Calcutta All-Parties Convention proceedings showing the proposed amendments. Include the archive reference, date, page and reuse terms.",
+};
+
+const purnaSwaraj: IndependenceRecord = {
+  id: "freedom-purna-swaraj",
+  start: 1929,
+  end: 1930,
+  exact: true,
+  title: "Purna Swaraj: the demand for complete independence",
+  region: "Lahore and across India",
+  people: ["Jawaharlal Nehru", "Mahatma Gandhi"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "At its December 1929 session in Lahore, the Indian National Congress, presided over by Jawaharlal Nehru, adopted complete independence as its goal. The Congress Working Committee then called for people to affirm a public independence pledge on 26 January 1930.",
+  background:
+    "The 1928 Nehru Report had proposed self-government within the British Commonwealth. Viceroy Lord Irwin raised dominion status as an eventual goal in 1929. With no agreement on granting it, Congress committed to complete independence at Lahore, called on its members to withdraw from colonial legislatures and authorised preparations for civil disobedience.",
+  consequence:
+    "Congress sought to turn its resolution into a commitment people could make at public meetings. The January observance preceded the Salt Satyagraha that began in March 1930. Independent India later chose 26 January 1950 for the main provisions of its Constitution to take effect, honouring the date of the pledge.",
+  evidence:
+    "A January circular asked provincial Congress committees to organise meetings for the pledge. Gandhi’s instructions in Young India suggested flag hoisting, house-to-house visits and local leaflets. The pledge linked independence to grievances over land revenue, the salt tax and the decline of village industries, and called for nonviolent civil disobedience.",
+  significance:
+    "Reading and affirming a common pledge gave towns and villages a way to take part in Congress’s demand for complete independence before the civil disobedience campaign began.",
+  limits:
+    "Congress accounts report meetings across India from the organisers’ perspective. Local accounts are needed to assess participation in each place. The pledge expressed a political goal. The transfer of power followed in August 1947, and the Constitution came into force in January 1950.",
+  scope:
+    "The event spans the December 1929 Lahore decision and the public observance on 26 January 1930.",
+  sources: [
+    "purna-swaraj",
+    "purna-swaraj-lahore",
+    "purna-swaraj-pledge",
+    "purna-swaraj-circular",
+    "purna-swaraj-young-india",
+    "purna-swaraj-observance",
+    "purna-swaraj-constitution",
+  ],
+  locator:
+    "Nehru’s Lahore closing address, 1 January 1930. Young India, 16 January, p. 20. Congress pledge and circular, 17 January. Indian Annual Register, January–June 1930, p. 23. Constitution, Article 394.",
+  related: ["freedom-nehru-report", "colonial-salt-1930", "colonial-independence-1947"],
+  image:
+    "A reuse-cleared local-language pledge leaflet distributed for 26 January 1930, or a documented photograph of that day’s public reading. Include the locality, language, issuing body or photographer, archive reference and reuse terms.",
+};
+
+const vedaranyam: IndependenceRecord = {
+  id: "freedom-vedaranyam",
+  start: 1930,
+  exact: true,
+  title: "Vedaranyam: salt resistance on the Tamil coast",
+  region: "Tiruchirappalli to Vedaranyam",
+  people: ["C. Rajagopalachari", "Sardar Vedaratnam", "T. S. S. Rajan", "Rukmini Lakshmipathi"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "C. Rajagopalachari led a salt march from Tiruchirappalli on 13 April 1930. Volunteers reached Vedaranyam on 28 April, and Rajagopalachari challenged the salt law at the coastal salt swamp on 30 April.",
+  background:
+    "The volunteers started from T. S. S. Rajan’s house. Local residents in the Cauvery delta helped sustain the march with food and shelter, even after the Thanjavur collector warned against assisting the volunteers. Sardar Vedaratnam helped organise the campaign at Vedaranyam.",
+  consequence:
+    "The authorities arrested Rajagopalachari. Other volunteers continued to challenge the salt law. Rukmini Lakshmipathi participated in the campaign and was imprisoned.",
+  evidence:
+    "Compare the march photograph with Tamil press coverage and regional histories. The 1911 Andhra Patrika portrait introduces Lakshmipathi before her campaigning years. The later images show public commemoration and the coast’s salt-producing landscape.",
+  significance:
+    "Organisers took a national protest into a Tamil-speaking region through local Congress networks, village hospitality and a coastal site where salt could be collected.",
+  limits:
+    "Sources differ on the precise late-April sequence. The 30 April breach follows the Tamil Nadu textbook and South Indian History Congress account. Modern salt pans provide geographical context for the region.",
+  scope: "April 1930 dates the march and the challenge to the salt law at Vedaranyam.",
+  sources: ["vedaranyam", "vedaranyam-tamil", "vedaranyam-history", "vedaranyam-press"],
+  related: ["colonial-salt-1930"],
+  image:
+    "A reuse-cleared Vedaranyam salt-law prosecution record or a dated Tamil-language circular from the march. Include its archive reference, date, locality and a checked transcription or translation.",
+};
+
+const chittagong: IndependenceRecord = {
+  id: "freedom-chittagong",
+  start: 1930,
+  exact: true,
+  title: "Chittagong: an armed challenge to colonial authority",
+  region: "Chittagong, then Bengal",
+  people: ["Surya Sen", "Kalpana Datta", "Pritilata Waddedar"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "On 18 April 1930, a revolutionary group led by Surya Sen attacked colonial armouries at Chittagong. Fighting with government forces at Jalalabad Hill followed on 22 April.",
+  background:
+    "Surya Sen was a teacher and organiser in the Bengal Presidency. His group pursued armed resistance while other independence campaigns were mobilising through nonviolent civil disobedience.",
+  consequence:
+    "Some members of the group remained underground. Pritilata Waddedar and Kalpana Datta became associated with the subsequent movement. The Pahartali European Club attack took place in 1932. Colonial authorities arrested Sen and Datta in 1933. Sen was executed in 1934, and Datta received a sentence of transportation for life.",
+  evidence:
+    "The surviving portraits identify people associated with the movement. The July 1932 Bengal police notice records the authorities’ search for Waddedar. Compare the police description with Banglapedia’s biographical accounts to distinguish surveillance from later historical interpretation.",
+  significance:
+    "The episode shows how revolutionary networks and mass civil disobedience coexisted within the wider struggle against British rule.",
+  limits:
+    "The gallery material covers individuals and later surveillance. The 18 April raid, the fighting at Jalalabad and the 1932 events belong to separate moments.",
+  scope: "18 April 1930 anchors the event in Chittagong, now Chattogram, Bangladesh. Later events provide context.",
+  sources: ["chittagong", "chittagong-martyrs", "chittagong-context", "chittagong-kalpana", "chittagong-pritilata"],
+  related: ["colonial-salt-1930", "freedom-bhagat-singh"],
+  image:
+    "A reuse-cleared contemporary April 1930 newspaper report or an archive-catalogued photograph of the Chittagong group, with a date and identification of the people or place shown.",
+};
+
+const bhagatSingh: IndependenceRecord = {
+  id: "freedom-bhagat-singh",
+  start: 1931,
+  exact: true,
+  title: "Bhagat Singh, Rajguru and Sukhdev: execution and remembrance",
+  region: "Lahore",
+  people: ["Bhagat Singh", "Shivaram Rajguru", "Sukhdev Thapar"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "Colonial authorities executed Bhagat Singh, Shivaram Rajguru and Sukhdev Thapar at Lahore Central Jail on 23 March 1931 after convictions in the Lahore Conspiracy Case.",
+  background:
+    "The case concerned revolutionary activity including the killing of police officer J. P. Saunders in Lahore in 1928. An ordinance established a special tribunal in 1930. The tribunal returned its judgment in October and the petition for leave to appeal failed.",
+  consequence:
+    "The Tribune’s Lahore edition of 25 March 1931 named all three men in its front-page headline. The National Martyrs Memorial at Hussainiwala commemorates them together, and the anniversary is observed as Shaheedi Diwas.",
+  evidence:
+    "Read the newspaper for what was reported shortly after the execution. Compare the press account with the legal records listed by the Prime Ministers’ Museum and Library and with Bhagat Singh’s own writing. His February 1931 address discussed workers, peasants and social change.",
+  significance:
+    "Public remembrance kept the three names together. The court record and political writings help readers examine the prosecution and the ideas that animated the movement.",
+  limits:
+    "The 1929 portrait shows Bhagat Singh alone. The newspaper reports the executions from the press’s perspective. The Hussainiwala statues record later commemoration.",
+  scope: "23 March 1931 dates the executions. Earlier proceedings and later commemoration provide context.",
+  sources: ["bhagat-singh", "bhagat-singh-case", "bhagat-singh-tribune", "bhagat-singh-writings", "bhagat-singh-memorial"],
+  related: ["freedom-chittagong", "freedom-karachi"],
+  image:
+    "A reuse-cleared original Lahore Conspiracy Case judgment page or prison letter, and separately catalogued primary material for Rajguru and Sukhdev. The PMML finding aid lists Sukhdev’s annotated copies of the proceedings.",
+};
+
 const condensedRecords: IndependenceRecord[] = rows.map(
   ([key, start, end, title, region, people, description, background, limits]) => ({
     id: `freedom-${key}`,
@@ -938,15 +1386,13 @@ const condensedRecords: IndependenceRecord[] = rows.map(
     region,
     people,
     civilization:
-      key === "mahad" || key === "poona-pact"
+      key === "poona-pact"
         ? "Dalit rights and representation"
-        : key === "vaikom"
-          ? "Travancore social movements"
-          : "Indian freedom movements",
-    theme: ["karachi", "objectives", "nehru-report", "poona-pact"].includes(key)
+        : "Indian freedom movements",
+    theme: ["karachi", "objectives", "poona-pact"].includes(key)
       ? "Government"
       : "Resistance",
-    diagram: ["karachi", "objectives", "nehru-report", "poona-pact"].includes(key)
+    diagram: ["karachi", "objectives", "poona-pact"].includes(key)
       ? ("oral" as const)
       : ("network" as const),
     description,
@@ -972,5 +1418,14 @@ export const independenceRecords: readonly IndependenceRecord[] = [
   kheda,
   chauriChaura,
   swarajParty,
+  vaikom,
+  kakori,
+  mahad,
+  bardoli,
+  nehruReport,
+  purnaSwaraj,
+  vedaranyam,
+  chittagong,
+  bhagatSingh,
   ...condensedRecords,
 ];
