@@ -4,21 +4,17 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const crypto = require("node:crypto");
 const manifest = require("../docs/early-modern-researched-media-manifest.json");
+const legacy = require("../docs/early-modern-media-manifest.json");
+const { assertGalleryCatalog, assertImageFile, galleryImage } = require("./helpers/media.cjs");
 const { earlyModernEvents } = require("../src/data/timeline/early-modern/events.ts");
 const { earlyModernGalleries } = require("../src/data/scenes/early-modern-galleries.ts");
 const { earlyModernExhibitPresentations } = require("../src/data/scenes/early-modern-exhibits.ts");
 
 test("Early modern media downloads are complete, credited and assigned to valid scenes", () => {
-  assert.equal(manifest.length, 67);
-  assert.equal(Object.keys(earlyModernGalleries).length, 39);
-  assert.equal(
-    new Set(Object.values(earlyModernGalleries).flatMap((g) => g.map((i) => i.src))).size,
-    72,
-  );
+  assertGalleryCatalog(earlyModernGalleries, manifest, legacy, "early-modern");
   for (const item of manifest) {
     const bytes = fs.readFileSync(`public${item.src}`);
-    assert.equal(bytes.readUInt16BE(0), 0xffd8);
-    assert.equal(bytes.readUInt16BE(bytes.length - 2), 0xffd9, `Complete JPEG: ${item.src}`);
+    assertImageFile(bytes, item.src);
     assert.equal(crypto.createHash("sha256").update(bytes).digest("hex"), item.sha256);
     for (const key of [
       "alt",
@@ -216,8 +212,11 @@ test("Early modern evidence preserves chronology, later-image dates and specific
         ],
       );
     } else {
-      assert.equal(event.imageNeeds.length, 1);
-      assert.match(event.imageNeeds[0].tag, /^ADD_[A-Z0-9_]+_EVIDENCE$/);
+      assert.ok(event.imageNeeds.length || earlyModernGalleries[event.id]?.length, event.id);
+      for (const need of event.imageNeeds) {
+        assert.match(need.tag, /^ADD_[A-Z0-9_]+_EVIDENCE$/);
+        assert.ok(need.instruction.trim(), need.tag);
+      }
     }
     assert.ok(event.details.some((detail) => detail.title === "Explore the visual evidence"));
     assert.equal(new Set(event.sources.map((source) => source.id)).size, event.sources.length);
@@ -234,21 +233,33 @@ test("Early modern evidence preserves chronology, later-image dates and specific
   }
   const diwani = earlyModernEvents.find((event) => event.id === "diwani-1765");
   assert.equal(diwani.dateStart.year, 1765);
-  assert.match(earlyModernGalleries["diwani-1765"][0].caption, /1818/);
-  assert.equal(earlyModernGalleries["diwani-1765"][0].category, "Illustration");
+  const diwaniIllustration = galleryImage(earlyModernGalleries, "diwani-1765", "diwani-west.jpg");
+  assert.match(diwaniIllustration.caption, /1818/);
+  assert.equal(diwaniIllustration.category, "Illustration");
   assert.match(
-    earlyModernGalleries["mughal-succession-war"][0].caption,
+    galleryImage(earlyModernGalleries, "mughal-succession-war", "met-454817.jpg").caption,
     /before the succession war/,
   );
-  assert.match(earlyModernGalleries["nanak-kartarpur"][0].caption, /present-day Pakistan/);
-  assert.match(earlyModernGalleries["chand-bibi-defence"][0].caption, /later remembered image/);
-  assert.ok(
-    earlyModernGalleries["shivaji-coronation"].some((image) => /1680-1687/.test(image.caption)),
+  assert.match(
+    galleryImage(earlyModernGalleries, "nanak-kartarpur", "kartarpur.jpg").caption,
+    /present-day Pakistan/,
   );
-  for (const id of ["adi-granth-1604", "saraighat-1671"]) {
-    assert.equal(earlyModernGalleries[id], undefined);
-    assert.ok(
-      earlyModernEvents.find((event) => event.id === id).imageNeeds[0].instruction.length > 60,
-    );
-  }
+  assert.match(
+    galleryImage(earlyModernGalleries, "chand-bibi-defence", "met-453975.jpg").caption,
+    /later remembered image/,
+  );
+  assert.match(
+    galleryImage(earlyModernGalleries, "shivaji-coronation", "shivaji-portrait.jpg").caption,
+    /1680-1687/,
+  );
+  assert.match(
+    galleryImage(earlyModernGalleries, "adi-granth-1604", "adi-granth-british-library-or-2748.jpg")
+      .caption,
+    /later witness to the scripture compiled in 1604/,
+  );
+  assert.match(
+    galleryImage(earlyModernGalleries, "saraighat-1671", "saraighat-assam-map-gait-1906.jpg")
+      .caption,
+    /different place/,
+  );
 });

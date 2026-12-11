@@ -5,6 +5,7 @@ const fs = require("node:fs");
 const { colonialEvents } = require("../src/data/timeline/colonial/events.ts");
 const { colonialIndiaEra } = require("../src/data/timeline/colonial-india.ts");
 const { colonialGalleries } = require("../src/data/scenes/colonial-galleries.ts");
+const { assertGalleryRights, assertImageFile, galleryImage } = require("./helpers/media.cjs");
 const { compileHistory } = require("../src/lib/content/compile.ts");
 const { indianHistoryTimeline } = require("../src/data/timeline/indian-history.ts");
 const { scenePresentations } = require("../src/data/scenes/scene-presentations.ts");
@@ -37,16 +38,20 @@ test("colonial chronology, citations, regional ranges and twentieth-century filt
 test("colonial photographs have local JPEGs, dates and reuse credits", () => {
   for (const images of Object.values(colonialGalleries))
     for (const image of images) {
-      assert.equal(
-        fs
-          .readFileSync("public" + image.src)
-          .subarray(0, 3)
-          .toString("hex"),
-        "ffd8ff",
-      );
-      assert.match(image.license, /Public Domain|CC BY|No restrictions/i);
-      assert.ok(image.credit);
-      assert.ok(image.sourceUrl);
+      assertImageFile(fs.readFileSync("public" + image.src), image.src);
     }
-  assert.match(colonialGalleries["colonial-crown-1858"][0].caption, /not a portrait/);
+  assertGalleryRights(colonialGalleries, {
+    restricted: [],
+    uncertain: [
+      "railway-1853-thane-smaller-viaduct.jpg",
+      "bhore-ghaut.jpg",
+      "bengal-famine-calcutta-rice-prices.jpg",
+      "bengal-famine-chittagong-relief-1943.jpg",
+      "bengal-famine-reported-mortality-1943-44.jpg",
+    ],
+  });
+  assert.match(
+    galleryImage(colonialGalleries, "colonial-crown-1858", "met-287614.jpg").caption,
+    /not a portrait/,
+  );
 });

@@ -17,7 +17,13 @@ test("every timeline event exposes its assigned video in the third story stage",
 
 test("every gallery uses the shared arrow, image and video browser configuration", () => {
   const galleryEvents = model.events.filter((event) => event.exhibit?.gallery?.length);
-  assert.equal(galleryEvents.length, 172);
+  const expectedScenes = Object.entries(scenePresentations)
+    .filter(([, scene]) => scene.exhibit?.gallery?.length)
+    .map(([id]) => id);
+  assert.deepEqual(
+    new Set(galleryEvents.map((event) => event.node.event.visualReference.id)),
+    new Set(expectedScenes),
+  );
 
   for (const event of galleryEvents) {
     const gallery = event.exhibit.gallery;

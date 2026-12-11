@@ -170,6 +170,32 @@ async function main() {
       await waitFor(`${active}?.dataset.timelinePointId === ${JSON.stringify(eventId)}`);
       await waitFor(`${active}?.querySelector('.story-exhibit') !== null`);
     };
+    const checkGalleryDelivery = async (assetPath, expectedMode) => {
+      await waitFor(
+        `(() => {
+          const image = ${active}?.querySelector('.gallery-image-surface img');
+          return image?.complete && image.naturalWidth > 0;
+        })()`,
+      );
+      const { displayed, original, origin } = await evaluate(`(() => {
+        const scene = ${active};
+        const image = scene.querySelector('.gallery-image-surface img');
+        const full = [...scene.querySelectorAll('.gallery-links a')]
+          .find(link => link.textContent.includes('Open full image'));
+        return { displayed: image.currentSrc || image.src, original: full?.href, origin: location.origin };
+      })()`);
+      const expected = new URL(assetPath, origin);
+      assert.equal(original, expected.href, `Full-image link for ${assetPath}`);
+      const delivery = new URL(displayed);
+      if (delivery.pathname === "/_next/image") {
+        assert.notEqual(expectedMode, "static", assetPath);
+        assert.equal(delivery.origin, origin, assetPath);
+        assert.equal(delivery.searchParams.get("url"), assetPath, assetPath);
+      } else {
+        assert.ok(expectedMode !== "optimized" || /\.(gif|svg)$/i.test(assetPath), assetPath);
+        assert.equal(delivery.href, expected.href, `Displayed image for ${assetPath}`);
+      }
+    };
     const screenshot = async (name) => {
       const result = await send("Page.captureScreenshot", { format: "png" });
       fs.writeFileSync(path.join(artifactDir, `${name}.png`), Buffer.from(result.data, "base64"));
@@ -903,6 +929,27 @@ async function main() {
     await send("Emulation.setEmulatedMedia", {
       features: [{ name: "prefers-reduced-motion", value: "reduce" }],
     });
+    const galleryDeliveryMode = process.env.BROWSER_GALLERY_DELIVERY_ONLY;
+    if (galleryDeliveryMode) {
+      assert.match(galleryDeliveryMode, /^(?:static|optimized)$/);
+      const eventId = "lower-palaeolithic-scaffold";
+      await send("Page.navigate", { url: `${base.replace(/\/$/, "")}/#event=${eventId}` });
+      await waitFor(
+        "document.querySelector('.historical-experience-layer')?.getAttribute('aria-hidden') === 'false'",
+      );
+      await click('.visual-scene[aria-hidden="false"] .gallery-jump');
+      for (const [index, image] of lowerPalaeolithicGallery.entries()) {
+        const button = `.visual-scene[aria-hidden="false"] .gallery-choices button:nth-child(${index + 1})`;
+        await click(button);
+        await waitFor(
+          `document.querySelector(${JSON.stringify(button)})?.getAttribute('aria-pressed') === 'true'`,
+        );
+        await checkGalleryDelivery(image.src, galleryDeliveryMode);
+      }
+      assert.deepEqual(errors, []);
+      console.log(`PASS: ${galleryDeliveryMode} gallery image delivery and full-image links`);
+      return;
+    }
     const requestedWidths = process.env.INDIAN_HISTORY_BROWSER_WIDTHS?.split(",")
       .map(Number)
       .filter((width) => Number.isInteger(width) && width > 0);
@@ -954,18 +1001,19 @@ async function main() {
       await click('.visual-scene[aria-hidden="false"] .exhibit-point:last-child');
       await waitFor(`${active}.querySelector('.exhibit-insight p').textContent.includes('1.51')`);
       await screenshot(`lower-palaeolithic-${width}`);
-      for (const [eventId, count] of [
-        ["lower-palaeolithic-scaffold", 6],
-        ["attirampakkam-middle-palaeolithic", 6],
-        ...Object.entries(prehistoryGalleries).map(([id, images]) => [id, images.length]),
-        ...Object.entries(ancientGalleries).map(([id, images]) => [id, images.length]),
-        ...Object.entries(empireGalleries).map(([id, images]) => [id, images.length]),
-        ...Object.entries(classicalGalleries).map(([id, images]) => [id, images.length]),
-        ...Object.entries(earlyModernGalleries).map(([id, images]) => [id, images.length]),
-        ...Object.entries(colonialGalleries).map(([id, images]) => [id, images.length]),
-        ...Object.entries(independenceGalleries).map(([id, images]) => [id, images.length]),
-        ...Object.entries(postIndependenceGalleries).map(([id, images]) => [id, images.length]),
+      for (const [eventId, gallery] of [
+        ["lower-palaeolithic-scaffold", lowerPalaeolithicGallery],
+        ["attirampakkam-middle-palaeolithic", middlePalaeolithicGallery],
+        ...Object.entries(prehistoryGalleries),
+        ...Object.entries(ancientGalleries),
+        ...Object.entries(empireGalleries),
+        ...Object.entries(classicalGalleries),
+        ...Object.entries(earlyModernGalleries),
+        ...Object.entries(colonialGalleries),
+        ...Object.entries(independenceGalleries),
+        ...Object.entries(postIndependenceGalleries),
       ]) {
+        const count = gallery.length;
         await navigate(eventId);
         await click('.visual-scene[aria-hidden="false"] .gallery-jump');
         assert.equal(
@@ -991,17 +1039,7 @@ async function main() {
           await evaluate(
             `${active}.querySelector('.gallery-image-surface').scrollIntoView({block:'center',inline:'nearest'})`,
           );
-          await waitFor(
-            `(()=>{const img=${active}.querySelector('.gallery-image-surface img'); return img?.complete && img.naturalWidth > 0;})()`,
-          );
-          const imageDelivery = await evaluate(
-            `(()=>{const image=${active}.querySelector('.gallery-image-surface img');const full=[...${active}.querySelectorAll('.gallery-links a')].find(link=>link.textContent.includes('Open full image'));return {imageSrc:image?.src ?? null,fullHref:full?.href ?? null,fullPath:full?.pathname ?? null,valid:Boolean(full) && (image?.src.includes('/_next/image?') || /\.(gif|svg)$/i.test(full.pathname)) && !full.href.includes('/_next/image?')}})()`,
-          );
-          assert.equal(
-            imageDelivery.valid,
-            true,
-            `${eventId} gallery image ${index + 1}: ${JSON.stringify(imageDelivery)}`,
-          );
+          await checkGalleryDelivery(gallery[index].src);
         }
         assert.equal(
           await evaluate(

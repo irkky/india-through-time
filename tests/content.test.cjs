@@ -240,6 +240,7 @@ test("empire chapter preserves anchors, dated evidence and a navigable endpoint"
     empireGaps,
   } = require("../src/data/timeline/second-urbanization.ts");
   const events = secondUrbanizationEra.periods.flatMap((p) => p.events);
+  const { empireGalleries } = require("../src/data/scenes/empire-exhibits.ts");
   assert.equal(events.length, 17);
   assert.ok(secondUrbanizationEra.periods.every((p) => p.events.length));
   assert.ok(events.some((e) => e.id === "mahajanapadas"));
@@ -254,7 +255,10 @@ test("empire chapter preserves anchors, dated evidence and a navigable endpoint"
     assert.ok(
       event.details.every((d) => d.sourceIds.every((id) => event.sources.some((s) => s.id === id))),
     );
-    assert.ok(event.imageNeeds.length && event.imageNeeds.every((n) => /^[A-Z_]+$/.test(n.tag)));
+    assert.ok(event.imageNeeds.length || empireGalleries[event.id]?.length, event.id);
+    assert.ok(
+      event.imageNeeds.every((n) => /^[A-Z][A-Z0-9_]*$/.test(n.tag) && n.instruction.trim()),
+    );
     assert.ok(
       event.contentNeeds.every((n) => /^[A-Z_]+$/.test(n.tag) && n.instruction.length > 30),
     );
@@ -265,8 +269,7 @@ test("empire chapter preserves anchors, dated evidence and a navigable endpoint"
   assert.ok(
     empireGaps.every((g) => secondUrbanizationEra.periods.some((p) => p.id === g.periodId)),
   );
-  const { empireGalleries } = require("../src/data/scenes/empire-exhibits.ts");
-  assert.equal(Object.keys(empireGalleries).length, 17);
+  assert.deepEqual(new Set(Object.keys(empireGalleries)), new Set(events.map((event) => event.id)));
   for (const gallery of Object.values(empireGalleries))
     for (const image of gallery) {
       assert.ok(image.credit && image.sourceUrl && image.license);
@@ -280,7 +283,7 @@ test("expanded evidence rejects broken sources and malformed image tags", () => 
   const eras = fixture();
   const event = eras.find((e) => e.id === "second-urbanization-empires").periods[0].events[0];
   event.details[0].sourceIds = ["missing-detail-source"];
-  event.imageNeeds[0].tag = "untagged space";
+  event.imageNeeds = [{ tag: "untagged space", instruction: "Add a dated image with a source." }];
   const issues = validateHistory(eras);
   assert.ok(issues.some((i) => i.message.includes("Unknown detail source")));
   assert.ok(issues.some((i) => i.message.includes("Image spaces need")));

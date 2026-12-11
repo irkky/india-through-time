@@ -51,7 +51,10 @@ test("Indian records interleave chronologically, preserve anchors and have compl
 });
 
 test("image assets have rights, provenance and real local files", () => {
-  assert.equal(Object.keys(classicalGalleries).length, 21);
+  assert.deepEqual(
+    new Set(Object.keys(classicalGalleries)),
+    new Set(classicalEvents.map((e) => e.id)),
+  );
   for (const gallery of Object.values(classicalGalleries))
     for (const image of gallery) {
       assert.ok(image.alt && image.credit && image.sourceUrl && image.licenseUrl);
@@ -79,7 +82,7 @@ test("combined filters search people, locations and detail text without reorderi
   const apply = (filters) => filterHistory(model.events, { ...emptyHistoryFilters, ...filters });
   assert.ok(apply({ query: "Brahmagupta" }).some((e) => e.id === "brahmagupta-628"));
   assert.ok(apply({ query: "Patan" }).some((e) => e.id === "rani-ki-vav"));
-  assert.ok(apply({ query: "Artist signatures" }).some((e) => e.id === "hoysala-temples"));
+  assert.ok(apply({ query: "carvings makers" }).some((e) => e.id === "hoysala-temples"));
   assert.deepEqual(
     apply({ era: "classical-medieval-eras", civilization: "Gupta", century: "CE-4" }).map(
       (e) => e.id,

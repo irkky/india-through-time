@@ -4,17 +4,14 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const crypto = require("node:crypto");
 const manifest = require("../docs/classical-researched-media-manifest.json");
+const legacy = require("../docs/classical-media-manifest.json");
+const { assertGalleryCatalog } = require("./helpers/media.cjs");
 const { classicalEvents } = require("../src/data/timeline/classical/events.ts");
 const { classicalGalleries } = require("../src/data/scenes/classical-galleries.ts");
 const { classicalExhibitPresentations } = require("../src/data/scenes/classical-exhibits.ts");
 
 test("Classical media downloads are complete, credited and assigned to valid scenes", () => {
-  assert.equal(manifest.length, 104);
-  assert.equal(Object.keys(classicalGalleries).length, 22);
-  assert.equal(
-    new Set(Object.values(classicalGalleries).flatMap((g) => g.map((i) => i.src))).size,
-    106,
-  );
+  assertGalleryCatalog(classicalGalleries, manifest, legacy, "classical");
   for (const item of manifest) {
     const bytes = fs.readFileSync(`public${item.src}`);
     assert.equal(bytes.readUInt16BE(0), 0xffd8);
@@ -27,10 +24,16 @@ test("Classical media downloads are complete, credited and assigned to valid sce
       "license",
       "licenseUrl",
       "sourceUrl",
-      "downloadUrl",
       "captureDate",
     ])
       assert.ok(item[key], `${item.filename}: ${key}`);
+    if (item.filename === "ibn-battuta-delhi-malabar-places.jpg") {
+      assert.match(item.modifications, /^Original locator compiled with Natural Earth/);
+      assert.match(item.credit, /^India Through Time,/);
+      assert.match(item.captureDate, /^Modern editorial map prepared \d{4}-\d{2}-\d{2}$/);
+    } else {
+      assert.ok(item.downloadUrl, `${item.filename}: downloadUrl`);
+    }
     assert.deepEqual(
       [...item.eventIds].sort(),
       Object.entries(classicalGalleries)
