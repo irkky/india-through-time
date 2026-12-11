@@ -489,6 +489,7 @@ export const earlyModernPeriodVideos: Readonly<Record<string, readonly Historica
     earlyModernVideoLibrary["deccan-art"],
     earlyModernVideoLibrary["markets"],
     earlyModernVideoLibrary["textile-coat"],
+    earlyModernVideoLibrary["kalamkari-process"],
     earlyModernVideoLibrary["sikh"],
   ],
   "early-modern-courts": [
@@ -498,6 +499,7 @@ export const earlyModernPeriodVideos: Readonly<Record<string, readonly Historica
     earlyModernVideoLibrary["taj"],
     earlyModernVideoLibrary["red-fort"],
     earlyModernVideoLibrary["kalamkari"],
+    earlyModernVideoLibrary["kalamkari-process"],
     earlyModernVideoLibrary["aurangzeb"],
   ],
   "early-modern-contested-power": [

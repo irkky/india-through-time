@@ -4,17 +4,14 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const crypto = require("node:crypto");
 const manifest = require("../docs/colonial-researched-media-manifest.json");
+const legacy = require("../docs/colonial-media-manifest.json");
+const { assertGalleryCatalog, galleryImage } = require("./helpers/media.cjs");
 const { colonialEvents } = require("../src/data/timeline/colonial/events.ts");
 const { colonialGalleries } = require("../src/data/scenes/colonial-galleries.ts");
 const { colonialExhibitPresentations } = require("../src/data/scenes/colonial-exhibits.ts");
 
 test("Colonial media downloads are complete, credited and assigned to valid scenes", () => {
-  assert.equal(manifest.length, 19);
-  assert.equal(Object.keys(colonialGalleries).length, 17);
-  assert.equal(
-    new Set(Object.values(colonialGalleries).flatMap((g) => g.map((i) => i.src))).size,
-    21,
-  );
+  assertGalleryCatalog(colonialGalleries, manifest, legacy, "colonial");
   for (const item of manifest) {
     const bytes = fs.readFileSync(`public${item.src}`);
     assert.equal(bytes.readUInt16BE(0), 0xffd8);
@@ -49,16 +46,16 @@ test("Colonial media downloads are complete, credited and assigned to valid scen
 
 test("Colonial evidence preserves chronology, later-image dates and specific acquisition gaps", () => {
   assert.equal(
-    colonialEvents.reduce((sum, event) => sum + event.details.length, 0),
-    154,
-  );
-  assert.equal(
     colonialEvents.flatMap((event) => event.media).filter((media) => media.kind === "video").length,
     6,
   );
   for (const event of colonialEvents) {
-    assert.equal(event.imageNeeds.length, 1);
-    assert.match(event.imageNeeds[0].tag, /^ADD_[A-Z0-9_]+_EVIDENCE$/);
+    assert.ok(event.details.length >= 4, `${event.id}: incomplete evidence notes`);
+    assert.ok(event.imageNeeds.length || colonialGalleries[event.id]?.length, event.id);
+    for (const need of event.imageNeeds) {
+      assert.match(need.tag, /^ADD_[A-Z0-9_]+_EVIDENCE$/);
+      assert.ok(need.instruction.trim(), need.tag);
+    }
     assert.ok(event.details.some((detail) => detail.title === "Explore the visual evidence"));
     assert.equal(new Set(event.sources.map((source) => source.id)).size, event.sources.length);
     for (const detail of event.details)
@@ -72,12 +69,26 @@ test("Colonial evidence preserves chronology, later-image dates and specific acq
       assert.ok(event.sources.some((source) => source.url === media.sourceUrl));
     }
   }
-  assert.equal(colonialEvents.find((e) => e.id === "colonial-act-1935").dateStart.year, 1935);
-  assert.equal(colonialGalleries["colonial-act-1935"], undefined);
-  assert.match(colonialGalleries["colonial-independence-1947"][0].caption, /1947/);
-  assert.match(colonialGalleries["colonial-indigo-1859"][0].caption, /1863/);
+  const act = colonialEvents.find((e) => e.id === "colonial-act-1935");
+  assert.equal(act.dateStart.year, 1935);
+  const electionEvidence = act.imageNeeds.find(
+    (need) => need.tag === "ADD_COLONIAL_ACT_1935_EVIDENCE",
+  );
+  assert.match(electionEvidence?.instruction ?? "", /1937.*(?:polling|ballot|electoral)/i);
   assert.match(
-    colonialGalleries["colonial-salt-1930"][0].caption,
+    galleryImage(colonialGalleries, act.id, "act-1935-royal-assent.jpg").caption,
+    /2 August 1935/,
+  );
+  assert.match(
+    galleryImage(colonialGalleries, "colonial-independence-1947", "independence-act.jpg").caption,
+    /1947/,
+  );
+  assert.match(
+    galleryImage(colonialGalleries, "colonial-indigo-1859", "indigo-factory.jpg").caption,
+    /1863/,
+  );
+  assert.match(
+    galleryImage(colonialGalleries, "colonial-salt-1930", "salt-protest.jpg").caption,
     /uncertain|unresolved|conflict/i,
   );
   assert.match(

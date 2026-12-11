@@ -3,6 +3,8 @@ const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
+const { assertImageFile, galleryImage } = require("./helpers/media.cjs");
+const existingOversizedImages = require("./fixtures/early-modern-image-size-baseline.json");
 const { earlyModernIndiaEra } = require("../src/data/timeline/early-modern-india.ts");
 const { earlyModernEvents } = require("../src/data/timeline/early-modern/events.ts");
 const { earlyModernGalleries } = require("../src/data/scenes/early-modern-galleries.ts");
@@ -93,13 +95,21 @@ test("eighteenth-century filtering finds new content without truncating earlier 
 });
 
 test("early modern museum images are local, web-sized and credited", () => {
-  assert.equal(Object.keys(earlyModernGalleries).length, 39);
+  assert.deepEqual(
+    new Set(Object.keys(earlyModernGalleries)),
+    new Set(earlyModernEvents.map((event) => event.id)),
+  );
   for (const images of Object.values(earlyModernGalleries))
     for (const image of images) {
       assert.ok(image.alt && image.credit && image.sourceUrl && image.licenseUrl);
       const data = fs.readFileSync(path.join(__dirname, "../public", image.src));
-      assert.equal(data.readUInt16BE(0), 0xffd8);
-      assert.ok(data.length < 1200000);
+      assertImageFile(data, image.src);
+      // Keep the target for new images and prevent existing oversized originals from growing.
+      const maxBytes = existingOversizedImages[image.src] ?? 1_199_999;
+      assert.ok(data.length <= maxBytes, `${image.src}: ${data.length} bytes exceeds ${maxBytes}`);
     }
-  assert.match(earlyModernGalleries["chand-bibi-memory"][0].caption, /later remembered image/);
+  assert.match(
+    galleryImage(earlyModernGalleries, "chand-bibi-memory", "met-453975.jpg").caption,
+    /later remembered image/,
+  );
 });

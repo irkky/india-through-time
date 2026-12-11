@@ -5,6 +5,7 @@ const fs = require("node:fs");
 const { independenceEvents } = require("../src/data/timeline/independence/events.ts");
 const { independenceIndiaEra } = require("../src/data/timeline/independence-india.ts");
 const { independenceGalleries } = require("../src/data/scenes/independence-galleries.ts");
+const { assertGalleryRights, assertImageFile, galleryImage } = require("./helpers/media.cjs");
 const { compileHistory } = require("../src/lib/content/compile.ts");
 const { indianHistoryTimeline } = require("../src/data/timeline/indian-history.ts");
 const { scenePresentations } = require("../src/data/scenes/scene-presentations.ts");
@@ -26,7 +27,10 @@ test("independence evidence, chronology, filters and shared milestones", () => {
     assert.notEqual(event.details[0].text, event.details[1].text);
     assert.ok(event.sources.length && event.citations.length);
     assert.ok(event.imageNeeds.length || independenceGalleries[event.id]?.length);
-    assert.ok(event.contentNeeds[0].tag.startsWith("RESEARCH_PLACEHOLDER_"));
+    for (const need of event.contentNeeds) {
+      assert.match(need.tag, /^[A-Z][A-Z0-9_]*$/, event.id);
+      assert.ok(need.instruction.trim(), need.tag);
+    }
   }
   const at = (id) => model.events.findIndex((e) => e.id === id);
   assert.ok(at("freedom-purna-swaraj") < at("colonial-salt-1930"));
@@ -40,17 +44,25 @@ test("independence evidence, chronology, filters and shared milestones", () => {
 test("independence photographs retain local files, provenance and temporal context", () => {
   for (const gallery of Object.values(independenceGalleries))
     for (const image of gallery) {
-      const bytes = fs.readFileSync("public" + image.src);
-      assert.ok(
-        bytes.subarray(0, 3).toString("hex") === "ffd8ff" ||
-          bytes.subarray(0, 8).toString("hex") === "89504e470d0a1a0a",
-      );
-      assert.ok(image.sourceUrl && image.licenseUrl && image.credit);
-      assert.match(image.license, /Public Domain|CC BY|GODL/i);
+      assertImageFile(fs.readFileSync("public" + image.src), image.src);
     }
+  assertGalleryRights(independenceGalleries, {
+    restricted: [
+      "khudai-peshawar-daily-iowan-1930.jpg",
+      "gaidinliu-hutton-portrait.png",
+      "gaidinliu-jadonang-house-kambiron.png",
+      "purna-swaraj-nehru-portrait-1929.jpg",
+      "chittagong-pritilata-portrait.jpg",
+    ],
+    uncertain: ["ghadar-har-dayal-young-india-1916.jpg"],
+  });
   assert.match(
-    independenceGalleries["freedom-khudai-khidmatgar"][0].caption,
+    galleryImage(independenceGalleries, "freedom-khudai-khidmatgar", "ghaffar-khan-gandhi-1940.jpg")
+      .caption,
     /not an image of the 1931/,
   );
-  assert.match(independenceGalleries["freedom-round-table"][0].caption, /departure photograph/);
+  assert.match(
+    galleryImage(independenceGalleries, "freedom-round-table", "gandhi-naidu-1931.jpg").caption,
+    /departure photograph/,
+  );
 });

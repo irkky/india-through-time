@@ -16,6 +16,11 @@ test("early modern video guides cover every section and map focused lectures to 
   assert.deepEqual(Object.keys(earlyModernEventVideos).sort(), events.map((e) => e.id).sort());
   for (const period of periods) {
     assert.ok(period.videos.length);
+    assert.equal(
+      new Set(period.videos.map((video) => video.id)).size,
+      period.videos.length,
+      period.id,
+    );
     for (const event of period.events) {
       assert.ok(event.videos.length);
       for (const video of event.videos) assert.ok(period.videos.some((v) => v.id === video.id));
@@ -35,6 +40,21 @@ test("early modern video guides cover every section and map focused lectures to 
         .filter((e) => e.videos.some((v) => v.id === item.id))
         .map((e) => e.id)
         .sort(),
+    );
+  }
+  const processId = "early-modern-video-kalamkari-process";
+  for (const [periodId, eventId] of [
+    ["early-modern-consolidation", "textile-workshops"],
+    ["early-modern-courts", "kalamkari-cover"],
+  ]) {
+    const period = periods.find((entry) => entry.id === periodId);
+    const event = period.events.find((entry) => entry.id === eventId);
+    const demonstration = period.videos.find((video) => video.id === processId);
+    assert.equal(demonstration?.mode, "external", periodId);
+    assert.equal(
+      event.videos.find((video) => video.id === processId),
+      demonstration,
+      eventId,
     );
   }
   for (const [key, eventId] of [
