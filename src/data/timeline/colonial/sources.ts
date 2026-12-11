@@ -770,6 +770,41 @@ const entries = {
     "UK Parliament",
     "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/the-raj-and-independence-1914-47/",
   ],
+  act1935Text: [
+    "Government of India Act 1935 as enacted",
+    "UK Parliament, 2 August 1935, transcription at Constitution of India",
+    "https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/",
+  ],
+  act1935Federation: [
+    "Rajya Sabha: Evolution, Powers and Position",
+    "Rajya Sabha Secretariat, Rajya Sabha at Work, chapter 1, p. 1",
+    "https://cms.rajyasabha.nic.in/UploadedFiles/Procedure/RajyaSabhaAtWork/English/1-20/CHAPTER1.pdf#page=1",
+  ],
+  act1935Madras: [
+    "Origin and Growth of the Legislative Council in Tamil Nadu",
+    "Rajya Sabha Secretariat, The Second Chamber, p. 229",
+    "https://cms.rajyasabha.nic.in/UploadedFiles/ElectronicPublications/Chambe.pdf#page=229",
+  ],
+  act1935ProvincialAutonomy: [
+    "Note on the Constitutional Impasse, July 1937",
+    "Jawaharlal Nehru, The Nehru Archive",
+    "https://nehruarchive.in/documents/note-on-the-constitutional-impasse-jul-1937-n558q9",
+  ],
+  act1935Bengal: [
+    "Bengal Legislative Assembly",
+    "Asiatic Society of Bangladesh, Banglapedia",
+    "https://en.banglapedia.org/index.php/Bengal_Legislative_Assembly",
+  ],
+  act1935Resignations: [
+    "The Congress Leaves Office, 31 October 1939",
+    "Jawaharlal Nehru, The Nehru Archive",
+    "https://nehruarchive.in/documents/the-congress-leaves-office-31-october-1939-64ool",
+  ],
+  act1935Hansard: [
+    "India: Provincial Government, 22 April 1941",
+    "UK Parliament, House of Lords Hansard",
+    "https://api.parliament.uk/historic-hansard/lords/1941/apr/22/india-provincial-government",
+  ],
   act1919Statute: [
     "Government of India Act 1919 as enacted",
     "UK Parliament, 9 & 10 Geo. 5 c. 101, 23 December 1919",
@@ -870,10 +905,90 @@ const entries = {
     "M. K. Gandhi, Young India, 16 February 1922",
     "https://www.gandhipedia150.in/static/data/highlighted_pdfs_output/Ahmedabad_volume22_book_174.pdf#page=3",
   ],
+  quitIndiaResolution: [
+    "Quit India Resolution: drafts and text adopted on 8 August 1942",
+    "All-India Congress Committee, The Nehru Archive, section IV",
+    "https://nehruarchive.in/documents/quit-india-resolution-5-august-1942-ljynq",
+  ],
+  quitIndiaSpeech: [
+    "Gandhi’s Quit India speeches, 8 August 1942",
+    "Mani Bhavan Gandhi Sangrahalaya",
+    "https://www.gandhi-manibhavan.org/educational-resources/the-quit-india-speeches.html",
+  ],
+  quitIndiaCabinet: [
+    "War Cabinet: possible action against Congress, 6 August 1942",
+    "The National Archives, CAB 195/1, transcript p. 98",
+    "https://cdn.nationalarchives.gov.uk/documents/cab_195_1_transcript.pdf#page=98",
+  ],
+  quitIndiaTelegram: [
+    "Civil disobedience: telegram to the War Office, 17 August 1942",
+    "The National Archives, WO 208/761A, source 6",
+    "https://www.nationalarchives.gov.uk/education/teaching-resources/indian-independence-part-one/#teaching-resource-source-6",
+  ],
+  quitIndiaHansard: [
+    "India: debate on the arrests and wartime response, 11 September 1942",
+    "UK Parliament, House of Commons Hansard",
+    "https://api.parliament.uk/historic-hansard/commons/1942/sep/11/india-situation",
+  ],
+  quitIndiaRegional: [
+    "Quit India Movement: local participation and repression",
+    "Indira Gandhi National Open University, History of India VIII, unit 11",
+    "https://www.egyankosh.ac.in/handle/123456789/89554",
+  ],
+  quitIndiaAruna: [
+    "Aruna Asaf Ali and the flag at Gowalia Tank",
+    "Press Information Bureau, Government of India",
+    "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1704368&lang=2&reg=48",
+  ],
+  quitIndiaDetention: [
+    "Aga Khan Palace and wartime detention",
+    "Pune District, Government of Maharashtra",
+    "https://pune.gov.in/en/tourist-place/aagakhan-palace/",
+  ],
   famine: [
-    "Food situation in India, 1943",
+    "Murray to Cissel: warning about hunger in Bengal, 28 August 1943",
     "US Department of State, Office of the Historian",
     "https://history.state.gov/historicaldocuments/frus1943v04/d337",
+  ],
+  famine1943Inquiry: [
+    "Famine Inquiry Commission: Report on Bengal, 1945",
+    "Government of India, University of North Bengal Institutional Repository",
+    "https://ir.nbu.ac.in/items/b5779506-b867-42a8-ac3d-72691cb8474a",
+  ],
+  famine1943Cabinet: [
+    "Food situation in India: War Cabinet discussion, 12 January 1943",
+    "The National Archives, CAB 195/2, transcript p. 57",
+    "https://cdn.nationalarchives.gov.uk/documents/cab_195_2_transcript.pdf#page=57",
+  ],
+  famine1943Hansard: [
+    "India: debate on the food situation, 4 November 1943",
+    "UK Parliament, House of Commons Hansard",
+    "https://api.parliament.uk/historic-hansard/commons/1943/nov/04/india-food-situation",
+  ],
+  famine1943Banglapedia: [
+    "Famine, 1943",
+    "Asiatic Society of Bangladesh, Banglapedia",
+    "https://en.banglapedia.org/index.php?title=Famine,_1943",
+  ],
+  famine1943Sen: [
+    "Ingredients of Famine Analysis: Availability and Entitlements",
+    "Amartya Sen, The Quarterly Journal of Economics, 1981",
+    "https://doi.org/10.2307/1882681",
+  ],
+  famine1943Debate: [
+    "The Bengal Famine: an exchange on crop losses and food access",
+    "Mark B. Tauger and Amartya Sen, The New York Review of Books, 2011",
+    "https://www.nybooks.com/articles/2011/05/12/bengal-famine/",
+  ],
+  famine1943Demography: [
+    "Making Famine History",
+    "Cormac Ó Gráda, Journal of Economic Literature, 2007",
+    "https://researchrepository.ucd.ie/server/api/core/bitstreams/f57a2154-08a1-44a8-b865-75d1d51a4fcb/content",
+  ],
+  famine1943Relief: [
+    "Responses to famine and displacement in nineteenth and twentieth century India",
+    "Overseas Development Institute, Humanitarian Policy Group, chapter 5",
+    "https://media.odi.org/documents/9634.pdf#page=17",
   ],
   transfer: [
     "Indian independence, part two",

@@ -17,58 +17,6 @@ type Row = [
 ];
 const rows: Row[] = [
   [
-    "khudai-khidmatgar",
-    1931,
-    null,
-    "Khudai Khidmatgars: a closer Congress association",
-    "North-West Frontier Province, then British India",
-    ["Abdul Ghaffar Khan", "Jawaharlal Nehru"],
-    "Nehru's letter of 12 August 1931 welcomed a closer association with the Khudai Khidmatgars of the Frontier Province.",
-    "The archive connects this message to the Congress Working Committee decision of 4 August. It documents cooperation with an existing regional movement.",
-    "1931 dates this documented association, not the movement's founding. The province is now in Pakistan; its history belongs to the undivided Indian struggle.",
-    "https://nehruarchive.in/documents/message-to-the-khudai-khidmatgars-12-august-1931-9pvzk",
-    "Nehru Archive: Message to the Khudai Khidmatgars",
-  ],
-  [
-    "gaidinliu",
-    1932,
-    1947,
-    "Gaidinliu: resistance and imprisonment in the northeast",
-    "Naga hills and northeastern prisons",
-    ["Rani Gaidinliu"],
-    "Gaidinliu was imprisoned by the British in 1932 and released in 1947.",
-    "Her resistance and long imprisonment bring the northeastern hills into the history of anti-colonial struggle.",
-    "The span dates imprisonment, not uninterrupted military campaigning. Local religious and political aims need their own context rather than being absorbed into a single national narrative.",
-    "https://nehruarchive.in/people/rani-gaidinliu",
-    "Nehru Archive: Rani Gaidinliu",
-  ],
-  [
-    "lahore-resolution",
-    1940,
-    null,
-    "Lahore Resolution: a competing constitutional future",
-    "Lahore, then British India",
-    ["Muhammad Ali Jinnah", "A. K. Fazlul Huq"],
-    "The Muslim League's Lahore resolution of March 1940 sought a new constitutional arrangement for Muslim-majority regions in northwestern and eastern India.",
-    "The resolution rejected the federation envisaged under the 1935 Act and demanded safeguards for minorities. Ambedkar reproduced its text in his analysis of the Pakistan question.",
-    "Its language did not specify the final 1947 borders. Do not treat the resolution as proof that Partition's eventual form was already inevitable or universally supported.",
-    "https://www.mea.gov.in/Images/CPV/Volume8.pdf",
-    "Ambedkar, Writings and Speeches, volume 8: Pakistan or the Partition of India",
-  ],
-  [
-    "congress-radio",
-    1942,
-    null,
-    "Congress Radio: underground voices during Quit India",
-    "Bombay",
-    ["Usha Mehta", "Nanik Motwane", "Ram Manohar Lohia"],
-    "Usha Mehta and colleagues organised clandestine Congress Radio broadcasts during the Quit India movement in 1942.",
-    "Moving transmitters and volunteer news networks helped circulate reports beyond official broadcasting. Police traced the operation in November and arrested organisers.",
-    "Accounts distinguish preparation from first broadcasts differently; this entry uses the verified year instead of asserting a disputed first day. Film scenes are not documentary evidence.",
-    "https://cmsadmin.amritmahotsav.nic.in/district-reopsitory-detail.htm?5176=",
-    "Ministry of Culture: Secret Congress Radio Station",
-  ],
-  [
     "tebhaga",
     1946,
     1947,
@@ -80,45 +28,6 @@ const rows: Row[] = [
     "The cited Kisan Sabha history is a later organisational account with its own political standpoint. Compare it with cultivators' testimony and land-revenue records.",
     "https://kisansabha.org/aiks/resources/conference-documents/twenty-second-national-conference-of-the-all-india-kisan-sabha/",
     "All India Kisan Sabha: retrospective presidential address",
-  ],
-  [
-    "karachi",
-    1931,
-    null,
-    "Karachi Resolution: political freedom and social rights",
-    "Karachi",
-    ["Jawaharlal Nehru"],
-    "The Karachi Resolution joined the demand for freedom to civil liberties, equal citizenship and economic rights in 1931.",
-    "Its programme included labour protections, adult suffrage and free primary education.",
-    "A political commitment is not proof that these rights were already realised. Compare the resolution with later constitutional provisions.",
-    "https://www.constitutionofindia.net/historical-constitution/karachi-resolution-1931-jawaharlal-nehru/",
-    "CLPR Constitution of India: Karachi Resolution",
-  ],
-  [
-    "round-table",
-    1931,
-    null,
-    "Round Table negotiations: India's future debated",
-    "London; Indian constitutional negotiations",
-    ["Mahatma Gandhi", "Sarojini Naidu"],
-    "Gandhi travelled to Britain in 1931 for the Round Table Conference; a contemporary photograph records his arrival with Sarojini Naidu.",
-    "Negotiation and public campaigning continued alongside civil disobedience in India.",
-    "An arrival photograph is evidence of people and occasion, not of agreement over constitutional proposals.",
-    "https://www.loc.gov/item/95510099/",
-    "Library of Congress: Gandhi arrives in England",
-  ],
-  [
-    "poona-pact",
-    1932,
-    null,
-    "Poona Pact: representation under intense pressure",
-    "Poona, now Pune",
-    ["B. R. Ambedkar", "Mahatma Gandhi"],
-    "The Poona Pact of September 1932 replaced separate electorates for the Depressed Classes with reserved seats in joint electorates.",
-    "Negotiations followed the Communal Award and Gandhi's fast; Ambedkar sought political safeguards for oppressed communities.",
-    "Do not present the settlement as an uncomplicated consensus. Its pressures and consequences remain central to Dalit political history.",
-    "https://www.constitutionofindia.net/historical-constitution/poona-pact-1932-b-r-ambedkar-and-m-k-gandhi/",
-    "CLPR Constitution of India: Poona Pact",
   ],
   [
     "rani-regiment",
@@ -177,6 +86,84 @@ export const independenceSources: Record<string, HistoricalSource> = {
   ...Object.fromEntries(
     rows.map((r) => [r[0], { id: `independence-source-${r[0]}`, title: r[10], url: r[9] }]),
   ),
+  "congress-radio": {
+    id: "independence-source-congress-radio",
+    title: "Dr. Usha Mehta",
+    publisher: "Brihanmumbai Municipal Corporation, Legacy of D Ward",
+    url: "https://portal.mcgm.gov.in/irj/go/km/docs/documents/D%20Ward/Heritage-Sites/84_Legacy%20of%20D%20Ward_Article_Dr.%20Usha%20Mehta.pdf",
+  },
+  "congress-radio-oral-history": {
+    id: "independence-source-congress-radio-oral-history",
+    title: "Listen to Usha Mehta’s interview, 30 October 1969",
+    publisher: "Uma Shanker, interviewer, Centre of South Asian Studies, University of Cambridge, interview 107",
+    url: "https://www.s-asian.cam.ac.uk/archive/audio/collection/usha-mehta/",
+  },
+  "congress-radio-research": {
+    id: "independence-source-congress-radio-research",
+    title: "Broadcasting the ‘(anti)colonial sublime’: Radio SEAC, Congress Radio, and the Second World War in South Asia",
+    publisher: "Isabel Huacuja Alonso, Modern Asian Studies, Cambridge University Press",
+    url: "https://doi.org/10.1017/S0026749X2200049X",
+  },
+  "congress-radio-book": {
+    id: "independence-source-congress-radio-book",
+    title: "Congress Radio: Usha Mehta and the Underground Radio Station of 1942",
+    publisher: "Usha Thakkar, Penguin",
+    url: "https://www.penguin.co.in/book/congress-radio/",
+  },
+  "congress-radio-bulletin": {
+    id: "independence-source-congress-radio-bulletin",
+    title: "Congress Radio bulletins dated 9 and 10 November 1942",
+    publisher: "Reproduced from Usha Thakkar’s book in The Indian Express",
+    url: "https://indianexpress.com/article/explained/explained-history/ae-watan-mere-watan-the-story-of-usha-mehta-and-congress-radio-9225440/lite/",
+  },
+  "congress-radio-records": {
+    id: "independence-source-congress-radio-records",
+    title: "Secret Congress Broadcasts and Storming Railway Tracks During Quit India Movement",
+    publisher: "Syamalendu Sengupta and Gautam Chatterjee, eds., documents from the National Archives of India",
+    url: "https://search.worldcat.org/title/19851494",
+  },
+  "lahore-resolution": {
+    id: "independence-source-lahore-resolution",
+    title: "Pakistan or the Partition of India",
+    publisher: "B. R. Ambedkar, Writings and Speeches, vol. 8, Ministry of External Affairs",
+    url: "https://www.mea.gov.in/Images/CPV/Volume8.pdf",
+  },
+  "lahore-proceedings": {
+    id: "independence-source-lahore-proceedings",
+    title: "Twenty-Seventh Session, Lahore, March 1940",
+    publisher: "Syed Sharifuddin Pirzada, ed., Foundations of Pakistan, vol. II, pp. 311–312, National Institute of Historical and Cultural Research",
+    url: "https://www.nihcr.edu.pk/Downloads/PDF%20Books/Foundations_of_Pakistan_Vol.II.pdf#page=350",
+  },
+  "lahore-banglapedia": {
+    id: "independence-source-lahore-banglapedia",
+    title: "Lahore Resolution",
+    publisher: "Asiatic Society of Bangladesh, Banglapedia",
+    url: "https://en.banglapedia.org/index.php?title=Lahore_Resolution",
+  },
+  "lahore-azad-conference": {
+    id: "independence-source-lahore-azad-conference",
+    title: "The Azad Muslim Conference’s response, April 1940",
+    publisher: "Resolution reproduced in B. R. Ambedkar, Writings and Speeches, vol. 8",
+    url: "https://www.mea.gov.in/Images/CPV/Volume8.pdf#page=225",
+  },
+  "lahore-hansard": {
+    id: "independence-source-lahore-hansard",
+    title: "Government of India Act 1935: proclamations under section 93, 18 April 1940",
+    publisher: "UK Parliament, House of Commons Hansard",
+    url: "https://api.parliament.uk/historic-hansard/commons/1940/apr/18/government-of-india-act-1935",
+  },
+  "lahore-diplomatic-report": {
+    id: "independence-source-lahore-diplomatic-report",
+    title: "William Phillips reports a conversation with Jinnah, 7 April 1943",
+    publisher: "U.S. Department of State, Foreign Relations of the United States, 1943, vol. IV, document 235",
+    url: "https://history.state.gov/historicaldocuments/frus1943v04/d235",
+  },
+  "lahore-cabinet-mission": {
+    id: "independence-source-lahore-cabinet-mission",
+    title: "Statement by the Cabinet Mission, 16 May 1946",
+    publisher: "UK Parliament, House of Lords Hansard",
+    url: "https://api.parliament.uk/historic-hansard/lords/1946/may/16/india-statement-by-the-cabinet-mission",
+  },
   ghadar: {
     id: "independence-source-ghadar",
     title: "Ministry of Culture: The First Issue of Ghadar",
@@ -700,34 +687,197 @@ export const independenceSources: Record<string, HistoricalSource> = {
     publisher: "District Ferozepur, Government of Punjab",
     url: "https://ferozepur.nic.in/tourist-place/the-national-martyrs-memorial-hussainiwala-border/",
   },
+  karachi: {
+    id: "independence-source-karachi",
+    title: "CLPR Constitution of India: Karachi Resolution",
+    url: "https://www.constitutionofindia.net/historical-constitution/karachi-resolution-1931-jawaharlal-nehru/",
+  },
+  "karachi-march-text": {
+    id: "independence-source-karachi-march-text",
+    title: "Resolution on Fundamental Rights, 31 March 1931",
+    publisher: "Indian National Congress / The Nehru Archive",
+    url: "https://nehruarchive.in/documents/resolution-on-fundamental-rights-31-march-1931-llwk7",
+  },
+  "karachi-gandhi-speech": {
+    id: "independence-source-karachi-gandhi-speech",
+    title: "Gandhi’s speech moving the resolution on fundamental rights",
+    publisher: "The Collected Works of Mahatma Gandhi / Gandhipedia",
+    url: "https://www.gandhipedia150.in/static/data/highlighted_pdfs_output/Round%20Table%20Conference_volume45_book_415.pdf#page=1",
+  },
+  "karachi-session": {
+    id: "independence-source-karachi-session",
+    title: "Synopsis of the 45th Congress session at Karachi",
+    publisher: "Indian National Congress, Congress Sandesh",
+    url: "https://cftest.inc.in/congress-sandesh/archives/synopsis-of-plenary-sessions-from-1885-to-2018",
+  },
+  "karachi-revision": {
+    id: "independence-source-karachi-revision",
+    title: "Fundamental Rights and Economic Programme, as revised in August 1931",
+    publisher: "National Planning Committee report, appendix / Hansraj College",
+    url: "https://www.hansrajcollege.ac.in/hCPanel/uploads/elearning/elearning_document/National_Planning_Committee_Report.pdf#page=7",
+  },
+  "karachi-gazette": {
+    id: "independence-source-karachi-gazette",
+    title: "The Constitution of India as published on 26 November 1949",
+    publisher: "Gazette of India Extraordinary / Internet Archive",
+    url: "https://archive.org/details/TheConstitutionOfIndia1949",
+  },
+  "khudai-khidmatgar": {
+    id: "independence-source-khudai-khidmatgar",
+    title: "Nehru Archive: Message to the Khudai Khidmatgars",
+    url: "https://nehruarchive.in/documents/message-to-the-khudai-khidmatgars-12-august-1931-9pvzk",
+  },
+  "khudai-frontier-congress": {
+    id: "independence-source-khudai-frontier-congress",
+    title: "Nehru to Mahatma Gandhi, 1 October 1931",
+    publisher: "The Nehru Archive",
+    url: "https://nehruarchive.in/documents/to-mahatma-gandhi-1-october-1931-pk4py",
+  },
+  "khudai-nonviolence": {
+    id: "independence-source-khudai-nonviolence",
+    title: "History Writing of the Pashtun Nonviolent Movement",
+    publisher: "Sruti Bala, Peace & Change / University of Amsterdam repository",
+    url: "https://pure.uva.nl/ws/files/1218911/121307_Bala_KK_Peace_Change_2013_publishedversion.pdf",
+  },
+  "khudai-oral-history": {
+    id: "independence-source-khudai-oral-history",
+    title: "The Pathan Unarmed: Opposition and Memory in the North West Frontier",
+    publisher: "Mukulika Banerjee, Oxford University Press",
+    url: "https://oup.com.pk/academic-generalbooks/the-pathan-unarmed.html",
+  },
+  "khudai-peshawar": {
+    id: "independence-source-khudai-peshawar",
+    title: "Qissa Khwani Bazaar and the Civil Disobedience movement in Peshawar",
+    publisher: "Government of India, Ministry of Home Affairs",
+    url: "https://www.mha.gov.in/sites/default/files/MovementSSSPensionSch_170415.pdf#page=22",
+  },
+  "khudai-utmanzai-photo": {
+    id: "independence-source-khudai-utmanzai-photo",
+    title: "Abdul Ghaffar Khan with Khudai Khidmatgar volunteers from Utmanzai, c. 1930",
+    publisher: "British Library, Isemonger Collection, Photo 534(60), catalogue only",
+    url: "https://searcharchives.bl.uk/catalog/040-003098704",
+  },
+  "round-table": {
+    id: "independence-source-round-table",
+    title: "Library of Congress: Gandhi arrives in England",
+    url: "https://www.loc.gov/item/95510099/",
+  },
+  "round-table-sessions": {
+    id: "independence-source-round-table-sessions",
+    title: "Round Table Conferences, 1930–1932",
+    publisher: "South Asian Britain: Connecting Histories",
+    url: "https://southasianbritain.org/events/round-table-conferences-1930-1932/",
+  },
+  "round-table-second-session": {
+    id: "independence-source-round-table-second-session",
+    title: "Day-by-day chronology of the Second Round Table Conference",
+    publisher: "University of Nottingham, Conferencing the International",
+    url: "https://www.nottingham.ac.uk/research/groups/conferencing-the-international/timeline/rtc2.aspx",
+  },
+  "round-table-official-papers": {
+    id: "independence-source-round-table-official-papers",
+    title: "Official proceedings from all three sessions and the Joint Select Committee",
+    publisher: "University of Nottingham, Conferencing the International",
+    url: "https://www.nottingham.ac.uk/research/groups/conferencing-the-international/representations/official-documents.aspx",
+  },
+  "round-table-ambedkar-safeguards": {
+    id: "independence-source-round-table-ambedkar-safeguards",
+    title: "Ambedkar and Srinivasan’s first memorandum on political safeguards, 1930",
+    publisher: "Centre for Law and Policy Research, Constitution of India",
+    url: "https://www.constitutionofindia.net/historical-constitution/a-scheme-of-political-safeguards-for-the-protection-of-the-depressed-classes-in-the-future-constitution-of-a-self-governing-india-a-memorandum-by-dr-ambedkar-and-rao-bahadur-r-srinivasan-1930/",
+  },
+  "round-table-federal-outcome": {
+    id: "independence-source-round-table-federal-outcome",
+    title: "The federal scheme under the Government of India Act of 1935",
+    publisher: "Rajya Sabha Secretariat, Rajya Sabha at Work, chapter 1",
+    url: "https://cms.rajyasabha.nic.in/UploadedFiles/Procedure/RajyaSabhaAtWork/English/1-20/CHAPTER1.pdf#page=1",
+  },
+  "poona-pact": {
+    id: "independence-source-poona-pact",
+    title: "CLPR Constitution of India: Poona Pact",
+    url: "https://www.constitutionofindia.net/historical-constitution/poona-pact-1932-b-r-ambedkar-and-m-k-gandhi/",
+  },
+  "poona-pact-register": {
+    id: "independence-source-poona-pact-register",
+    title: "Poona agreement, confirmation and British acceptance, September 1932",
+    publisher: "The Indian Annual Register, July–December 1932, vol. II, pp. 252–255",
+    url: "https://archive.org/details/HindSwaraj.iar.10973.17795",
+  },
+  "poona-pact-representation": {
+    id: "independence-source-poona-pact-representation",
+    title: "The Poona Pact, Indian National Congress and the representation of Dalits in colonial India",
+    publisher: "International Journal of Asian Studies, Cambridge University Press",
+    url: "https://www.cambridge.org/core/journals/international-journal-of-asian-studies/article/poona-pact-indian-national-congress-and-the-descriptive-and-substantive-representation-of-dalits-in-colonial-india/C0A2334CEAF6C10CEDE652CA240663E3",
+  },
+  "poona-pact-museum": {
+    id: "independence-source-poona-pact-museum",
+    title: "Photograph of the negotiators at Yerwada, 24 September 1932",
+    publisher: "Museums of India, item P0019-441",
+    url: "https://museumsofindia.gov.in/repository/record/avm_pun-P0019-441",
+  },
+  "poona-pact-correspondence": {
+    id: "independence-source-poona-pact-correspondence",
+    title: "Poona Pact and correspondence with Gandhi and Ambedkar",
+    publisher: "British Library, India Office Records, IOR/L/PO/6/77",
+    url: "https://searcharchives.bl.uk/catalog/040-000117095",
+  },
+  gaidinliu: {
+    id: "independence-source-gaidinliu",
+    title: "Nehru Archive: Rani Gaidinliu",
+    url: "https://nehruarchive.in/people/rani-gaidinliu",
+  },
+  "gaidinliu-museum": {
+    id: "independence-source-gaidinliu-museum",
+    title: "Afterlives of Captured Objects: the Gaidinliu Collection",
+    publisher: "Pitt Rivers Museum, University of Oxford",
+    url: "https://www.prm.ox.ac.uk/event/afterlives-of-captured-objects",
+  },
+  "gaidinliu-notebooks": {
+    id: "independence-source-gaidinliu-notebooks",
+    title: "Lines that speak: The Gaidinliu notebooks as language, prophecy, and textuality",
+    publisher: "Arkotong Longkumer, HAU: Journal of Ethnographic Theory, 6(2), pp. 123–147",
+    url: "https://www.research.ed.ac.uk/en/publications/lines-that-speak-the-gaidinliu-notebooks-as-language-prophecy-and/",
+  },
+  "gaidinliu-nehru-public-1937": {
+    id: "independence-source-gaidinliu-nehru-public-1937",
+    title: "In the Surma Valley, 9 December 1937",
+    publisher: "The Nehru Archive",
+    url: "https://nehruarchive.in/documents/in-the-surma-valley-9-december-1937-j99525",
+  },
+  "gaidinliu-bardoloi-1939": {
+    id: "independence-source-gaidinliu-bardoloi-1939",
+    title: "Nehru to Gopi Nath Bardoloi, 18 April 1939",
+    publisher: "The Nehru Archive",
+    url: "https://nehruarchive.in/documents/to-gopi-nath-bardoloi-18-april-1939-kzoexq",
+  },
+  "gaidinliu-hydari-1947": {
+    id: "independence-source-gaidinliu-hydari-1947",
+    title: "Nehru to Akbar Hydari, 6 June 1947",
+    publisher: "The Nehru Archive",
+    url: "https://nehruarchive.in/documents/to-akbar-hydari-6-june-1947-3nq6d6",
+  },
+  "gaidinliu-biography": {
+    id: "independence-source-gaidinliu-biography",
+    title: "Background note on Rani Gaidinliu",
+    publisher: "Ministry of Culture, Press Information Bureau",
+    url: "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=126289",
+  },
+  "gaidinliu-sentencing": {
+    id: "independence-source-gaidinliu-sentencing",
+    title: "Rani Gaidinliu: Daughter of the Hills",
+    publisher: "Employment News, Government of India",
+    url: "https://employmentnews.gov.in/VOL.%2028%20Rani%20Gaidinliu-%20Daughter%20of%20the%20Hills.pdf#page=2",
+  },
 };
 const related: Record<string, string[]> = {
-  "khudai-khidmatgar": ["freedom-round-table"],
-  "lahore-resolution": ["colonial-transfer-1946", "colonial-independence-1947"],
-  "congress-radio": ["colonial-quit-india"],
   tebhaga: ["freedom-karachi"],
-  karachi: ["freedom-poona-pact"],
   "rani-regiment": ["freedom-ina-trials"],
   "ina-trials": ["freedom-naval-uprising"],
   objectives: ["colonial-independence-1947"],
 };
 const connections: Record<string, string> = {
-  "khudai-khidmatgar":
-    "The letter makes an organisational connection visible, while leaving space to study the movement's own leadership and priorities.",
-  gaidinliu:
-    "The imprisonment span crosses several national campaigns. Their dates should not obscure the different experience of resistance in the hills.",
-  "lahore-resolution":
-    "Read this alongside the Lucknow Pact and the 1946 negotiations to examine changing positions on representation and the future state.",
-  "congress-radio":
-    "Broadcasting reveals the technical and organisational work that sustained communication after the arrest of national leaders.",
   tebhaga:
     "The demand gives concrete agrarian meaning to debates about economic freedom; political independence did not itself settle tenancy disputes.",
-  karachi:
-    "The resolution treated freedom as more than a change of rulers, connecting the future state to education, work and civil rights.",
-  "round-table":
-    "The journey illustrates a diplomatic dimension of the struggle. Photographs document presence; conference records are needed to assess negotiation.",
-  "poona-pact":
-    "Representation remained a central question after the agreement. Joint electorates and reserved seats describe different parts of the settlement.",
   "rani-regiment":
     "The regiment broadens the account of women's participation beyond marches and boycotts, while requiring care over individual roles and experiences.",
   "ina-trials":
@@ -738,14 +888,6 @@ const connections: Record<string, string> = {
     "The proposal links the freedom struggle to constitution-making. The republic and the Constitution's commencement belong to a later chapter.",
 };
 const imageSubjects: Record<string, string> = {
-  karachi: "A scan of the March 1931 Karachi Resolution on rights and economic policy",
-  "poona-pact":
-    "A 1932 Poona Pact document or securely dated Ambedkar photograph; do not use the undated Commons portrait without resolving its conflicting dates",
-  gaidinliu:
-    "A dated archival portrait or imprisonment record; label post-independence photographs explicitly",
-  "lahore-resolution": "The March 1940 resolution text or a verified session photograph",
-  "congress-radio":
-    "An authenticated Congress Radio bulletin or trial document; no film still presented as history",
   "rani-regiment":
     "A dated Rani of Jhansi Regiment training photograph identifying location and participants",
   "ina-trials": "A verified 1945-46 Red Fort trial or defence-committee photograph",
@@ -1382,6 +1524,288 @@ const bhagatSingh: IndependenceRecord = {
     "A reuse-cleared original Lahore Conspiracy Case judgment page or prison letter, and separately catalogued primary material for Rajguru and Sukhdev. The PMML finding aid lists Sukhdev’s annotated copies of the proceedings.",
 };
 
+const karachi: IndependenceRecord = {
+  id: "freedom-karachi",
+  start: 1931,
+  exact: true,
+  title: "Karachi Resolution: political freedom and social rights",
+  region: "Karachi",
+  people: ["Jawaharlal Nehru", "Mahatma Gandhi", "Vallabhbhai Patel"],
+  civilization: "Indian freedom movements",
+  theme: "Government",
+  diagram: "oral",
+  description:
+    "On 31 March 1931 the Indian National Congress adopted a resolution at Karachi linking political independence to civil liberties, equal citizenship and economic security.",
+  background:
+    "Vallabhbhai Patel presided over the session, held after the Gandhi–Irwin Pact and the executions of Bhagat Singh, Rajguru and Sukhdev. Jawaharlal Nehru drafted the rights resolution, and Gandhi revised it and moved it in the open session.",
+  consequence:
+    "Congress proposed freedom of speech, press and association, equal access to public places, adult suffrage and free primary education. Its economic programme called for a living wage, limited working hours, union rights and maternity leave. It also proposed reducing land revenue and rent, ending the salt duty and placing key industries and mineral resources under state control.",
+  evidence:
+    "Read the March text for the wording adopted at Karachi. It authorised the All India Congress Committee to revise the programme, and a later National Planning Committee appendix prints the version revised in August 1931. The 1949 Gazette pages show later constitutional provisions on public access, employment, working conditions and maternity relief.",
+  significance:
+    "The resolution gave the demand for independence a social and economic programme. The 1949 Constitution offers a comparison between judicially enforceable fundamental rights and directive principles that guide lawmaking.",
+  limits:
+    "The March resolution set out commitments for a future government. Some themes recur in the Constitution through differently worded provisions. The March text, August revision and 1949 Gazette belong to different stages.",
+  scope: "31 March 1931 anchors the adoption at the Karachi session. The August revision and the 1949 Gazette provide later context.",
+  sources: [
+    "karachi",
+    "karachi-march-text",
+    "karachi-gandhi-speech",
+    "karachi-session",
+    "karachi-revision",
+    "karachi-gazette",
+  ],
+  locator:
+    "Report of the 45th Session, pp. 139–141, transcribed by The Nehru Archive. National Planning Committee report, appendix, PDF p. 7. Gazette of India Extraordinary, 26 November 1949, Constitution pp. 8, 19–20.",
+  related: ["freedom-bhagat-singh", "freedom-poona-pact"],
+  image:
+    "A reuse-cleared facsimile of the March 1931 resolution, preferably Report of the 45th Session, pp. 139–141, or the AICC copy in PMML file G75/1931. Record the edition, page, archive reference and reuse terms.",
+};
+
+const khudaiKhidmatgar: IndependenceRecord = {
+  id: "freedom-khudai-khidmatgar",
+  start: 1931,
+  exact: true,
+  title: "Khudai Khidmatgars: a closer Congress association",
+  region: "North-West Frontier Province, then British India",
+  people: ["Abdul Ghaffar Khan", "Jawaharlal Nehru"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "On 4 August 1931, the Congress Working Committee resolved that the Khudai Khidmatgars would become the Congress volunteer organisation in the North-West Frontier Province. On 12 August, Jawaharlal Nehru wrote to Abdul Ghaffar Khan welcoming closer cooperation.",
+  background:
+    "Abdul Ghaffar Khan founded the Khudai Khidmatgars, or Servants of God, in 1929. The Pashtun movement combined social reform, including education and sanitation work, with disciplined nonviolent resistance. On 23 April 1930, after arrests of protest leaders, colonial troops opened fire on demonstrators in Peshawar’s Qissa Khwani Bazaar.",
+  consequence:
+    "The alliance brought the movement’s volunteer network into the Frontier Congress. The reorganisation drew disagreement within the province. Nehru’s October correspondence discusses friction between the existing Frontier Congress committee and the Afghan Jirga, the body whose volunteer wing had been the Khudai Khidmatgars.",
+  evidence:
+    "Read Nehru’s August message alongside his October letter to Gandhi for the welcome and the organisational disputes that followed. The April 1930 newspaper clipping records early overseas coverage of the Peshawar shooting. The gallery also shows the leaders in 1940 and the bazaar in 2006.",
+  significance:
+    "The association connected a locally led Pashtun reform movement to the wider independence campaign. Its volunteers brought their own traditions of community service and practices of nonviolent protest to that partnership.",
+  limits:
+    "Congress correspondence records leadership decisions. For the experience of volunteers, read Mukulika Banerjee’s interviews with former members as later recollections. The newspaper’s early casualty figures and labels reflect its immediate reporting and should be read alongside other accounts.",
+  scope:
+    "August 1931 anchors the Congress association. The movement was founded in 1929 and took part in civil disobedience in 1930. Its centre in the former North-West Frontier Province is now in Khyber Pakhtunkhwa, Pakistan.",
+  sources: [
+    "khudai-khidmatgar",
+    "khudai-frontier-congress",
+    "khudai-nonviolence",
+    "khudai-oral-history",
+    "khudai-peshawar",
+    "khudai-utmanzai-photo",
+  ],
+  locator:
+    "Selected Works of Jawaharlal Nehru, First Series, vol. 5, p. 225 and pp. 133–136. The August message is identified as AICC file P-17/1931, p. 195.",
+  related: ["freedom-round-table", "colonial-salt-1930"],
+  image:
+    "Add a reuse-cleared scan of the British Library’s circa-1930 Utmanzai volunteers photograph, Photo 534(60), or a facsimile of Nehru’s August message, AICC file P-17/1931, p. 195. Record archive credit and reuse terms.",
+};
+
+const roundTable: IndependenceRecord = {
+  id: "freedom-round-table",
+  start: 1931,
+  exact: true,
+  title: "Round Table negotiations: India's future debated",
+  region: "London; Indian constitutional negotiations",
+  people: [
+    "Mahatma Gandhi",
+    "Sarojini Naidu",
+    "B. R. Ambedkar",
+    "R. Srinivasan",
+    "Begum Jahanara Shah Nawaz",
+    "Ramsay MacDonald",
+  ],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "The Second Round Table Conference met in London from 7 September to 1 December 1931. Gandhi attended on behalf of the Indian National Congress. Delegates debated a federation linking British Indian provinces and princely states, as well as who would be represented in its legislatures.",
+  background:
+    "The British government convened three sessions from 1930 to 1932 after the Simon Commission. Congress stayed away from the first session during civil disobedience. The Gandhi–Irwin Pact of 5 March 1931 suspended the campaign and opened the way for Congress to participate in the second session.",
+  consequence:
+    "The Minorities Committee ended the second session without agreement on representation. Britain convened a third session in 1932 without Congress. The talks and subsequent reviews informed the Government of India Act of 1935. The federation proposed under that Act never came into operation.",
+  evidence:
+    "The Federal Structure Committee’s agenda lists questions about legislatures, finances and courts. In a separate memorandum, B. R. Ambedkar and R. Srinivasan called for separate electorates for communities then officially termed the Depressed Classes. A memorandum presented by Sarojini Naidu and Begum Jahanara Shah Nawaz pressed for equal political status and adult suffrage on behalf of three women’s organisations.",
+  significance:
+    "Delegates were debating both who would exercise power and who would have a voice in choosing representatives. The dispute over separate electorates for the Depressed Classes continued into the 1932 Communal Award and the Poona Pact.",
+  limits:
+    "Photographs document the journey and the committee setting. The agenda records topics for discussion, and the memoranda record particular groups’ proposals. The women’s organisations’ memorandum represents its signatories. Radhabai Subbarayan submitted a separate memorandum on women’s representation.",
+  scope:
+    "1931 anchors the second session. The first session ran from November 1930 to January 1931, and the third from November to December 1932. The gallery’s proceedings were printed in 1932.",
+  sources: [
+    "round-table",
+    "round-table-sessions",
+    "round-table-second-session",
+    "round-table-official-papers",
+    "round-table-ambedkar-safeguards",
+    "round-table-federal-outcome",
+  ],
+  locator:
+    "Indian Round Table Conference (Second Session), Government of India edition, 1932, vol. I, preliminary Note, and vol. III, appendices VII and XIII–XIV, pp. 1409–1411 and 1422–1426.",
+  related: ["freedom-karachi", "freedom-poona-pact", "colonial-act-1935"],
+  image:
+    "Add a dated, reuse-cleared photograph or delegate list from the third session, 17 November–24 December 1932. Record the session, archive reference, creator and reuse terms.",
+};
+
+const poonaPact: IndependenceRecord = {
+  id: "freedom-poona-pact",
+  start: 1932,
+  exact: true,
+  title: "Poona Pact: representation under intense pressure",
+  region: "Poona, now Pune",
+  people: ["B. R. Ambedkar", "Mahatma Gandhi", "Madan Mohan Malaviya", "Tej Bahadur Sapru", "M. R. Jayakar"],
+  civilization: "Dalit rights and representation",
+  theme: "Government",
+  diagram: "oral",
+  description:
+    "On 24 September 1932, Dalit and caste Hindu representatives reached an agreement at Poona. The pact switched from the separate electorates offered in the Communal Award to reserved seats in joint electorates, with a preliminary vote to shortlist candidates.",
+  background:
+    "The British government’s August Communal Award provided separate electorates for communities then officially termed the Depressed Classes. Ambedkar sought to give Dalit voters an independent choice of representatives. Gandhi argued that a separate electorate would divide Hindu society. His fast began in Yerwada Jail on 20 September and put intense pressure on the negotiations.",
+  consequence:
+    "The pact raised the provincial allocation from 71 seats under the Award to 148. For each reserved seat, eligible voters from the Depressed Classes would shortlist four candidates, and the joint electorate would choose among them. The pact also proposed reserving 18 per cent of British India’s general-electorate seats in the central legislature. Gandhi ended his fast after the British government announced its acceptance on 26 September.",
+  evidence:
+    "Read the pact’s nine clauses for the seat totals, voting procedure and commitments on public employment and education. The Fifth Schedule of the 1935 Act shows how the provincial primary was written into law. At Yerwada, the September 1932 photograph records the negotiators, while the earlier postcard illustrates the prison setting.",
+  significance:
+    "The settlement increased the number of reserved seats while giving the joint electorate the final choice of representatives. Who could select a candidate, and to whom an elected member would be accountable, remained central questions in Dalit politics. Ambedkar renewed his case against joint electorates in 1947.",
+  limits:
+    "The agreement’s ten-year provision concerned the primary-election procedure. The clause on reserved seats set a separate condition, requiring mutual agreement for a change. The photographs show people and places. The text and correspondence record the terms and the conditions under which they were agreed.",
+  scope:
+    "24 September 1932 dates the agreement at Poona. The gallery places it between a circa-1910 postcard and the provincial election rules published under the Government of India Act of 1935.",
+  sources: [
+    "poona-pact",
+    "poona-pact-register",
+    "poona-pact-representation",
+    "poona-pact-museum",
+    "poona-pact-correspondence",
+  ],
+  locator:
+    "Poona Pact, clauses 1–9, and The Indian Annual Register, July–December 1932, vol. II, pp. 252–255. Government of India Act 1935, Fifth Schedule, paragraphs 6–7.",
+  related: ["freedom-round-table", "freedom-mahad", "colonial-act-1935"],
+  image:
+    "Add a reuse-cleared facsimile of the signed 24 September 1932 agreement or a dated copy of the British acceptance telegram. Record the archive reference, date and reuse terms. Consult British Library file IOR/L/PO/6/77 for related correspondence.",
+};
+
+const gaidinliu: IndependenceRecord = {
+  id: "freedom-gaidinliu",
+  start: 1932,
+  end: 1947,
+  exact: true,
+  title: "Gaidinliu: resistance and imprisonment in the northeast",
+  region: "Naga hills and northeastern prisons",
+  people: ["Rani Gaidinliu", "Haipou Jadonang", "Jawaharlal Nehru"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "After British authorities executed Haipou Jadonang in 1931, Gaidinliu continued the movement he had led among Zeliangrong Naga communities. Colonial forces arrested her at Poilwa in October 1932. The Political Agent’s court sentenced her to life imprisonment, and she was released in 1947.",
+  background:
+    "Born in 1915 into a Rongmei Naga family in Manipur, Gaidinliu joined Jadonang while still young. Their movement combined Indigenous religious reform, associated with the Heraka tradition, with a challenge to colonial authority. Mobilisation extended across villages in the hills of Manipur, the Naga Hills and North Cachar.",
+  consequence:
+    "Gaidinliu was held in several northeastern prisons. Nehru wrote publicly about her case in 1937, asked Assam premier Gopinath Bardoloi to check the official account in 1939, and urged Akbar Hydari to grant her full freedom in June 1947.",
+  evidence:
+    "Read Nehru’s published account and letters for the campaign to secure her release. At Hangrum in 1932, colonial officers seized notebooks associated with Gaidinliu’s prophetic visions. The Pitt Rivers Museum and Arkotong Longkumer document their seizure, the significance of the notebooks to followers, and the later return of digital copies to Naga communities.",
+  significance:
+    "Gaidinliu’s leadership connects the independence struggle with the aims of an Indigenous movement in the northeastern hills. Religious practice and local aspirations for self-rule shaped its resistance, and followers preserved its memory through oral accounts and material objects.",
+  limits:
+    "The 1932–1947 span follows her arrest and years of detention. Nehru’s June 1947 letter reports what he had heard about her earlier circumstances and asks for full freedom. The letter is evidence of that request. A prison register or release order would establish the precise custody dates.",
+  scope:
+    "The principal dates are the October 1932 arrest and the release commonly dated to 1947. Jadonang’s execution in 1931 provides background. The 1996 postage stamp documents later remembrance.",
+  sources: [
+    "gaidinliu",
+    "gaidinliu-museum",
+    "gaidinliu-notebooks",
+    "gaidinliu-nehru-public-1937",
+    "gaidinliu-bardoloi-1939",
+    "gaidinliu-hydari-1947",
+    "gaidinliu-biography",
+    "gaidinliu-sentencing",
+  ],
+  locator:
+    "Selected Works of Jawaharlal Nehru, First Series, vol. 8, pp. 501–502 and vol. 9, p. 647. Second Series, vol. 3, p. 423. Pitt Rivers Museum, Gaidinliu notebooks, 1928.69.1570.",
+  related: ["freedom-khudai-khidmatgar", "colonial-independence-1947"],
+  image:
+    "Add a reuse-cleared scan of the colonial court judgment, a prison register entry or the 1947 release order. Include archival reference, date, repository, reuse terms and transcription or translation where needed.",
+};
+
+const lahoreResolution: IndependenceRecord = {
+  id: "freedom-lahore-resolution",
+  start: 1940,
+  exact: true,
+  title: "Lahore Resolution: a competing constitutional future",
+  region: "Lahore, then British India",
+  people: ["Muhammad Ali Jinnah", "A. K. Fazlul Huq", "Choudhury Khaliquzzaman"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "At the All-India Muslim League’s March 1940 session in Lahore, Bengal premier A. K. Fazlul Huq moved a resolution calling for Muslim-majority areas in northwestern and eastern British India to be grouped into independent states. Choudhury Khaliquzzaman seconded it.",
+  background:
+    "The 1937 elections reshaped provincial politics, and Britain’s decision to bring India into the Second World War reopened the dispute over who could speak for India. At Lahore, the League under Muhammad Ali Jinnah rejected the federation proposed by the Government of India Act 1935 and argued that a new constitution required Muslim consent.",
+  consequence:
+    "The League made the Lahore proposal part of its constitution at Madras in 1941. In April 1946 a convention of League legislators in Delhi called for a sovereign independent state in the singular. In May, the Cabinet Mission proposed a different arrangement: a limited Indian Union with groups of provinces. The borders drawn in 1947 followed later negotiations and boundary awards.",
+  evidence:
+    "The March 1940 text uses the plural ‘independent states’ and describes their constituent units as autonomous and sovereign. It calls for safeguards both for minorities within the proposed regions and for Muslims and other minorities elsewhere. The Commons debate records how a British MP quoted the proposal soon afterwards.",
+  significance:
+    "The League put the constitutional status of Muslim-majority regions at the centre of negotiations over Britain’s withdrawal. The Azad Muslim Conference, meeting in Delhi in April 1940, affirmed a united India. Its resolution records an organised Muslim response to the League’s proposal.",
+  limits:
+    "The text leaves exact boundaries and the relationship among the proposed units open. It does not use the name Pakistan. The published proceedings give the wording of the proposal, and the surviving sources show different interpretations of what it would mean in practice.",
+  scope:
+    "The League met at Lahore on 22–24 March 1940. Fazlul Huq moved the resolution on 23 March, the date commemorated in Pakistan. Banglapedia dates adoption to 24 March.",
+  sources: [
+    "lahore-resolution",
+    "lahore-proceedings",
+    "lahore-banglapedia",
+    "lahore-azad-conference",
+    "lahore-hansard",
+    "lahore-diplomatic-report",
+    "lahore-cabinet-mission",
+  ],
+  locator:
+    "Foundations of Pakistan, vol. II, pp. 311–312. Ambedkar, Writings and Speeches, vol. 8, printed p. 200 for the Azad Muslim Conference. British Library photograph Photo 429(6).",
+  related: ["freedom-lucknow", "colonial-act-1935", "colonial-transfer-1946", "colonial-independence-1947"],
+  image:
+    "Add a reuse-cleared original programme, signed resolution or photograph of the open session on 22–24 March 1940. Record the archive reference, event date, caption and reuse terms. The linked published proceedings reproduce the text.",
+};
+
+const congressRadio: IndependenceRecord = {
+  id: "freedom-congress-radio",
+  start: 1942,
+  exact: true,
+  title: "Congress Radio: underground voices during Quit India",
+  region: "Bombay",
+  people: ["Usha Mehta", "V. M. Khakar", "Chandrakant Jhaveri", "Nanik Motwane", "Ram Manohar Lohia"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "Usha Mehta and her colleagues ran an underground shortwave station in Bombay during Quit India. Congress Radio aired news, speeches and appeals in Hindustani and English from late August or early September until November 1942.",
+  background:
+    "After the August arrests of Congress leaders, wartime censorship restricted news of the movement. A local network found rooms, raised funds and kept the station on air as it moved. Nanik Motwane’s Chicago Radio business supplied components, and socialist leader Ram Manohar Lohia helped with funding and logistics.",
+  consequence:
+    "On 12 November 1942 police raided the station at Parekh Wadi, arrested Usha Mehta and Chandrakant Jhaveri, and seized equipment. A special court heard the case in 1943 and sentenced Mehta to four years in prison. Other defendants received different verdicts and sentences.",
+  evidence:
+    "Use the dated November bulletin reproductions and police monitoring records discussed in Isabel Huacuja Alonso’s study to see what was broadcast. Mehta’s Cambridge interview of 1969 gives a participant’s account of why they set up the station and what happened afterwards.",
+  significance:
+    "The station gave organisers a way to circulate news and appeals outside official wartime broadcasting. Announcers relied on technicians, fundraisers and people who lent rooms. Their work connected a national political message to a small, local broadcasting network.",
+  limits:
+    "Sources give different dates for the first broadcast, partly because they count early transmissions and announced programming differently. The dated address list names selected sites. The station’s advertised reach and the surviving reports do not establish how many people heard it.",
+  scope:
+    "The 1942 entry covers the broadcasting period and the 12 November raid. The trial followed in 1943. Mehta’s audio interview was recorded on 30 October 1969.",
+  sources: [
+    "congress-radio",
+    "congress-radio-oral-history",
+    "congress-radio-research",
+    "congress-radio-book",
+    "congress-radio-bulletin",
+    "congress-radio-records",
+  ],
+  locator:
+    "Centre of South Asian Studies oral history no. 107. Modern Asian Studies, vol. 57, pp. 1636 and 1642–1646. Special Criminal Court, Case No. 7 of 1943, reproduced in Sengupta and Chatterjee.",
+  related: ["colonial-quit-india"],
+  image:
+    "Acquire a reuse-cleared facsimile of the 9–10 November 1942 bulletins, a dated police monitoring sheet or a page from Special Criminal Court Case No. 7 of 1943. Record the repository, shelfmark, date and reuse terms.",
+};
+
 const condensedRecords: IndependenceRecord[] = rows.map(
   ([key, start, end, title, region, people, description, background, limits]) => ({
     id: `freedom-${key}`,
@@ -1391,16 +1815,9 @@ const condensedRecords: IndependenceRecord[] = rows.map(
     title,
     region,
     people,
-    civilization:
-      key === "poona-pact"
-        ? "Dalit rights and representation"
-        : "Indian freedom movements",
-    theme: ["karachi", "objectives", "poona-pact"].includes(key)
-      ? "Government"
-      : "Resistance",
-    diagram: ["karachi", "objectives", "poona-pact"].includes(key)
-      ? ("oral" as const)
-      : ("network" as const),
+    civilization: "Indian freedom movements",
+    theme: key === "objectives" ? "Government" : "Resistance",
+    diagram: key === "objectives" ? "oral" : "network",
     description,
     background,
     consequence: connections[key] ?? background,
@@ -1433,5 +1850,12 @@ export const independenceRecords: readonly IndependenceRecord[] = [
   vedaranyam,
   chittagong,
   bhagatSingh,
+  karachi,
+  khudaiKhidmatgar,
+  roundTable,
+  poonaPact,
+  gaidinliu,
+  lahoreResolution,
+  congressRadio,
   ...condensedRecords,
 ];

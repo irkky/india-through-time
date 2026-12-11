@@ -35,19 +35,19 @@ export const independenceVisualNotes: Readonly<Record<string, string>> = {
   "freedom-bhagat-singh":
     "Move from Bhagat Singh’s 1929 portrait to The Tribune’s report of the three executions and the later Hussainiwala memorial. Each image has a different date and purpose. Read the accompanying legal and archival references for the case itself.",
   "freedom-karachi":
-    "The session photograph shows a political gathering, while the resolution sets out commitments. A crowd image cannot prove that rights had already been realised. The linked film compilation includes Karachi in 1931 and later scenes; it must not all be assigned the same date.",
+    "Start with the Karachi session photograph and the linked March 1931 resolution. Then compare the two pages of the November 1949 Gazette. The film compilation also contains later scenes, so use its intertitles to date each occasion.",
   "freedom-khudai-khidmatgar":
-    "The 1940 photograph is later context for the documented 1931 association. The Nehru letter concerns cooperation with an existing movement, not its founding. Preserve the Frontier movement's own leadership and the historical geography of undivided India.",
+    "The 1930 clipping shows how an Associated Press dispatch described the Peshawar shooting soon after it happened. Compare that account with later research, especially for casualty figures. The photographs show the two leaders in 1940 and the bazaar in 2006. The August and October 1931 correspondence explains how the existing movement became associated with Congress.",
   "freedom-round-table":
-    "The existing photograph shows departure from Bombay; the linked newsreel concerns arrival in Britain. Neither depicts the conference's decisions. The Library of Congress arrival photograph has publication restrictions, so it remains a catalogue reference rather than a new local download.",
+    "The Bombay photograph and British Pathé newsreel record different legs of the journey. The London photograph shows the Federal Structure Committee in session. Read its agenda alongside the two memoranda to distinguish the committee’s work from proposals submitted by delegates and organisations.",
   "freedom-poona-pact":
-    "Read the joint photograph alongside the agreement and Ambedkar's concerns about representation. A pose does not establish consensus free of pressure. Reserved seats within joint electorates and separate electorates are different arrangements, not interchangeable labels.",
+    "The negotiators’ photograph is dated 24 September 1932. The postcard predates the pact, and the Fifth Schedule shows the later provincial election rules. Read the linked agreement to see how the preliminary shortlist and the joint electorate’s final vote worked.",
   "freedom-gaidinliu":
-    "The 1996 stamp is evidence of later commemoration. It is not a photograph of the 1932 arrest or a record of prison conditions. Add a dated imprisonment or release document and carefully sourced local testimony rather than absorb the northeastern movement into one uniform narrative.",
+    "The early portrait and Kambiron house photograph carry dating uncertainties recorded in their captions. Use the 1944 map for regional geography and the 1996 stamp for later commemoration. Nehru’s letters show what he sought to establish about Gaidinliu’s case and how he pressed for her release.",
   "freedom-lahore-resolution":
-    "Use the March 1940 resolution text and a securely identified session record. An air display, a later monument or a photograph with only a family-history attribution cannot establish the original proceedings. Distinguish the proposal from the boundaries and state formations of 1947.",
+    "The British Library photograph shows League leaders after a dinner in Lahore in 1940. The Library of Congress page is a later historical account. Read the linked proceedings for the original wording, especially the plural ‘states’ and the safeguards for minorities.",
   "freedom-congress-radio":
-    "Usha Mehta's portrait was made decades after the clandestine broadcasts. It does not show a 1942 studio, transmitter or bulletin. A contemporary transcript with a date and archive reference would be preferable to reconstructed audio or a scene from a feature film.",
+    "Find Girgaum Back Road and Sandhurst Road on the 1924 map, then use the dated address list to see how the station moved in 1942. The later portrait identifies Usha Mehta. Her recorded interview is available through the Cambridge archive.",
   "freedom-rani-regiment":
     "The documentary follows Rama Khandwala's later memories; the NLB article identifies archival photographs of recruitment and training. The Ashoka collection has a specific guard-of-honour photograph with donor-controlled rights. A useful catalogue lead is not permission to redistribute the image.",
   "freedom-ina-trials":
@@ -158,12 +158,20 @@ export const independenceReadingNotes: Readonly<Record<string, { title: string; 
     text: "The museum catalogue’s narrative dates the water action to 20 March 1927 and the Manusmriti protest to December. Its separate date field conflicts with that account. The Bombay Chronicle and the Supreme Court exhibit support the March date for the water action.",
   },
   "freedom-karachi": {
-    title: "What freedom was intended to include",
-    text: "The resolution linked political freedom with economic security. Its provisions addressed civil liberties, equal access to public places, labour organisation, maternity protection, adult voting and primary education. These were commitments for a future constitutional order, not evidence that colonial India already provided those protections.",
+    title: "From political commitments to constitutional provisions",
+    text: "Karachi proposed equal access to public wells and maternity protection for women workers. Compare Articles 15 and 16 in Part III of the Constitution with Articles 42 and 43 in Part IV. Article 37 describes how the directive principles guide lawmaking. The publication dates help distinguish the 1931 programme from the later constitutional text.",
   },
   "freedom-poona-pact": {
     title: "Seats, electorates and safeguards",
-    text: "The agreement provided reserved provincial seats within joint electorates and set out a preliminary selection procedure for candidates from the Depressed Classes. It also addressed public employment and educational support. The structure of representation matters as much as the number of seats; a larger reserved allocation was not the same as the separate electorate Ambedkar had defended.",
+    text: "Clauses 1–4 cover reserved seats and the two rounds of voting. Compare clauses 5 and 6 for the different conditions on ending primary elections and reserved representation. Clauses 8 and 9 address public employment and educational funding.",
+  },
+  "freedom-lahore-resolution": {
+    title: "What was settled at Lahore?",
+    text: "Compare the plural ‘states’ in 1940 with the wording adopted by League legislators in Delhi in 1946. Read the Azad Muslim Conference’s April 1940 resolution for a contemporaneous case for a united India. William Phillips’s 1943 dispatch adds a diplomat’s account of Jinnah’s position three years later.",
+  },
+  "freedom-congress-radio": {
+    title: "Hear a participant’s account and read the wartime record",
+    text: "On the Cambridge archive page, listen to Mehta’s interview of 30 October 1969 or open its transcript. Compare her recollection with the dated November 1942 bulletin reproduction and the historian’s account of the police monitoring and trial. The interview was recorded 27 years after the broadcasts.",
   },
   "freedom-rani-regiment": {
     title: "Recruitment, service and remembered experience",
@@ -220,10 +228,4 @@ export const independenceVideoGuides: Readonly<
 export const independenceAdditionalImageNeeds: Readonly<Record<string, string>> = {
   "freedom-rani-regiment":
     "Acquire permission and precise dating for Ashoka Archives, Lakshmi Sahgal collection, LS Photographs No. 121 (guard of honour), or an identified NLB recruitment/training photograph. Confirm creator, participants, place and reuse terms; do not substitute fictional drama stills.",
-  "freedom-congress-radio":
-    "Add an authenticated 1942 Congress Radio bulletin, trial record or original recording with archive provenance. The 1996 Usha Mehta portrait is later context, not a broadcast image.",
-  "freedom-gaidinliu":
-    "Add an identified 1932 imprisonment record or 1947 release document with permission and translation. The 1996 stamp supplies later remembrance, not evidence of prison conditions.",
-  "freedom-karachi":
-    "Add a dated facsimile of the 1931 resolution with edition, page and reuse permission. The session photograph and mixed-date film do not replace the document.",
 };

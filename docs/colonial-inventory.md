@@ -64,6 +64,12 @@ Section 168 update, 10 December 2026. Four archival images open the Non-cooperat
 
 Section 177 update, 10 December 2026. Four archival images join the Salt protest gallery, bringing the Colonial Era inventory to **126 distinct local images** across **33 illustrated galleries**.
 
+Section 186 update, 10 December 2026. Three statute facsimiles and one archival photograph open the Government of India Act 1935 gallery, bringing the Colonial Era inventory to **130 distinct local images** across **34 illustrated galleries**.
+
+Section 188 update, 10 December 2026. Two documentary images and a detention-site photograph join the Quit India gallery, bringing the Colonial Era inventory to **133 distinct local images** across **34 illustrated galleries**.
+
+Section 190 update, 11 December 2026. Four documentary images open the Bengal famine gallery, bringing the Colonial Era inventory to **137 distinct local images** across **35 illustrated galleries**.
+
 Video update, 4 November 2026: **34 selected on-demand publisher videos** now accompany all five periods and 36 entries. The six earlier archive/heritage references remain available. See the [video guide](colonial-videos.md) for sources, scope notes and remaining focused-video requests.
 
 See the [authoring guide](colonial-india-content.md), [new media manifest](colonial-researched-media-manifest.json) and [original Met manifest](colonial-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
@@ -107,9 +113,9 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Government of India Act: limited political participation](#colonial-act-1919)               | 1919                |      4 | Published |
 | [Non-cooperation: withdrawing support from colonial institutions](#colonial-noncooperation)  | 1920–1922           |      4 | Published |
 | [Salt protest: an everyday necessity becomes political](#colonial-salt-1930)                 | 1930                |      5 | Published |
-| [Government of India Act: provincial autonomy with imperial limits](#colonial-act-1935)      | 1935                |      0 | —         |
-| [Quit India: mass protest and wartime repression](#colonial-quit-india)                      | 1942                |      2 | —         |
-| [Bengal famine: wartime hunger and failures of relief](#colonial-bengal-famine-1943)         | 1943                |      0 | —         |
+| [Government of India Act: provincial autonomy with imperial limits](#colonial-act-1935)      | 1935                |      4 | Published |
+| [Quit India: mass protest and wartime repression](#colonial-quit-india)                      | 1942                |      5 | Published |
+| [Bengal famine: wartime hunger and failures of relief](#colonial-bengal-famine-1943)         | 1943                |      4 | Published |
 | [Negotiating the transfer of power](#colonial-transfer-1946)                                 | 1946                |      0 | —         |
 | [British rule ends: independence and Partition](#colonial-independence-1947)                 | 1947                |      1 | Publisher |
 
@@ -906,18 +912,24 @@ Compare how the Calcutta speech addresses Congress delegates, how the Bombay not
 - ID: `colonial-act-1935`
 - Dates: 1935 CE
 - Region: British India
-- Date note: Calendar date or conventional political span. The proposed all-India federation did not come into operation; autonomy was not sovereignty.
+- Date note: Royal assent on 2 August 1935. The provincial provisions took effect on 1 April 1937. The Madras section 93 proclamation followed on 30 October 1939.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. **The Act receives royal assent, 2 August 1935.** Printed page 1 records the date and introduces the Crown’s authority under section 2. `act-1935-royal-assent.jpg`. [Scan, PDF page 18](https://upload.wikimedia.org/wikipedia/commons/9/93/Government_of_India_Act_1935.pdf#page=18) · [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+2. **Section 50: provincial ministers advise the governor.** Printed page 35 sets out the council of ministers and the exceptions to ministerial advice. `act-1935-provincial-ministers.jpg`. [Scan, PDF page 52](https://upload.wikimedia.org/wikipedia/commons/9/93/Government_of_India_Act_1935.pdf#page=52) · [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+3. **Madras Legislative Assembly at Senate House, 1937.** Archival photograph attributed to *The Hindu* photo library, with the photographer unidentified. `act-1935-madras-assembly-1937.jpg`. [Public-domain image record](https://commons.wikimedia.org/wiki/File:1937_Madras_Legislative_Assembly.jpg#Licensing).
+4. **Section 93: the governor’s proclamation power.** The provision begins on printed page 61 and continues on page 62. `act-1935-section-93.jpg`. [Scan, PDF page 78](https://upload.wikimedia.org/wikipedia/commons/9/93/Government_of_India_Act_1935.pdf#page=78) · [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
 ### Still to add
 
-- `ADD_COLONIAL_ACT_1935_EVIDENCE`: An Act facsimile and a sourced provincial institutions diagram.
-- `RESEARCH_PLACEHOLDER_COLONIAL_ACT_1935`: Add a translated primary document and regional scholarship for Government of India Act: provincial autonomy with imperial limits; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_ACT_1935_EVIDENCE` — A reuse-cleared 1937 provincial polling notice, ballot form or marked electoral register from a named constituency. Record the province, date, archive reference and reuse terms.
 
-**Reading guidance:** Read the official 1935 statute alongside the distinction between proposed federation and implemented provincial arrangements. A document search returned the 1947 act: its title and assent date rule it out as an illustration here. A correctly identified 1935 page is still requested.
+**Reading guidance** — Compare the governor’s roles under sections 50–52 and 93. Nehru’s 1937 note explains Congress’s debate over taking office, and the 1941 Lords record traces the extension of the Madras proclamation. Bengal’s coalition illustrates a different outcome under the same Act. [Nehru’s note](https://nehruarchive.in/documents/note-on-the-constitutional-impasse-jul-1937-n558q9) · [Hansard](https://api.parliament.uk/historic-hansard/lords/1941/apr/22/india-provincial-government) · [Banglapedia](https://en.banglapedia.org/index.php/Bengal_Legislative_Assembly).
 
-**Sources:** [The Raj and independence 1914–47](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/the-raj-and-independence-1914-47/) · [Government of India Act 1935: enacted text](https://www.legislation.gov.uk/ukpga/1935/2/pdfs/ukpga_19350002_en.pdf)
+**Sources** — [Government of India Act 1935](https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/) · [Rajya Sabha Secretariat on the federal scheme](https://cms.rajyasabha.nic.in/UploadedFiles/Procedure/RajyaSabhaAtWork/English/1-20/CHAPTER1.pdf#page=1) · [History of the Madras legislature](https://cms.rajyasabha.nic.in/UploadedFiles/ElectronicPublications/Chambe.pdf#page=229) · [Nehru on the 1939 resignations](https://nehruarchive.in/documents/the-congress-leaves-office-31-october-1939-64ool).
+
+**Video** — [CEC-UGC lecture on the Government of India Act 1935 and provincial autonomy](https://www.youtube.com/watch?v=oH-JFgyK4Pw).
 
 <a id="colonial-quit-india"></a>
 
@@ -926,25 +938,23 @@ Compare how the Calcutta speech addresses Congress delegates, how the Bombay not
 - ID: `colonial-quit-india`
 - Dates: 1942 CE
 - Region: Across India
-- Date note: Calendar date or conventional political span. Regional trajectories differed, and repression limited what survives in official records.
+- Date note: Congress adopted the resolution on 8 August. Colonial authorities arrested its leaders on 9 August. Regional campaigns continued beyond the opening days.
 
-### Available images
+### Gallery order
 
-- [Later memorial to Kanaklata Baruah](https://commons.wikimedia.org/wiki/File:Kanaklata.jpg) — `/assets/images/colonial/researched/kanaklata-memorial.jpg`
-  - A modern commemorative sculpture photographed in 2017, recalling Kanaklata Baruah's role in the Quit India movement in Assam. It is not an eyewitness photograph of the 1942 procession. An identified local record and testimony remain requested. Photograph: 2017-02-01 21:28:39. Reproduced without further cropping.
-  - Credit: Asish Sarma / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
-- [Nehru and Gandhi at the Bombay Congress meeting, 1942](https://commons.wikimedia.org/wiki/File:Nehru_Gandhi_1942.jpg) — `/assets/images/colonial/researched/nehru-gandhi-1942.jpg`
-  - The catalogue identifies the scene as the All-India Congress Committee meeting in Bombay on 8 August 1942. It documents leadership at a meeting, not a street protest or the experiences of all regional participants. Reproduced without further cropping.
-  - Credit: Unidentified photographer; W. W. Norton reproduction / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Nehru_Gandhi_1942.jpg#Licensing).
+1. **Later memorial to Kanaklata Baruah.** Existing image by Asish Sarma, photographed 1 February 2017. The memorial commemorates her participation in Assam. `kanaklata-memorial.jpg`. [Photograph](https://commons.wikimedia.org/wiki/File:Kanaklata.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+2. **Nehru and Gandhi at the Bombay Congress meeting, 1942.** Existing photograph of the AICC meeting on 8 August, credited to an unidentified photographer via a W. W. Norton reproduction. `nehru-gandhi-1942.jpg`. [Image and public-domain record](https://commons.wikimedia.org/wiki/File:Nehru_Gandhi_1942.jpg#Licensing).
+3. **Before the arrests: War Cabinet discussion, 6 August 1942.** The National Archives’ typeset transcript, CAB 195/1, p. 98. `quit-india-war-cabinet-transcript-1942.jpg`. [Transcript](https://cdn.nationalarchives.gov.uk/documents/cab_195_1_transcript.pdf#page=98) · [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+4. **A secret military report on the protests, 17 August 1942.** First page as reproduced on Commons, showing regional reporting and troop patrols in Ahmedabad. The National Archives holds the record under WO 208/761A. `quit-india-war-office-telegram-1942.jpg`. [Archive transcript](https://www.nationalarchives.gov.uk/education/teaching-resources/indian-independence-part-one/#teaching-resource-source-6) · [Public-domain record](https://commons.wikimedia.org/wiki/File:Civil_unrest_India_August_1942_Telegram.jpg#Licensing).
+5. **Aga Khan Palace, Pune: a detention site.** Modern photograph by DanielGJHDavidson, taken 28 May 2017. `quit-india-aga-khan-palace-2017.jpg`. [Photograph](https://commons.wikimedia.org/wiki/File:Aga_Khan_Palace_Pune.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
 
 ### Still to add
 
-- `ADD_COLONIAL_QUIT_INDIA_EVIDENCE`: A dated local protest record and a participant testimony with consent and citation.
-- `RESEARCH_PLACEHOLDER_COLONIAL_QUIT_INDIA`: Add a translated primary document and regional scholarship for Quit India: mass protest and wartime repression; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_QUIT_INDIA_EVIDENCE` — A reuse-cleared photograph, leaflet or participant account from a named local protest, ideally the Gohpur procession of 20 September 1942 or an action at Tamluk or Satara. Record creator, date, place, repository and reuse terms.
 
-**Reading guidance:** The seated Gandhi-Nehru photograph and Kanaklata Barua memorial illuminate different scales of the movement. One records political leadership in 1942; the other is a later commemoration of regional participation. Neither should be captioned as a photograph of her final procession.
+**Reading guidance** — Read section IV of the Nehru Archive entry for the resolution actually adopted on 8 August. The same page includes earlier drafts. Compare the adopted resolution with the Cabinet discussion before the arrests and the War Office telegram after the protests began. [Adopted resolution and drafts](https://nehruarchive.in/documents/quit-india-resolution-5-august-1942-ljynq).
 
-**Sources:** [Mahatma Gandhi and the Nationalist Movement](https://ncert.nic.in/textbook/pdf/lehs303.pdf) · [Later memorial to Kanaklata Baruah: image record and provenance](https://commons.wikimedia.org/wiki/File:Kanaklata.jpg) · [Nehru and Gandhi at the Bombay Congress meeting, 1942: image record and provenance](https://commons.wikimedia.org/wiki/File:Nehru_Gandhi_1942.jpg) · [Unsung flag martyrs: Kanaklata Barua](https://amritkaalcms.culture.gov.in/unsung-flag-martyrs-hgt)
+**Sources** — [Gandhi’s 8 August speeches](https://www.gandhi-manibhavan.org/educational-resources/the-quit-india-speeches.html) · [IGNOU: Quit India Movement](https://www.egyankosh.ac.in/handle/123456789/89554) · [September 1942 Commons debate](https://api.parliament.uk/historic-hansard/commons/1942/sep/11/india-situation) · [Aga Khan Palace, Pune District](https://pune.gov.in/en/tourist-place/aagakhan-palace/) · [Kanaklata Barua, Ministry of Culture](https://amritkaalcms.culture.gov.in/unsung-flag-martyrs-hgt).
 
 <a id="colonial-bengal-famine-1943"></a>
 
@@ -953,18 +963,24 @@ Compare how the Calcutta speech addresses Congress delegates, how the Bombay not
 - ID: `colonial-bengal-famine-1943`
 - Dates: 1943 CE
 - Region: Bengal
-- Date note: Calendar date or conventional political span. One diplomatic report cannot settle the full causal debate or mortality total. Add modern demographic and economic scholarship before plotting numbers.
+- Date note: The main period of starvation was in 1943. Disruption began in 1942, and elevated mortality continued in 1944. The government inquiry published its Bengal report in 1945.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. **Calcutta’s wholesale rice price climbs, 1931–January 1943.** The graph shows the pre-famine rise in the price of coarse rice in one market. `bengal-famine-calcutta-rice-prices.jpg`. [Inquiry, Appendix IV](https://ir.nbu.ac.in/bitstreams/e96c7c7d-a261-4033-9393-067ae60ddbbf/download#page=224) · [Reuse record](https://commons.wikimedia.org/wiki/File:Famine_Inquiry_Commission_Report_on_Bengal.djvu#Licensing).
+2. **War Cabinet discusses Bengal food supplies, 12 January 1943.** A cropped excerpt of the typeset transcript covers the discussion of India’s food situation and shipping. `bengal-famine-war-cabinet-january-1943.jpg`. [CAB 195/2, p. 57](https://cdn.nationalarchives.gov.uk/documents/cab_195_2_transcript.pdf#page=57) · [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+3. **Early warnings and relief kitchens in Chittagong, 1943.** Three dated entries record hunger and relief in eastern Bengal in May and June. `bengal-famine-chittagong-relief-1943.jpg`. [Inquiry, printed p. 41](https://ir.nbu.ac.in/bitstreams/e96c7c7d-a261-4033-9393-067ae60ddbbf/download#page=48) · [Reuse record](https://commons.wikimedia.org/wiki/File:Famine_Inquiry_Commission_Report_on_Bengal.djvu#Licensing).
+4. **Reported deaths in Bengal, July 1943–June 1944.** The inquiry chart compares reported deaths from all causes against a five-year average. It excludes deaths that went unregistered. `bengal-famine-reported-mortality-1943-44.jpg`. [Inquiry, Part II](https://ir.nbu.ac.in/bitstreams/e96c7c7d-a261-4033-9393-067ae60ddbbf/download#page=120) · [Reuse record](https://commons.wikimedia.org/wiki/File:Famine_Inquiry_Commission_Report_on_Bengal.djvu#Licensing).
 
 ### Still to add
 
-- `ADD_COLONIAL_BENGAL_FAMINE_1943_EVIDENCE`: A sensitively captioned, licensed famine document or photograph; identify creator and context.
-- `RESEARCH_PLACEHOLDER_COLONIAL_BENGAL_FAMINE_1943`: Add a translated primary document and regional scholarship for Bengal famine: wartime hunger and failures of relief; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_BENGAL_FAMINE_1943_EVIDENCE` — A reuse-cleared photograph of a documented relief kitchen, ration shop or medical team in a named Bengal locality in 1943–44. Record original caption, creator, date, archive reference and reuse terms.
 
-**Reading guidance:** The contemporary diplomatic memorandum records warnings about hunger and rice supplies. It is evidence of communication, not a complete causal account or mortality census. No unidentified image of starvation has been attached; a dated archive photograph with location and rights is still required.
+**Reading guidance** — Compare the January Cabinet discussion and the August U.S. warning with the district reports and November parliamentary debate. Then compare the inquiry’s mortality estimate with later research. The sources measure different things and cover different periods. [August warning](https://history.state.gov/historicaldocuments/frus1943v04/d337) · [November debate](https://api.parliament.uk/historic-hansard/commons/1943/nov/04/india-food-situation) · [Later demographic analysis](https://researchrepository.ucd.ie/server/api/core/bitstreams/f57a2154-08a1-44a8-b865-75d1d51a4fcb/content).
 
-**Sources:** [Food situation in India, 1943](https://history.state.gov/historicaldocuments/frus1943v04/d337) · [Murray to Cissel, 28 August 1943, document 337](https://history.state.gov/historicaldocuments/frus1943v04/d337)
+**Sources** — [1945 Famine Inquiry Commission report](https://ir.nbu.ac.in/items/b5779506-b867-42a8-ac3d-72691cb8474a) · [Banglapedia’s regional account](https://en.banglapedia.org/index.php?title=Famine,_1943) · [Amartya Sen on food access](https://doi.org/10.2307/1882681) · [Sen–Tauger debate on the harvest and food access](https://www.nybooks.com/articles/2011/05/12/bengal-famine/).
+
+**Video** — [Janam Mukherjee’s lecture on colonialism and causality](https://www.youtube.com/watch?v=Umo_uFM5i1o).
 
 <a id="colonial-transfer-1946"></a>
 

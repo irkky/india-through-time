@@ -64,11 +64,11 @@ export const colonialVisualNotes: Readonly<Record<string, string>> = {
   "colonial-salt-1930":
     "Start with Gandhi’s February editorial, then follow the press photographs from the march to the April campaign. The photograph of Gandhi stooping has an uncertain exposure date. Webb Miller’s printed account takes the story to a different place and day, the Dharasana salt works on 21 May.",
   "colonial-act-1935":
-    "Read the official 1935 statute alongside the distinction between proposed federation and implemented provincial arrangements. A document search returned the 1947 act: its title and assent date rule it out as an illustration here. A correctly identified 1935 page is still requested.",
+    "Check the assent date and the Crown’s continuing authority on the opening page. Compare section 50 on ministerial advice with section 93 on proclamations. The photograph shows the Madras chamber in 1937. Use the later parliamentary record to establish when the governor issued the proclamation.",
   "colonial-quit-india":
-    "The seated Gandhi-Nehru photograph and Kanaklata Barua memorial illuminate different scales of the movement. One records political leadership in 1942; the other is a later commemoration of regional participation. Neither should be captioned as a photograph of her final procession.",
+    "Compare the Cabinet discussion before the arrests with the military telegram sent after the protests began. The Gandhi–Nehru photograph records the Bombay meeting, and the 2017 palace photograph identifies the detention site. The Assam memorial commemorates Kanaklata Barua, who was killed during a flag-bearing procession at Gohpur on 20 September 1942.",
   "colonial-bengal-famine-1943":
-    "The contemporary diplomatic memorandum records warnings about hunger and rice supplies. It is evidence of communication, not a complete causal account or mortality census. No unidentified image of starvation has been attached; a dated archive photograph with location and rights is still required.",
+    "The price chart ends in January 1943, before the worst months of the famine. Read the January Cabinet notes and the May–June reports from Chittagong to compare official discussion with local conditions. The mortality chart counts all reported deaths and shows how they differed from the previous five-year average.",
   "colonial-transfer-1946":
     "Use dated Cabinet Mission documents, election evidence and identified accounts of violence together. Separate proposals, negotiations and outcomes. A proposed boundary line must not be relabelled as the final Radcliffe award or as a map of every migration route.",
   "colonial-independence-1947":
@@ -108,14 +108,6 @@ export const colonialAdditionalSources: Readonly<Record<string, readonly Histori
       title: "Agrarian Unrest: The Deccan Riots of 1875",
       url: "https://southasia.ucla.edu/history-politics/british-india/agrarian-unrest-deccan-riots-1875/",
       publisher: "Vinay Lal, UCLA MANAS",
-    },
-  ],
-  "colonial-bengal-famine-1943": [
-    {
-      id: "colonial-bengal-famine-1943-diplomatic-record",
-      title: "Murray to Cissel, 28 August 1943, document 337",
-      url: "https://history.state.gov/historicaldocuments/frus1943v04/d337",
-      publisher: "US Department of State, Office of the Historian",
     },
   ],
   "colonial-quit-india": [
@@ -232,13 +224,20 @@ export const colonialReadingNotes: Readonly<
     text: "Gandhi presented salt as a household necessity in Young India. The Meurisse images show what a French press agency chose to distribute. At Dharasana, Webb Miller described beatings by police and distinguished some of his own observations from official and volunteer accounts. Read the full dispatch for that distinction.",
     sourceKeys: ["saltTaxEditorial", "saltDharasanaDispatch", "saltPhotojournalism"],
   },
+  "colonial-act-1935": {
+    title: "Madras in 1937 and 1939",
+    text: "In July 1937 Nehru explained why Congress had sought assurances on governors’ powers before taking office. After the Madras ministry resigned, the governor issued a section 93 proclamation on 30 October 1939. The House of Lords record of April 1941 dates that proclamation and records parliamentary consideration of its extension. Read Nehru’s note as the case made by a participant and Hansard as a record of how Parliament handled the proclamation.",
+    sourceKeys: ["act1935ProvincialAutonomy", "act1935Madras", "act1935Text", "act1935Hansard"],
+  },
   "colonial-bengal-famine-1943": {
-    title: "A warning in the diplomatic record",
-    text: "On 28 August 1943, Wallace Murray wrote to Cissel about starvation in Calcutta and people arriving from surrounding villages. The memorandum urged attention to rice supplies, with shipping a constraint. Read it as a dated warning and request: it does not establish that supplies were delivered or provide a reliable death total.",
+    title: "Warnings, relief and the limits of death records",
+    text: "Read Wallace Murray’s 28 August warning alongside the November parliamentary debate and the 1945 inquiry. A warning about shipping, a statement about relief and a district report record different stages of the response. Use the inquiry’s discussion of missing registrations alongside later estimates before citing a death toll.",
+    sourceKeys: ["famine", "famine1943Hansard", "famine1943Inquiry", "famine1943Demography"],
   },
   "colonial-quit-india": {
-    title: "Regional participation: Assam",
-    text: "Kanaklata Barua was killed during a flag-bearing procession at Gohpur on 20 September 1942. Her story connects Quit India to local mobilisation in Assam. The modern memorial is evidence of later public remembrance; it cannot supply the sequence of the shooting or the words of participants.",
+    title: "Compare a national resolution with local action",
+    text: "Start with the text Congress adopted in Bombay on 8 August. Then compare the military telegram’s reports of troop patrols at Ahmedabad and shutdowns in Bengal. The IGNOU regional study follows local action beyond the telegram’s date, including the parallel administrations at Tamluk and Satara.",
+    sourceKeys: ["quitIndiaResolution", "quitIndiaTelegram", "quitIndiaRegional"],
   },
   "colonial-deccan-riots": {
     title: "Read the records from both sides of a debt dispute",

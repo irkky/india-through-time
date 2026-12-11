@@ -32,6 +32,20 @@ Section 176 update, 10 December 2026. Two archival images establish the Purna Sw
 
 Sections 178–180 update, 10 December 2026. Six images join the three existing galleries, bringing the chapter to **62 distinct local images** across **23 illustrated galleries**.
 
+Section 181 update, 10 December 2026. Two original Gazette pages join the Karachi gallery, bringing the chapter to **64 distinct local images** across **23 illustrated galleries**.
+
+Section 182 update, 10 December 2026. A 1930 newspaper clipping and a later photograph of Qissa Khwani Bazaar join the Khudai Khidmatgar gallery, bringing the chapter to **66 distinct local images** across **23 illustrated galleries**.
+
+Section 183 update, 10 December 2026. A 1931 committee photograph and three pages from the official proceedings join the Round Table gallery, bringing the chapter to **70 distinct local images** across **23 illustrated galleries**.
+
+Section 184 update, 10 December 2026. A Yerwada Jail postcard and a page from the Government of India Act 1935 join the Poona Pact gallery, bringing the chapter to **72 distinct local images** across **23 illustrated galleries**.
+
+Section 185 update, 10 December 2026. Two Hutton Collection photographs and a Survey of India map join the Gaidinliu gallery, bringing the chapter to **75 distinct local images** across **23 illustrated galleries**.
+
+Section 187 update, 10 December 2026. Two public-domain images establish the Lahore Resolution gallery, bringing the chapter to **77 distinct local images** across **24 illustrated galleries**.
+
+Section 189 update, 10 December 2026. A 1924 street plan and a published list of broadcast addresses join the Congress Radio gallery, bringing the chapter to **79 distinct local images** across **24 illustrated galleries**.
+
 See the [authoring guide](independence-movement-content.md), [new media manifest](independence-researched-media-manifest.json) and [original photo manifest](independence-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
 
 ## How to complete a tag
@@ -59,13 +73,13 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Vedaranyam: salt resistance on the Tamil coast](#freedom-vedaranyam)                    | 1930      |      4 | Published |
 | [Chittagong: an armed challenge to colonial authority](#freedom-chittagong)              | 1930      |      3 | Published |
 | [Bhagat Singh, Rajguru and Sukhdev: execution and remembrance](#freedom-bhagat-singh)    | 1931      |      3 | Published |
-| [Karachi Resolution: political freedom and social rights](#freedom-karachi)              | 1931      |      1 | Publisher |
-| [Khudai Khidmatgars: a closer Congress association](#freedom-khudai-khidmatgar)          | 1931      |      1 | —         |
-| [Round Table negotiations: India's future debated](#freedom-round-table)                 | 1931      |      1 | Publisher |
-| [Poona Pact: representation under intense pressure](#freedom-poona-pact)                 | 1932      |      1 | —         |
-| [Gaidinliu: resistance and imprisonment in the northeast](#freedom-gaidinliu)            | 1932–1947 |      1 | —         |
-| [Lahore Resolution: a competing constitutional future](#freedom-lahore-resolution)       | 1940      |      0 | —         |
-| [Congress Radio: underground voices during Quit India](#freedom-congress-radio)          | 1942      |      1 | —         |
+| [Karachi Resolution: political freedom and social rights](#freedom-karachi)              | 1931      |      3 | Publisher |
+| [Khudai Khidmatgars: a closer Congress association](#freedom-khudai-khidmatgar)          | 1931      |      3 | YouTube   |
+| [Round Table negotiations: India's future debated](#freedom-round-table)                 | 1931      |      5 | Publisher |
+| [Poona Pact: representation under intense pressure](#freedom-poona-pact)                 | 1932      |      3 | YouTube   |
+| [Gaidinliu: resistance and imprisonment in the northeast](#freedom-gaidinliu)            | 1932–1947 |      4 | YouTube   |
+| [Lahore Resolution: a competing constitutional future](#freedom-lahore-resolution)       | 1940      |      2 | YouTube   |
+| [Congress Radio: underground voices during Quit India](#freedom-congress-radio)          | 1942      |      3 | YouTube   |
 | [Rani of Jhansi Regiment: women in the INA](#freedom-rani-regiment)                      | 1943–1945 |      0 | Publisher |
 | [INA trials: defence, relief and public mobilisation](#freedom-ina-trials)               | 1945–1946 |      0 | —         |
 | [Naval uprising: ratings challenge colonial service conditions](#freedom-naval-uprising) | 1946      |      0 | Publisher |
@@ -494,24 +508,25 @@ The four pages come from the December 1957 reprint of Mahadev Desai’s 1929 boo
 - ID: `freedom-karachi`
 - Dates: 1931 CE
 - Region: Karachi
-- Date note: Calendar date or conventional political span. A political commitment is not proof that these rights were already realised. Compare the resolution with later constitutional provisions.
+- Date note: The Congress adopted the resolution on 31 March 1931. The All India Congress Committee later revised the programme in August 1931. The Constitution was published in the Gazette on 26 November 1949.
 
-### Available images
+### Gallery order
 
-- [Karachi Congress, 1931](https://commons.wikimedia.org/wiki/File:Karachi_Congress.jpg) — `/assets/images/independence/researched/karachi-congress.jpg`
-  - A Congress gathering identified in the catalogue as Karachi, 1931. It provides context for the session, not proof of a particular clause being adopted. Read the rights and economic programme in the linked resolution. Reproduced without further cropping.
-  - Credit: Unidentified photographer / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Karachi_Congress.jpg#Licensing).
+1. **Karachi Congress, 1931.** Existing gathering photograph by an unidentified photographer. `karachi-congress.jpg`. [Photograph and public-domain record](https://commons.wikimedia.org/wiki/File:Karachi_Congress.jpg#Licensing).
+2. **1949 Constitution: public access and equal opportunity.** Part III, Articles 15 and 16, Constitution p. 8. `karachi-constitution-equality-1949.jpg`. [Original Gazette page](https://archive.org/download/TheConstitutionOfIndia1949/E-2358-1949-0000-109779.pdf#page=8).
+3. **1949 Constitution: maternity relief and a living wage.** Part IV, Articles 42 and 43, with the original Article 45 on education. Constitution p. 20, PDF scan p. 22. `karachi-constitution-social-policy-1949.jpg`. [Original Gazette page](https://archive.org/download/TheConstitutionOfIndia1949/E-2358-1949-0000-109779.pdf#page=22).
+
+The Gazette pages reproduce the published constitutional text. [Government edict reuse information](https://commons.wikimedia.org/wiki/File:The_Constitution_of_India_1949_(Gazette_Notification_Version).djvu#Licensing).
 
 **[Watch the film](https://www.youtube.com/watch?v=3NjPff60CnA)** — A compilation containing Karachi Congress in 1931, Faizpur in 1936 and a Bombay flag ceremony. Follow its intertitles and keep the occasions separate. The publisher description contains an incorrect 1948 reference to Pakistan; Partition belongs to 1947. External viewing only; no video file is redistributed.
 
 ### Still to add
 
-- `ADD_FREEDOM_KARACHI_EVIDENCE`: Add a dated facsimile of the 1931 resolution with edition, page and reuse permission. The session photograph and mixed-date film do not replace the document.
-- `RESEARCH_PLACEHOLDER_FREEDOM_KARACHI`: Add regional testimony and a translated contemporary document for Karachi Resolution: political freedom and social rights; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_KARACHI_EVIDENCE`: Add a reuse-cleared facsimile of the March version from the *Report of the 45th Session*, pp. 139–141, or the AICC copy identified in PMML file G75/1931. The catalogue and transcription are available for consultation. [Session report catalogue](https://dspace.gipe.ac.in/xmlui/handle/10973/17990) · [Oxford archival research with file reference](https://ora.ox.ac.uk/objects/uuid%3A8fbbf3b1-bb13-47a4-aee2-dd7b5dfb7804/files/mc75337e0a3e710091f78074efef9be2f#page=44).
 
-**Reading guidance:** The session photograph shows a political gathering, while the resolution sets out commitments. A crowd image cannot prove that rights had already been realised. The linked film compilation includes Karachi in 1931 and later scenes; it must not all be assigned the same date.
+**Reading guidance** — Start with the March resolution, then consult the August revision. Use the two original Gazette pages to compare the Constitution’s fundamental rights and directive principles. Article 37 explains the legal status of the latter. [Original Gazette, Part IV opening](https://archive.org/download/TheConstitutionOfIndia1949/E-2358-1949-0000-109779.pdf#page=21).
 
-**Sources:** [CLPR Constitution of India: Karachi Resolution](https://www.constitutionofindia.net/historical-constitution/karachi-resolution-1931-jawaharlal-nehru/) · [Karachi Congress, 1931: image record and provenance](https://commons.wikimedia.org/wiki/File:Karachi_Congress.jpg) · [Watch: Karachi Congress: Film 19544](https://www.youtube.com/watch?v=3NjPff60CnA)
+**Sources** — [CLPR Constitution of India: Karachi Resolution](https://www.constitutionofindia.net/historical-constitution/karachi-resolution-1931-jawaharlal-nehru/) · [The Nehru Archive: 31 March resolution](https://nehruarchive.in/documents/resolution-on-fundamental-rights-31-march-1931-llwk7) · [Gandhi’s speech moving the resolution](https://www.gandhipedia150.in/static/data/highlighted_pdfs_output/Round%20Table%20Conference_volume45_book_415.pdf#page=1) · [August 1931 revision, National Planning Committee appendix](https://www.hansrajcollege.ac.in/hCPanel/uploads/elearning/elearning_document/National_Planning_Committee_Report.pdf#page=7).
 
 <a id="freedom-khudai-khidmatgar"></a>
 
@@ -520,22 +535,25 @@ The four pages come from the December 1957 reprint of Mahadev Desai’s 1929 boo
 - ID: `freedom-khudai-khidmatgar`
 - Dates: 1931 CE
 - Region: North-West Frontier Province, then British India
-- Date note: Calendar date or conventional political span. 1931 dates this documented association, not the movement's founding. The province is now in Pakistan; its history belongs to the undivided Indian struggle.
+- Date note: The Congress Working Committee decision of 4 August and Nehru’s message of 12 August anchor the 1931 event. The movement began in 1929 and took part in civil disobedience in 1930. The former province is now Khyber Pakhtunkhwa, Pakistan.
 
-### Available images
+### Gallery order
 
-- [Abdul Ghaffar Khan with Gandhi, 1940](https://commons.wikimedia.org/wiki/File:Abdul_Ghaffar_Khan_and_Gandhi_in_1940.jpg) — `/assets/images/independence/ghaffar-khan-gandhi-1940.jpg`
-  - 1940, according to the Commons catalogue. Later contextual photograph of the leaders, not an image of the 1931 letter or organisational decision. The source file is an existing crop; no further cropping is applied here.
-  - Credit: Unknown photographer; mahatma.org.in collection via Wikimedia Commons. [Public Domain (Commons PD-India and PD-1996)](https://commons.wikimedia.org/wiki/File:Abdul_Ghaffar_Khan_and_Gandhi_in_1940.jpg#Licensing).
+1. **Abdul Ghaffar Khan with Gandhi, 1940.** Existing photograph of the leaders. `ghaffar-khan-gandhi-1940.jpg`. Unknown photographer, mahatma.org.in collection via Wikimedia Commons. [Photograph and public-domain record](https://commons.wikimedia.org/wiki/File:Abdul_Ghaffar_Khan_and_Gandhi_in_1940.jpg#Licensing).
+2. **Peshawar in the international press, April 1930.** Associated Press dispatch in *The Daily Iowan*, 25 April 1930, p. 1. Article cropped from the University of Iowa Libraries scan. `khudai-peshawar-daily-iowan-1930.jpg`. [Original front page](https://dailyiowan.lib.uiowa.edu/DI/1930/di1930-04-25.pdf#page=1) · [U.S. copyright term](https://www.copyright.gov/circs/circ15a.pdf#page=2).
+3. **Qissa Khwani Bazaar, Peshawar, in 2006.** Site photograph by franek2 via Panoramio and Wikimedia Commons, resized without cropping. `khudai-qissa-khwani-bazaar-2006.jpg`. [Photograph and provenance](https://commons.wikimedia.org/wiki/File:Qissa_Khwani_Bazaar,_Peshawar,_Pakistan_-_panoramio.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+### Video guide
+
+[Watch Safoora Arbab’s lecture](https://www.youtube.com/watch?v=NG93DCl8590) from the University of Manchester’s Pacifism in Islam project. It examines the movement’s language of resistance and nonviolence.
 
 ### Still to add
 
-- `ADD_FREEDOM_KHUDAI_KHIDMATGAR_EVIDENCE`: A securely dated document for Khudai Khidmatgars: a closer Congress association. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_KHUDAI_KHIDMATGAR`: Add regional testimony and a translated contemporary document for Khudai Khidmatgars: a closer Congress association; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_KHUDAI_KHIDMATGAR_EVIDENCE` requests a reuse-cleared scan of the circa-1930 photograph of volunteers from Utmanzai, British Library Photo 534(60), or the original 12 August 1931 message, AICC file P-17/1931, p. 195. The British Library lists the physical photograph for access by appointment. The archive supplies a transcription of the letter. Capture the original credit, reference and reuse terms. [British Library catalogue](https://searcharchives.bl.uk/catalog/040-003098704) · [Nehru message and archival reference](https://nehruarchive.in/documents/message-to-the-khudai-khidmatgars-12-august-1931-9pvzk).
 
-**Reading guidance:** The 1940 photograph is later context for the documented 1931 association. The Nehru letter concerns cooperation with an existing movement, not its founding. Preserve the Frontier movement's own leadership and the historical geography of undivided India.
+Compare Nehru’s August message with his October letter to Gandhi for the welcome and the subsequent disputes over organisation. Use the clipping to read the early overseas reporting on Peshawar. Its casualty figures are provisional. The 2006 photograph provides geographic context.
 
-**Sources:** [Nehru Archive: Message to the Khudai Khidmatgars](https://nehruarchive.in/documents/message-to-the-khudai-khidmatgars-12-august-1931-9pvzk) · [Abdul Ghaffar Khan with Gandhi, 1940: image record and provenance](https://commons.wikimedia.org/wiki/File:Abdul_Ghaffar_Khan_and_Gandhi_in_1940.jpg)
+**Sources** · [Nehru’s August message](https://nehruarchive.in/documents/message-to-the-khudai-khidmatgars-12-august-1931-9pvzk) · [Nehru’s October letter](https://nehruarchive.in/documents/to-mahatma-gandhi-1-october-1931-pk4py) · [Sruti Bala on the Pashtun nonviolent movement](https://pure.uva.nl/ws/files/1218911/121307_Bala_KK_Peace_Change_2013_publishedversion.pdf) · [Mukulika Banerjee’s study of former volunteers](https://oup.com.pk/academic-generalbooks/the-pathan-unarmed.html) · [Ministry of Home Affairs account of the Peshawar shooting](https://www.mha.gov.in/sites/default/files/MovementSSSPensionSch_170415.pdf#page=22).
 
 <a id="freedom-round-table"></a>
 
@@ -544,24 +562,25 @@ The four pages come from the December 1957 reprint of Mahadev Desai’s 1929 boo
 - ID: `freedom-round-table`
 - Dates: 1931 CE
 - Region: London; Indian constitutional negotiations
-- Date note: Calendar date or conventional political span. An arrival photograph is evidence of people and occasion, not of agreement over constitutional proposals.
+- Date note: The timeline anchors the second session, 7 September to 1 December 1931. The three sessions ran from November 1930 to December 1932. The gallery includes proceedings printed in 1932.
 
-### Available images
+### Gallery order
 
-- [Gandhi and Sarojini Naidu before departure from Bombay, 1931](https://commons.wikimedia.org/wiki/File:Gandhi_before_boarding_ship_at_Bombay.jpg) — `/assets/images/independence/gandhi-naidu-1931.jpg`
-  - 1931. A departure photograph, not the conference proceedings or the separate England-arrival photograph in the Library of Congress. The original frame and printed caption are retained; the catalogue's month is not used as an independently verified travel date.
-  - Credit: Unknown photographer; scan by Yann, Wikimedia Commons. [Public Domain (Commons PD-India and PD-1996)](https://commons.wikimedia.org/wiki/File:Gandhi_before_boarding_ship_at_Bombay.jpg#Licensing).
+1. **Gandhi and Sarojini Naidu before departure from Bombay, 1931.** Existing photograph by an unknown photographer, digitised by Yann. `gandhi-naidu-1931.jpg`. [Photograph and public-domain record](https://commons.wikimedia.org/wiki/File:Gandhi_before_boarding_ship_at_Bombay.jpg#Licensing).
+2. **The Federal Structure Committee at St James’s Palace, 1931.** Photograph by an unknown photographer, digitised by Yann. `round-table-federal-committee-1931.jpg`. [Photograph and public-domain record](https://commons.wikimedia.org/wiki/File:Gandhi_at_the_Round_Table_Conference.jpg#Licensing) · [University of Nottingham identification of the scene](https://www.nottingham.ac.uk/research/groups/conferencing-the-international/timeline/rtc2.aspx).
+3. **What would a federation have to decide?** The Federal Structure Committee’s agenda, vol. I, preliminary Note, PDF p. 7. `round-table-federal-agenda-1931.jpg`. [Digitised page](https://archive.org/details/in.ernet.dli.2015.206390/page/n6/mode/1up) · [Catalogue and rights record](https://archive.org/details/in.ernet.dli.2015.206390).
+4. **Ambedkar and Srinivasan propose electoral safeguards.** Vol. III, Appendix VII, printed p. 1410, PDF p. 93. `round-table-ambedkar-srinivasan-1931.jpg`. [Digitised page](https://archive.org/details/in.ernet.dli.2015.38561/page/n92/mode/1up) · [Catalogue and rights record](https://archive.org/details/in.ernet.dli.2015.38561).
+5. **Women’s organisations demand equal political status.** Memorandum presented by Sarojini Naidu and Begum Jahanara Shah Nawaz, vol. III, Appendix XIV, printed p. 1424, PDF p. 107. `round-table-womens-memorandum-1931.jpg`. [Digitised page](https://archive.org/details/in.ernet.dli.2015.38561/page/n106/mode/1up) · [Catalogue and rights record](https://archive.org/details/in.ernet.dli.2015.38561).
 
-**[Watch the film](https://www.youtube.com/watch?v=P6njRwz_dMw)** — A 1931 newsreel of Gandhi's arrival and public reception in Britain. Compare the journey with the conference record. Crowds and press attention do not demonstrate constitutional agreement; the contemporary newsreel is a selected view. External viewing only; no video file is redistributed.
+The existing British Pathé newsreel covers Gandhi’s arrival and public reception in Britain. [Watch the film](https://www.youtube.com/watch?v=P6njRwz_dMw).
 
 ### Still to add
 
-- `ADD_FREEDOM_ROUND_TABLE_EVIDENCE`: A securely dated document for Round Table negotiations: India's future debated. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_ROUND_TABLE`: Add regional testimony and a translated contemporary document for Round Table negotiations: India's future debated; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_ROUND_TABLE_EVIDENCE` requests a reuse-cleared photograph or delegate list for the third session, 17 November to 24 December 1932. Record the session, archive reference, creator and reuse terms. [Published third-session proceedings and catalogue](https://www.nottingham.ac.uk/research/groups/conferencing-the-international/representations/official-documents.aspx).
 
-**Reading guidance:** The existing photograph shows departure from Bombay; the linked newsreel concerns arrival in Britain. Neither depicts the conference's decisions. The Library of Congress arrival photograph has publication restrictions, so it remains a catalogue reference rather than a new local download.
+The federal agenda sets out topics for discussion. The two memoranda show what particular delegates and organisations proposed. The Library of Congress flags possible publication restrictions on its separate arrival photograph, which remains a catalogue reference. [Library of Congress rights advisory](https://www.loc.gov/pictures/item/95510099/).
 
-**Sources:** [Library of Congress: Gandhi arrives in England](https://www.loc.gov/item/95510099/) · [Gandhi and Sarojini Naidu before departure from Bombay, 1931: image record and provenance](https://commons.wikimedia.org/wiki/File:Gandhi_before_boarding_ship_at_Bombay.jpg) · [Round Table Conferences and London: dated itinerary](https://www.gandhiheritageportal.org/round-table-conferences-and-london) · [Watch: Mahatma Gandhi Arrives in the U.K. (1931)](https://www.youtube.com/watch?v=P6njRwz_dMw)
+**Sources** · [The three sessions, South Asian Britain](https://southasianbritain.org/events/round-table-conferences-1930-1932/) · [Second-session chronology, University of Nottingham](https://www.nottingham.ac.uk/research/groups/conferencing-the-international/timeline/rtc2.aspx) · [Ambedkar and Srinivasan’s first memorandum, CLPR](https://www.constitutionofindia.net/historical-constitution/a-scheme-of-political-safeguards-for-the-protection-of-the-depressed-classes-in-the-future-constitution-of-a-self-governing-india-a-memorandum-by-dr-ambedkar-and-rao-bahadur-r-srinivasan-1930/) · [Gandhi Heritage Portal itinerary](https://www.gandhiheritageportal.org/round-table-conferences-and-london).
 
 <a id="freedom-poona-pact"></a>
 
@@ -570,22 +589,25 @@ The four pages come from the December 1957 reprint of Mahadev Desai’s 1929 boo
 - ID: `freedom-poona-pact`
 - Dates: 1932 CE
 - Region: Poona, now Pune
-- Date note: Calendar date or conventional political span. Do not present the settlement as an uncomplicated consensus. Its pressures and consequences remain central to Dalit political history.
+- Date note: The agreement was reached on 24 September 1932. British acceptance was announced on 26 September. The postcard and the legislation date from different periods.
 
-### Available images
+### Gallery order
 
-- [Ambedkar, Jayakar and Sapru at Yerwada, September 1932](https://commons.wikimedia.org/wiki/File:M.R._Jayakar,_Tej_Bahadur_Sapru_and_Dr._Babasaheb_Ambedkar_at_Yerwada_jail,_in_Poona,_on_24_September_1932,_the_day_the_Poona_Pact_was_signed.jpg) — `/assets/images/independence/researched/poona-negotiators.jpg`
-  - The catalogue identifies Ambedkar with M. R. Jayakar and Tej Bahadur Sapru at Yerwada on 24 September 1932. A posed photograph does not prove an uncomplicated agreement: political safeguards and the pressures surrounding the pact require the document and competing accounts. Reproduced without further cropping.
-  - Credit: Unidentified photographer / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:M.R._Jayakar,_Tej_Bahadur_Sapru_and_Dr._Babasaheb_Ambedkar_at_Yerwada_jail,_in_Poona,_on_24_September_1932,_the_day_the_Poona_Pact_was_signed.jpg#Licensing).
+1. **Ambedkar, Jayakar and Sapru at Yerwada, September 1932.** Existing photograph by an unidentified photographer. `poona-negotiators.jpg`. [Photograph and rights record](https://commons.wikimedia.org/wiki/File:M.R._Jayakar,_Tej_Bahadur_Sapru_and_Dr._Babasaheb_Ambedkar_at_Yerwada_jail,_in_Poona,_on_24_September_1932,_the_day_the_Poona_Pact_was_signed.jpg#Licensing) · [Museums of India catalogue](https://museumsofindia.gov.in/repository/record/avm_pun-P0019-441).
+2. **Yerwada Jail on a postcard, c. 1910.** Collotype showing prisoners making cane chairs at the jail. Unknown publisher, Paper Jewels collection via Wikimedia Commons. `poona-yerwada-prison-postcard.jpg`. [Postcard catalogue](https://www.paperjewels.org/postcard/prisoners-making-cane-chairs-yarrowda-jail) · [Digital file and CC BY 4.0 record](https://commons.wikimedia.org/wiki/File:Yerwada-jail_0.jpg#Licensing).
+3. **The 1935 Act: a primary vote for reserved provincial seats.** Fifth Schedule, printed p. 241, PDF p. 258 of the reprint. `poona-provincial-primary-1935.jpg`. [Reprint and Open Government Licence v3.0 record](https://en.wikisource.org/wiki/File:Government_of_India_Act_1935.pdf#Licensing).
+
+### Video guide
+
+The existing CLPR explainer examines Ambedkar’s position and the pressure surrounding the agreement. [Watch the explainer](https://www.constitutionofindia.net/video/why-did-b-r-ambedkar-accept-the-poona-pact/).
 
 ### Still to add
 
-- `ADD_FREEDOM_POONA_PACT_EVIDENCE`: A 1932 Poona Pact document or securely dated Ambedkar photograph; do not use the undated Commons portrait without resolving its conflicting dates. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_POONA_PACT`: Add regional testimony and a translated contemporary document for Poona Pact: representation under intense pressure; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_POONA_PACT_EVIDENCE` requests a reuse-cleared facsimile of the signed 24 September 1932 agreement or a dated copy of the British acceptance telegram. The catalogue lists related correspondence under IOR/L/PO/6/77. Record the date, archive reference and reuse terms. [British Library catalogue](https://searcharchives.bl.uk/catalog/040-000117095).
 
-**Reading guidance:** Read the joint photograph alongside the agreement and Ambedkar's concerns about representation. A pose does not establish consensus free of pressure. Reserved seats within joint electorates and separate electorates are different arrangements, not interchangeable labels.
+Read clauses 1–4 of the agreement for the allocation of seats and the two rounds of voting. The Fifth Schedule shows how provincial primaries were written into the later law. Clauses 5 and 6 specify different conditions for ending the primary procedure and the reserved seats.
 
-**Sources:** [CLPR Constitution of India: Poona Pact](https://www.constitutionofindia.net/historical-constitution/poona-pact-1932-b-r-ambedkar-and-m-k-gandhi/) · [Ambedkar, Jayakar and Sapru at Yerwada, September 1932: image record and provenance](https://commons.wikimedia.org/wiki/File:M.R._Jayakar,_Tej_Bahadur_Sapru_and_Dr._Babasaheb_Ambedkar_at_Yerwada_jail,_in_Poona,_on_24_September_1932,_the_day_the_Poona_Pact_was_signed.jpg)
+**Sources** · [The nine clauses of the Poona Pact, CLPR](https://www.constitutionofindia.net/historical-constitution/poona-pact-1932-b-r-ambedkar-and-m-k-gandhi/) · [Contemporary account and text, The Indian Annual Register](https://archive.org/details/HindSwaraj.iar.10973.17795) · [Research on Dalit representation under the pact](https://www.cambridge.org/core/journals/international-journal-of-asian-studies/article/poona-pact-indian-national-congress-and-the-descriptive-and-substantive-representation-of-dalits-in-colonial-india/C0A2334CEAF6C10CEDE652CA240663E3).
 
 <a id="freedom-gaidinliu"></a>
 
@@ -594,22 +616,28 @@ The four pages come from the December 1957 reprint of Mahadev Desai’s 1929 boo
 - ID: `freedom-gaidinliu`
 - Dates: 1932–1947 CE
 - Region: Naga hills and northeastern prisons
-- Date note: Calendar date or conventional political span. The span dates imprisonment, not uninterrupted military campaigning. Local religious and political aims need their own context rather than being absorbed into a single national narrative.
+- Date note: October 1932 dates the arrest, and 1947 follows the release date given in the museum and biographical accounts. Nehru’s June 1947 letter asks for full freedom and reports earlier restrictions secondhand. It leaves the precise custody dates open.
 
-### Available images
+### Gallery order
 
-- [Rani Gaidinliu: commemorative stamp, 1996](https://commons.wikimedia.org/wiki/File:Rani_Gaidinliu_1996_stamp_of_India.jpg) — `/assets/images/independence/researched/gaidinliu-stamp.jpg`
-  - India Post issued this stamp on 12 September 1996. It is a post-independence commemoration, not a photograph of her arrest or imprisonment beginning in 1932. A dated prison record remains requested. Reproduced without further cropping.
-  - Credit: India Post, Government of India / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
+1. **Gaidinliu in the Hutton Collection, c. 1931–1932.** Photographer and precise date uncertain. The Cambridge catalogue suggests the arrest in October 1932, while Longkumer’s 2016 article captions the same accession as sent to Hutton in January 1932. `gaidinliu-hutton-portrait.png`. [Cambridge catalogue, P.57507.HUT](https://collections.maa.cam.ac.uk/photographs/350778/) · [Published caption](https://www.journals.uchicago.edu/doi/pdf/10.14318/hau6.2.011#page=6).
+2. **Haipou Jadonang’s house at Kambiron.** The museum identifies the house and suggests a possible date around February 1931. `gaidinliu-jadonang-house-kambiron.png`. [Cambridge catalogue, P.92727.HUT](https://collections.maa.cam.ac.uk/photographs/385998/).
+3. **Manipur and Cachar on the 1944 Imphal sheet.** Survey of India sheet 83 H, fourth edition, 1:253,440, resized without cropping. `gaidinliu-manipur-cachar-map-1944.jpg`. [University of Texas map collection](https://maps.lib.utexas.edu/maps/topo/india_253k/) · [Map and public-domain record](https://commons.wikimedia.org/wiki/File:Txu-pclmaps-oclc-181831961-83-h-imphal-1944.jpg#Licensing).
+4. **Rani Gaidinliu: commemorative stamp, 1996.** Existing India Post stamp, issued 12 September 1996. `gaidinliu-stamp.jpg`. [Image record](https://commons.wikimedia.org/wiki/File:Rani_Gaidinliu_1996_stamp_of_India.jpg) · [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
+
+The two Cambridge Hutton Collection images use the unaltered museum web files under CC BY-NC-ND 4.0 for non-commercial educational use. [Cambridge collection use policy](https://maa.cam.ac.uk/research/research-enquiries) · [Licence terms](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+
+### Video guide
+
+The existing Doordarshan Manipur documentary provides a retrospective account of Gaidinliu’s life. [Watch the documentary](https://www.youtube.com/watch?v=dYXizTZV0Qc).
 
 ### Still to add
 
-- `ADD_FREEDOM_GAIDINLIU_EVIDENCE`: Add an identified 1932 imprisonment record or 1947 release document with permission and translation. The 1996 stamp supplies later remembrance, not evidence of prison conditions.
-- `RESEARCH_PLACEHOLDER_FREEDOM_GAIDINLIU`: Add regional testimony and a translated contemporary document for Gaidinliu: resistance and imprisonment in the northeast; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_GAIDINLIU_EVIDENCE` requests a reuse-cleared colonial court judgment, prison register entry or 1947 release order, with a reference and transcription or translation where needed. Cambridge’s catalogue points to Hutton Collection correspondence BA4/2/41 and related notes on the arrest and trial. [Cambridge catalogue and related archives](https://collections.maa.cam.ac.uk/photographs/350778/).
 
-**Reading guidance:** The 1996 stamp is evidence of later commemoration. It is not a photograph of the 1932 arrest or a record of prison conditions. Add a dated imprisonment or release document and carefully sourced local testimony rather than absorb the northeastern movement into one uniform narrative.
+Read the Pitt Rivers Museum account alongside Arkotong Longkumer’s research for the role of the notebooks and the return of digital copies. Nehru’s correspondence documents advocacy for Gaidinliu’s release. The stamp shows how India Post commemorated her decades later.
 
-**Sources:** [Nehru Archive: Rani Gaidinliu](https://nehruarchive.in/people/rani-gaidinliu) · [Rani Gaidinliu: commemorative stamp, 1996: image record and provenance](https://commons.wikimedia.org/wiki/File:Rani_Gaidinliu_1996_stamp_of_India.jpg)
+**Sources** · [Nehru’s 1937 account](https://nehruarchive.in/documents/in-the-surma-valley-9-december-1937-j99525) · [1939 letter to Bardoloi](https://nehruarchive.in/documents/to-gopi-nath-bardoloi-18-april-1939-kzoexq) · [1947 letter to Hydari](https://nehruarchive.in/documents/to-akbar-hydari-6-june-1947-3nq6d6) · [Pitt Rivers Museum exhibition](https://www.prm.ox.ac.uk/event/afterlives-of-captured-objects) · [Longkumer’s notebook research](https://www.research.ed.ac.uk/en/publications/lines-that-speak-the-gaidinliu-notebooks-as-language-prophecy-and/).
 
 <a id="freedom-lahore-resolution"></a>
 
@@ -618,18 +646,20 @@ The four pages come from the December 1957 reprint of Mahadev Desai’s 1929 boo
 - ID: `freedom-lahore-resolution`
 - Dates: 1940 CE
 - Region: Lahore, then British India
-- Date note: Calendar date or conventional political span. Its language did not specify the final 1947 borders. Do not treat the resolution as proof that Partition's eventual form was already inevitable or universally supported.
+- Date note: The session ran from 22 to 24 March. Fazlul Huq moved the resolution on 23 March. Banglapedia dates adoption to 24 March.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. **Muslim League leaders in Lahore, 1940.** British Library Photo 429(6) records a dinner gathering at the Lahore residence of Mian Bashir Ahmad. Jinnah is seated in the centre. `lahore-league-leaders-1940.jpg`. [British Library catalogue](https://searcharchives.bl.uk/catalog/040-003082208) · [Public-domain record](https://commons.wikimedia.org/wiki/File:Muslim_League_leaders_after_a_dinner_party,_1940_(Photo_429-6).jpg#Licensing).
+2. **The Lahore Resolution in a later historical account.** Printed page 29 of the 1995 Library of Congress country study summarises the proposal and explains the absence of the name Pakistan from the text. `lahore-resolution-country-study-1995.jpg`. [Page scan](https://tile.loc.gov/storage-services/master/frd/frdcstdy/pa/pakistancountrys00bloo_0/pakistancountrys00bloo_0.pdf#page=79) · [Public-domain terms](https://www.loc.gov/collections/country-studies/about-this-collection/rights-and-access/).
 
 ### Still to add
 
-- `ADD_FREEDOM_LAHORE_RESOLUTION_EVIDENCE`: The March 1940 resolution text or a verified session photograph. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_LAHORE_RESOLUTION`: Add regional testimony and a translated contemporary document for Lahore Resolution: a competing constitutional future; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_LAHORE_RESOLUTION_EVIDENCE` — A reuse-cleared original programme, signed resolution or photograph of the 22–24 March session. Record the archive reference, event date, original caption and reuse terms.
 
-**Reading guidance:** Use the March 1940 resolution text and a securely identified session record. An air display, a later monument or a photograph with only a family-history attribution cannot establish the original proceedings. Distinguish the proposal from the boundaries and state formations of 1947.
+**Reading guidance** · Start with the resolution in the published proceedings. Compare its plural wording and minority safeguards with the 1946 League convention wording. Read the Azad Muslim Conference statement for a contemporaneous alternative. [1940 proceedings](https://www.nihcr.edu.pk/Downloads/PDF%20Books/Foundations_of_Pakistan_Vol.II.pdf#page=350) · [1946 convention wording](https://en.banglapedia.org/index.php?title=Lahore_Resolution) · [Azad Muslim Conference statement](https://www.mea.gov.in/Images/CPV/Volume8.pdf#page=225).
 
-**Sources:** [Ambedkar, Writings and Speeches, volume 8: Pakistan or the Partition of India](https://www.mea.gov.in/Images/CPV/Volume8.pdf)
+**Sources** · [Ambedkar, Pakistan or the Partition of India](https://www.mea.gov.in/Images/CPV/Volume8.pdf) · [April 1940 Commons debate](https://api.parliament.uk/historic-hansard/commons/1940/apr/18/government-of-india-act-1935) · [William Phillips’s 1943 dispatch](https://history.state.gov/historicaldocuments/frus1943v04/d235) · [1946 Cabinet Mission statement](https://api.parliament.uk/historic-hansard/lords/1946/may/16/india-statement-by-the-cabinet-mission).
 
 <a id="freedom-congress-radio"></a>
 
@@ -638,22 +668,21 @@ The four pages come from the December 1957 reprint of Mahadev Desai’s 1929 boo
 - ID: `freedom-congress-radio`
 - Dates: 1942 CE
 - Region: Bombay
-- Date note: Calendar date or conventional political span. Accounts distinguish preparation from first broadcasts differently; this entry uses the verified year instead of asserting a disputed first day. Film scenes are not documentary evidence.
+- Date note: Accounts place the first broadcasts in late August or early September 1942. Police raided the station on 12 November. The special-court case followed in 1943.
 
-### Available images
+### Gallery order
 
-- [Usha Mehta: later portrait](https://commons.wikimedia.org/wiki/File:Usha_Mehta.png) — `/assets/images/independence/researched/usha-mehta.png`
-  - The Publications Division reproduction identifies the portrait as 1996 and its publication as August 1997. This is a later portrait of the Congress Radio organiser, not an image of a 1942 broadcast or a surviving transmitter. Reproduced without further cropping.
-  - Credit: Publication division, Government of India / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
+1. **Usha Mehta: later portrait.** Existing portrait dated 1996, published by the Government of India’s Publications Division in August 1997. `usha-mehta.png`. [Image record](https://commons.wikimedia.org/wiki/File:Usha_Mehta.png) · [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
+2. **Bombay before Congress Radio, 1924.** The period street plan provides geographical context for Girgaum Back Road and Sandhurst Road. `congress-radio-bombay-map-1924.jpg`. [Map and public-domain record](https://commons.wikimedia.org/wiki/File:Bombay_City_map_(1924).jpg#Licensing).
+3. **Six Congress Radio addresses, September–November 1942.** Cropped from figure 4 on printed page 1636 of Isabel Huacuja Alonso’s study. The figure preserves the locations and dates compiled from published archival records. `congress-radio-bombay-addresses.jpg`. [Article and figure](https://doi.org/10.1017/S0026749X2200049X) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ### Still to add
 
-- `ADD_FREEDOM_CONGRESS_RADIO_EVIDENCE`: Add an authenticated 1942 Congress Radio bulletin, trial record or original recording with archive provenance. The 1996 Usha Mehta portrait is later context, not a broadcast image.
-- `RESEARCH_PLACEHOLDER_FREEDOM_CONGRESS_RADIO`: Add regional testimony and a translated contemporary document for Congress Radio: underground voices during Quit India; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_CONGRESS_RADIO_EVIDENCE` — Obtain a reuse-cleared copy of the bulletins of 9–10 November 1942, a dated police monitoring sheet or a page from Special Criminal Court Case No. 7 of 1943. Record the repository, shelfmark, date and reuse terms.
 
-**Reading guidance:** Usha Mehta's portrait was made decades after the clandestine broadcasts. It does not show a 1942 studio, transmitter or bulletin. A contemporary transcript with a date and archive reference would be preferable to reconstructed audio or a scene from a feature film.
+**Listening and reading guidance** · Start with Usha Mehta’s 1969 interview, available with audio and a transcript from Cambridge. Then compare her account with the published November 1942 bulletin reproduction and the archival study of the trial. [Cambridge oral history, interview 107](https://www.s-asian.cam.ac.uk/archive/audio/collection/usha-mehta/) · [November bulletin reproduction](https://indianexpress.com/article/explained/explained-history/ae-watan-mere-watan-the-story-of-usha-mehta-and-congress-radio-9225440/lite/).
 
-**Sources:** [Ministry of Culture: Secret Congress Radio Station](https://cmsadmin.amritmahotsav.nic.in/district-reopsitory-detail.htm?5176=) · [Usha Mehta: later portrait: image record and provenance](https://commons.wikimedia.org/wiki/File:Usha_Mehta.png)
+**Sources** · [Brihanmumbai Municipal Corporation profile](https://portal.mcgm.gov.in/irj/go/km/docs/documents/D%20Ward/Heritage-Sites/84_Legacy%20of%20D%20Ward_Article_Dr.%20Usha%20Mehta.pdf) · [Usha Thakkar’s Congress Radio](https://www.penguin.co.in/book/congress-radio/) · [Catalogue for Secret Congress Broadcasts](https://search.worldcat.org/title/19851494).
 
 <a id="freedom-rani-regiment"></a>
 

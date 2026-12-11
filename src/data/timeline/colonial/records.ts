@@ -18,48 +18,6 @@ type Row = [
 ];
 const rows: Row[] = [
   [
-    "colonial-act-1935",
-    1935,
-    null,
-    "Government of India Act: provincial autonomy with imperial limits",
-    "British India",
-    "Government",
-    "constitution",
-    "The 1935 Act provided a new constitutional framework including provincial autonomy.",
-    "Debates over representation continued under colonial control.",
-    "The framework shaped the provincial elections and ministries of 1937.",
-    "The proposed all-India federation did not come into operation; autonomy was not sovereignty.",
-    "An Act facsimile and a sourced provincial institutions diagram.",
-  ],
-  [
-    "colonial-quit-india",
-    1942,
-    null,
-    "Quit India: mass protest and wartime repression",
-    "Across India",
-    "Resistance",
-    "gandhi",
-    "The Quit India movement demanded an end to British rule in 1942.",
-    "Wartime politics intensified the conflict over who could decide India's future.",
-    "Arrests of leaders were followed by protests and varied local resistance.",
-    "Regional trajectories differed, and repression limited what survives in official records.",
-    "A dated local protest record and a participant testimony with consent and citation.",
-  ],
-  [
-    "colonial-bengal-famine-1943",
-    1943,
-    null,
-    "Bengal famine: wartime hunger and failures of relief",
-    "Bengal",
-    "Society",
-    "famine",
-    "A catastrophic famine struck Bengal in 1943 during the Second World War.",
-    "Contemporary diplomatic correspondence recorded acute food distress and obstacles to relief and shipping.",
-    "The documents reveal urgent warnings about suffering and administrative incapacity.",
-    "One diplomatic report cannot settle the full causal debate or mortality total. Add modern demographic and economic scholarship before plotting numbers.",
-    "A sensitively captioned, licensed famine document or photograph; identify creator and context.",
-  ],
-  [
     "colonial-transfer-1946",
     1946,
     null,
@@ -1016,11 +974,133 @@ const saltProtest: ColonialRecord = {
     "A reuse-cleared photograph or district record of a separate local salt action, such as a named Wadala volunteer camp or women’s salt-making group in Bombay. Include the exact locality, date, archive reference and reuse terms.",
 };
 
+const governmentOfIndiaAct1935: ColonialRecord = {
+  id: "colonial-act-1935",
+  start: 1935,
+  exact: true,
+  title: "Government of India Act: provincial autonomy with imperial limits",
+  region: "British India",
+  theme: "Government",
+  civilization: "India under colonial rule",
+  people: ["Jawaharlal Nehru", "C. Rajagopalachari", "A. K. Fazlul Huq"],
+  diagram: "oral",
+  description:
+    "The Act received royal assent on 2 August 1935. Its provincial provisions took effect on 1 April 1937, replacing dyarchy with ministries drawn from provincial legislatures. Crown-appointed governors retained discretion in specified matters.",
+  background:
+    "Under the 1919 reforms, provincial dyarchy divided subjects between ministers and the governor’s executive council. The 1935 Act followed the Round Table negotiations. It proposed a federation of British Indian provinces and acceding princely states, but the required accessions never brought the federation into operation.",
+  consequence:
+    "The 1937 elections led to Congress ministries in several provinces, including Madras, where C. Rajagopalachari took office. In Bengal, A. K. Fazlul Huq led a coalition of his Krishak Praja Party and the Muslim League. Congress ministries resigned in 1939 after the Viceroy committed India to the war without consulting Indian elected leaders. Governors then invoked section 93 in seven provinces, including Madras.",
+  evidence:
+    "Sections 50–52 set out ministerial advice and governors’ special responsibilities, including responding to grave threats to peace and safeguarding minority interests. Under section 93 a proclamation required the Governor-General’s concurrence and could transfer specified provincial powers to the governor. The Act expressly protected High Court powers from such a takeover.",
+  significance:
+    "The reforms gave elected Indian politicians greater scope to govern in the provinces. The formation of ministries in 1937 and the return to direct governor’s rule in several provinces in 1939 show how much power shifted and how easily that shift could be reversed.",
+  limits:
+    "The franchise expanded but still depended on qualifications set by law and electoral rules. Separate electorates and reserved seats remained. The statute establishes what officers could do, while election records and provincial proceedings show how the arrangements worked locally.",
+  scope:
+    "1935 dates royal assent. The provincial provisions commenced in 1937, and the section 93 proclamations discussed here followed in 1939.",
+  sources: [
+    "constitution",
+    "act1935Text",
+    "act1935Federation",
+    "act1935ProvincialAutonomy",
+    "act1935Madras",
+    "act1935Bengal",
+    "act1935Resignations",
+    "act1935Hansard",
+  ],
+  locator:
+    "Government of India Act 1935, Part II §5, Part III §§49–52, 61 and 93, and the Fifth and Sixth Schedules. The gallery uses printed pages 1, 35 and 61.",
+  related: ["colonial-act-1919", "freedom-round-table", "freedom-poona-pact", "colonial-transfer-1946"],
+  image:
+    "A reuse-cleared 1937 provincial polling notice, ballot form or marked electoral register from a named constituency. Include the province, date, archive reference and reuse terms so readers can see how eligibility worked locally.",
+};
+
+const quitIndia: ColonialRecord = {
+  id: "colonial-quit-india",
+  start: 1942,
+  exact: true,
+  title: "Quit India: mass protest and wartime repression",
+  region: "Across India",
+  theme: "Resistance",
+  civilization: "Indian resistance and communities",
+  people: ["Mahatma Gandhi", "Jawaharlal Nehru", "Abul Kalam Azad", "Aruna Asaf Ali", "Kanaklata Barua"],
+  diagram: "network",
+  description:
+    "On 8 August 1942 the All-India Congress Committee in Bombay demanded an end to British rule and authorised a mass nonviolent struggle under Gandhi. Colonial authorities detained Gandhi and other Congress leaders early on 9 August. Aruna Asaf Ali raised the flag at Bombay’s Gowalia Tank Maidan.",
+  background:
+    "The Cripps Mission had failed to reach agreement on India’s wartime government and postwar constitution. The Congress Working Committee called for British withdrawal at Wardha on 14 July. The August resolution linked immediate independence to India’s ability to defend itself and contribute to the Allied war effort.",
+  consequence:
+    "Strikes, processions and student protests spread after the arrests. Some groups attacked government property and disrupted transport or communications. Colonial authorities used mass detention, police firing and troops. Local organisers sustained underground networks and set up parallel administrations in places such as Tamluk in Bengal and Satara in Maharashtra.",
+  evidence:
+    "The 6 August War Cabinet notes record proposals discussed before the arrests. A 17 August military telegram reports uneven conditions across provinces after the resolution. The Congress text and Gandhi’s speech record the announced nonviolent programme. The authorities’ reports describe events from the standpoint of maintaining wartime order.",
+  significance:
+    "The movement continued after the arrest of its national leadership. Workers, students and local organisers took different approaches in different places. Reading the accounts together shows how a national demand for independence played out in local struggles over colonial authority.",
+  limits:
+    "The resolution describes Congress policy. It cannot establish what every local group did. A military report focused on disruption cannot by itself establish total casualties, who participated or why. Regional studies and district records help recover local experiences.",
+  scope:
+    "The entry dates the Bombay resolution to 8 August 1942 and the arrests to 9 August. The regional campaigns discussed here continued beyond those opening days.",
+  sources: [
+    "gandhi",
+    "quitIndiaResolution",
+    "quitIndiaSpeech",
+    "quitIndiaCabinet",
+    "quitIndiaTelegram",
+    "quitIndiaHansard",
+    "quitIndiaRegional",
+    "quitIndiaAruna",
+    "quitIndiaDetention",
+  ],
+  locator:
+    "AICC resolution of 8 August 1942, section IV in the Nehru Archive. The National Archives, CAB 195/1, transcript p. 98, and WO 208/761A, telegram 068293.",
+  related: ["colonial-act-1935", "freedom-lahore-resolution", "freedom-congress-radio", "colonial-transfer-1946"],
+  image:
+    "A reuse-cleared photograph, contemporary leaflet or participant account from a named local protest, ideally the 20 September 1942 Gohpur procession or a Tamluk or Satara action. Include the locality, date, repository, creator and reuse terms.",
+};
+
+const bengalFamine1943: ColonialRecord = {
+  id: "colonial-bengal-famine-1943",
+  start: 1943,
+  exact: true,
+  title: "Bengal famine: wartime hunger and failures of relief",
+  region: "Bengal",
+  theme: "Society",
+  civilization: "India under colonial rule",
+  people: [],
+  diagram: "network",
+  description:
+    "In 1943, soaring rice prices and failures of food distribution left people across wartime Bengal unable to secure enough food. Rural labourers, fishers and artisans were particularly exposed. Some people left their villages for Calcutta and other towns in search of food and work.",
+  background:
+    "The Japanese occupation of Burma cut off Burmese rice supplies. A cyclone and crop disease damaged Bengal’s late-1942 rice harvest. Wartime inflation and British military measures that removed rice stocks and boats from some coastal districts disrupted markets, transport and livelihoods. The size of the regional food shortfall remains debated.",
+  consequence:
+    "Public authorities and voluntary organisations opened relief kitchens and provided medical care, with uneven coverage across districts. In late October 1943, Viceroy Archibald Wavell brought in the army to assist with relief and distribution. The next rice harvest eased the food crisis, while malaria, cholera and other diseases continued to kill in 1944.",
+  evidence:
+    "The 1945 Famine Inquiry Commission published rice-price records, district reports and a chart of reported monthly deaths. The August 1943 U.S. diplomatic memorandum records a warning about starvation in Calcutta and a request to look into rice supplies. Read it as evidence of what officials knew and discussed at the time.",
+  significance:
+    "Amartya Sen emphasised the loss of purchasing power and access to food. Other researchers give crop losses and reduced supplies greater weight. The district evidence shows how these pressures interacted with uneven relief and why people in the same province faced very different risks.",
+  limits:
+    "The 1945 inquiry estimated about 1.5 million deaths from famine and the epidemics that followed. Later demographic estimates are often higher. Records missed deaths, especially in rural areas, and researchers use different time windows and estimates of normal mortality.",
+  scope:
+    "1943 dates the main period of starvation. The evidence follows the late-1942 crop and war disruptions, continuing deaths in 1944 and the official report published in 1945.",
+  sources: [
+    "famine",
+    "famine1943Inquiry",
+    "famine1943Cabinet",
+    "famine1943Hansard",
+    "famine1943Banglapedia",
+    "famine1943Sen",
+    "famine1943Debate",
+    "famine1943Demography",
+    "famine1943Relief",
+  ],
+  locator:
+    "Famine Inquiry Commission, Report on Bengal, pp. 41, 108–115 and Appendix IV, p. 218. The National Archives, CAB 195/2, transcript p. 57. Foreign Relations of the United States, 1943, vol. IV, document 337.",
+  related: ["colonial-quit-india", "colonial-transfer-1946"],
+  image:
+    "A reuse-cleared photograph of a documented relief kitchen, ration shop or medical team in a named Bengal locality during 1943–44. Include the original caption, date, creator, archive reference and reuse terms.",
+};
+
 const links: Record<string, string[]> = {
   "colonial-transfer-1946": ["colonial-act-1935", "colonial-independence-1947"],
-};
-const people: Record<string, string[]> = {
-  "colonial-quit-india": ["Mahatma Gandhi"],
 };
 const condensedRecords: ColonialRecord[] = rows.map(
   ([
@@ -1046,7 +1126,7 @@ const condensedRecords: ColonialRecord[] = rows.map(
     theme,
     civilization:
       theme === "Resistance" ? "Indian resistance and communities" : "India under colonial rule",
-    people: people[id] ?? [],
+    people: [],
     diagram:
       theme === "Education" || theme === "Government"
         ? "oral"
@@ -1099,5 +1179,8 @@ export const colonialRecords: readonly ColonialRecord[] = [
   governmentOfIndiaAct1919,
   nonCooperation,
   saltProtest,
+  governmentOfIndiaAct1935,
+  quitIndia,
+  bengalFamine1943,
   ...condensedRecords,
 ];
