@@ -1494,6 +1494,7 @@ const firstFiveYearPlan: PostIndependenceRecord = {
   ],
   locator:
     "Planning Commission summary, foreword and printed p. 26. Parliamentary presentation, 8 December 1952. Central Water Commission, Hirakud project history.",
+  related: [],
   image:
     "A dated and reuse-cleared photograph or village-level record from a 1952–56 Community Development project. Include the village or development block, original archive caption, creator, date and permission.",
 };
@@ -1572,6 +1573,7 @@ const patherPanchaliAtCannes: PostIndependenceRecord = {
   ],
   locator:
     "Cannes 1956 awards and competition record. Bengal Film Archive release entry for 26 August 1955. MoMA account of the 3 May 1955 premiere.",
+  related: [],
   image:
     "A rights-cleared 1955 production still, release booklet or 1956 Cannes programme entry. Include the archive reference, date, credit and written rights or licence for website reuse.",
 };
@@ -1740,6 +1742,7 @@ const warWithChina: PostIndependenceRecord = {
   ],
   locator:
     "Lok Sabha, Motion re: Border Situation, 10 December 1962, cols. 5083 onward; Chinese briefing of 21 November 1962; Colombo proposals, December 1962.",
+  related: [],
   image:
     "A reuse-cleared archival map of the 1962 frontier with an identified cartographer, publication date and original legend. Explain which lines represent claims and which represent positions on the date shown.",
 };
@@ -1780,6 +1783,7 @@ const indiaPakistanWar1965: PostIndependenceRecord = {
   ],
   locator:
     "Security Council Resolution 211, paragraph 1; Secretary-General report S/6782; Tashkent Declaration, article II; Rann of Kutch arbitration award, 19 February 1968.",
+  related: [],
   image:
     "A reuse-cleared photograph taken during the 1965 war, with a named photographer or official collection, date, location, catalogue reference and explicit reuse terms.",
 };
