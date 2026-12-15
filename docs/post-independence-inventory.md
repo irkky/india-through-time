@@ -8,6 +8,26 @@ Section 199 update, 12 December 2026. Three images open the Hyderabad gallery, b
 
 Section 200 update, 15 December 2026. Three constitutional facsimiles open the adoption gallery, bringing the inventory to **37 distinct local images** across **32 illustrated galleries**.
 
+Section 201 update, 15 December 2026. Three images join the first Republic Day carriage photograph, bringing the inventory to **40 distinct local images** across **32 illustrated galleries**.
+
+Section 202 update, 15 December 2026. Two facsimiles and a Hirakud Dam photograph join the Bhakra Dam photograph, bringing the inventory to **43 distinct local images** across **32 illustrated galleries**.
+
+Section 203 update, 15 December 2026. A voter-identification photograph and three Election Commission plates join the first general election gallery, bringing the inventory to **47 distinct local images** across **32 illustrated galleries**.
+
+Section 204 update, 15 December 2026. Photographs of the novelist’s family home and Basusree Cinema join the Ray portrait, bringing the inventory to **49 distinct local images** across **32 illustrated galleries**.
+
+Section 205 update, 15 December 2026. A reconstructed map and two government document facsimiles open the states reorganisation gallery, bringing the inventory to **52 distinct local images** across **33 illustrated galleries**.
+
+Section 206 update, 15 December 2026. A 1964 account and two photographs open the Doordarshan gallery, bringing the inventory to **55 distinct local images** across **34 illustrated galleries**.
+
+Section 207 update, 15 December 2026. Four images join the existing INS Gomantak photograph in the Goa gallery, bringing the inventory to **59 distinct local images** across **34 illustrated galleries**.
+
+Section 208 update, 15 December 2026. Two photographs open the War with China gallery, bringing the inventory to **61 distinct local images** across **35 illustrated galleries**.
+
+Section 209 update, 15 December 2026. Three images open the 1965 India-Pakistan war gallery, bringing the inventory to **64 distinct local images** across **36 illustrated galleries**.
+
+Section 210 update, 15 December 2026. Two photographs and a historical wheat table open the Green Revolution gallery, bringing the inventory to **67 distinct local images** across **37 illustrated galleries**.
+
 See the [authoring guide](post-independence-content.md), [new media manifest](post-independence-researched-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
 
 ## How to complete a tag
@@ -21,16 +41,16 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Gandhi's assassination: loss in a divided country](#republic-gandhi-1948)        | 1948                |      3 | YouTube   |
 | [Hyderabad and the difficult integration of princely states](#republic-hyderabad) | 1948                |      3 | YouTube   |
 | [The Constitution is adopted](#republic-constitution-adopted)                     | 1949                |      3 | YouTube   |
-| [India becomes a republic](#republic-republic)                                    | 1950                |      1 | —         |
-| [The First Five-Year Plan: organising development](#republic-first-plan)          | 1951–1956           |      1 | —         |
-| [The first general election](#republic-first-election)                            | 1951–1952           |      1 | —         |
-| [Pather Panchali at Cannes: Indian cinema abroad](#republic-pather-panchali)      | 1956                |      1 | —         |
-| [Reorganising states around language and administration](#republic-states)        | 1956                |      0 | —         |
-| [Doordarshan: the beginnings of television](#republic-television)                 | 1959                |      0 | Publisher |
-| [Portuguese rule ends in Goa](#republic-goa)                                      | 1961                |      1 | —         |
-| [War with China](#republic-war-1962)                                              | 1962                |      0 | —         |
-| [India-Pakistan war](#republic-war-1965)                                          | 1965                |      0 | —         |
-| [The Green Revolution: new seeds and uneven change](#republic-green-revolution)   | 1966–1972 (approx.) |      0 | —         |
+| [India becomes a republic](#republic-republic)                                    | 1950                |      4 | YouTube   |
+| [The First Five-Year Plan: organising development](#republic-first-plan)          | 1951–1956           |      4 | YouTube   |
+| [The first general election](#republic-first-election)                            | 1951–1952           |      5 | YouTube   |
+| [Pather Panchali at Cannes: Indian cinema abroad](#republic-pather-panchali)      | 1956                |      3 | YouTube   |
+| [Reorganising states around language and administration](#republic-states)        | 1956                |      3 | YouTube   |
+| [Doordarshan: the beginnings of television](#republic-television)                 | 1959                |      3 | YouTube   |
+| [Portuguese rule ends in Goa](#republic-goa)                                      | 1961                |      5 | YouTube   |
+| [War with China](#republic-war-1962)                                              | 1962                |      2 | YouTube   |
+| [India-Pakistan war](#republic-war-1965)                                          | 1965                |      3 | YouTube   |
+| [The Green Revolution: new seeds and uneven change](#republic-green-revolution)   | 1966–1972 (approx.) |      3 | YouTube   |
 | [Nationalisation of fourteen major banks](#republic-banks)                        | 1969                |      0 | —         |
 | [ISRO is established](#republic-isro)                                             | 1969                |      1 | —         |
 | [Operation Flood: building dairy cooperatives](#republic-operation-flood)         | 1970–1996           |      1 | Publisher |
@@ -159,22 +179,25 @@ The existing Sansad TV video covers the drafting and adoption of the Constitutio
 - ID: `republic-republic`
 - Dates: 1950 CE
 - Region: India
-- Date note: Calendar date or conventional political span. Constitutional guarantees and their practical realisation are different questions; use the historical text for period-specific claims.
+- Date note: The Constituent Assembly announced Rajendra Prasad's election on 24 January 1950. He took the oath on 26 January as the Constitution's remaining provisions commenced. The Supreme Court came into existence that day and was inaugurated on 28 January.
 
-### Available images
+### Gallery order
 
-- [Rajendra Prasad and the first Republic Day](https://commons.wikimedia.org/wiki/File:Rajendra_Prasad_readies_to_take_part_in_the_first_Republic_Day_parade.jpg) — `/assets/images/post-independence/researched/first-republic-day.jpg`
-  - The catalogue identifies preparations for the first Republic Day in New Delhi, 26 January 1950. This is a ceremonial view, not the adoption of the Constitution in November 1949.
-  - Credit: Unidentified photographer / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Rajendra_Prasad_readies_to_take_part_in_the_first_Republic_Day_parade.jpg#Licensing).
+1. **Rajendra Prasad and the first Republic Day.** Existing carriage photograph, `first-republic-day.jpg`. [Image record and public-domain notice](https://commons.wikimedia.org/wiki/File:Rajendra_Prasad_readies_to_take_part_in_the_first_Republic_Day_parade.jpg#Licensing).
+2. **Spectators at India Gate, 26 January 1950.** The crowd awaiting the presidential procession, `republic-day-india-gate-crowd-1950.jpg`. [PIB photo archive](https://www.pib.gov.in/amritmahotsav/archivephoto.aspx?lang=2&reg=3) · [PIB reuse policy](https://www.pib.gov.in/ContentPage.aspx?lang=2&menuid=102&reg=48).
+3. **India Post marks the inauguration.** The two-anna stamp issued on 26 January 1950, scanned by Premnath Kudva, `republic-inauguration-stamp-1950.jpg`. [Image record](https://commons.wikimedia.org/wiki/File:1950_Republic_India_01.jpg) · [Government Open Data License – India](https://www.data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf#page=3).
+4. **Article 379 and the provisional Parliament.** The original Gazette page, `republic-provisional-parliament-article-379.jpg`. [Page and transcription](<https://en.wikisource.org/wiki/Page:The_Constitution_of_India_1949_(Gazette_Notification_Version).djvu/194>) · [Reuse information](<https://commons.wikimedia.org/wiki/File:The_Constitution_of_India_1949_(Gazette_Notification_Version).djvu#Licensing>).
+
+The existing Sansad TV video sets the inauguration in the context of the making of the Constitution. [Watch on YouTube](https://www.youtube.com/watch?v=HKB6bKmoWLE).
 
 ### Still to add
 
-- `ADD_REPUBLIC_REPUBLIC_EVIDENCE`: A verified 26 January 1950 inauguration photograph or Constitution page. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_REPUBLIC`: Add regional testimony or a dated primary document for India becomes a republic. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_REPUBLIC_EVIDENCE` requests a dated photograph of the presidential oath or of a first Republic Day celebration outside Delhi. Include the original archive caption, date, photographer or collection, and explicit permission for website reuse.
 
-**Reading guidance:** The carriage photograph documents Republic Day ceremony in 1950. The Constitution's adoption occurred earlier. Compare the ceremonial image with Article 394 and the official proceedings rather than deriving constitutional dates from a newsreel title alone.
+### Reading the evidence
 
-**Sources:** [Constitution of India: Article 394](https://www.constitutionofindia.net/articles/394-commencement/) · [Rajendra Prasad and the first Republic Day: image record and provenance](https://commons.wikimedia.org/wiki/File:Rajendra_Prasad_readies_to_take_part_in_the_first_Republic_Day_parade.jpg)
+- Compare the election announcement, the oath record and the Supreme Court's chronology. [24 January Assembly proceedings](https://www.constitutionofindia.net/debates/24-jan-1950/) · [Lok Sabha archive on the oath](https://eparlib.sansad.in/bitstream/123456789/58222/1/50th_Anniversary_Republic_India.English.pdf#page=98) · [Supreme Court history](https://www.sci.gov.in/about-department/history/).
+- Nehru's message links 26 January to the 1930 independence pledge. The London Declaration shows how India prepared to remain in the Commonwealth as a republic. [Nehru's 25 January message](https://nehruarchive.in/documents/a-historic-day-25-january-1950-go5lev) · [London Declaration](https://thecommonwealth.org/london-declaration-1949).
 
 <a id="republic-first-plan"></a>
 
@@ -183,22 +206,24 @@ The existing Sansad TV video covers the drafting and adoption of the Constitutio
 - ID: `republic-first-plan`
 - Dates: 1951–1956 CE
 - Region: India
-- Date note: Calendar date or conventional political span. The range is the plan period, not a claim that every project began in 1951 or finished in 1956.
+- Date note: The range covers the financial years 1951–52 to 1955–56. Nehru presented the final report to Parliament on 8 December 1952. [Parliamentary presentation](https://nehruarchive.in/documents/five-year-plan-8-december-1952-odnvx).
 
-### Available images
+### Gallery order
 
-- [Bhakra Dam, photographed in 2012](https://commons.wikimedia.org/wiki/File:Bhakra_Dam,_Bilaspur.jpg) — `/assets/images/post-independence/researched/bhakra-2012.jpg`
-  - A later photograph of infrastructure associated with planned development. It does not show the 1951 Plan launch or imply that the dam was completed during the First Plan. The project extended across planning periods.
-  - Credit: Apar Singh Bataan / Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+1. Bhakra Dam, photographed in 2012. Existing image by Apar Singh Bataan. [Image record](https://commons.wikimedia.org/wiki/File:Bhakra_Dam,_Bilaspur.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+2. The official First Five-Year Plan summary title page. Planning Commission, Government of India. University of North Bengal Library, accession 25280, PDF page 1. [Archive record](https://ir.nbu.ac.in/items/e3fd7d35-412c-4f1b-bd98-3b1be10492cf) · [Public domain in India under Section 28](https://ipindia.gov.in/acts/copyright-act-1957/section-28-4).
+3. The summary's proposed outlay and state plans. Same archive copy, printed page 26, PDF page 39. The state figures exclude Jammu and Kashmir. [PDF page 39](https://ir.nbu.ac.in/bitstreams/dcfac234-ca7e-41ac-841a-b27feb695a25/download#page=39) · [Public domain in India under Section 28](https://ipindia.gov.in/acts/copyright-act-1957/section-28-4).
+4. An aerial view of Hirakud Dam published in 2020. Government of Odisha. The project was formally inaugurated in January 1957. [Image record](https://commons.wikimedia.org/wiki/File:Hirakud_Dam.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ### Still to add
 
-- `ADD_REPUBLIC_FIRST_PLAN_EVIDENCE`: A First Plan cover, allocation table or correctly dated infrastructure photograph. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_FIRST_PLAN`: Add regional testimony or a dated primary document for The First Five-Year Plan: organising development. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_FIRST_PLAN_EVIDENCE` requests a dated and reuse-cleared photograph or village-level record from a 1952–56 Community Development project. Record the village or development block, original archive caption, creator, date and permission.
 
-**Reading guidance:** The modern Bhakra photograph gives a sense of infrastructure, while the First Plan explains proposed priorities and allocations. Construction and completion dates should be established separately. A finished dam photographed decades later cannot be used as a 1951 construction image.
+### Reading the evidence
 
-**Sources:** [RBI: chronology, 1950-1960](https://systemhealth.rbi.org.in/Scripts/chro_1950.aspx.html) · [Bhakra Dam, photographed in 2012: image record and provenance](https://commons.wikimedia.org/wiki/File:Bhakra_Dam,_Bilaspur.jpg) · [Bhakra project: planning and construction history](https://bbmb.gov.in/bhakra-project.htm)
+- Compare the state and sector columns in the Plan's proposed outlay with actual spending before assessing the results. Nehru's October 1953 speech and its editorial notes trace the launch of the Community Development Programme. [Planning Commission summary](https://ir.nbu.ac.in/items/e3fd7d35-412c-4f1b-bd98-3b1be10492cf) · [Nehru Archive](https://nehruarchive.in/documents/a-call-for-united-effort-3-october-1953-n9lp7).
+- At Bhakra–Nangal, water reached fields in 1954 and the first Ganguwal unit started generating in 1955. The main Bhakra Dam was completed in 1963. Hirakud's formal inauguration came in January 1957. [Bhakra Beas Management Board](https://bbmb.gov.in/indus-basin.htm) · [Detailed Bhakra project history](https://bbmb.gov.in/bhakra-project.htm) · [Central Water Commission](https://cwc.gov.in/sites/default/files/sovunior-central-water-commission-november-22compressed.pdf#page=41) · [RBI chronology](https://systemhealth.rbi.org.in/Scripts/chro_1950.aspx.html).
+- The existing Peepul Tree World video gives a modern overview of the period. [Watch on YouTube](https://www.youtube.com/watch?v=Yzpt6vApIRs).
 
 <a id="republic-first-election"></a>
 
@@ -207,22 +232,26 @@ The existing Sansad TV video covers the drafting and adoption of the Constitutio
 - ID: `republic-first-election`
 - Dates: 1951–1952 CE
 - Region: India
-- Date note: Calendar date or conventional political span. Keep the polling period distinct from the constitution of the House; contemporary turnout figures need their original definitions.
+- Date note: Polling ran from 25 October 1951 to 21 February 1952. The first Lok Sabha met on 13 May 1952. [Lok Sabha FAQ](https://sansad.in/ls/faq) · [Lok Sabha statistical profile](https://eparlib.sansad.in/bitstream/123456789/782465/1/Fifty_Years_Of_Lok_Sabha_Statistical_Profile.pdf#page=10).
 
-### Available images
+### Gallery order
 
-- [Polling in Delhi, 14 January 1952](https://commons.wikimedia.org/wiki/File:An_Indian_villager_casting_his_vote_for_the_1952_general_elections.jpg) — `/assets/images/post-independence/researched/polling-delhi-1952.jpg`
-  - Photo Division identifies a voter casting a ballot in Delhi on 14 January 1952. The image belongs to the election spanning 1951-52, not a nationwide single polling day.
-  - Credit: Photo Division, Ministry of Information & Broadcasting, Government of India / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:An_Indian_villager_casting_his_vote_for_the_1952_general_elections.jpg#Licensing).
+1. Polling in Delhi, 14 January 1952. Existing photograph of the ballot boxes by the Government of India Photo Division. [Image and rights record](https://commons.wikimedia.org/wiki/File:An_Indian_villager_casting_his_vote_for_the_1952_general_elections.jpg).
+2. Voter identification near Jama Masjid, 14 January 1952. The Government of India Photo Division records an identity check before ballot papers were issued. [Image and rights record](https://commons.wikimedia.org/wiki/File:An_old_Muslim_woman_who_came_to_vote_at_a_polling_booth_near_Jama_Masjid,_Delhi_gets_herself_identified,_before_being_issued_with_ballot_papers_(1952).jpg).
+3. Symbols for national parties. Election Commission report, plate facing printed page 84. [PDF page 91](https://cdn.downtoearth.org.in/library/0.61706000_1558592806_first-general-elections-in-india%2C-vol.pdf#page=91).
+4. Hyderabad specimen ballot designs for two-member constituencies. Election Commission report, plate facing printed page 103. [PDF page 121](https://cdn.downtoearth.org.in/library/0.61706000_1558592806_first-general-elections-in-india%2C-vol.pdf#page=121).
+5. Results of the first Lok Sabha election, mapped by the Election Commission. The seat inset records 364 Congress seats out of 489 elected seats. [PDF page 103](https://cdn.downtoearth.org.in/library/0.61706000_1558592806_first-general-elections-in-india%2C-vol.pdf#page=103).
+
+The three report plates come from the 1955 Government of India publication and are public domain in India. [Copyright Act, Section 28](https://ipindia.gov.in/acts/copyright-act-1957/section-28-4).
 
 ### Still to add
 
-- `ADD_REPUBLIC_FIRST_ELECTION_EVIDENCE`: Add an ECI result table or identified ballot-box record. The Delhi polling photograph do not replace national statistical evidence.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_FIRST_ELECTION`: Add regional testimony or a dated primary document for The first general election. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_FIRST_ELECTION_EVIDENCE` requests a photograph of a surviving ballot box verified as used in the 1951–52 election, with an accession number or original polling inventory and documented reuse rights.
 
-**Reading guidance:** The polling photograph shows a voter choosing between separately marked ballot boxes. The catalogue identifies Delhi on 14 January 1952. For national totals, voting procedures and the election's extended schedule, consult the Election Commission report.
+### Reading the evidence
 
-**Sources:** [Election statistics: overview of general elections, 1951-52 onward](https://www.mea.gov.in/Uploads/PublicationDocs/23192_Election_2014.pdf) · [Polling in Delhi, 14 January 1952: image record and provenance](https://commons.wikimedia.org/wiki/File:An_Indian_villager_casting_his_vote_for_the_1952_general_elections.jpg) · [First General Elections in India, 1951-1952: reports](https://www.eci.gov.in/miscellaneous-reports)
+- Ornit Shani traces the first draft electoral roll to November 1947. Chapter VII of the Commission's report documents how requiring individual names affected women's registration. [Ornit Shani, Cambridge University Press](https://www.cambridge.org/core/books/how-india-became-democratic/introduction/A77781B9A1EA6D8222E070317A4E0AEB) · [Election Commission report](https://cdn.downtoearth.org.in/library/0.61706000_1558592806_first-general-elections-in-india%2C-vol.pdf).
+- For polling procedures, returns and the scope of the statistics, use the original report alongside the later official account. The existing Election Commission video gives an overview. [Election Commission publications](https://www.eci.gov.in/miscellaneous-reports) · [Election statistics](https://www.mea.gov.in/Uploads/PublicationDocs/23192_Election_2014.pdf) · [Watch on YouTube](https://www.youtube.com/watch?v=3PbKqwvjSKg).
 
 <a id="republic-pather-panchali"></a>
 
@@ -231,22 +260,22 @@ The existing Sansad TV video covers the drafting and adoption of the Constitutio
 - ID: `republic-pather-panchali`
 - Dates: 1956 CE
 - Region: Bengal and Cannes
-- Date note: Calendar date or conventional political span. 1956 dates the festival recognition, not the film's original Indian release. Film stills and posters need separate reuse permission.
+- Date note: The timeline dates the Cannes award to 1956. MoMA hosted the world premiere on 3 May 1955, and the film opened in Calcutta on 26 August 1955. [Cannes award](https://www.festival-cannes.com/en/f/pather-panchali-2/) · [MoMA premiere](https://www.moma.org/calendar/film/726) · [Bengal Film Archive release entry](https://www.bengalfilmarchive.com/filmography-details.php?t=NjY0).
 
-### Available images
+### Gallery order
 
-- [Satyajit Ray: later portrait artwork](https://commons.wikimedia.org/wiki/File:SatyajitRay.jpg) — `/assets/images/post-independence/researched/ray-portrait.jpg`
-  - Rishiraj Sahoo created this portrait in 1997 and edited it in 2009. It is an illustration of the director, not a 1956 Cannes photograph or a still from Pather Panchali.
-  - Credit: Rishiraj Sahoo / Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+1. Satyajit Ray, portrait by Rishiraj Sahoo, created in 1997 and edited in 2009. Existing illustration. [Image record](https://commons.wikimedia.org/wiki/File:SatyajitRay.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+2. Bibhutibhushan Bandyopadhyay’s family home at Barakpur, photographed in 2023 by Amitabha Gupta. Context for the novelist. [Image record](https://commons.wikimedia.org/wiki/File:Ancestral_house_of_writer_Bibhutibhusan_Bandopadhyay_at_Barakpur_near_Bongaon_in_North_24_Parganas,_West_Bengal_02.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+3. Basusree Cinema in 2025, photographed by Flashthomsom. Basusree was one of the three original Calcutta release venues. [Image record](https://commons.wikimedia.org/wiki/File:Basusree_Cinema,_Kolkata.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ### Still to add
 
-- `ADD_REPUBLIC_PATHER_PANCHALI_EVIDENCE`: A licensed festival programme or still from Pather Panchali, identified as 1955 film material. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_PATHER_PANCHALI`: Add regional testimony or a dated primary document for Pather Panchali at Cannes: Indian cinema abroad. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_PATHER_PANCHALI_EVIDENCE` requests a rights-cleared 1955 production still, release booklet or 1956 Cannes programme entry. Include the archive reference, date, credit and permission for website reuse. The publicity booklet and film still can be consulted through their collection records. [British Library catalogue](https://searcharchives.bl.uk/catalog/040-000374892) · [MoMA collection](https://www.moma.org/collection/works/301157).
 
-**Reading guidance:** The portrait is later artwork, explicitly dated to its creation and revision. Cannes supplies the award record and the distributor identifies the film. A film still would need separate permission; a naturalistic fictional scene must not be presented as an eyewitness record of rural life.
+### Reading the evidence
 
-**Sources:** [Festival de Cannes: 1956 awards](https://www.festival-cannes.com/retrospective/1956/palmares/) · [Satyajit Ray: later portrait artwork: image record and provenance](https://commons.wikimedia.org/wiki/File:SatyajitRay.jpg) · [Pather Panchali: 1956 competition and award record](https://www.festival-cannes.com/en/f/pather-panchali-2/) · [Pather Panchali: original 1955 film and release information](https://www.janusfilms.com/films/1519)
+- The book was published in 1929. The production used Boral for much of the filming. The gallery photograph of Barakpur relates to the novelist’s family and shows a different village. [Bibhutibhushan Bandyopadhyay biography](https://bibhutibhushan.in/about-him/) · [IGNOU film analysis](https://egyankosh.ac.in/bitstream/123456789/48603/1/MEG-16B7E.pdf#page=19).
+- Read the 1955 release record alongside the Cannes award list and the later trilogy catalogue. The existing BFI video is Mark Kermode's introduction to the film. [Janus Films](https://www.janusfilms.com/films/1519) · [Cannes awards](https://www.festival-cannes.com/retrospective/1956/palmares/) · [The Apu Trilogy](https://www.criterion.com/boxsets/1145-the-apu-trilogy) · [Watch on YouTube](https://www.youtube.com/watch?v=3owOG5y-fSw).
 
 <a id="republic-states"></a>
 
@@ -255,18 +284,22 @@ The existing Sansad TV video covers the drafting and adoption of the Constitutio
 - ID: `republic-states`
 - Dates: 1956 CE
 - Region: Indian states
-- Date note: Calendar date or conventional political span. The reform did not resolve every regional demand. Use a dated map and distinguish Andhra's earlier creation from the 1956 reorganisation.
+- Date note: Andhra State was formed on 1 October 1953. The States Reorganisation Act received assent on 31 August 1956, and its territorial changes took effect on 1 November. The Seventh Amendment commenced that same day. [Andhra State Act](https://www.indiacode.nic.in/bitstream/123456789/2176/1/A1953-30.pdf) · [Gazette](https://archive.org/details/in.gazette.e.1956.654) · [Seventh Amendment](https://www.legislative.gov.in/static/uploads/2025/07/7f6bac8249d681944c3218b11ef4d62a.pdf).
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. India’s administrative map after reorganisation. Furfur’s 2017 reconstruction uses historical state names and some German labels. [Image record](https://commons.wikimedia.org/wiki/File:Indien_1956.svg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+2. What the States Reorganisation Commission examined. The 1955 report contents page shows the breadth of the inquiry, from language to national unity and financial viability. [Archive scan](https://archive.org/details/dli.csl.1213/page/n1/mode/1up) · [Public domain in India under Section 28](https://ipindia.gov.in/acts/copyright-act-1957/section-28-4).
+3. The States Reorganisation Act as printed in the Gazette, 31 August 1956. Printed page 747 identifies the appointed day. [Gazette scan](https://archive.org/details/in.gazette.e.1956.654) · [Public domain in India under Section 28](https://ipindia.gov.in/acts/copyright-act-1957/section-28-4).
 
 ### Still to add
 
-- `ADD_REPUBLIC_STATES_EVIDENCE`: A licensed 1956 state-boundary map with its legend and historical names. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_STATES`: Add regional testimony or a dated primary document for Reorganising states around language and administration. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_STATES_EVIDENCE` requests a reuse-cleared 1955–56 regional petition, local newspaper front page or contemporary government map documenting a specific boundary proposal or transfer. Include the date, place, archive reference and reuse terms.
 
-**Reading guidance:** A useful historical map needs a 1956 date, a legend and the boundaries actually in force at that time. Modern state outlines would erase later reorganisations. The legislation and contemporary maps should be consulted together before adding a comparative overlay.
+### Reading the evidence
 
-**Sources:** [NCERT: Challenges of Nation Building](https://sathee.iitk.ac.in/ncert-books/class-12/political-science/politics-in-india-since-independence/chapter-01-challenges-of-nation-building/)
+- Compare the commission's proposal for Hyderabad with the transfers the Act specifies for Andhra Pradesh. For the constitutional classification and protections for linguistic minorities, read the Seventh Amendment. [Commission report](https://archive.org/details/dli.csl.1213) · [States Reorganisation Act](https://www.indiacode.nic.in/indiacode/handle/123456789/1680?view_type=browse) · [Seventh Amendment](https://www.legislative.gov.in/static/uploads/2025/07/7f6bac8249d681944c3218b11ef4d62a.pdf).
+- Bombay State stayed united in the 1956 settlement. Its later division is covered in the 1960 Act. The existing Sansad TV video introduces the constitutional changes of 1956. [Bombay Reorganisation Act](https://www.indiacode.nic.in/indiacode/handle/123456789/1535?view_type=browse) · [Watch on YouTube](https://www.youtube.com/watch?v=MHZxkxY4MAE).
 
 <a id="republic-television"></a>
 
@@ -275,20 +308,22 @@ The existing Sansad TV video covers the drafting and adoption of the Constitutio
 - ID: `republic-television`
 - Dates: 1959 CE
 - Region: Delhi and later national networks
-- Date note: Calendar date or conventional political span. The founding date is not the date of nationwide coverage, colour broadcasting or Prasar Bharati's later establishment.
+- Date note: 15 September 1959 dates the experimental Delhi telecast. Regular service began in 1965. Doordarshan became a separate department in 1976, and colour broadcasting began in 1982. [Prasar Bharati history](https://prasarbharati.gov.in/en/about-doordarshan/) · [PIB chronology](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=152142&lang=2&reg=48).
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
 
-**[Watch the film](https://www.youtube.com/watch?v=B9UGPSZZVHY)** — A retrospective account of the broadcaster, beginning with its 1959 origins and extending into later decades. Identify archival inserts and later presentation separately; the entire film is not a recording made in 1959. External viewing only; no video file is redistributed.
+1. Delhi tele-clubs and school television in Yojana, 16 August 1964. Written by Romesh Chander, then director of the Delhi Television Centre. [Printed page 25](https://www.publicationsdivision.nic.in/journals/Journalarchives/Yojana/Yojana-English/1964/August/Yojana_1964_August_pdf.pdf#page=58) · [Public domain in India under Section 28](https://ipindia.gov.in/acts/copyright-act-1957/section-28-4).
+2. Community viewing during the 1976 satellite television experiment. The village photograph comes from NASA’s 1977 Spinoff report. [Printed page 22](https://spinoff.nasa.gov/back_issues_archives/1977.pdf#page=24) · [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/).
+3. Doordarshan Bhawan on Copernicus Marg, Delhi, photographed by Ekabhishek in 2013. [Image record](https://commons.wikimedia.org/wiki/File:Doordarshan_Bhawan,_Copernicus_Marg,_Delhi.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
 ### Still to add
 
-- `ADD_REPUBLIC_TELEVISION_EVIDENCE`: A dated early Delhi television studio photograph, with broadcast archive permission. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_TELEVISION`: Add regional testimony or a dated primary document for Doordarshan: the beginnings of television. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_TELEVISION_EVIDENCE` requests a reuse-cleared studio, transmitter or early tele-club photograph. Candidates include Times Content photo 501238 and UNESCO photo CI-21064. [1959 studio catalogue](https://timescontent.timesofindia.com/photo/feature/Doordarshan/501238) · [UNESCO finding aid](https://atom.archives.unesco.org/downloads/ag-12-audiovisual-archives.pdf#page=127).
 
-**Reading guidance:** The archive film traces several decades of broadcasting. Identify a segment's occasion before treating it as 1959 footage. A later studio, colour broadcast or satellite transmission illustrates subsequent development rather than the original Delhi experiment.
+### Reading the evidence
 
-**Sources:** [Prasar Bharati: Doordarshan](https://prasarbharati.gov.in/en/doordarshan/) · [Watch: The journey of Doordarshan](https://www.youtube.com/watch?v=B9UGPSZZVHY)
+- The August 1959 Rajya Sabha debate describes the intended use of UNESCO support. The pilot report documents the scheduled broadcasts, shared viewing and audience study. [Rajya Sabha debate](https://rsdebate.nic.in/bitstream/123456789/565110/1/PQ_26_13081959_S141_p470_p473.pdf#page=2) · [AIR–UNESCO pilot report](https://files.eric.ed.gov/fulltext/ED018129.pdf).
+- The existing Prasar Bharati video is a later retrospective with archival material. The satellite experiment has its own dates and audience. [Watch The Journey of Doordarshan](https://www.youtube.com/watch?v=B9UGPSZZVHY) · [ISRO history](https://www.isro.gov.in/ISRO_EN/genesis.html).
 
 <a id="republic-goa"></a>
 
@@ -297,22 +332,24 @@ The existing Sansad TV video covers the drafting and adoption of the Constitutio
 - ID: `republic-goa`
 - Dates: 1961 CE
 - Region: Goa, Daman and Diu
-- Date note: Calendar date or conventional political span. Do not date Goa's liberation to 1947 or describe military action as the whole history of Goan mobilisation.
+- Date note: The surrender took place on 19 December 1961. The Twelfth Amendment was enacted in March 1962 with effect from 20 December 1961. Goa became a state on 30 May 1987. [Government of Goa](https://www.goa.gov.in/wp-content/uploads/2020/12/CELEBRATING-SIX-GLORIOUS-DECADES-OF-GOA%E2%80%99S-LIBERATION-1.pdf) · [Twelfth Amendment](https://www.legislative.gov.in/static/uploads/2025/07/90f537a2f96e5304e088b723b665d426.pdf) · [1987 Reorganisation Act](https://www.indiacode.nic.in/bitstream/123456789/10085/1/the_goa%2C_daman_and_diu_reorganisation_act%2C_1987.pdf).
 
-### Available images
+### Gallery order
 
-- [Goa liberation commemoration at INS Gomantak](https://commons.wikimedia.org/wiki/File:Wreath_Laying_Ceremony_Held_at_INS_Gomantak_to_Commemorate_Goa_Liberation_2021_01.jpg) — `/assets/images/post-independence/researched/goa-memorial-2021.jpg`
-  - The Indian Navy caption identifies a wreath-laying ceremony on 19 December 2021. The file metadata records 21 December. This is later remembrance of the 1961 operation, not the surrender ceremony itself.
-  - Credit: Indian Navy / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
+1. Portuguese possessions on a 1923 atlas map. Lubiesque’s annotated crop of the Hachette atlas locates Diu, Daman and Goa. [Image record](https://commons.wikimedia.org/wiki/File:Portuguese_India_1923.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+2. Lohia Maidan, Margao. SerChevalerie’s May 2026 photograph shows the site associated with the 18 June 1946 civil liberties protest. [Image record](https://commons.wikimedia.org/wiki/File:View_from_the_back_of_the_Lohia_Maidan,_Margao.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+3. Instrument of Surrender as displayed at the Goa State Museum. Aaron C photographed the museum display in 2008. The text dates the surrender to 19 December 1961. [Image record](https://commons.wikimedia.org/wiki/File:Goa_Independence_Instrument_of_Independence.jpg) · [CC BY-SA 2.0 photograph](https://creativecommons.org/licenses/by-sa/2.0/).
+4. Twelfth Amendment in the Gazette, 28 March 1962. Government of India, printed page 19. [Gazette facsimile](https://upload.wikimedia.org/wikipedia/commons/9/9f/Amendments_to_the_Constitution_of_India.pdf#page=57) · [Government edict reuse record](https://commons.wikimedia.org/wiki/File:Amendments_to_the_Constitution_of_India.pdf#Licensing).
+5. INS Gomantak commemoration. The retained Navy caption identifies 19 December 2021 as the ceremony date, while file metadata records 21 December. [Image record](https://commons.wikimedia.org/wiki/File:Wreath_Laying_Ceremony_Held_at_INS_Gomantak_to_Commemorate_Goa_Liberation_2021_01.jpg) · [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
 
 ### Still to add
 
-- `ADD_REPUBLIC_GOA_EVIDENCE`: A documented December 1961 surrender photograph or instrument. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_GOA`: Add regional testimony or a dated primary document for Portuguese rule ends in Goa. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_GOA_EVIDENCE` requests a reuse-cleared photograph of the December 1961 surrender ceremony or a catalogue-verified facsimile of the signed original. Include the date, collection reference, credit and permission.
 
-**Reading guidance:** The INS Gomantak ceremony is a 2021 commemoration. It is not a photograph of the 1961 military operation or surrender. The catalogue's file date differs from the event date in the official caption; both are retained instead of silently merging them.
+### Reading the evidence
 
-**Sources:** [Government of Goa: six decades of liberation](https://www.goa.gov.in/wp-content/uploads/2020/12/CELEBRATING-SIX-GLORIOUS-DECADES-OF-GOA%E2%80%99S-LIBERATION-1.pdf) · [Goa liberation commemoration at INS Gomantak: image record and provenance](https://commons.wikimedia.org/wiki/File:Wreath_Laying_Ceremony_Held_at_INS_Gomantak_to_Commemorate_Goa_Liberation_2021_01.jpg)
+- Start with the Goan campaign for civil liberties and Libia Lobo Sardesai’s account of radio broadcasting against Portuguese rule. [Government of Goa movement history](https://nri.goa.gov.in/goa-freedom-movement/) · [BBC oral history](https://www.youtube.com/watch?v=VLo-x9zm-78).
+- The UN records cover the December 1961 dispute and the separate sovereignty treaty signed with Portugal in 1974. The BBC Hindi video gives a retrospective account of the December operation. [Security Council draft S/5033](https://digitallibrary.un.org/record/536999?v=pdf) · [1974 treaty](https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280106e98) · [Watch on YouTube](https://www.youtube.com/watch?v=c5hQW2-4VZw).
 
 <a id="republic-war-1962"></a>
 
@@ -321,18 +358,21 @@ The existing Sansad TV video covers the drafting and adoption of the Constitutio
 - ID: `republic-war-1962`
 - Dates: 1962 CE
 - Region: Himalayan border regions
-- Date note: Calendar date or conventional political span. Historical maps must distinguish claims from control; the war did not produce an agreed final boundary.
+- Date note: Large-scale fighting began on 20 October. China announced its unilateral ceasefire on 21 November, effective overnight into 22 November. [Lok Sabha proceedings](https://eparlib.sansad.in/bitstream/123456789/809253/1/pms_03_03_10-12-1962.pdf#page=1) · [Chinese briefing](https://nehruarchive.in/documents/china-informs-fraternal-countries-about-cease-fire-21-november-1962-9o7en).
 
-**Image still needed:** use the acquisition brief below.
+### Gallery
+
+1. Tawang War Memorial in Arunachal Pradesh, photographed 5 April 2022 by Rohit14400. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tawang_War_Memorial.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+2. Rezang La War Memorial in Ladakh, photographed 2 June 2025 by Runabhattacharjee. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rezang_La_war_memorial_site.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 ### Still to add
 
-- `ADD_REPUBLIC_WAR_1962_EVIDENCE`: A dated archival map distinguishing claims, positions and source standpoint. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_WAR_1962`: Add regional testimony or a dated primary document for War with China. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_WAR_1962_EVIDENCE`: Add a reuse-cleared archival map with an identified cartographer, publication date, collection reference and original legend. Explain which lines represent territorial claims and which represent positions on the date shown. The December 1962 New Delhi map reproduced in a CIA study needs independent rights verification for the original map. [GovInfo facsimile, PDF page 91](https://www.govinfo.gov/content/pkg/GOVPUB-PREX3-PURL-LPS87203/pdf/GOVPUB-PREX3-PURL-LPS87203.pdf#page=91).
 
-**Reading guidance:** Maps of this conflict must distinguish territorial claims, military positions and the source's standpoint. Several candidate photographs had generic January metadata for a later conflict and inadequate provenance. A precise archive identification is preferable to an unverified dramatic image.
+### Reading guidance
 
-**Sources:** [NCERT: India's External Relations](https://sathee.iitk.ac.in/ncert-books/class-12/political-science/politics-in-india-since-independence/chapter-04-indias-external-relations/)
+- The 1960 officials' talks assembled the rival boundary claims. The December 1962 Colombo proposals addressed disengagement and renewed talks. [Officials' report](https://books.google.com/books/about/Report_of_the_Officials_of_the_Governmen.html?id=TVUNbH1QjRYC) · [IDSA study](https://www.idsa.in/system/files/monograph/monograph58.pdf#page=95) · [NCERT overview](https://sathee.iitk.ac.in/ncert-books/class-12/political-science/politics-in-india-since-independence/chapter-04-indias-external-relations/).
+- The photographs show later commemoration in the eastern and western sectors. Pasang Droma and Dorjee Tenzing's recollections, recorded in 2012, show how the fighting affected families in the eastern sector. [Tawang and Bomdila interviews](https://indianexpress.com/article/news-archive/print/a-war-50-years-ago/lite/) · [Ministry of Tourism](https://www.incredibleindia.gov.in/en/arunachal-pradesh/tawang/tawang-war-memorial) · [Rezang La dedication](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1772992&lang=2&reg=48).
 
 <a id="republic-war-1965"></a>
 
@@ -341,18 +381,22 @@ The existing Sansad TV video covers the drafting and adoption of the Constitutio
 - ID: `republic-war-1965`
 - Dates: 1965 CE
 - Region: Western border and Jammu and Kashmir
-- Date note: Calendar date or conventional political span. Do not confuse the 1965 war with the 1971 Bangladesh war or the later Kargil conflict.
+- Date note: Fighting escalated in August and the ceasefire took effect overnight on 22–23 September 1965. The Tashkent Declaration followed on 10 January 1966. [U.S. Office of the Historian](https://history.state.gov/milestones/1961-1968/india-pakistan-war) · [UN report](https://digitallibrary.un.org/record/713721/files/A_6301-EN.pdf#page=23) · [Tashkent Declaration](https://treaties.un.org/doc/Publication/UNTS/Volume%20560/v560.pdf#page=68).
 
-**Image still needed:** use the acquisition brief below.
+### Gallery
+
+1. UN Security Council Resolution 211, 20 September 1965. English text assembled from Official Records pages 14–15. [Original scan](https://digitallibrary.un.org/record/90490/files/S_RES_211%281965%29-EN.pdf) · [UN public-domain policy](https://digitallibrary.un.org/record/142743/files/ST_AI_189_Add-9_Rev-2-EN.pdf#page=2).
+2. Rann of Kutch boundary map after the separate 1968 arbitration, Office of the Geographer, U.S. Department of State. [Map and provenance](https://commons.wikimedia.org/wiki/File:India-Pakistan_Boundary_in_the_Rann_of_Kutch.jpg) · [Arbitration award](https://legal.un.org/riaa/cases/vol_XVII/1-576.pdf).
+3. Abdul Hamid’s memorial at Asal Uttar, photographed on 22 June 2017 by Bhaskea. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Martyr_statue,_Battle_of_Asal_Uttar.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ### Still to add
 
-- `ADD_REPUBLIC_WAR_1965_EVIDENCE`: A verified 1965 photograph or ceasefire document with location and date. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_WAR_1965`: Add regional testimony or a dated primary document for India-Pakistan war. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_WAR_1965_EVIDENCE`: Add a wartime photograph with a verified 1965 date and location, a named photographer or collecting institution, a catalogue reference and explicit reuse terms. The circulated Barkee police station image still needs independently confirmed rights provenance.
 
-**Reading guidance:** Read operational photographs together with their date, location and originating institution. A candidate tank image was labelled 1965 in one field and 1971 in another, so it was excluded. The ceasefire record is more useful than an ambiguously dated weapons photograph.
+### Reading guidance
 
-**Sources:** [NCERT: India's External Relations](https://sathee.iitk.ac.in/ncert-books/class-12/political-science/politics-in-india-since-independence/chapter-04-indias-external-relations/)
+- Compare the deadline requested in Resolution 211 with the agreed timing in the UN implementation record. The Tashkent Declaration sets out the later withdrawal commitments. [Resolution 211](https://digitallibrary.un.org/record/90490/files/S_RES_211%281965%29-EN.pdf) · [UN report](https://digitallibrary.un.org/record/713721/files/A_6301-EN.pdf#page=23) · [Tashkent Declaration](https://treaties.un.org/doc/Publication/UNTS/Volume%20560/v560.pdf#page=68).
+- Starting from Abdul Hamid’s memorial, read how residents remembered the fighting and what a child in Khem Karan recalled about the war. [Asal Uttar remembrance](https://indianexpress.com/article/cities/chandigarh/border-area-residents-former-soldiers-remember-hero-of-asaluttar-abdul-hamid/) · [Khem Karan recollection](https://www.tribuneindia.com/news/archive/perspective/scars-that-won-t-go-135324/).
 
 <a id="republic-green-revolution"></a>
 
@@ -361,18 +405,22 @@ The existing Sansad TV video covers the drafting and adoption of the Constitutio
 - ID: `republic-green-revolution`
 - Dates: 1966–1972 CE (approximate topic window)
 - Region: Indian agricultural regions
-- Date note: Approximate topic window; not an exact date for every development. 1966-1972 is a teaching window, not a single launch date or a uniform experience across all crops and districts.
+- Date note: This timeline window covers the early spread of high-yielding wheat. Coordinated wheat research was already under way in 1965. Kalyan Sona and Sonalika were released in 1967 and 1968. [ICAR field-crop chronology](https://icar.gov.in/sites/default/files/2022-12/Indian-Agriculture-after-Independence.pdf) · [ICAR wheat-breeding history](https://iiwbr.org.in/wp-content/uploads/2024/01/Wheat-Breeding-Approaches-for-Eastern-India.pdf#page=67).
 
-**Image still needed:** use the acquisition brief below.
+### Gallery
+
+1. Tube-well irrigation for wheat in India, 1968, from the USAID Historical Archive. The district and variety are unrecorded. [Wikimedia Commons and public-domain status](https://commons.wikimedia.org/wiki/File:Tube_well_in_India_in_1968.jpg).
+2. Wheat area, production and yield in India, harvest years 1966–1970. Sheldon K. Tsu, USDA Economic Research Service, 1971. The cropped facsimile preserves all columns and units. [Table 3, printed page 13](https://esmis.nal.usda.gov/sites/default/release-files/jq085j963/pr76f651q/3197xq56x/ERSF-09-11-1971_High_Yield_Varieties_of_Wheat_in_Developing_Countries.pdf#page=19) · [U.S. federal-work copyright status](https://www.govinfo.gov/content/pkg/USCODE-2024-title17/html/USCODE-2024-title17-chap1-sec105.htm).
+3. Wheat before harvest in Punjab, photographed on 21 April 2019 by Harvinder Chandigarh. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_view_of_landscape_pre_with_harvest_wheat_crop_in_Punjab.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ### Still to add
 
-- `ADD_REPUBLIC_GREEN_REVOLUTION_EVIDENCE`: A dated wheat-variety plate or regional yield series with units and source years. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_GREEN_REVOLUTION`: Add regional testimony or a dated primary document for The Green Revolution: new seeds and uneven change. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_GREEN_REVOLUTION_EVIDENCE`: Add a dated breeder’s plate or archive photograph identifying Kalyan Sona or Sonalika, with collection reference and explicit permission to reproduce it.
 
-**Reading guidance:** A crop-variety plate, agricultural survey or regional yield series would show the changes more precisely than an unidentified wheat field. Distinguish cultivated area, output and yield. A recent satellite image of crop burning would not directly document the introduction of new varieties in the 1960s.
+### Reading guidance
 
-**Sources:** [ICAR: Indian Agriculture after Independence](https://icar.gov.in/sites/default/files/2022-12/Indian-Agriculture-after-Independence.pdf)
+- In the Government of India series, wheat output rises from 10.40 million tonnes in 1965–66 to 26.41 million tonnes in 1971–72. Planted area rises from 12.57 to 19.14 million hectares and average yield from 827 to 1,380 kilograms per hectare. Compare these national totals with the USDA breakdown by variety group and note the different reporting periods. [Government of India, Table 2.5(a)](https://desagri.gov.in/wp-content/uploads/2022/07/Agricultural-Statistics-at-a-Glance-2021.pdf#page=76).
+- The Jaunti seed cooperative provides a local account of seed multiplication. Research on Punjab and on later water use helps explain why production gains, access to inputs and groundwater effects need different evidence. [Jaunti case study](https://ras.org.in/index.php?Article=the_village_that_seeded_swaminathan_s_green_revolution) · [Punjab wheat study](https://www.jstor.org/stable/1238749) · [Water-footprint study](https://www.nature.com/articles/s41467-024-52858-6).
 
 <a id="republic-banks"></a>
 

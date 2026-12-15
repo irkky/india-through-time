@@ -21,156 +21,6 @@ type Row = [
 ];
 const rows: Row[] = [
   [
-    "republic",
-    1950,
-    null,
-    "India becomes a republic",
-    "India",
-    "Government",
-    "The Constitution's main provisions came into force on 26 January 1950, inaugurating the Republic of India.",
-    "Article 394 distinguishes provisions commencing immediately upon adoption from those commencing in January.",
-    "Constitutional government rested on rights, representative institutions and a federal distribution of powers.",
-    "Constitutional guarantees and their practical realisation are different questions; use the historical text for period-specific claims.",
-    "https://www.constitutionofindia.net/articles/394-commencement/",
-    "Constitution of India: Article 394",
-    "A verified 26 January 1950 inauguration photograph or Constitution page",
-  ],
-  [
-    "first-plan",
-    1951,
-    1956,
-    "The First Five-Year Plan: organising development",
-    "India",
-    "Economy",
-    "The First Five-Year Plan covered 1951-1956, establishing a framework for planned development.",
-    "Public investment and institution-building became central tools of economic policy in the early republic.",
-    "Plan documents reveal priorities; implementation and regional outcomes require separate economic evidence.",
-    "The range is the plan period, not a claim that every project began in 1951 or finished in 1956.",
-    "https://systemhealth.rbi.org.in/Scripts/chro_1950.aspx.html",
-    "RBI: chronology, 1950-1960",
-    "A First Plan cover, allocation table or correctly dated infrastructure photograph",
-  ],
-  [
-    "first-election",
-    1951,
-    1952,
-    "The first general election",
-    "India",
-    "Government",
-    "India's first general election was conducted in 1951-1952 under universal adult franchise.",
-    "The election created the first elected Lok Sabha, with Congress winning a majority.",
-    "Organising voting across a large, diverse population made representative government a practical national undertaking.",
-    "Keep the polling period distinct from the constitution of the House; contemporary turnout figures need their original definitions.",
-    "https://www.mea.gov.in/Uploads/PublicationDocs/23192_Election_2014.pdf",
-    "Election statistics: overview of general elections, 1951-52 onward",
-    "An authenticated first-election ballot box, polling photograph or ECI statistical table",
-  ],
-  [
-    "pather-panchali",
-    1956,
-    null,
-    "Pather Panchali at Cannes: Indian cinema abroad",
-    "Bengal and Cannes",
-    "Culture",
-    "Satyajit Ray's Pather Panchali appeared in the 1956 Cannes festival and received its human-document award.",
-    "The film's international reception brought attention to a distinctive strand of Bengali cinema.",
-    "Cultural history includes artistic practice and regional languages alongside political institutions.",
-    "1956 dates the festival recognition, not the film's original Indian release. Film stills and posters need separate reuse permission.",
-    "https://www.festival-cannes.com/retrospective/1956/palmares/",
-    "Festival de Cannes: 1956 awards",
-    "A licensed festival programme or still from Pather Panchali, identified as 1955 film material",
-  ],
-  [
-    "states",
-    1956,
-    null,
-    "Reorganising states around language and administration",
-    "Indian states",
-    "Government",
-    "The States Reorganisation Act of 1956 substantially redrew India's internal state boundaries.",
-    "Language-based mobilisation challenged inherited administrative divisions and shaped the settlement.",
-    "Federal boundaries continued to change after 1956; today's map cannot illustrate this moment without annotation.",
-    "The reform did not resolve every regional demand. Use a dated map and distinguish Andhra's earlier creation from the 1956 reorganisation.",
-    "https://sathee.iitk.ac.in/ncert-books/class-12/political-science/politics-in-india-since-independence/chapter-01-challenges-of-nation-building/",
-    "NCERT: Challenges of Nation Building",
-    "A licensed 1956 state-boundary map with its legend and historical names",
-  ],
-  [
-    "television",
-    1959,
-    null,
-    "Doordarshan: the beginnings of television",
-    "Delhi and later national networks",
-    "Culture",
-    "Doordarshan began on 15 September 1959.",
-    "Television developed into a medium for public information, education, news and entertainment.",
-    "Broadcasting belongs to the history of how people encountered the state and shared cultural experiences.",
-    "The founding date is not the date of nationwide coverage, colour broadcasting or Prasar Bharati's later establishment.",
-    "https://prasarbharati.gov.in/en/doordarshan/",
-    "Prasar Bharati: Doordarshan",
-    "A dated early Delhi television studio photograph, with broadcast archive permission",
-  ],
-  [
-    "goa",
-    1961,
-    null,
-    "Portuguese rule ends in Goa",
-    "Goa, Daman and Diu",
-    "Government",
-    "Portuguese forces surrendered on 19 December 1961 after Indian military action.",
-    "The transfer followed a distinct anti-colonial movement that continued after British rule ended elsewhere in India.",
-    "The territories' incorporation and Goa's later statehood are separate stages of political integration.",
-    "Do not date Goa's liberation to 1947 or describe military action as the whole history of Goan mobilisation.",
-    "https://www.goa.gov.in/wp-content/uploads/2020/12/CELEBRATING-SIX-GLORIOUS-DECADES-OF-GOA%E2%80%99S-LIBERATION-1.pdf",
-    "Government of Goa: six decades of liberation",
-    "A documented December 1961 surrender photograph or instrument",
-  ],
-  [
-    "war-1962",
-    1962,
-    null,
-    "War with China",
-    "Himalayan border regions",
-    "Conflict",
-    "India and China fought a border war in October-November 1962.",
-    "Unresolved boundary disagreements escalated into fighting and an Indian military defeat.",
-    "The conflict reshaped defence debates and relations with China.",
-    "Historical maps must distinguish claims from control; the war did not produce an agreed final boundary.",
-    "https://sathee.iitk.ac.in/ncert-books/class-12/political-science/politics-in-india-since-independence/chapter-04-indias-external-relations/",
-    "NCERT: India's External Relations",
-    "A dated archival map distinguishing claims, positions and source standpoint",
-  ],
-  [
-    "war-1965",
-    1965,
-    null,
-    "India-Pakistan war",
-    "Western border and Jammu and Kashmir",
-    "Conflict",
-    "India and Pakistan fought a major war in 1965.",
-    "Fighting involved Kashmir and the international border, followed by a ceasefire and diplomatic negotiations.",
-    "Security priorities and the costs of war became central concerns during a difficult economic period.",
-    "Do not confuse the 1965 war with the 1971 Bangladesh war or the later Kargil conflict.",
-    "https://sathee.iitk.ac.in/ncert-books/class-12/political-science/politics-in-india-since-independence/chapter-04-indias-external-relations/",
-    "NCERT: India's External Relations",
-    "A verified 1965 photograph or ceasefire document with location and date",
-  ],
-  [
-    "green-revolution",
-    1966,
-    1972,
-    "The Green Revolution: new seeds and uneven change",
-    "Indian agricultural regions",
-    "Environment",
-    "High-yielding wheat varieties spread in the late 1960s, contributing to a major increase in production.",
-    "Plant breeding, irrigation, inputs and public agricultural research worked together; seeds alone do not explain the transformation.",
-    "Food production changed substantially, while regional access and environmental effects require separate examination.",
-    "1966-1972 is a teaching window, not a single launch date or a uniform experience across all crops and districts.",
-    "https://icar.gov.in/sites/default/files/2022-12/Indian-Agriculture-after-Independence.pdf",
-    "ICAR: Indian Agriculture after Independence",
-    "A dated wheat-variety plate or regional yield series with units and source years",
-  ],
-  [
     "banks",
     1969,
     null,
@@ -806,6 +656,148 @@ export const postIndependenceSources: Record<string, HistoricalSource> = {
   ...Object.fromEntries(
     rows.map((r) => [r[0], { id: `republic-source-${r[0]}`, url: r[10], title: r[11] }]),
   ),
+  "green-revolution": {
+    id: "republic-source-green-revolution",
+    title: "Indian Agriculture after Independence",
+    publisher: "Indian Council of Agricultural Research",
+    url: "https://icar.gov.in/sites/default/files/2022-12/Indian-Agriculture-after-Independence.pdf",
+  },
+  greenRevolutionWheatBreeding: {
+    id: "republic-source-green-revolution-wheat-breeding",
+    title: "Wheat Breeding Approaches for Eastern India",
+    publisher: "ICAR–Indian Institute of Wheat and Barley Research",
+    url: "https://iiwbr.org.in/wp-content/uploads/2024/01/Wheat-Breeding-Approaches-for-Eastern-India.pdf#page=67",
+  },
+  greenRevolutionWheatHistory: {
+    id: "republic-source-green-revolution-wheat-history",
+    title: "Wide adaptation of Green Revolution wheat: International roots and the Indian context",
+    publisher: "Studies in History and Philosophy of Biological and Biomedical Sciences",
+    url: "https://www.sciencedirect.com/science/article/pii/S1369848615000060",
+  },
+  greenRevolutionWheatStatistics: {
+    id: "republic-source-green-revolution-wheat-statistics",
+    title: "Agricultural Statistics at a Glance 2021, Table 2.5(a)",
+    publisher: "Directorate of Economics and Statistics, Government of India",
+    url: "https://desagri.gov.in/wp-content/uploads/2022/07/Agricultural-Statistics-at-a-Glance-2021.pdf#page=76",
+  },
+  greenRevolutionUsdaTable: {
+    id: "republic-source-green-revolution-usda-table",
+    title: "High-Yielding Varieties of Wheat in Developing Countries, 1971, Table 3",
+    publisher: "Economic Research Service, U.S. Department of Agriculture",
+    url: "https://esmis.nal.usda.gov/sites/default/release-files/jq085j963/pr76f651q/3197xq56x/ERSF-09-11-1971_High_Yield_Varieties_of_Wheat_in_Developing_Countries.pdf#page=19",
+  },
+  greenRevolutionJaunti: {
+    id: "republic-source-green-revolution-jaunti",
+    title: "The Village that Seeded Swaminathan’s Green Revolution",
+    publisher: "Review of Agrarian Studies",
+    url: "https://ras.org.in/index.php?Article=the_village_that_seeded_swaminathan_s_green_revolution",
+  },
+  greenRevolutionPunjabWheat: {
+    id: "republic-source-green-revolution-punjab-wheat",
+    title: "Economics of Technical Change in Wheat Production in the Indian Punjab",
+    publisher: "American Journal of Agricultural Economics",
+    url: "https://www.jstor.org/stable/1238749",
+  },
+  greenRevolutionWater: {
+    id: "republic-source-green-revolution-water",
+    title: "The role of farm subsidies in changing India’s water footprint",
+    publisher: "Nature Communications",
+    url: "https://www.nature.com/articles/s41467-024-52858-6",
+  },
+  "war-1965": {
+    id: "republic-source-war-1965",
+    title: "NCERT: India's External Relations",
+    url: "https://sathee.iitk.ac.in/ncert-books/class-12/political-science/politics-in-india-since-independence/chapter-04-indias-external-relations/",
+  },
+  pakistanWar1965Overview: {
+    id: "republic-source-pakistan-war-1965-overview",
+    title: "The India-Pakistan War of 1965",
+    publisher: "Office of the Historian, U.S. Department of State",
+    url: "https://history.state.gov/milestones/1961-1968/india-pakistan-war",
+  },
+  pakistanWar1965Resolution: {
+    id: "republic-source-pakistan-war-1965-resolution",
+    title: "Security Council Resolution 211, 20 September 1965",
+    publisher: "United Nations Digital Library",
+    url: "https://digitallibrary.un.org/record/90490/files/S_RES_211%281965%29-EN.pdf",
+  },
+  pakistanWar1965Ceasefire: {
+    id: "republic-source-pakistan-war-1965-ceasefire",
+    title: "Secretary-General's report on implementing the 1965 ceasefire",
+    publisher: "United Nations Digital Library",
+    url: "https://digitallibrary.un.org/record/535011/files/S_6782-EN.pdf#page=5",
+  },
+  tashkentDeclaration1966: {
+    id: "republic-source-tashkent-declaration-1966",
+    title: "Tashkent Declaration, 10 January 1966",
+    publisher: "United Nations Treaty Series",
+    url: "https://treaties.un.org/doc/Publication/UNTS/Volume%20560/v560.pdf#page=68",
+  },
+  rannOfKutchAward1968: {
+    id: "republic-source-rann-of-kutch-award-1968",
+    title: "Rann of Kutch arbitration award, 19 February 1968",
+    publisher: "United Nations Reports of International Arbitral Awards",
+    url: "https://legal.un.org/riaa/cases/vol_XVII/1-576.pdf",
+  },
+  asalUttarMemorial1965: {
+    id: "republic-source-asal-uttar-memorial-1965",
+    title: "Remembering Abdul Hamid at Asal Uttar",
+    publisher: "The Indian Express",
+    url: "https://indianexpress.com/article/cities/chandigarh/border-area-residents-former-soldiers-remember-hero-of-asaluttar-abdul-hamid/",
+  },
+  khemKaranRecollections1965: {
+    id: "republic-source-khem-karan-recollections-1965",
+    title: "Scars that won’t go: a civilian recollection from Khem Karan",
+    publisher: "The Tribune",
+    url: "https://www.tribuneindia.com/news/archive/perspective/scars-that-won-t-go-135324/",
+  },
+  "war-1962": {
+    id: "republic-source-war-1962",
+    title: "NCERT: India's External Relations",
+    url: "https://sathee.iitk.ac.in/ncert-books/class-12/political-science/politics-in-india-since-independence/chapter-04-indias-external-relations/",
+  },
+  chinaBoundaryOfficialsReport: {
+    id: "republic-source-china-boundary-officials-report",
+    title: "Report of the Officials on the India–China Boundary Question",
+    publisher: "Ministry of External Affairs, Government of India",
+    url: "https://books.google.com/books/about/Report_of_the_Officials_of_the_Governmen.html?id=TVUNbH1QjRYC",
+  },
+  chinaWarLokSabha: {
+    id: "republic-source-china-war-lok-sabha",
+    title: "Nehru's Lok Sabha statement on the border situation, 10 December 1962",
+    publisher: "Parliament of India",
+    url: "https://eparlib.sansad.in/bitstream/123456789/809253/1/pms_03_03_10-12-1962.pdf#page=1",
+  },
+  chinaCeasefireBriefing: {
+    id: "republic-source-china-ceasefire-briefing",
+    title: "Chinese briefing to foreign ambassadors, 21 November 1962",
+    publisher: "The Nehru Archive",
+    url: "https://nehruarchive.in/documents/china-informs-fraternal-countries-about-cease-fire-21-november-1962-9o7en",
+  },
+  chinaWarColombo: {
+    id: "republic-source-china-war-colombo",
+    title: "Events Leading to the Sino-Indian Conflict of 1962 and the Colombo Proposals",
+    publisher: "Institute for Defence Studies and Analyses",
+    url: "https://www.idsa.in/system/files/monograph/monograph58.pdf#page=95",
+  },
+  tawangWarMemorial: {
+    id: "republic-source-tawang-war-memorial",
+    title: "Tawang War Memorial",
+    publisher: "Ministry of Tourism, Government of India",
+    url: "https://www.incredibleindia.gov.in/en/arunachal-pradesh/tawang/tawang-war-memorial",
+  },
+  rezangLaMemorial: {
+    id: "republic-source-rezang-la-memorial",
+    title: "Dedication of the renovated Rezang La Memorial, 18 November 2021",
+    publisher: "Press Information Bureau, Ministry of Defence",
+    url: "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1772992&lang=2&reg=48",
+  },
+  chinaWarTawangRecollections: {
+    id: "republic-source-china-war-tawang-recollections",
+    title: "A war, 50 years ago: recollections from Tawang",
+    publisher: "The Indian Express",
+    url: "https://indianexpress.com/article/news-archive/print/a-war-50-years-ago/lite/",
+  },
   "gandhi-1948": {
     id: "republic-source-gandhi-1948",
     title: "Nobel Prize: Mahatma Gandhi, the missing laureate",
@@ -972,6 +964,313 @@ export const postIndependenceSources: Record<string, HistoricalSource> = {
     publisher: "Gazette of India Extraordinary, via the Bombay High Court",
     url: "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C042Act.pdf",
   },
+  republic: {
+    id: "republic-source-republic",
+    title: "Constitution of India: Article 394 on commencement",
+    publisher: "Centre for Law and Policy Research",
+    url: "https://www.constitutionofindia.net/articles/394-commencement/",
+  },
+  republicProvisionalParliament: {
+    id: "republic-source-republic-provisional-parliament",
+    title: "Article 379: the provisional Parliament",
+    publisher: "Gazette of India Extraordinary, 26 November 1949",
+    url: "https://en.wikisource.org/wiki/Page:The_Constitution_of_India_1949_(Gazette_Notification_Version).djvu/194",
+  },
+  republicAdultSuffrage: {
+    id: "republic-source-republic-adult-suffrage",
+    title: "Articles 325 and 326 in the original Constitution",
+    publisher: "Constituent Assembly of India, facsimile via the Centre for Law and Policy Research",
+    url: "https://www.constitutionofindia.net/wp-content/uploads/2023/03/Original-Manuscript-of-the-Constitution-of-India_New1.pdf#page=148",
+  },
+  republicOath: {
+    id: "republic-source-republic-oath",
+    title: "Rajendra Prasad takes the presidential oath, 26 January 1950",
+    publisher: "Lok Sabha Secretariat, 50th Anniversary of the Republic of India",
+    url: "https://eparlib.sansad.in/bitstream/123456789/58222/1/50th_Anniversary_Republic_India.English.pdf#page=98",
+  },
+  republicPrasad: {
+    id: "republic-source-republic-prasad",
+    title: "Rajendra Prasad, first President of India",
+    publisher: "Office of the President of India",
+    url: "https://www.presidentofindia.gov.in/former-president/dr-rajendra-prasad",
+  },
+  republicNehruMessage: {
+    id: "republic-source-republic-nehru-message",
+    title: "A Historic Day: Nehru's message of 25 January 1950",
+    publisher: "The Nehru Archive",
+    url: "https://nehruarchive.in/documents/a-historic-day-25-january-1950-go5lev",
+  },
+  republicCommonwealth: {
+    id: "republic-source-republic-commonwealth",
+    title: "The London Declaration, 1949",
+    publisher: "Commonwealth Secretariat",
+    url: "https://thecommonwealth.org/london-declaration-1949",
+  },
+  republicSupremeCourt: {
+    id: "republic-source-republic-supreme-court",
+    title: "The establishment and inauguration of the Supreme Court",
+    publisher: "Supreme Court of India",
+    url: "https://www.sci.gov.in/about-department/history/",
+  },
+  republicCelebrations: {
+    id: "republic-source-republic-celebrations",
+    title: "How India observed its first Republic Day",
+    publisher: "The Indian Express",
+    url: "https://indianexpress.com/article/explained/explained-history/january-26-1950-when-india-became-republic-9127785/",
+  },
+  republicArchivePhotos: {
+    id: "republic-source-republic-archive-photos",
+    title: "Archival photographs of the presidential procession, 26 January 1950",
+    publisher: "Press Information Bureau, Government of India",
+    url: "https://www.pib.gov.in/amritmahotsav/archivephoto.aspx?lang=2&reg=3",
+  },
+  republicStamps: {
+    id: "republic-source-republic-stamps",
+    title: "Inauguration of the Republic of India commemorative stamps",
+    publisher: "Department of Posts, commemorative issue catalogue",
+    url: "https://postagestamps.gov.in/CommemorativePostageStamps.aspx",
+  },
+  "first-plan": {
+    id: "republic-source-first-plan",
+    title: "RBI: chronology, 1950-1960",
+    url: "https://systemhealth.rbi.org.in/Scripts/chro_1950.aspx.html",
+  },
+  firstPlanSummary: {
+    id: "republic-source-first-plan-summary",
+    title: "The First Five Year Plan: A Summary, foreword and planned outlay",
+    publisher: "Planning Commission, Government of India, via the University of North Bengal",
+    url: "https://ir.nbu.ac.in/items/e3fd7d35-412c-4f1b-bd98-3b1be10492cf",
+  },
+  firstPlanParliament: {
+    id: "republic-source-first-plan-parliament",
+    title: "Jawaharlal Nehru presents the First Five-Year Plan, 8 December 1952",
+    publisher: "The Nehru Archive",
+    url: "https://nehruarchive.in/documents/five-year-plan-8-december-1952-odnvx",
+  },
+  firstPlanStatistics: {
+    id: "republic-source-first-plan-statistics",
+    title: "Five Year Plans: the origins and priorities of India’s planning process",
+    publisher: "Ministry of Statistics and Programme Implementation, Statistical Year Book India",
+    url: "https://www.mospi.gov.in/sites/default/files/Statistical_year_book_india_chapters/Five_Year_Plan.pdf",
+  },
+  firstPlanCommunityDevelopment: {
+    id: "republic-source-first-plan-community-development",
+    title: "A Call for United Effort: Nehru on community development, 3 October 1953",
+    publisher: "The Nehru Archive",
+    url: "https://nehruarchive.in/documents/a-call-for-united-effort-3-october-1953-n9lp7",
+  },
+  firstPlanBhakraMilestones: {
+    id: "republic-source-first-plan-bhakra-milestones",
+    title: "Bhakra–Nangal: irrigation, power and completion milestones",
+    publisher: "Bhakra Beas Management Board",
+    url: "https://bbmb.gov.in/indus-basin.htm",
+  },
+  firstPlanHirakudHistory: {
+    id: "republic-source-first-plan-hirakud-history",
+    title: "Hirakud Dam Project: origins, construction and inauguration",
+    publisher: "Central Water Commission",
+    url: "https://cwc.gov.in/sites/default/files/sovunior-central-water-commission-november-22compressed.pdf#page=41",
+  },
+  "first-election": {
+    id: "republic-source-first-election",
+    title: "Election statistics: overview of general elections, 1951-52 onward",
+    url: "https://www.mea.gov.in/Uploads/PublicationDocs/23192_Election_2014.pdf",
+  },
+  firstElectionReport: {
+    id: "republic-source-first-election-report",
+    title: "Report on the First General Elections in India, 1951–52, Volume I (1955)",
+    publisher: "Election Commission of India, digitised copy hosted by Down To Earth",
+    url: "https://cdn.downtoearth.org.in/library/0.61706000_1558592806_first-general-elections-in-india%2C-vol.pdf",
+  },
+  firstElectionElectoralRoll: {
+    id: "republic-source-first-election-electoral-roll",
+    title: "Ornit Shani, How India Became Democratic: introduction",
+    publisher: "Cambridge University Press",
+    url: "https://www.cambridge.org/core/books/how-india-became-democratic/introduction/A77781B9A1EA6D8222E070317A4E0AEB",
+  },
+  firstElectionPollDates: {
+    id: "republic-source-first-election-poll-dates",
+    title: "Lok Sabha FAQ: dates of the first general election",
+    publisher: "Digital Sansad",
+    url: "https://sansad.in/ls/faq",
+  },
+  firstElectionHouse: {
+    id: "republic-source-first-election-first-house",
+    title: "Fifty Years of Lok Sabha: constitution of the first House and its first sitting",
+    publisher: "Lok Sabha Secretariat",
+    url: "https://eparlib.sansad.in/bitstream/123456789/782465/1/Fifty_Years_Of_Lok_Sabha_Statistical_Profile.pdf#page=10",
+  },
+  "pather-panchali": {
+    id: "republic-source-pather-panchali",
+    title: "Festival de Cannes: 1956 awards",
+    publisher: "Festival de Cannes",
+    url: "https://www.festival-cannes.com/retrospective/1956/palmares/",
+  },
+  patherPanchaliCalcutta: {
+    id: "republic-source-pather-panchali-calcutta",
+    title: "Pather Panchali: Calcutta release, producer and production credits",
+    publisher: "Bengal Film Archive",
+    url: "https://www.bengalfilmarchive.com/filmography-details.php?t=NjY0",
+  },
+  patherPanchaliPremiere: {
+    id: "republic-source-pather-panchali-premiere",
+    title: "Pather Panchali: the 3 May 1955 world premiere",
+    publisher: "Museum of Modern Art",
+    url: "https://www.moma.org/calendar/film/726",
+  },
+  patherPanchaliNovel: {
+    id: "republic-source-pather-panchali-novel",
+    title: "Bibhutibhushan Bandyopadhyay: family home and the 1929 publication of Pather Panchali",
+    publisher: "Bibhutibhushan Bandyopadhyay website",
+    url: "https://bibhutibhushan.in/about-him/",
+  },
+  patherPanchaliLocations: {
+    id: "republic-source-pather-panchali-locations",
+    title: "Pather Panchali: Boral and the film’s depiction of rural Bengal",
+    publisher: "IGNOU, eGyanKosh",
+    url: "https://egyankosh.ac.in/bitstream/123456789/48603/1/MEG-16B7E.pdf#page=19",
+  },
+  patherPanchaliTrilogy: {
+    id: "republic-source-pather-panchali-trilogy",
+    title: "The Apu Trilogy: films, release years and restoration",
+    publisher: "The Criterion Collection",
+    url: "https://www.criterion.com/boxsets/1145-the-apu-trilogy",
+  },
+  states: {
+    id: "republic-source-states",
+    title: "NCERT: Challenges of Nation Building",
+    url: "https://sathee.iitk.ac.in/ncert-books/class-12/political-science/politics-in-india-since-independence/chapter-01-challenges-of-nation-building/",
+  },
+  statesAndhraAct: {
+    id: "republic-source-states-andhra-1953",
+    title: "Andhra State Act, 1953, sections 1–4",
+    publisher: "India Code",
+    url: "https://www.indiacode.nic.in/bitstream/123456789/2176/1/A1953-30.pdf",
+  },
+  statesCommissionTerms: {
+    id: "republic-source-states-commission-terms",
+    title: "Terms of Reference of the Commission, 22 December 1953",
+    publisher: "The Nehru Archive",
+    url: "https://nehruarchive.in/documents/terms-of-reference-of-the-commission-22-december-1953-644qe",
+  },
+  statesCommissionReport: {
+    id: "republic-source-states-commission-report",
+    title: "Report of the States Reorganisation Commission, 1955",
+    publisher: "Government of India, via the Ministry of Home Affairs",
+    url: "https://www.mha.gov.in/sites/default/files/State%20Reorganisation%20Commisison%20Report%20of%201955_270614.pdf",
+  },
+  statesReorganisationAct: {
+    id: "republic-source-states-reorganisation-act",
+    title: "States Reorganisation Act, 1956, Act No. 37",
+    publisher: "India Code",
+    url: "https://www.indiacode.nic.in/indiacode/handle/123456789/1680?view_type=browse",
+  },
+  statesSeventhAmendment: {
+    id: "republic-source-states-seventh-amendment",
+    title: "Constitution (Seventh Amendment) Act, 1956",
+    publisher: "Legislative Department, Government of India",
+    url: "https://www.legislative.gov.in/static/uploads/2025/07/7f6bac8249d681944c3218b11ef4d62a.pdf",
+  },
+  statesBombayAct: {
+    id: "republic-source-states-bombay-1960",
+    title: "Bombay Reorganisation Act, 1960",
+    publisher: "India Code",
+    url: "https://www.indiacode.nic.in/indiacode/handle/123456789/1535?view_type=browse",
+  },
+  television: {
+    id: "republic-source-television",
+    title: "Prasar Bharati: Doordarshan",
+    url: "https://prasarbharati.gov.in/en/doordarshan/",
+  },
+  televisionLaunch: {
+    id: "republic-source-television-launch",
+    title: "Doordarshan’s experimental launch and later broadcasting milestones",
+    publisher: "Press Information Bureau",
+    url: "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=152142&lang=2&reg=48",
+  },
+  televisionGrant: {
+    id: "republic-source-television-grant",
+    title: "Grants for the Delhi television project, 13 August 1959",
+    publisher: "Rajya Sabha Official Debates, Volume 26",
+    url: "https://rsdebate.nic.in/bitstream/123456789/565110/1/PQ_26_13081959_S141_p470_p473.pdf#page=2",
+  },
+  televisionPilot: {
+    id: "republic-source-television-pilot",
+    title: "Social Education Through Television: An All India Radio–UNESCO Pilot Project (1963)",
+    publisher: "UNESCO, digitised by ERIC",
+    url: "https://files.eric.ed.gov/fulltext/ED018129.pdf",
+  },
+  televisionDelhiAccount: {
+    id: "republic-source-television-delhi-account",
+    title: "Romesh Chander on Delhi tele-clubs and school television, 16 August 1964",
+    publisher: "Yojana, Publications Division",
+    url: "https://www.publicationsdivision.nic.in/journals/Journalarchives/Yojana/Yojana-English/1964/August/Yojana_1964_August_pdf.pdf#page=58",
+  },
+  televisionSchools: {
+    id: "republic-source-television-schools",
+    title: "Educational television in India and the 1961 Delhi school project",
+    publisher: "Central Institute of Educational Technology, NCERT",
+    url: "https://ciet.ncert.gov.in/storage/app/public/files/17/DTH/Guidelines_eContents_Educational_Television.pdf#page=10",
+  },
+  televisionExpansion: {
+    id: "republic-source-television-expansion",
+    title: "From terrestrial broadcasts to satellite television in India",
+    publisher: "Press Information Bureau",
+    url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192398&lang=2&reg=48",
+  },
+  televisionSatellite: {
+    id: "republic-source-television-satellite",
+    title: "Educational programming from Krishi Darshan to SITE",
+    publisher: "Indian Space Research Organisation",
+    url: "https://www.isro.gov.in/ISRO_EN/genesis.html",
+  },
+  goa: {
+    id: "republic-source-goa",
+    title: "Government of Goa: six decades of liberation",
+    url: "https://www.goa.gov.in/wp-content/uploads/2020/12/CELEBRATING-SIX-GLORIOUS-DECADES-OF-GOA%E2%80%99S-LIBERATION-1.pdf",
+  },
+  goaFreedomMovement: {
+    id: "republic-source-goa-freedom-movement",
+    title: "Goa Freedom Movement: organisation and civil liberties campaigns",
+    publisher: "Government of Goa, NRI Affairs",
+    url: "https://nri.goa.gov.in/goa-freedom-movement/",
+  },
+  goaMargaoProtest: {
+    id: "republic-source-goa-margao-protest",
+    title: "Goa Revolution Day: the Margao protest of 18 June 1946",
+    publisher: "Government of Goa, Department of Information and Publicity",
+    url: "https://www.goa.gov.in/wp-content/uploads/2023/06/Governor%20Extends%20Goa%20Revolution%20Day%20Greetings.pdf",
+  },
+  goaWithdrawalDebate: {
+    id: "republic-source-goa-withdrawal-debate",
+    title: "In the Lok Sabha: Portuguese Withdrawal from Goa, 8 December 1961",
+    publisher: "The Nehru Archive",
+    url: "https://nehruarchive.in/documents/in-the-lok-sabha-portuguese-withdrawal-from-goa-8-december-1961-znqdwl",
+  },
+  goaSecurityCouncil: {
+    id: "republic-source-goa-security-council",
+    title: "Security Council, 18 December 1961: draft resolution S/5033",
+    publisher: "United Nations Digital Library",
+    url: "https://digitallibrary.un.org/record/536999?v=pdf",
+  },
+  goaTwelfthAmendment: {
+    id: "republic-source-goa-twelfth-amendment",
+    title: "Constitution (Twelfth Amendment) Act, 1962 and statement of objects",
+    publisher: "Legislative Department, Government of India",
+    url: "https://www.legislative.gov.in/static/uploads/2025/07/90f537a2f96e5304e088b723b665d426.pdf",
+  },
+  goaRecognitionTreaty: {
+    id: "republic-source-goa-recognition-treaty",
+    title: "India–Portugal treaty on recognition of sovereignty, signed 31 December 1974",
+    publisher: "United Nations Treaty Collection",
+    url: "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280106e98",
+  },
+  goaStatehood: {
+    id: "republic-source-goa-statehood",
+    title: "Goa, Daman and Diu Reorganisation Act, 1987",
+    publisher: "India Code",
+    url: "https://www.indiacode.nic.in/bitstream/123456789/10085/1/the_goa%2C_daman_and_diu_reorganisation_act%2C_1987.pdf",
+  },
 };
 
 type PostIndependenceRecord = Omit<EarlyModernRecord, "sources"> & {
@@ -1021,9 +1320,6 @@ const gandhi1948: PostIndependenceRecord = {
 };
 
 const people: Record<string, string[]> = {
-  republic: ["Rajendra Prasad"],
-  "first-plan": ["Jawaharlal Nehru"],
-  "pather-panchali": ["Satyajit Ray"],
   "operation-flood": ["Verghese Kurien"],
   emergency: ["Indira Gandhi", "Jayaprakash Narayan"],
   "election-1977": ["Morarji Desai"],
@@ -1116,10 +1412,421 @@ const constitutionAdoption: PostIndependenceRecord = {
     "A dated archival photograph of the Assembly voting on 26 November 1949 or signing on 24 January 1950. Include the photographer or collection, original caption, and explicit permission for website reuse.",
 };
 
+const republicInauguration: PostIndependenceRecord = {
+  id: "republic-republic",
+  start: 1950,
+  exact: true,
+  title: "India becomes a republic",
+  region: "India",
+  theme: "Government",
+  civilization: "Republic of India",
+  people: ["Rajendra Prasad", "Jawaharlal Nehru", "H. J. Kania"],
+  diagram: "oral",
+  description:
+    "On 26 January 1950, the remaining provisions of the Constitution came into force and India became a republic. Rajendra Prasad took office as the first President, and the office of Governor-General ended.",
+  background:
+    "India had been independent since 15 August 1947 and had initially retained dominion status. The Constitution was adopted on 26 November 1949. Article 394 fixed 26 January for full commencement, recalling the independence pledge observed on that date in 1930. The 1949 London Declaration set terms for India's continued Commonwealth membership as a republic.",
+  consequence:
+    "Chief Justice H. J. Kania administered the presidential oath in the Darbar Hall of Government House, now Rashtrapati Bhavan. Crowds watched the presidential procession, and Prasad reviewed the parade at Irwin Amphitheatre near Purana Qila. Under Article 379 the Constituent Assembly became the provisional Parliament. The Supreme Court came into existence under the Constitution and was inaugurated on 28 January.",
+  significance:
+    "The Constitution replaced the dominion's governing framework with a republic, an Indian President, Fundamental Rights and a division of powers between the Union and states. Its promise of adult suffrage was put into practice at national scale in the 1951–52 general election.",
+  evidence:
+    "Compare the announcement of Prasad's election on 24 January with the record of his oath on 26 January. Articles 379 and 394 explain how the constitutional transition worked. The procession photographs record public ceremony, and the stamp shows how India Post commemorated the inauguration.",
+  limits:
+    "The January commencement date applies to the provisions that had yet to take effect under Article 394. Delhi photographs record particular places and moments. Understanding how the new rights and institutions worked in practice requires evidence from later elections, court cases and local records.",
+  scope:
+    "The entry centres on 26 January 1950 and includes the first President's election on 24 January and the Supreme Court's inauguration on 28 January.",
+  sources: [
+    "republic",
+    "constitutionGazetteCommencement",
+    "constitutionSigning",
+    "republicOath",
+    "republicPrasad",
+    "republicNehruMessage",
+    "republicCommonwealth",
+    "republicProvisionalParliament",
+    "republicAdultSuffrage",
+    "republicSupremeCourt",
+    "republicCelebrations",
+    "republicArchivePhotos",
+    "republicStamps",
+  ],
+  locator:
+    "Constituent Assembly Debates, 24 January 1950. Original Constitution, Articles 325–326, 379 and 394–395. Presidential oath, 26 January 1950.",
+  related: ["freedom-purna-swaraj", "republic-constitution-adopted", "republic-first-election"],
+  image:
+    "A dated photograph of the 26 January 1950 presidential oath or of a first Republic Day celebration outside Delhi. Include the original archive caption, photographer or collection, date, and explicit permission for website reuse.",
+};
+
+const firstFiveYearPlan: PostIndependenceRecord = {
+  id: "republic-first-plan",
+  start: 1951,
+  end: 1956,
+  exact: true,
+  title: "The First Five-Year Plan: organising development",
+  region: "India",
+  theme: "Economy",
+  civilization: "Republic of India",
+  people: ["Jawaharlal Nehru"],
+  diagram: "weights",
+  description:
+    "India's First Five-Year Plan covered the financial years 1951–52 to 1955–56. It prioritised agriculture, irrigation, power and rural development. Prime Minister Jawaharlal Nehru presented the final report to Parliament on 8 December 1952, during the Plan’s second year.",
+  background:
+    "The Government of India set up the Planning Commission in March 1950. Its draft outline appeared in 1951, and the Commission consulted central ministries, state governments and people outside government before publishing the final plan. Food supply, rehabilitation after Partition and the need to increase investment shaped its priorities.",
+  consequence:
+    "The Community Development Programme began in October 1952. At Bhakra–Nangal, irrigation channels opened to fields in 1954 and the first Ganguwal unit began generating power in 1955. The main Bhakra Dam was completed in 1963. Hirakud was formally inaugurated in January 1957, after the First Plan period.",
+  significance:
+    "The Plan gave the Union and state governments a common framework for setting spending priorities. It connected investment in food production and village services with larger irrigation, power and transport projects.",
+  evidence:
+    "The summary’s foreword dates the parliamentary presentation. Its outlay table compares proposed spending by sector and lists proposed state programmes. Compare it with the project histories to see which parts of Bhakra–Nangal began operating during the Plan and when the main dams were completed or inaugurated.",
+  limits:
+    "The table records planned spending and explicitly excludes Jammu and Kashmir from the state figures shown. Compare the proposals with actual expenditure and local evidence to assess outcomes such as access to irrigation or resettlement. The two dam photographs were published decades after the Plan.",
+  scope:
+    "The conventional 1951–1956 range covers the financial years 1951–52 to 1955–56. Several projects began before this span and continued after it.",
+  sources: [
+    "firstPlanSummary",
+    "firstPlanParliament",
+    "firstPlanStatistics",
+    "firstPlanCommunityDevelopment",
+    "firstPlanBhakraMilestones",
+    "firstPlanHirakudHistory",
+    "first-plan",
+  ],
+  locator:
+    "Planning Commission summary, foreword and printed p. 26. Parliamentary presentation, 8 December 1952. Central Water Commission, Hirakud project history.",
+  image:
+    "A dated and reuse-cleared photograph or village-level record from a 1952–56 Community Development project. Include the village or development block, original archive caption, creator, date and permission.",
+};
+
+const firstGeneralElection: PostIndependenceRecord = {
+  id: "republic-first-election",
+  start: 1951,
+  end: 1952,
+  exact: true,
+  title: "The first general election",
+  region: "India",
+  theme: "Government",
+  civilization: "Republic of India",
+  people: ["Sukumar Sen", "Jawaharlal Nehru"],
+  diagram: "oral",
+  description:
+    "Between 25 October 1951 and 21 February 1952, India voted in its first general election under the Constitution. Under Chief Election Commissioner Sukumar Sen, the Election Commission organised voting for 489 elected seats in the Lok Sabha and for state legislative assemblies.",
+  background:
+    "Work on the first draft electoral roll began in November 1947 under the Constituent Assembly Secretariat, before the Constitution came into force. Article 326 provided for adult suffrage with a voting age of 21 at the time. For the election, voters used symbols to identify candidates and placed their papers in the chosen candidate’s ballot box.",
+  consequence:
+    "The Indian National Congress won 364 of the 489 elected Lok Sabha seats, giving it a majority under Jawaharlal Nehru. The first Lok Sabha held its first sitting on 13 May 1952.",
+  significance:
+    "Electoral rolls, polling locations, trained staff and recognisable symbols made representative government practical at national scale. More than 173 million people were on the electoral rolls, according to the Election Commission’s figures excluding Jammu and Kashmir.",
+  evidence:
+    "The Election Commission's 1955 report reproduces party symbols, specimen ballot papers and a results map. Compare those documents with two photographs from polling day in Delhi. One records identity checks before papers were issued. The other shows the separately marked boxes used to receive ballots.",
+  limits:
+    "Registration practices still affected who could use the franchise. The Commission reported that roughly 2.8 million entries for women were removed after individual names were not supplied. Delhi photographs show local polling procedures. Consult the report for the coverage and denominators of national returns.",
+  scope:
+    "The timeline covers polling from October 1951 to February 1952. The first Lok Sabha began sitting in May, and the Election Commission published its report in 1955.",
+  sources: [
+    "firstElectionReport",
+    "firstElectionElectoralRoll",
+    "firstElectionPollDates",
+    "firstElectionHouse",
+    "republicAdultSuffrage",
+    "first-election",
+  ],
+  locator:
+    "Election Commission report, Volume I, chapters II, VII, IX and XIV. Results map and specimen ballots, PDF pages 103 and 121. Article 326 of the original Constitution.",
+  related: ["republic-election-1977", "republic-election-2024"],
+  image:
+    "An authenticated surviving ballot box used in the 1951–52 general election, with a museum accession number or an original polling inventory, a photograph and documented reuse rights.",
+};
+
+const patherPanchaliAtCannes: PostIndependenceRecord = {
+  id: "republic-pather-panchali",
+  start: 1956,
+  exact: true,
+  title: "Pather Panchali at Cannes: Indian cinema abroad",
+  region: "Bengal and Cannes",
+  theme: "Culture",
+  civilization: "Republic of India",
+  people: ["Satyajit Ray", "Bibhutibhushan Bandyopadhyay", "Subrata Mitra", "Ravi Shankar"],
+  diagram: "network",
+  description:
+    "Satyajit Ray’s Bengali debut feature Pather Panchali screened in competition at the 1956 Cannes Film Festival and won the Prix du document humain. The film follows Apu, his sister Durga and their family in rural Bengal.",
+  background:
+    "Ray adapted Bibhutibhushan Bandyopadhyay’s novel, published in book form in 1929. The Government of West Bengal produced the film. Much of the filming took place in Boral outside Calcutta, with cinematography by Subrata Mitra and music by Ravi Shankar.",
+  consequence:
+    "The film premiered at New York’s Museum of Modern Art on 3 May 1955. It opened in Calcutta on 26 August at Bina, Basusree and Sree. After its international success, Ray continued Apu’s story with Aparajito (1956) and Apur Sansar (1959), completing the Apu Trilogy.",
+  significance:
+    "The Cannes prize brought international attention to a Bengali-language film rooted in regional literature. Ray’s attention to childhood, work and family life made the everyday experiences of Apu, Durga and their family central to the story.",
+  evidence:
+    "Compare the Bengal Film Archive’s release listing with MoMA’s premiere record and the official Cannes award listing. The 1955 screenings and the 1956 prize are separate events in the film’s circulation. The photograph of Basusree shows one of the original release venues as it looked in 2025.",
+  limits:
+    "Read the film as a work of fiction shaped by adaptation, performance and editing. The photographs in this gallery document later views of the cinema and the novelist’s family home. Boral is the filming location discussed in the sources, and Barakpur provides context for the novelist.",
+  scope:
+    "The timeline places the event at the 1956 Cannes award and includes the novel, the 1955 release and the later Apu films as context.",
+  sources: [
+    "pather-panchali",
+    "patherPanchaliCalcutta",
+    "patherPanchaliPremiere",
+    "patherPanchaliNovel",
+    "patherPanchaliLocations",
+    "patherPanchaliTrilogy",
+  ],
+  locator:
+    "Cannes 1956 awards and competition record. Bengal Film Archive release entry for 26 August 1955. MoMA account of the 3 May 1955 premiere.",
+  image:
+    "A rights-cleared 1955 production still, release booklet or 1956 Cannes programme entry. Include the archive reference, date, credit and written rights or licence for website reuse.",
+};
+
+const statesReorganisation: PostIndependenceRecord = {
+  id: "republic-states",
+  start: 1956,
+  exact: true,
+  title: "Reorganising states around language and administration",
+  region: "Indian states",
+  theme: "Government",
+  civilization: "Republic of India",
+  people: ["Potti Sriramulu", "Jawaharlal Nehru", "Fazl Ali", "H. N. Kunzru", "K. M. Panikkar"],
+  diagram: "oral",
+  description:
+    "On 1 November 1956, India implemented a major reorganisation of its internal boundaries. The States Reorganisation Act set out territorial transfers and mergers. The Seventh Amendment recast the constitutional classification, leaving 14 states and six Union territories.",
+  background:
+    "Campaigns for a Telugu-speaking state intensified after Potti Sriramulu died during his fast in December 1952. Andhra State was formed from parts of Madras State on 1 October 1953. That December the Union government announced the States Reorganisation Commission, chaired by Fazl Ali with H. N. Kunzru and K. M. Panikkar. Its 1955 report weighed language and culture alongside finance, administration and national unity.",
+  consequence:
+    "Andhra State and specified Telugu-speaking areas of Hyderabad State formed Andhra Pradesh. Kerala combined most of Travancore-Cochin with mainland Malabar and Kasaragod. The Act transferred the southern taluks that formed Kanyakumari district to Madras and substantially enlarged Mysore. Bombay State remained a single state until its division into Maharashtra and Gujarat in 1960.",
+  significance:
+    "Redrawing boundaries gave several regional language movements a place within India's federal system. The Seventh Amendment also added provisions on mother-tongue instruction at the primary stage for children from linguistic minorities and established a Special Officer for linguistic minorities.",
+  evidence:
+    "Compare the commission's recommendations with sections 3–12 of the Act and the revised First Schedule in the Seventh Amendment. For example, the commission proposed keeping a separate Hyderabad state for the time being, with a conditional path to later union with Andhra. The law combined specified territories with Andhra in 1956.",
+  limits:
+    "Language was one criterion alongside administrative and economic considerations. The map is a later reconstruction of the states and territories at that point in time. The Act and the First Schedule are the records for individual transfers and territorial definitions.",
+  scope:
+    "The timeline marks 1 November 1956, the appointed day for changes under the Act and the commencement of the Seventh Amendment. Andhra's creation in 1953 and Bombay's division in 1960 are included as context.",
+  sources: [
+    "states",
+    "statesAndhraAct",
+    "statesCommissionTerms",
+    "statesCommissionReport",
+    "statesReorganisationAct",
+    "statesSeventhAmendment",
+    "statesBombayAct",
+  ],
+  locator:
+    "Commission report, Part II and paragraphs 359–393. States Reorganisation Act, sections 2–12. Seventh Amendment, section 2 and section 21.",
+  related: ["republic-hyderabad", "republic-constitution-adopted"],
+  image:
+    "A reuse-cleared 1955–56 regional petition, local newspaper front page or contemporary government map documenting a specific boundary proposal or transfer. Include the place, date, archive reference and reuse terms.",
+};
+
+const doordarshanBeginnings: PostIndependenceRecord = {
+  id: "republic-television",
+  start: 1959,
+  exact: true,
+  title: "Doordarshan: the beginnings of television",
+  region: "Delhi and later national networks",
+  theme: "Culture",
+  civilization: "Republic of India",
+  people: ["Rajendra Prasad"],
+  diagram: "network",
+  description:
+    "On 15 September 1959, All India Radio began an experimental television service in Delhi, inaugurated by President Rajendra Prasad. A small transmitter and a makeshift studio served a limited area around the capital.",
+  background:
+    "UNESCO supported the experiment. Community receivers allowed viewers to gather in television clubs. The 1960–61 social education pilot used programmes and group discussion to explore how television could support learning outside schools. A separate Delhi school television project began in 1961.",
+  consequence:
+    "Regular service began in 1965. Krishi Darshan began in 1967, bringing agricultural information to viewers. The Satellite Instructional Television Experiment extended educational programming to selected villages in 1975–76. Doordarshan became a separate department on 1 April 1976. The National Programme and colour broadcasting came in 1982.",
+  significance:
+    "The Delhi experiment showed how a single television set could serve a school or a community. Public broadcasting developed as a source of lessons, news and entertainment as programmes and access expanded.",
+  evidence:
+    "The August 1959 Rajya Sabha debate records the proposed use of UNESCO support, including receivers for community viewing. The 1963 pilot report describes the viewing groups and study methods. In 1964, the Delhi Television Centre’s director described how the project worked and how school programmes differed.",
+  limits:
+    "The early project studied selected viewing groups around Delhi. Its findings have that local scope. The village photograph documents the separate 1975–76 satellite experiment. The broadcast anniversary dates the Delhi launch, while regular service, national programming, colour and Prasar Bharati each have later dates.",
+  scope:
+    "15 September 1959 marks the experimental Delhi telecast. Later developments trace the expansion of public television from that starting point.",
+  sources: [
+    "television",
+    "televisionLaunch",
+    "televisionGrant",
+    "televisionPilot",
+    "televisionDelhiAccount",
+    "televisionSchools",
+    "televisionExpansion",
+    "televisionSatellite",
+  ],
+  locator:
+    "Rajya Sabha oral answers, 13 August 1959. All India Radio–UNESCO pilot report, chapters II and IV. Yojana, 16 August 1964, printed p. 25.",
+  related: ["republic-isro"],
+  image:
+    "A reuse-cleared photograph of the September 1959 Delhi television studio, its transmitter or a 1960–61 tele-club. Include the original caption, date, archive identifier and permission. Candidate records include Times Content photo 501238 and UNESCO photo CI-21064.",
+};
+
+const endOfPortugueseRuleInGoa: PostIndependenceRecord = {
+  id: "republic-goa",
+  start: 1961,
+  exact: true,
+  title: "Portuguese rule ends in Goa",
+  region: "Goa, Daman and Diu",
+  theme: "Government",
+  civilization: "Republic of India",
+  people: [
+    "Tristão de Bragança Cunha",
+    "Ram Manohar Lohia",
+    "Julião Menezes",
+    "Jawaharlal Nehru",
+    "Manuel António Vassalo e Silva",
+  ],
+  diagram: "oral",
+  description:
+    "Indian military action on 18–19 December 1961 ended Portuguese rule in Goa, Daman and Diu. Portuguese Governor-General Manuel António Vassalo e Silva signed the instrument of surrender on 19 December.",
+  background:
+    "Goan organising preceded Indian independence. Tristão de Bragança Cunha helped establish the Goa Congress Committee in 1928. On 18 June 1946, Ram Manohar Lohia and Julião Menezes led a civil liberties action at Margao. Campaigns against Portuguese rule continued after 1947, and India's Parliament was still debating Portuguese withdrawal in December 1961.",
+  consequence:
+    "Portugal brought the issue to the UN Security Council. A draft calling for Indian withdrawal failed after a Soviet veto. India's Twelfth Amendment listed Goa, Daman and Diu as a Union territory with effect from 20 December 1961. India and Portugal signed a sovereignty recognition treaty in 1974. Goa became a state on 30 May 1987, with Daman and Diu forming a separate Union territory.",
+  significance:
+    "The end of Portuguese rule brought a long Goan anti-colonial campaign into a new phase of government. Local mobilisation, the December 1961 surrender, constitutional incorporation and later statehood each mark a different stage.",
+  evidence:
+    "Read the Goa State Museum display for the surrender wording and the 1962 Gazette for the constitutional change. The UN records show how the action was disputed internationally. The earlier atlas map locates the Portuguese possessions, and the later photograph of Lohia Maidan connects the section to the civil liberties campaign at Margao.",
+  limits:
+    "The atlas shows colonial geography in 1923, when the administrative relationship of Dadra and Nagar Haveli to Daman differed from 1961. The surrender image is a 2008 photograph of a museum display. The 2021 ceremony shows how the Navy later commemorated the event.",
+  scope:
+    "The timeline marks the surrender on 19 December 1961. The next day is the effective date stated in the 1962 amendment. The 1974 treaty and Goa's 1987 statehood belong to the later settlement.",
+  sources: [
+    "goa",
+    "goaFreedomMovement",
+    "goaMargaoProtest",
+    "goaWithdrawalDebate",
+    "goaSecurityCouncil",
+    "goaTwelfthAmendment",
+    "goaRecognitionTreaty",
+    "goaStatehood",
+  ],
+  locator:
+    "Government of Goa chronology, 19 December 1961. Security Council draft S/5033. Twelfth Amendment, sections 1–3. Goa, Daman and Diu Reorganisation Act, sections 2–4.",
+  related: ["republic-states"],
+  image:
+    "A reuse-cleared December 1961 photograph of the surrender ceremony, or a catalogue-verified facsimile of the signed original. Include the creator, date, collection reference and written reuse terms.",
+};
+
+const warWithChina: PostIndependenceRecord = {
+  id: "republic-war-1962",
+  start: 1962,
+  exact: true,
+  title: "War with China",
+  region: "Himalayan border regions",
+  theme: "Conflict",
+  civilization: "Republic of India",
+  people: ["Jawaharlal Nehru", "Zhou Enlai"],
+  diagram: "network",
+  description:
+    "Large-scale fighting began on 20 October 1962 in two sectors: Ladakh in the west and the North-East Frontier Agency, which covered much of present-day Arunachal Pradesh, in the east. India suffered a military defeat. China announced a unilateral ceasefire on 21 November, effective overnight into 22 November.",
+  background:
+    "India and China disagreed over the boundary in the Aksai Chin area in the west and over the McMahon Line in the east. Talks between Jawaharlal Nehru and Zhou Enlai in 1960 led to an exchange of historical and administrative evidence by officials. The resulting report recorded both governments' positions without reaching agreement.",
+  consequence:
+    "The defeat prompted a reassessment of India's defence preparedness. Governments meeting in Colombo in December 1962 proposed ways to reduce military tensions and resume talks. The ceasefire ended the main fighting while leaving the boundary dispute unresolved.",
+  significance:
+    "The conflict reshaped India's defence priorities and relations with China. Comparing later memorials at Tawang and Rezang La shows how communities and institutions remember losses across two distant sectors of the same war.",
+  evidence:
+    "Compare Nehru's December account in the Lok Sabha with the Chinese briefing to ambassadors on 21 November. Both record the unilateral ceasefire. The earlier boundary report documents the competing claims. In a 2012 interview, Pasang Droma recalled sheltering with her infant son in Tawang before her family fled.",
+  limits:
+    "The two governments attributed responsibility for the fighting differently. Read their statements as primary evidence of their respective positions. Distinguish territorial claims from military control and from a mutually agreed boundary. The two memorial photographs show later commemoration.",
+  scope:
+    "The timeline marks the main fighting from 20 October to the ceasefire overnight on 21–22 November 1962. It also includes the preceding boundary talks and the December mediation as context.",
+  sources: [
+    "war-1962",
+    "chinaBoundaryOfficialsReport",
+    "chinaWarLokSabha",
+    "chinaCeasefireBriefing",
+    "chinaWarColombo",
+    "tawangWarMemorial",
+    "rezangLaMemorial",
+    "chinaWarTawangRecollections",
+  ],
+  locator:
+    "Lok Sabha, Motion re: Border Situation, 10 December 1962, cols. 5083 onward; Chinese briefing of 21 November 1962; Colombo proposals, December 1962.",
+  image:
+    "A reuse-cleared archival map of the 1962 frontier with an identified cartographer, publication date and original legend. Explain which lines represent claims and which represent positions on the date shown.",
+};
+
+const indiaPakistanWar1965: PostIndependenceRecord = {
+  id: "republic-war-1965",
+  start: 1965,
+  exact: true,
+  title: "India-Pakistan war",
+  region: "Western border and Jammu and Kashmir",
+  theme: "Conflict",
+  civilization: "Republic of India",
+  people: ["Lal Bahadur Shastri", "Ayub Khan", "Abdul Hamid"],
+  diagram: "network",
+  description:
+    "Fighting escalated in Jammu and Kashmir in August 1965 and spread across the international border into Punjab in September. The UN Security Council demanded a ceasefire on 20 September. The agreed ceasefire took effect overnight on 22–23 September.",
+  background:
+    "India and Pakistan had already clashed in the Rann of Kutch in the spring. That dispute went to a separate arbitration process. In August, Pakistani infiltrators crossed the 1949 ceasefire line in Kashmir, followed by widening fighting between regular forces.",
+  consequence:
+    "On 10 January 1966, Indian Prime Minister Lal Bahadur Shastri and Pakistani President Ayub Khan signed the Tashkent Declaration after Soviet-mediated talks. They agreed to withdraw armed personnel to positions held before 5 August 1965 by 25 February 1966. The Kashmir dispute remained unresolved.",
+  significance:
+    "The war reshaped India's defence priorities and disrupted life in border towns and villages. The UN ceasefire and the later Tashkent Declaration show how ending the fighting, arranging withdrawals and resolving the political dispute were separate tasks.",
+  evidence:
+    "Compare Resolution 211 with the UN implementation report and the Tashkent Declaration. The Rann of Kutch map records a separate boundary process. A Khem Karan resident's later recollection adds a civilian perspective alongside the memorial to Abdul Hamid at Asal Uttar.",
+  limits:
+    "The resolution gives the Security Council's requested deadline. UN reporting records when the agreed ceasefire took effect. Military accounts and casualty estimates require attribution. The 1968 map depicts the Kutch boundary after arbitration, and the 2017 photograph shows later commemoration.",
+  scope:
+    "The timeline date refers to the 1965 war. The spring Kutch clashes provide background, the January 1966 declaration follows the ceasefire, and the separate Kutch award dates to 1968.",
+  sources: [
+    "war-1965",
+    "pakistanWar1965Overview",
+    "pakistanWar1965Resolution",
+    "pakistanWar1965Ceasefire",
+    "tashkentDeclaration1966",
+    "rannOfKutchAward1968",
+    "asalUttarMemorial1965",
+    "khemKaranRecollections1965",
+  ],
+  locator:
+    "Security Council Resolution 211, paragraph 1; Secretary-General report S/6782; Tashkent Declaration, article II; Rann of Kutch arbitration award, 19 February 1968.",
+  image:
+    "A reuse-cleared photograph taken during the 1965 war, with a named photographer or official collection, date, location, catalogue reference and explicit reuse terms.",
+};
+
+const greenRevolution: PostIndependenceRecord = {
+  id: "republic-green-revolution",
+  start: 1966,
+  end: 1972,
+  exact: false,
+  title: "The Green Revolution: new seeds and uneven change",
+  region: "Indian agricultural regions",
+  people: ["M. S. Swaminathan", "C. Subramaniam", "Norman Borlaug"],
+  civilization: "Indian communities and environments",
+  theme: "Environment",
+  diagram: "network",
+  description:
+    "High-yielding wheat varieties spread in the late 1960s, especially in irrigated northwestern India. Government statistics record 10.40 million tonnes of wheat in 1965–66 and 26.41 million tonnes in 1971–72. Both the area planted and the average yield rose.",
+  background:
+    "Indian researchers and farmers tested and multiplied wheat descended from breeding material developed in Mexico. ICAR established its coordinated wheat improvement project in 1965. Kalyan Sona and Sonalika were released in 1967 and 1968. Irrigation, fertiliser, credit and public procurement helped farmers adopt the new varieties.",
+  consequence:
+    "Greater wheat output strengthened India's foodgrain supply. Farmers and districts had unequal access to irrigation, inputs and procurement. Later research links the expansion of irrigated rice and wheat, together with procurement and electricity incentives, to pressure on groundwater in parts of northwest India.",
+  significance:
+    "India’s wheat harvest grew through higher yields and more land under the crop. At Jaunti near Delhi, farmers formed a seed cooperative in 1965 to multiply and distribute planting stock, showing the role of farmers alongside breeders and public institutions.",
+  evidence:
+    "Compare the area, production and yield rows in the 1971 USDA table. The 1968 tube-well photograph shows one of the inputs behind the change. Read the Jaunti account for how certified seed moved from research trials into farmers’ fields.",
+  limits:
+    "The USDA table compares crops grown under different conditions. Its figures cannot isolate the effect of seed genetics from irrigation, fertiliser or the land where the varieties were planted. National averages conceal regional differences. The Punjab field photograph dates to 2019, and its variety is unidentified.",
+  scope:
+    "1966–1972 is an approximate teaching window for the early expansion of high-yielding wheat. Breeding and trials began earlier. Changes in rice and other crops followed their own regional timelines.",
+  sources: [
+    "green-revolution",
+    "greenRevolutionWheatBreeding",
+    "greenRevolutionWheatHistory",
+    "greenRevolutionWheatStatistics",
+    "greenRevolutionUsdaTable",
+    "greenRevolutionJaunti",
+    "greenRevolutionPunjabWheat",
+    "greenRevolutionWater",
+  ],
+  locator:
+    "ICAR’s field-crop chronology and wheat-breeding chapter. Agricultural Statistics at a Glance 2021, table 2.5(a). USDA Economic Research Service, 1971, table 3.",
+  related: ["republic-operation-flood", "republic-farm-repeal"],
+  image:
+    "A catalogued photograph or variety plate of Kalyan Sona or Sonalika from the 1960s or early 1970s, with a verified cultivar, date, collection reference and explicit reuse terms.",
+};
+
 const related: Record<string, string[]> = {
-  republic: ["freedom-purna-swaraj", "republic-first-election"],
-  "first-election": ["republic-election-1977", "republic-election-2024"],
-  "green-revolution": ["republic-operation-flood", "republic-farm-repeal"],
   "war-1971": ["republic-simla"],
   "basic-structure": ["republic-emergency", "republic-privacy"],
   emergency: ["republic-election-1977"],
@@ -1148,7 +1855,7 @@ const standardRecords: PostIndependenceRecord[] = rows.map(
     id: `republic-${key}`,
     start,
     ...(end === null ? {} : { end }),
-    exact: key !== "green-revolution" && key !== "chipko",
+    exact: key !== "chipko",
     title,
     region,
     theme,
@@ -1178,5 +1885,15 @@ export const postIndependenceRecords: readonly PostIndependenceRecord[] = [
   gandhi1948,
   hyderabadIntegration,
   constitutionAdoption,
+  republicInauguration,
+  firstFiveYearPlan,
+  firstGeneralElection,
+  patherPanchaliAtCannes,
+  statesReorganisation,
+  doordarshanBeginnings,
+  endOfPortugueseRuleInGoa,
+  warWithChina,
+  indiaPakistanWar1965,
+  greenRevolution,
   ...standardRecords,
 ];

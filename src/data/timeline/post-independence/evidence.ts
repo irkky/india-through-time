@@ -7,25 +7,25 @@ export const postIndependenceVisualNotes: Readonly<Record<string, string>> = {
   "republic-constitution-adopted":
     "Find 26 November 1949 near the foot of the illuminated Preamble. Then compare the page of members' signatures with Article 394 in the printed Gazette. The three images show the adoption date, the signed text and the timetable for bringing its provisions into force.",
   "republic-republic":
-    "The carriage photograph documents Republic Day ceremony in 1950. The Constitution's adoption occurred earlier. Compare the ceremonial image with Article 394 and the official proceedings rather than deriving constitutional dates from a newsreel title alone.",
+    "The carriage photograph and the crowds at India Gate show two views of the presidential procession. The stamp records how India Post commemorated the day. Read Article 379 in the original Gazette to see how the Constituent Assembly took on the duties of a provisional Parliament.",
   "republic-first-plan":
-    "The modern Bhakra photograph gives a sense of infrastructure, while the First Plan explains proposed priorities and allocations. Construction and completion dates should be established separately. A finished dam photographed decades later cannot be used as a 1951 construction image.",
+    "Read the title page and the outlay tables together. The table gives the Centre and state proposals in crores of rupees. Then compare the later photographs of Bhakra and Hirakud with the project chronologies to see how construction and operation extended across planning periods.",
   "republic-first-election":
-    "The polling photograph shows a voter choosing between separately marked ballot boxes. The catalogue identifies Delhi on 14 January 1952. For national totals, voting procedures and the election's extended schedule, consult the Election Commission report.",
+    "Follow the two Delhi photographs from voter identification to the ballot boxes. Then compare the symbols printed in the Commission's report with the specimen ballot papers. The results map shows what those local procedures produced across constituencies.",
   "republic-pather-panchali":
-    "The portrait is later artwork, explicitly dated to its creation and revision. Cannes supplies the award record and the distributor identifies the film. A film still would need separate permission; a naturalistic fictional scene must not be presented as an eyewitness record of rural life.",
+    "The portrait depicts the director, the Barakpur photograph documents the novelist’s family home, and the Basusree photograph shows one of the original Calcutta cinemas as it appeared in 2025. The linked film and festival archives provide the contemporary context for these later images.",
   "republic-states":
-    "A useful historical map needs a 1956 date, a legend and the boundaries actually in force at that time. Modern state outlines would erase later reorganisations. The legislation and contemporary maps should be consulted together before adding a comparative overlay.",
+    "Find Andhra Pradesh, Kerala and Mysore on the reconstructed map, then compare their names and boundaries with the Act. The commission contents page shows what went into the recommendations. The Gazette records the law and identifies 1 November as the appointed day.",
   "republic-television":
-    "The archive film traces several decades of broadcasting. Identify a segment's occasion before treating it as 1959 footage. A later studio, colour broadcast or satellite transmission illustrates subsequent development rather than the original Delhi experiment.",
+    "Start with the 1964 account of Delhi tele-clubs. The NASA photograph shows another example of group viewing during the 1975–76 satellite project. The 2013 streetscape shows Doordarshan Bhawan decades after the launch. Check the date of each segment in the broadcaster's retrospective before using it as evidence.",
   "republic-goa":
-    "The INS Gomantak ceremony is a 2021 commemoration. It is not a photograph of the 1961 military operation or surrender. The catalogue's file date differs from the event date in the official caption; both are retained instead of silently merging them.",
+    "Find the separated territories on the 1923 map, then follow the record from the site of the 1946 Margao protest to the surrender text and the constitutional amendment. The last photograph shows a 2021 wreath-laying at INS Gomantak, with the ceremony date and file date recorded separately.",
   "republic-war-1962":
-    "Maps of this conflict must distinguish territorial claims, military positions and the source's standpoint. Several candidate photographs had generic January metadata for a later conflict and inadequate provenance. A precise archive identification is preferable to an unverified dramatic image.",
+    "Compare the stupa at Tawang in the east with the mountain setting of the Rezang La memorial in the west. The photographs date to 2022 and 2025. The parliamentary record, Chinese briefing and recollections from Tawang address different aspects of the war itself.",
   "republic-war-1965":
-    "Read operational photographs together with their date, location and originating institution. A candidate tank image was labelled 1965 in one field and 1971 in another, so it was excluded. The ceasefire record is more useful than an ambiguously dated weapons photograph.",
+    "Start with the requested ceasefire deadline in Resolution 211, then compare it with the UN's account of implementation. The 1968 map belongs to the separate Rann of Kutch arbitration. The photograph from Asal Uttar documents later remembrance of Abdul Hamid.",
   "republic-green-revolution":
-    "A crop-variety plate, agricultural survey or regional yield series would show the changes more precisely than an unidentified wheat field. Distinguish cultivated area, output and yield. A recent satellite image of crop burning would not directly document the introduction of new varieties in the 1960s.",
+    "The 1968 tube-well photograph shows how wheat was irrigated. The USDA table measures India's planted area, total production and yield per hectare separately. The 2019 Punjab photograph shows a later landscape from one wheat-growing region.",
   "republic-banks":
     "The nationalisation notification establishes the legal action. A dated branch series can help examine subsequent expansion, but must identify its coverage and units. A modern bank sign or current financial advertisement would provide little evidence about the 1969 change.",
   "republic-isro":
@@ -151,6 +151,46 @@ export const postIndependenceAdditionalSources: Readonly<
       url: "https://www.janusfilms.com/films/1519",
       publisher: "Janus Films",
     },
+    {
+      id: "republic-pather-panchali-publicity-booklet",
+      title: "Aurora Film Corporation publicity booklet, archive reference EAP127/9/587",
+      url: "https://searcharchives.bl.uk/catalog/040-000374892",
+      publisher: "British Library, Endangered Archives Programme",
+    },
+    {
+      id: "republic-pather-panchali-archival-still",
+      title: "Pather Panchali: film and publicity still in the MoMA collection",
+      url: "https://www.moma.org/collection/works/301157",
+      publisher: "Museum of Modern Art",
+    },
+  ],
+  "republic-goa": [
+    {
+      id: "republic-goa-margao-archive-photographs",
+      title: "Photographs of Margão in December 1961 (archive finding aid)",
+      url: "https://cd25a.uc.pt/pt/page/2616",
+      publisher: "Centro de Documentação 25 de Abril, Universidade de Coimbra",
+    },
+    {
+      id: "republic-goa-liberation-radio-oral-history",
+      title: "Libia Lobo Sardesai recalls broadcasting against Portuguese rule",
+      url: "https://www.youtube.com/watch?v=VLo-x9zm-78",
+      publisher: "BBC News India",
+    },
+  ],
+  "republic-television": [
+    {
+      id: "republic-television-early-studio-archive",
+      title: "Early Delhi television programme recording, September 1959 (photo catalogue)",
+      url: "https://timescontent.timesofindia.com/photo/feature/Doordarshan/501238",
+      publisher: "Times Content, photo 501238",
+    },
+    {
+      id: "republic-television-teleclub-archive",
+      title: "Rural tele-clubs near Delhi, 1960 (photographic finding aid)",
+      url: "https://atom.archives.unesco.org/downloads/ag-12-audiovisual-archives.pdf#page=127",
+      publisher: "UNESCO Archives, photos CI-21064 and CI-21061",
+    },
   ],
   "republic-banks": [
     {
@@ -247,16 +287,44 @@ export const postIndependenceReadingNotes: Readonly<
     text: "Read Ambedkar's closing speech on 25 November and the motion passed on 26 November. Then compare the January signing record and the manuscript facsimile with the list in Article 394. Read section 2 of the Forty-second Amendment Act of 1976 alongside the original Preamble to identify the later changes.",
   },
   "republic-republic": {
-    title: "Read the date in the document",
-    text: "Article 394 distinguishes provisions that took effect immediately from those commencing on 26 January 1950. The inauguration photograph belongs to the latter transition. Independence in 1947, adoption in 1949 and becoming a republic in 1950 should remain separate milestones.",
+    title: "How the republic began governing",
+    text: "Compare the 24 January announcement of Rajendra Prasad's election with the 26 January oath record. Article 379 explains who would legislate until both Houses of Parliament had been constituted. Article 326 set the basis for elections by adult suffrage, which the 1951–52 general election would put into practice. Nehru's 25 January message explains the link to the independence pledge of 1930.",
+  },
+  "republic-first-plan": {
+    title: "From proposed outlay to work on the ground",
+    text: "Start with printed page 26 of the summary. Compare agriculture and community development with irrigation and power across the columns, then look at the list of state plans below. The historic Part A, B and C labels group states under the constitutional arrangements of the time. Use the project histories to distinguish water delivery, electricity generation and formal inauguration. For local results, look for village records and actual spending.",
   },
   "republic-first-election": {
-    title: "The machinery behind a mass election",
-    text: "The Election Commission report documents the practical work behind the 1951-52 election. Read the polling photograph alongside the report, identifying the constituency and stage of voting where possible. One polling scene alone represents the choices of the entire electorate.",
+    title: "From the electoral roll to the national result",
+    text: "Read the section on women voters in chapter VII to see how the registration rule was applied. Chapter IX explains why the candidate's symbol went on the box. In the report's results map, find the count of elected seats and compare it with the party vote-share panel. Each measures a different part of the result.",
   },
   "republic-pather-panchali": {
-    title: "A 1955 film at the 1956 festival",
-    text: "Cannes records Pather Panchali in the 1956 competition with the Prix du document humain. The film itself dates to 1955. Its fictional narrative is a cultural work, not unedited documentary evidence of every Bengali village; a later director portrait is a third, separately dated object.",
+    title: "Follow the film from release to festival recognition",
+    text: "Read MoMA’s account of the May 1955 premiere, then find the three halls named in the Bengal Film Archive’s August release record. The Cannes competition listing names the award in 1956. The publicity booklet offers a separate view of how the distributor presented the film to audiences.",
+  },
+  "republic-states": {
+    title: "Read the proposal, the Act and the First Schedule",
+    text: "Start with the commission's chapters on language and culture, financial viability and regional planning. Then read section 3 of the Act to trace the territories added to Andhra. The Seventh Amendment gives the revised First Schedule and adds provisions for linguistic minorities. The Gazette's 31 August date records presidential assent, and the appointed day on the same page dates the territorial changes.",
+  },
+  "republic-television": {
+    title: "How audiences watched before television became widespread",
+    text: "The August 1959 debate identifies shared television receivers as an aim of the UNESCO grant. The pilot report describes how tele-clubs gathered to watch and discuss programmes. Compare that local experiment with the 1970s photograph of village viewers receiving programmes via satellite. The groups belong to different projects with different coverage.",
+  },
+  "republic-goa": {
+    title: "Read the surrender and constitutional records separately",
+    text: "The text in the Goa State Museum display dates the surrender to 19 December 1961. The Gazette records assent to the Twelfth Amendment in March 1962 and gives it effect from 20 December 1961. Compare these documents with the 1974 treaty and its record of Portugal’s recognition.",
+  },
+  "republic-war-1962": {
+    title: "Read the ceasefire from two contemporary accounts",
+    text: "Begin with the Chinese briefing of 21 November and compare its announcement with Nehru's account to the Lok Sabha on 10 December. Look for the distinction between when the ceasefire took effect, when withdrawals were meant to begin and how each government described the boundary.",
+  },
+  "republic-war-1965": {
+    title: "Distinguish the ceasefire, withdrawal and arbitration",
+    text: "Resolution 211 demanded a ceasefire and a return to earlier military positions. The Tashkent Declaration set a withdrawal deadline. Compare both with the 1968 Kutch award, which dealt with a different boundary dispute.",
+  },
+  "republic-green-revolution": {
+    title: "Separate planted area, harvest and yield",
+    text: "Compare the first and last columns of the USDA table. Find the change in the area planted to semi-dwarf wheat, then compare total output with average kilograms harvested per hectare. Read the Jaunti account alongside the table for a local example of how growers multiplied and sold certified seed.",
   },
   "republic-banks": {
     title: "Ownership change and the reach of banking",
@@ -365,10 +433,14 @@ export const postIndependenceVideoGuides: Readonly<
   },
 };
 export const postIndependenceAdditionalImageNeeds: Readonly<Record<string, string>> = {
+  "republic-green-revolution":
+    "Add a reuse-cleared breeder’s plate or archived photograph that identifies Kalyan Sona or Sonalika by name and records its date and collection reference.",
+  "republic-war-1965":
+    "Add a securely dated wartime photograph from 1965 with a verified location, archive reference and explicit reuse rights. The gallery already includes the ceasefire resolution and a later memorial photograph.",
+  "republic-war-1962":
+    "Add a reuse-cleared archival map with an identified cartographer, date and original legend. Explain how its lines distinguish claims and positions at the time.",
   "republic-isro":
     "Add the dated 1969 establishment record or an authenticated early Indian experiment photograph. The September NASA agreement image documents cooperation rather than the founding meeting.",
-  "republic-first-election":
-    "Add an ECI result table or identified ballot-box record. The Delhi polling photograph do not replace national statistical evidence.",
   "republic-war-1971":
     "Add a securely identified refugee or civilian account with non-graphic imagery and reuse permission. The surrender photograph and museum document copy cover only the military conclusion.",
   "republic-reforms":
