@@ -27,25 +27,25 @@ export const postIndependenceVisualNotes: Readonly<Record<string, string>> = {
   "republic-green-revolution":
     "The 1968 tube-well photograph shows how wheat was irrigated. The USDA table measures India's planted area, total production and yield per hectare separately. The 2019 Punjab photograph shows a later landscape from one wheat-growing region.",
   "republic-banks":
-    "The nationalisation notification establishes the legal action. A dated branch series can help examine subsequent expansion, but must identify its coverage and units. A modern bank sign or current financial advertisement would provide little evidence about the 1969 change.",
+    "Read the February 1970 court ruling alongside the replacement Act. Compare rural and semi-urban office counts in the chart, then locate an institution from the First Schedule in the later photograph of Central Bank of India.",
   "republic-isro":
-    "The Sarabhai-Paine photograph records a specific cooperation agreement in September 1969. It provides early institutional context without pretending to show ISRO's establishment meeting. The later satellite-television experiment has its own operational dates.",
+    "Start with the September 1969 satellite-television agreement. The Thumba photograph shows sounding-rocket research, and the later locator map places the station near Thiruvananthapuram. Use ISRO’s chronology for the August establishment date.",
   "republic-operation-flood":
-    "The Anand plant image illustrates dairy infrastructure but has no established capture date. Read it with the phased programme description and the institutional film. Neither the photograph nor a promotional overview captures every producer's experience of cooperative participation.",
+    "Read the Anand plant, Kurien portrait and Rajkot counter as three views of processing, leadership and retail. The plant photograph is undated. Both dated photographs postdate Operation Flood. A village payment register would tell us more about individual earnings.",
   "republic-war-1971":
-    "Compare the signing photograph with the museum copy of the surrender instrument. The copy was photographed in 2022; the historical instrument is dated 16 December 1971. These objects document the surrender, not the entire war, displacement or the contributions of Bangladesh's liberation movement.",
+    "The map traces movement across borders. The Salt Lake photograph brings one camp into view, although its date is disputed. Compare the signing in Dhaka on 16 December 1971 with the museum copy photographed in 2022. Neither records what families experienced on the journey home.",
   "republic-simla":
-    "The signed July 1972 agreement is the central object. An unrelated border ceremony or modern locator map cannot illustrate the negotiations accurately. A future photograph should identify the meeting, participants, exact date and archive.",
+    "Both photographs show the signatories in 1971, in separate settings. For the terms agreed at Shimla, compare paragraph 1(ii) on peaceful settlement with paragraph 4(ii) on the Line of Control.",
   "republic-basic-structure":
-    "The 2019 building photograph locates the institution; the 1973 judgment establishes the reasoning. Compare the separate opinions and the reported decision rather than treating a later courthouse photograph as an image of the deciding bench.",
+    "Start with the monastery, its head and the court. All three photographs postdate the case. Read the Supreme Court introduction for the land dispute and the reported opinions for the limits on amendment under Article 368.",
   "republic-chipko":
-    "The village, participants and occasion are essential to identifying a Chipko photograph. Later protests using the same name in other regions are not interchangeable with the Himalayan movement. Local testimony should accompany a securely dated archival image.",
+    "The 2004 reunion photograph identifies the Reni group collectively. The 2014 photograph shows Bhatt speaking in Delhi. Read his account alongside the history of the women at Reni to distinguish the two village actions.",
   "republic-aryabhata":
-    "Use an authorised spacecraft photograph or an explicitly labelled model. A search result comparing the satellite with a college building was unsuitable as spacecraft evidence. Distinguish launch date, nominal mission, functioning hardware and orbital lifetime.",
+    "Compare the separate assemblies with the upper photograph in the ISRO report. The lower photograph shows Bhaskara-II. Use the mission specifications for the planned duration and the 1992 report for the end of the orbit.",
   "republic-emergency":
-    "A dated proclamation, detention order or censored newspaper page can make the restrictions visible. A retrospective illustration needs to be labelled as such. Read official documents alongside testimony from people affected, without inferring the full experience from one leader's portrait.",
+    "Read the second proclamation on PDF page 81, then compare the majority order on page 286 with the dissent on page 95. The court record addresses detention. The Indian Express account describes how censorship affected one newsroom.",
   "republic-election-1977":
-    "The Nationaal Archief image places Morarji Desai in the March 1977 transition. It is not a polling photograph or a result sheet. Compare the archive record with electoral data and accounts of the end of the Emergency.",
+    "The three Anefo records are dated 21 March 1977. They identify political figures, not scenes of voting. Compare the Rae Bareli contest with the national seat totals in Election Commission table 6.11.",
   "republic-cricket-1983":
     "The official ICC highlights show selected play from the final. Their upload date is much later than the match. A licensed scorecard or contemporary team photograph remains useful; stills from the feature film 83 would require a clear reconstruction label.",
   "republic-anti-sikh-violence":
@@ -210,10 +210,82 @@ export const postIndependenceAdditionalSources: Readonly<
   ],
   "republic-basic-structure": [
     {
+      id: "republic-basic-structure-intro",
+      title: "From Kerala land reforms to constitutional amendments",
+      url: "https://judgments.ecourts.gov.in/KBJ/?p=home/intro",
+      publisher: "Supreme Court of India",
+    },
+    {
       id: "republic-basic-structure-scr",
       title: "Kesavananda Bharati v State of Kerala, [1973] Supp SCR 1",
       url: "https://www.sci.gov.in/document/his-holiness-kesavananda-bharati-v-state-of-kerala-1973-supp-scr-1/",
       publisher: "Supreme Court of India",
+    },
+  ],
+  "republic-election-1977": [
+    {
+      id: "republic-election-1977-eci",
+      title: "Lok Sabha seats and vote shares, table 6.11, 1977 row",
+      url: "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzGjJMI0%2FjETs7fjrM8lYn4q0vCivj94MhpU3oJn7R5vrT16TiGkIgrvGfcMND0TasK6qlsuh5iZIkAbkwBAifqg%3D%3D#page=67",
+      publisher: "Election Commission of India",
+    },
+    {
+      id: "republic-election-1977-rae-bareli",
+      title: "1977 Lok Sabha elections: the Rae Bareli contest and the transfer of power",
+      url: "https://indianexpress.com/article/explained/explained-history/emergency-first-non-congress-govt-and-a-promise-belied-9306583/lite/",
+      publisher: "The Indian Express",
+    },
+  ],
+  "republic-emergency": [
+    {
+      id: "republic-emergency-adm-jabalpur",
+      title: "ADM Jabalpur v. S. S. Shukla, 28 April 1976, PDF pages 81, 95 and 286",
+      url: "https://api.sci.gov.in/judgment/judis/5622.pdf",
+      publisher: "Supreme Court of India",
+    },
+    {
+      id: "republic-emergency-newsroom",
+      title: "The Emergency, 50 years on: When the government pushed, and a newsroom pushed back",
+      url: "https://indianexpress.com/article/political-pulse/government-pushed-newsroom-pushed-back-emergency-1975-10086728/lite/",
+      publisher: "The Indian Express",
+    },
+  ],
+  "republic-aryabhata": [
+    {
+      id: "republic-aryabhata-reentry",
+      title: "Aryabhata and Bhaskara-II End their Sojourn in Space, PDF page 18",
+      url: "https://www.isro.gov.in/media_isro/pdf/ResourcesPdf/SpaceIndia/publication%2846%29.pdf#page=18",
+      publisher: "ISRO, Space India, October 1991 to March 1992",
+    },
+  ],
+  "republic-chipko": [
+    {
+      id: "republic-chipko-garhwal",
+      title: "Chipko Movement of Garhwal Himalaya, India",
+      url: "https://sbb.uk.gov.in/files/Documents/chipko_movt.pdf",
+      publisher: "Uttarakhand Biodiversity Board",
+    },
+    {
+      id: "republic-chipko-nature",
+      title: "How a tree-hugging protest transformed Indian environmentalism",
+      url: "https://www.nature.com/articles/d41586-024-00895-y",
+      publisher: "Nature",
+    },
+  ],
+  "republic-simla": [
+    {
+      id: "republic-simla-peacemaker",
+      title: "Agreement on Bilateral Relations, Simla, 2 July 1972",
+      url: "https://peacemaker.un.org/sites/default/files/document/files/2024/05/in20pk720702simla20agreement.pdf",
+      publisher: "United Nations Peacemaker",
+    },
+  ],
+  "republic-war-1971": [
+    {
+      id: "republic-war-1971-unhcr",
+      title: "Rupture in South Asia, The State of the World's Refugees 2000, chapter 3",
+      url: "https://www.unhcr.org/sites/default/files/legacy-pdf/3ebf9bab0.pdf",
+      publisher: "UNHCR",
     },
   ],
   "republic-operation-flood": [
@@ -221,6 +293,18 @@ export const postIndependenceAdditionalSources: Readonly<
       id: "republic-operation-flood-phases",
       title: "Operation Flood: programme phases and cooperative organisation",
       url: "https://www.nddb.coop/about/genesis/flood",
+      publisher: "National Dairy Development Board",
+    },
+    {
+      id: "republic-operation-flood-anand",
+      title: "The Anand Pattern",
+      url: "https://www.nddb.coop/about/genesis/pattern",
+      publisher: "National Dairy Development Board",
+    },
+    {
+      id: "republic-operation-flood-kurien",
+      title: "Dr. Verghese Kurien",
+      url: "https://www.nddb.coop/node/433",
       publisher: "National Dairy Development Board",
     },
   ],
@@ -328,15 +412,39 @@ export const postIndependenceReadingNotes: Readonly<
   },
   "republic-banks": {
     title: "Ownership change and the reach of banking",
-    text: "The RBI history identifies the nationalisation of fourteen banks in 1969 as a major institutional change followed by banking expansion. A branch photograph alone cannot measure access to credit. Compare dated branch and deposit series, with rural and urban coverage and consistent definitions, before drawing conclusions about outcomes.",
+    text: "Find the retrospective date in section 1 of the 1970 Act and check the list of acquired banks in its First Schedule. Use the RBI chart to compare office growth in rural and semi-urban areas. Borrower-level evidence is needed to judge who gained access to credit.",
+  },
+  "republic-basic-structure": {
+    title: "What did the seven judges agree on?",
+    text: "The majority accepted a limit on the power to amend. The judges wrote separate opinions, so examples of basic features in one opinion should not be read as an exhaustive list agreed by the entire bench.",
+  },
+  "republic-chipko": {
+    title: "What can a reunion photograph tell us?",
+    text: "The original caption dates the gathering to 2004. The file was uploaded in 2007. Neither date belongs to the forest action itself, and the caption does not name each woman or describe what she did in 1974.",
+  },
+  "republic-simla": {
+    title: "Which line did the agreement describe?",
+    text: "Paragraph 4 distinguishes two commitments. The armies were to withdraw to their respective sides of the international border. In Jammu and Kashmir, the parties agreed to respect the Line of Control resulting from the ceasefire of 17 December 1971. They left a final settlement for further discussion.",
+  },
+  "republic-war-1971": {
+    title: "What does the figure of ten million count?",
+    text: "UNHCR estimates that about ten million people crossed from East Pakistan into India between April and December 1971. That estimate covers cross-border flight. It excludes people displaced within East Pakistan and cannot be used as a death toll.",
   },
   "republic-operation-flood": {
     title: "A cooperative system built in phases",
     text: "NDDB describes three phases: 1970-80, 1981-85 and 1985-96. Producer cooperatives linked procurement, inputs, processing and urban markets. The programme was not a single dairy opening. Its early financing included proceeds from donated milk powder and butter oil; later plant photographs show infrastructure at their capture date.",
   },
+  "republic-election-1977": {
+    title: "Why does the results table say BLD?",
+    text: "Janata candidates used the Bharatiya Lok Dal (BLD) election symbol. The Election Commission recognised Janata as a national party in May 1977. Its statistical table records the March result under BLD, so the two labels should not be counted separately.",
+  },
+  "republic-emergency": {
+    title: "Two orders, two different questions",
+    text: "The proclamation of 25 June 1975 invoked Article 352. A separate presidential order on 27 June restricted access to courts to enforce specified rights. The Supreme Court considered the effect of that second order on detention challenges in 1976.",
+  },
   "republic-aryabhata": {
     title: "Spacecraft operation and orbital lifetime",
-    text: "ISRO dates the launch to 19 April 1975 on a Soviet rocket and distinguishes the nominal mission from the much longer orbital lifetime. The satellite re-entered in February 1992. Remaining in orbit is not equivalent to delivering scientific observations continuously for seventeen years.",
+    text: "ISRO lists a planned mission of six months and reports that the spacecraft mainframe remained active until March 1981. Aryabhata stayed in orbit until 10 February 1992. Neither the mainframe date nor the re-entry date tells us how long each experiment returned data.",
   },
   "republic-cricket-1983": {
     title: "A sporting result and its later cultural life",
@@ -440,13 +548,13 @@ export const postIndependenceAdditionalImageNeeds: Readonly<Record<string, strin
   "republic-war-1962":
     "Add a reuse-cleared archival map with an identified cartographer, date and original legend. Explain how its lines distinguish claims and positions at the time.",
   "republic-isro":
-    "Add the dated 1969 establishment record or an authenticated early Indian experiment photograph. The September NASA agreement image documents cooperation rather than the founding meeting.",
+    "Add a catalogued and reuse-cleared copy of the August 1969 establishment order, with the date, issuing authority and archive reference.",
   "republic-war-1971":
-    "Add a securely identified refugee or civilian account with non-graphic imagery and reuse permission. The surrender photograph and museum document copy cover only the military conclusion.",
+    "Seek a refugee account with consent for publication and an archive reference. Check the Salt Lake negative against the original collection register before assigning a capture date.",
   "republic-reforms":
     "Add a 1991 Budget page and a properly sourced foreign-exchange series with units. The Budget-day interview is already illustrated.",
   "republic-basic-structure":
-    "Add the relevant 1973 judgment pages from the Supreme Court reported judgment, with paragraph references. The 2019 courthouse photograph is institutional context.",
+    "A reuse-cleared facsimile of the relevant 1973 Supreme Court Reports pages, with page or paragraph references. The linked judgment supplies the text.",
   "republic-polio":
     "Add the 2014 regional certification document or a dated campaign map. The 2002 vaccination photograph does not depict certification.",
   "republic-mars":

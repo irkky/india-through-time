@@ -28,6 +28,10 @@ Section 209 update, 15 December 2026. Three images open the 1965 India-Pakistan 
 
 Section 210 update, 15 December 2026. Two photographs and a historical wheat table open the Green Revolution gallery, bringing the inventory to **67 distinct local images** across **37 illustrated galleries**.
 
+Section 211 update, 16 December 2026. A court ruling, a chart and a photograph open the bank nationalisation gallery, bringing the inventory to **70 distinct local images** across **38 illustrated galleries**.
+
+Section 212 update, 16 December 2026. Two Thumba visuals join the existing ISRO gallery, bringing the inventory to **72 distinct local images** across **38 illustrated galleries**.
+
 See the [authoring guide](post-independence-content.md), [new media manifest](post-independence-researched-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
 
 ## How to complete a tag
@@ -51,16 +55,16 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [War with China](#republic-war-1962)                                              | 1962                |      2 | YouTube   |
 | [India-Pakistan war](#republic-war-1965)                                          | 1965                |      3 | YouTube   |
 | [The Green Revolution: new seeds and uneven change](#republic-green-revolution)   | 1966–1972 (approx.) |      3 | YouTube   |
-| [Nationalisation of fourteen major banks](#republic-banks)                        | 1969                |      0 | —         |
-| [ISRO is established](#republic-isro)                                             | 1969                |      1 | —         |
-| [Operation Flood: building dairy cooperatives](#republic-operation-flood)         | 1970–1996           |      1 | Publisher |
-| [War and the emergence of Bangladesh](#republic-war-1971)                         | 1971                |      2 | —         |
-| [The Simla Agreement](#republic-simla)                                            | 1972                |      0 | —         |
-| [Kesavananda Bharati: limits on amendment power](#republic-basic-structure)       | 1973                |      1 | —         |
-| [Chipko: forests, livelihoods and local action](#republic-chipko)                 | 1973–1974 (approx.) |      0 | —         |
-| [Aryabhata: India's first satellite](#republic-aryabhata)                         | 1975                |      0 | —         |
-| [The Emergency: civil liberties under pressure](#republic-emergency)              | 1975–1977           |      0 | —         |
-| [The 1977 election and a change of government](#republic-election-1977)           | 1977                |      1 | —         |
+| [Nationalisation of fourteen major banks](#republic-banks)                        | 1969                |      3 | YouTube   |
+| [ISRO is established](#republic-isro)                                             | 1969                |      3 | YouTube   |
+| [Operation Flood: building dairy cooperatives](#republic-operation-flood)         | 1970–1996           |      3 | Publisher |
+| [War and the emergence of Bangladesh](#republic-war-1971)                         | 1971                |      4 | —         |
+| [The Simla Agreement](#republic-simla)                                            | 1972                |      2 | —         |
+| [Kesavananda Bharati: limits on amendment power](#republic-basic-structure)       | 1973                |      3 | —         |
+| [Chipko: forests, livelihoods and local action](#republic-chipko)                 | 1973–1974 (approx.) |      2 | —         |
+| [Aryabhata: India's first satellite](#republic-aryabhata)                         | 1975                |      2 | —         |
+| [The Emergency: civil liberties under pressure](#republic-emergency)              | 1975–1977           |      3 | —         |
+| [The 1977 election and a change of government](#republic-election-1977)           | 1977                |      3 | —         |
 | [India wins the men's Cricket World Cup](#republic-cricket-1983)                  | 1983                |      0 | Publisher |
 | [Assassination and anti-Sikh violence](#republic-anti-sikh-violence)              | 1984                |      0 | —         |
 | [Bhopal: industrial disaster and public safety](#republic-bhopal)                 | 1984                |      1 | —         |
@@ -429,18 +433,22 @@ The three report plates come from the 1955 Government of India publication and a
 - ID: `republic-banks`
 - Dates: 1969 CE
 - Region: India
-- Date note: Calendar date or conventional political span. Ownership change is not proof that every household obtained credit; assess access with dated regional evidence.
+- Date note: The first nationalisation began by ordinance on 19 July 1969. The Supreme Court struck down the 1969 Act on 10 February 1970. The March 1970 replacement Act treated most provisions as effective from 19 July 1969. [RBI chronology](https://rbi.org.in/scripts/his_Chro1968to1985.aspx) · [Supreme Court judgment](https://api.sci.gov.in/jonew/judis/1504.pdf#page=68) · [1970 Act](https://financialservices.gov.in/sites/default/files/Act-Policies/2026-02/Banking-Companies-Act-1970.pdf#page=3).
 
-**Image still needed:** use the acquisition brief below.
+### Gallery
+
+1. Majority ruling in R. C. Cooper v. Union of India, 10 February 1970. Cropped from page 68 of the official judgment. [Supreme Court PDF](https://api.sci.gov.in/jonew/judis/1504.pdf#page=68) · [India’s Copyright Act, section 52(1)(q)(iv)](https://indiacode.ecourtsindia.com/copyright-act/section/52/).
+2. Rural and semi-urban bank offices, 1969 and 1985. Original chart from published RBI counts. Rural offices increased from 1,443 to 30,185, and semi-urban offices from 3,337 to 9,816. [RBI report, chapter IV, paragraph 4.19](https://rbi.org.in/scripts/PublicationsView.aspx?id=10488).
+3. Central Bank of India’s Mumbai main office, photographed on 27 January 2012 by Karthik Nadar. The institution appears in the 1970 Act’s First Schedule. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Central_Bank_of_India,_Mumbai.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
 ### Still to add
 
-- `ADD_REPUBLIC_BANKS_EVIDENCE`: A 1969 notification or bank-branch expansion chart with a clear baseline. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_BANKS`: Add regional testimony or a dated primary document for Nationalisation of fourteen major banks. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_BANKS_EVIDENCE`: Add a verified scan of the Gazette of India issue publishing Ordinance 8 of 1969 on 19 July. Record the Gazette part, section, page and applicable reuse terms.
 
-**Reading guidance:** The nationalisation notification establishes the legal action. A dated branch series can help examine subsequent expansion, but must identify its coverage and units. A modern bank sign or current financial advertisement would provide little evidence about the 1969 change.
+### Reading guidance
 
-**Sources:** [RBI: ownership and corporate structure of Indian private-sector banks](https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1160) · [Reserve Bank history: nationalisation and the 1991 crisis](https://systemhealth.rbi.org.in/Scripts/Project1.aspx.html)
+- Read the government’s reasons in the 21 July statement. Then compare the RBI’s December 1969 Lead Bank Scheme entry and its account of the six further nationalisations in 1980. [Lok Sabha statement](https://eparlib.sansad.in/bitstream/123456789/800789/1/pms_04_08_21-07-1969.pdf#page=1) · [RBI chronology](https://rbi.org.in/scripts/his_Chro1968to1985.aspx).
+- Office counts measure the physical reach of banking. The study of rural branch licensing examines a later policy and uses different evidence to estimate outcomes. [RBI branch counts](https://rbi.org.in/scripts/PublicationsView.aspx?id=10488) · [Burgess and Pande, American Economic Review](https://doi.org/10.1257/0002828054201242).
 
 <a id="republic-isro"></a>
 
@@ -449,20 +457,21 @@ The three report plates come from the 1955 Government of India publication and a
 - ID: `republic-isro`
 - Dates: 1969 CE
 - Region: India
-- Date note: Calendar date or conventional political span. ISRO's founding is distinct from the 1962 formation of INCOSPAR and the 1972 creation of the Department of Space.
+- Date note: INCOSPAR was formed in 1962. ISRO succeeded it on 15 August 1969 and came under the Department of Space on 1 June 1972. [Department of Space milestones](https://www.isro.gov.in/media_isro/pdf/AnnualReport/Annual_Report_2024_25_Eng.pdf#page=185).
 
 ### Available images
 
 - [Sarabhai at the satellite-television agreement, 1969](https://commons.wikimedia.org/wiki/File:Vikram_Sarabhai.jpg) — `/assets/images/post-independence/researched/sarabhai-paine-1969.jpg`
   - A crop of NASA's photograph of the 18 September 1969 agreement with Thomas Paine shows Sarabhai signing. Paine is outside this crop. The agreement concerns experimental satellite television for India; the later operational experiment has its own dates.
   - Credit: NASA / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Vikram_Sarabhai.jpg#Licensing).
+- NASA photograph of an Arcas sounding rocket at Thumba. The exposure date is unconfirmed. [Source and public-domain status](https://commons.wikimedia.org/wiki/File:TERLS-03.jpg).
+- Thumba launch station locator, 2012, by MarcRic. [Source](https://commons.wikimedia.org/wiki/File:TERLS_location-01.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
 
 ### Still to add
 
-- `ADD_REPUBLIC_ISRO_EVIDENCE`: Add the dated 1969 establishment record or an authenticated early Indian experiment photograph. The September NASA agreement image documents cooperation rather than the founding meeting.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_ISRO`: Add regional testimony or a dated primary document for ISRO is established. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_ISRO_EVIDENCE`: Add a catalogued, reuse-cleared copy of the August 1969 establishment order with its issuing authority, date and archive reference.
 
-**Reading guidance:** The Sarabhai-Paine photograph records a specific cooperation agreement in September 1969. It provides early institutional context without pretending to show ISRO's establishment meeting. The later satellite-television experiment has its own operational dates.
+**Reading guidance** Compare the first Thumba launch in 1963 with the 1969 agreement and the operation of the satellite-television experiment in 1975–76. [ISRO chronology](https://www.isro.gov.in/ISRO_EN/Timeline.html) · [NASA history](https://www.nasa.gov/wp-content/uploads/2023/12/newsnotes-40-4-winter-2023.pdf#page=22).
 
 **Sources:** [ISRO: institutional and mission timeline](https://www.isro.gov.in/ISRO_EN/Timeline.html) · [Sarabhai at the satellite-television agreement, 1969: image record and provenance](https://commons.wikimedia.org/wiki/File:Vikram_Sarabhai.jpg)
 
@@ -480,6 +489,12 @@ The three report plates come from the 1955 Government of India publication and a
 - [Milk-processing infrastructure at Anand](https://commons.wikimedia.org/wiki/File:Amul_Plant_at_Anand.jpg) — `/assets/images/post-independence/researched/amul-anand.jpg`
   - An Amul plant view at Anand. The capture date is not established in the catalogue. Use it to examine dairy infrastructure, not as evidence of a particular Operation Flood phase or the programme launch in 1970.
   - Credit: Notnarayan / Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+- [Verghese Kurien with students](https://commons.wikimedia.org/wiki/File:Dr._V._kurien.JPG) — `/assets/images/post-independence/researched/kurien-students-2009.jpg`
+  - Kurien drew up Operation Flood in the late 1960s. This group portrait dates to 8 April 2009, thirteen years after the final phase ended.
+  - Credit: Swetapadma07 / Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- [From dairy to counter: Amul at Rajkot station](https://commons.wikimedia.org/wiki/File:Amul_stall_at_Rajkot_railway_station_IMG_20200125_182033.jpg) — `/assets/images/post-independence/researched/amul-rajkot-2020.jpg`
+  - At Rajkot railway station on 25 January 2020, travellers could buy Amul products. This later view shows the retail end of the cooperative network. The packages cannot tell us what producers earned.
+  - Credit: Sumita Roy Dutta / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 **[Watch the film](https://www.nddb.coop/about/film)** — The institution explains its cooperative-development work in a later overview. Use this perspective alongside the programme-phase account and producer experience; modern dairy scenes must not be dated to the 1970 launch. External viewing only; no video file is redistributed.
 
@@ -488,9 +503,9 @@ The three report plates come from the 1955 Government of India publication and a
 - `ADD_REPUBLIC_OPERATION_FLOOD_EVIDENCE`: A dated cooperative milk-collection photograph or phase-specific NDDB diagram. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
 - `RESEARCH_PLACEHOLDER_REPUBLIC_OPERATION_FLOOD`: Add regional testimony or a dated primary document for Operation Flood: building dairy cooperatives. Keep published statistics, estimates and later interpretations distinct.
 
-**Reading guidance:** The Anand plant image illustrates dairy infrastructure but has no established capture date. Read it with the phased programme description and the institutional film. Neither the photograph nor a promotional overview captures every producer's experience of cooperative participation.
+**Reading guidance:** Read the Anand plant, Kurien portrait and Rajkot counter as three views of processing, leadership and retail. The plant photograph is undated. Both dated photographs postdate Operation Flood. A village payment register would tell us more about individual earnings.
 
-**Sources:** [National Dairy Development Board: Operation Flood](https://www.nddb.org/about/genesis/flood) · [Milk-processing infrastructure at Anand: image record and provenance](https://commons.wikimedia.org/wiki/File:Amul_Plant_at_Anand.jpg) · [Operation Flood: programme phases and cooperative organisation](https://www.nddb.coop/about/genesis/flood) · [Watch: NDDB Overview Film](https://www.nddb.coop/about/film)
+**Sources:** [National Dairy Development Board: Operation Flood](https://www.nddb.coop/about/genesis/flood) · [Milk-processing infrastructure at Anand: image record and provenance](https://commons.wikimedia.org/wiki/File:Amul_Plant_at_Anand.jpg) · [The Anand Pattern](https://www.nddb.coop/about/genesis/pattern) · [Dr. Verghese Kurien](https://www.nddb.coop/node/433) · [Watch: NDDB Overview Film](https://www.nddb.coop/about/film)
 
 <a id="republic-war-1971"></a>
 
@@ -503,6 +518,12 @@ The three report plates come from the 1955 Government of India publication and a
 
 ### Available images
 
+- [Crossing into India in 1971](https://commons.wikimedia.org/wiki/File:Bangladesh_War_1971_Movements.png) — `/assets/images/post-independence/researched/bangladesh-movements-1971.png`
+  - Follow the refugee arrows towards India. This retrospective map combines civilian flight and military movements across 1971. The arrows do not measure how many people took each route.
+  - Credit: Attributed to Miljoshi / Wikimedia Commons. [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).
+- [Salt Lake refugee camp, Calcutta](https://commons.wikimedia.org/wiki/File:Com_L20-0933-0006-0003.jpg) — `/assets/images/post-independence/researched/salt-lake-camp.jpg`
+  - Heinz Baumann photographed this gathering at Salt Lake. The archive caption identifies the camp with 1971, but the Commons date field reads 7 February 1970. The capture date remains unresolved.
+  - Credit: Heinz Baumann / ETH-Bibliothek Zürich, Bildarchiv / Com_L20-0933-0006-0003. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - [Signing the surrender instrument, 16 December 1971](https://commons.wikimedia.org/wiki/File:1971_Instrument_of_Surrender.jpg) — `/assets/images/post-independence/researched/surrender-1971.jpg`
   - The Indian Navy catalogue identifies Aurora and Niazi at the signing in Dhaka. The photograph documents a military surrender; it does not by itself explain the preceding violence, refugee experiences or Bangladesh's entire liberation struggle.
   - Credit: Indian Navy / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
@@ -512,12 +533,12 @@ The three report plates come from the 1955 Government of India publication and a
 
 ### Still to add
 
-- `ADD_REPUBLIC_WAR_1971_EVIDENCE`: Add a securely identified refugee or civilian account with non-graphic imagery and reuse permission. The surrender photograph and museum document copy cover only the military conclusion.
+- `ADD_REPUBLIC_WAR_1971_EVIDENCE`: Seek a refugee account with consent for publication and an archive reference. Check the Salt Lake negative against the original collection register before assigning a capture date.
 - `RESEARCH_PLACEHOLDER_REPUBLIC_WAR_1971`: Add regional testimony or a dated primary document for War and the emergence of Bangladesh. Keep published statistics, estimates and later interpretations distinct.
 
-**Reading guidance:** Compare the signing photograph with the museum copy of the surrender instrument. The copy was photographed in 2022; the historical instrument is dated 16 December 1971. These objects document the surrender, not the entire war, displacement or the contributions of Bangladesh's liberation movement.
+**Reading guidance:** The map traces movement across borders. The Salt Lake photograph brings one camp into view, although its date is disputed. Compare the signing in Dhaka on 16 December 1971 with the museum copy photographed in 2022. Neither records what families experienced on the journey home.
 
-**Sources:** [National War Memorial: 1971 war](https://nationalwarmemorial.gov.in/murals/totem_details/4) · [Signing the surrender instrument, 16 December 1971: image record and provenance](https://commons.wikimedia.org/wiki/File:1971_Instrument_of_Surrender.jpg) · [A museum copy of the 1971 surrender instrument: image record and provenance](<https://commons.wikimedia.org/wiki/File:Pakistani_Instrument_of_Surrender_(16_December_1971),_Copy_of_Document_in_the_Bangladesh_Military_Museum,_Dhaka.jpg>)
+**Sources:** [UNHCR: Rupture in South Asia](https://www.unhcr.org/sites/default/files/legacy-pdf/3ebf9bab0.pdf) · [National War Memorial: 1971 war](https://nationalwarmemorial.gov.in/murals/totem_details/4) · [Signing the surrender instrument, 16 December 1971: image record and provenance](https://commons.wikimedia.org/wiki/File:1971_Instrument_of_Surrender.jpg) · [A museum copy of the 1971 surrender instrument: image record and provenance](<https://commons.wikimedia.org/wiki/File:Pakistani_Instrument_of_Surrender_(16_December_1971),_Copy_of_Document_in_the_Bangladesh_Military_Museum,_Dhaka.jpg>)
 
 <a id="republic-simla"></a>
 
@@ -528,16 +549,22 @@ The three report plates come from the 1955 Government of India publication and a
 - Region: Shimla
 - Date note: Calendar date or conventional political span. A treaty text records commitments, not proof that disagreements disappeared or every commitment was fulfilled.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+- [Indira Gandhi before the Simla talks](<https://commons.wikimedia.org/wiki/File:Indira_and_Nixon_(cropped).jpg>) — `/assets/images/post-independence/researched/simla-indira-gandhi-1971.jpg`
+  - Indian Prime Minister Indira Gandhi signed the agreement for India. This White House photograph shows her with US President Richard Nixon on 4 November 1971, eight months before the talks in Shimla.
+  - Credit: Robert LeRoy Knudsen / White House Photo Office / US National Archives, via Wikimedia Commons (existing crop). [Public domain](<https://commons.wikimedia.org/wiki/File:Indira_and_Nixon_(cropped).jpg#Licensing>).
+- [Zulfikar Ali Bhutto in December 1971](<https://commons.wikimedia.org/wiki/File:Zulfikar_Ali_Bhutto_1971.jpg>) — `/assets/images/post-independence/researched/simla-bhutto-1971.jpg`
+  - Pakistan's President Zulfikar Ali Bhutto signed the agreement with Gandhi. The Dutch National Archives dates this photograph to 21 December 1971, five days after the surrender in Dhaka. It shows Bhutto before the Simla summit.
+  - Credit: Photographer unknown / Nationaal Archief, The Hague, Anefo collection 2.24.01.04, 925-2557 / Wikimedia Commons. [CC BY-SA 3.0 Netherlands](<https://creativecommons.org/licenses/by-sa/3.0/nl/>).
 
 ### Still to add
 
-- `ADD_REPUBLIC_SIMLA_EVIDENCE`: The signed agreement or an authenticated July 1972 meeting photograph. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_SIMLA`: Add regional testimony or a dated primary document for The Simla Agreement. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_SIMLA_EVIDENCE`: A reuse-cleared facsimile bearing the signatures or an authenticated photograph of Gandhi and Bhutto at the July 1972 talks in Shimla. Include date, archive reference, creator and reuse terms.
 
-**Reading guidance:** The signed July 1972 agreement is the central object. An unrelated border ceremony or modern locator map cannot illustrate the negotiations accurately. A future photograph should identify the meeting, participants, exact date and archive.
+**Reading guidance:** Both photographs show the signatories in 1971, in separate settings. For the terms agreed at Shimla, compare paragraph 1(ii) on peaceful settlement with paragraph 4(ii) on the Line of Control.
 
-**Sources:** [Ministry of External Affairs: Simla Agreement](https://www.mea.gov.in/Portal/LegalTreatiesDoc/PA72B1578.pdf)
+**Sources:** [Ministry of External Affairs: Simla Agreement](https://www.mea.gov.in/Portal/LegalTreatiesDoc/PA72B1578.pdf) · [UN Peacemaker: agreement text](https://peacemaker.un.org/sites/default/files/document/files/2024/05/in20pk720702simla20agreement.pdf) · [Indira Gandhi before the Simla talks](<https://commons.wikimedia.org/wiki/File:Indira_and_Nixon_(cropped).jpg>) · [Zulfikar Ali Bhutto in December 1971](<https://commons.wikimedia.org/wiki/File:Zulfikar_Ali_Bhutto_1971.jpg>)
 
 <a id="republic-basic-structure"></a>
 
@@ -550,18 +577,23 @@ The three report plates come from the 1955 Government of India publication and a
 
 ### Available images
 
+- [Edneer Math: where the dispute began](https://commons.wikimedia.org/wiki/File:Edneer_Math.jpg) — `/assets/images/post-independence/researched/edneer-math-2018.jpg`
+  - Kesavananda Bharati headed this monastery in Kasaragod district. His challenge to Kerala land reforms concerned property held by the institution. This 2018 view shows the monastery without identifying the land at issue.
+  - Credit: Shamirpetwala / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Kesavananda Bharati in procession](https://commons.wikimedia.org/wiki/File:Shri_Keshvananda_Bharathi_Swamiji%27s_procession.jpg) — `/assets/images/post-independence/researched/kesavananda-procession-2012.jpg`
+  - On 8 October 2012, followers accompanied Kesavananda Bharati in a religious procession. The photograph shows the petitioner in his role as a spiritual leader, nearly four decades after the ruling.
+  - Credit: Bharathiya / Wikimedia Commons. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 - [Supreme Court buildings, 2019](https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India,_inside_buildings_02.jpg) — `/assets/images/post-independence/researched/supreme-court-2019.jpg`
   - Photographed in September 2019. This supplies institutional context for the linked judgment; it is not a photograph of the bench delivering that decision. The judgment text remains the evidence for the holding.
   - Credit: Pinakpani / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
 
 ### Still to add
 
-- `ADD_REPUBLIC_BASIC_STRUCTURE_EVIDENCE`: Add the relevant 1973 judgment pages from the Supreme Court reported judgment, with paragraph references. The 2019 courthouse photograph is institutional context.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_BASIC_STRUCTURE`: Add regional testimony or a dated primary document for Kesavananda Bharati: limits on amendment power. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_BASIC_STRUCTURE_EVIDENCE`: A reuse-cleared facsimile of the relevant 1973 Supreme Court Reports pages, with page or paragraph references. The linked judgment supplies the text.
 
-**Reading guidance:** The 2019 building photograph locates the institution; the 1973 judgment establishes the reasoning. Compare the separate opinions and the reported decision rather than treating a later courthouse photograph as an image of the deciding bench.
+**Reading guidance:** Start with the monastery, its head and the court. All three photographs postdate the case. Read the Supreme Court introduction for the land dispute and the reported opinions for the limits on amendment under Article 368.
 
-**Sources:** [Supreme Court: The Basic Structure Judgment](https://judgments.ecourts.gov.in/KBJ/?p=home/conclusion) · [Supreme Court buildings, 2019: image record and provenance](https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India,_inside_buildings_02.jpg) · [Kesavananda Bharati v State of Kerala, [1973] Supp SCR 1](https://www.sci.gov.in/document/his-holiness-kesavananda-bharati-v-state-of-kerala-1973-supp-scr-1/)
+**Sources:** [Supreme Court: The Basic Structure Judgment](https://judgments.ecourts.gov.in/KBJ/?p=home/conclusion) · [Supreme Court buildings, 2019: image record and provenance](https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India,_inside_buildings_02.jpg) · [Kesavananda Bharati v State of Kerala, [1973] Supp SCR 1](https://www.sci.gov.in/document/his-holiness-kesavananda-bharati-v-state-of-kerala-1973-supp-scr-1/) · [Supreme Court: origins of the case](https://judgments.ecourts.gov.in/KBJ/?p=home/intro)
 
 <a id="republic-chipko"></a>
 
@@ -572,16 +604,23 @@ The three report plates come from the 1955 Government of India publication and a
 - Region: Garhwal Himalaya
 - Date note: Approximate topic window; not an exact date for every development. This window introduces early actions, not the entire movement. Distinguish individual villages and the later spread of activism.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+- [Women of Reni, thirty years later](https://commons.wikimedia.org/wiki/File:Chipko_2004.jpg) — `/assets/images/post-independence/researched/chipko-reni-2004.jpg`
+  - The photographer identifies this group as surviving participants in the Reni action, gathered for the 30th anniversary in 2004. The photograph records the reunion, not the confrontation in March 1974.
+  - Credit: Ceti at English Wikipedia / Wikimedia Commons. [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/).
+- [Chandi Prasad Bhatt at Rashtrapati Bhavan](https://commons.wikimedia.org/wiki/File:Shri_Chandi_Prasad_Bhatt_addressing_after_receiving_the_Gandhi_Peace_Prize_for_the_year_2013,_at_Rashtrapati_Bhavan,_in_New_Delhi_on_July_15,_2014.jpg) — `/assets/images/post-independence/researched/chipko-bhatt-2014.jpg`
+  - Bhatt helped organise opposition to commercial felling at Mandal in 1973. Here he speaks in New Delhi on 15 July 2014 after receiving the Gandhi Peace Prize for 2013.
+  - Credit: President's Secretariat, Government of India / Press Information Bureau, photo 55156 / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
 
 ### Still to add
 
-- `ADD_REPUBLIC_CHIPKO_EVIDENCE`: A securely dated Chipko photograph naming the village and participants. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_CHIPKO`: Add regional testimony or a dated primary document for Chipko: forests, livelihoods and local action. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_CHIPKO_EVIDENCE`: A photograph taken during the 1973 Mandal or 1974 Reni action, with confirmed date, village, participants, photographer, archive reference and reuse terms.
+- `RESEARCH_PLACEHOLDER_REPUBLIC_CHIPKO`: Seek a first-person account from a Reni participant with an interview date, archive reference and permission to quote.
 
-**Reading guidance:** The village, participants and occasion are essential to identifying a Chipko photograph. Later protests using the same name in other regions are not interchangeable with the Himalayan movement. Local testimony should accompany a securely dated archival image.
+**Reading guidance:** The 2004 reunion photograph identifies the Reni group collectively. The 2014 photograph shows Bhatt speaking in Delhi. Read his account alongside the history of the women at Reni to distinguish the two village actions.
 
-**Sources:** [Forest governance workshop: Chandi Prasad Bhatt on Chipko](https://assets.publishing.service.gov.uk/media/57a08b97ed915d622c000d93/India-AnnexC-WorkshopReports.pdf)
+**Sources:** [Forest governance workshop: Chandi Prasad Bhatt on Chipko](https://assets.publishing.service.gov.uk/media/57a08b97ed915d622c000d93/India-AnnexC-WorkshopReports.pdf) · [Uttarakhand Biodiversity Board: Chipko in Garhwal](https://sbb.uk.gov.in/files/Documents/chipko_movt.pdf) · [Nature: Chipko and Indian environmentalism](https://www.nature.com/articles/d41586-024-00895-y)
 
 <a id="republic-aryabhata"></a>
 
@@ -592,16 +631,18 @@ The three report plates come from the 1955 Government of India publication and a
 - Region: India and Kapustin Yar
 - Date note: Calendar date or conventional political span. Distinguish the satellite's scientific operating life from the years its body remained in orbit.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
 
-### Still to add
+- [Aryabhata: spacecraft hardware](https://www.isro.gov.in/aryabhata_1.html) — `/assets/images/post-independence/researched/aryabhata-isro.webp`
+  - ISRO shows the outer panels and internal equipment separately. Compare the panels with the assembled satellite in Space India. The mission page gives no capture date or identification of the individual hardware units.
+  - Credit: Department of Space / ISRO, Aryabhata mission page. [DOS/ISRO reproduction permission with acknowledgement](https://www.isro.gov.in/Website_Policy.html).
+- [Aryabhata returns to Earth: the 1992 report](https://www.isro.gov.in/media_isro/pdf/ResourcesPdf/SpaceIndia/publication%2846%29.pdf#page=18) — `/assets/images/post-independence/researched/aryabhata-space-india-1992.webp`
+  - ISRO reported that Aryabhata re-entered the atmosphere on 10 February 1992. The upper photograph shows Aryabhata. The lower one shows a different satellite, Bhaskara-II. The article dates the end of each orbit, not the photographs.
+  - Credit: Department of Space / ISRO, Space India, October 1991 to March 1992, PDF page 18 (full page rendered as WebP). [DOS/ISRO reproduction permission with acknowledgement](https://www.isro.gov.in/Website_Policy.html).
 
-- `ADD_REPUBLIC_ARYABHATA_EVIDENCE`: An authorised Aryabhata photograph labelled as spacecraft, model or reconstruction. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_ARYABHATA`: Add regional testimony or a dated primary document for Aryabhata: India's first satellite. Keep published statistics, estimates and later interpretations distinct.
+**Reading guidance:** Compare the separate assemblies with the upper photograph in the ISRO report. The lower photograph shows Bhaskara-II. Use the mission specifications for the planned duration and the 1992 report for the end of the orbit.
 
-**Reading guidance:** Use an authorised spacecraft photograph or an explicitly labelled model. A search result comparing the satellite with a college building was unsuitable as spacecraft evidence. Distinguish launch date, nominal mission, functioning hardware and orbital lifetime.
-
-**Sources:** [ISRO: Aryabhata](https://www.isro.gov.in/aryabhata_1.html)
+**Sources:** [ISRO: Aryabhata](https://www.isro.gov.in/aryabhata_1.html) · [ISRO: Space India re-entry report](https://www.isro.gov.in/media_isro/pdf/ResourcesPdf/SpaceIndia/publication%2846%29.pdf#page=18)
 
 <a id="republic-emergency"></a>
 
@@ -612,16 +653,21 @@ The three report plates come from the 1955 Government of India publication and a
 - Region: India
 - Date note: Calendar date or conventional political span. The proclamation, its public announcement and later constitutional amendments have separate dates; use documented accounts for local experiences.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
 
-### Still to add
+- [The proclamation of 25 June 1975](https://api.sci.gov.in/judgment/judis/5622.pdf#page=81) — `/assets/images/post-independence/researched/emergency-adm-jabalpur-p81.webp`
+  - Look for the second proclamation. President Fakhruddin Ali Ahmed cited internal disturbance in June 1975. The first proclamation concerned the 1971 war. This is a court transcription, not the signed original.
+  - Credit: Supreme Court of India, ADM Jabalpur v. S. S. Shukla, 28 April 1976, JUDIS PDF p. 81 (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(iv) (judgment reproduction exception)](https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35).
+- [The majority order on detention](https://api.sci.gov.in/judgment/judis/5622.pdf#page=286) — `/assets/images/post-independence/researched/emergency-adm-jabalpur-p286.webp`
+  - The majority held that the presidential order of 27 June 1975 barred challenges to detention under Article 226 on the grounds listed here. Habeas corpus ordinarily lets a court examine whether someone is lawfully held.
+  - Credit: Supreme Court of India, ADM Jabalpur v. S. S. Shukla, 28 April 1976, JUDIS PDF p. 286 (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(iv) (judgment reproduction exception)](https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35).
+- [Justice H. R. Khanna dissents](https://api.sci.gov.in/judgment/judis/5622.pdf#page=95) — `/assets/images/post-independence/researched/emergency-adm-jabalpur-p95.webp`
+  - Khanna argued that the state still needed legal authority to deprive someone of life or liberty. Compare this passage with the majority order on page 286.
+  - Credit: Supreme Court of India, ADM Jabalpur v. S. S. Shukla, 28 April 1976, JUDIS PDF p. 95 (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(iv) (judgment reproduction exception)](https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35).
 
-- `ADD_REPUBLIC_EMERGENCY_EVIDENCE`: A June 1975 proclamation or censored newspaper page, with publication provenance. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_EMERGENCY`: Add regional testimony or a dated primary document for The Emergency: civil liberties under pressure. Keep published statistics, estimates and later interpretations distinct.
+**Reading guidance:** Read the second proclamation on PDF page 81, then compare the majority order on page 286 with the dissent on page 95. The court record addresses detention. The Indian Express account describes how censorship affected one newsroom.
 
-**Reading guidance:** A dated proclamation, detention order or censored newspaper page can make the restrictions visible. A retrospective illustration needs to be labelled as such. Read official documents alongside testimony from people affected, without inferring the full experience from one leader's portrait.
-
-**Sources:** [NCERT: The Crisis of Democratic Order](https://sathee.iitk.ac.in/ncert-books/class-12/political-science/politics-in-india-since-independence/chapter-06-the-crisis-of-democratic-order/)
+**Sources:** [NCERT: The Crisis of Democratic Order](https://sathee.iitk.ac.in/ncert-books/class-12/political-science/politics-in-india-since-independence/chapter-06-the-crisis-of-democratic-order/) · [Supreme Court: ADM Jabalpur](https://api.sci.gov.in/judgment/judis/5622.pdf) · [The Indian Express: newsroom account](https://indianexpress.com/article/political-pulse/government-pushed-newsroom-pushed-back-emergency-1975-10086728/lite/)
 
 <a id="republic-election-1977"></a>
 
@@ -637,15 +683,20 @@ The three report plates come from the 1955 Government of India publication and a
 - [Morarji Desai during the 1977 election transition](<https://commons.wikimedia.org/wiki/File:Oppositieleider_Morarji_Desai_(Janata_Partij),_Bestanddeelnr_929-0810.jpg>) — `/assets/images/post-independence/researched/morarji-desai-1977.jpg`
   - The Dutch Nationaal Archief dates this photograph to 21 March 1977, archive number 929-0810. It identifies a political leader during the transition; the Election Commission record is needed for electoral results.
   - Credit: Anefo / Wikimedia Commons. [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- [Indira Gandhi and the loss of Rae Bareli](<https://commons.wikimedia.org/wiki/File:Premier_Indira_Gandhi_(Congrespartij),_Bestanddeelnr_929-0811.jpg>) — `/assets/images/post-independence/researched/indira-gandhi-1977.jpg`
+  - Prime Minister Indira Gandhi lost her Rae Bareli seat in Uttar Pradesh to Raj Narain in 1977. The archive dates this record to 21 March, without establishing when the original portrait was taken.
+  - Credit: Anefo / Nationaal Archief, Netherlands, 929-0811 / Wikimedia Commons. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Raj Narain: a reversal in Rae Bareli](<https://commons.wikimedia.org/wiki/File:Radj_Narain,_Bestanddeelnr_929-0812.jpg>) — `/assets/images/post-independence/researched/raj-narain-1977.jpg`
+  - Raj Narain had lost to Gandhi in Rae Bareli in 1971. Six years later he won the same constituency. The archive dates this record to 21 March 1977 and does not identify the occasion pictured.
+  - Credit: Anefo / Nationaal Archief, Netherlands, 929-0812 / Wikimedia Commons. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 ### Still to add
 
 - `ADD_REPUBLIC_ELECTION_1977_EVIDENCE`: An ECI 1977 result table or correctly dated polling photograph. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_ELECTION_1977`: Add regional testimony or a dated primary document for The 1977 election and a change of government. Keep published statistics, estimates and later interpretations distinct.
 
-**Reading guidance:** The Nationaal Archief image places Morarji Desai in the March 1977 transition. It is not a polling photograph or a result sheet. Compare the archive record with electoral data and accounts of the end of the Emergency.
+**Reading guidance:** The three Anefo records are dated 21 March 1977. They identify political figures, not scenes of voting. Compare the Rae Bareli contest with the national seat totals in Election Commission table 6.11.
 
-**Sources:** [NCERT: The Crisis of Democratic Order](https://sathee.iitk.ac.in/ncert-books/class-12/political-science/politics-in-india-since-independence/chapter-06-the-crisis-of-democratic-order/) · [Morarji Desai during the 1977 election transition: image record and provenance](<https://commons.wikimedia.org/wiki/File:Oppositieleider_Morarji_Desai_(Janata_Partij),_Bestanddeelnr_929-0810.jpg>)
+**Sources:** [NCERT: The Crisis of Democratic Order](https://sathee.iitk.ac.in/ncert-books/class-12/political-science/politics-in-india-since-independence/chapter-06-the-crisis-of-democratic-order/) · [Morarji Desai during the 1977 election transition: image record and provenance](<https://commons.wikimedia.org/wiki/File:Oppositieleider_Morarji_Desai_(Janata_Partij),_Bestanddeelnr_929-0810.jpg>) · [Election Commission, table 6.11](https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzGjJMI0%2FjETs7fjrM8lYn4q0vCivj94MhpU3oJn7R5vrT16TiGkIgrvGfcMND0TasK6qlsuh5iZIkAbkwBAifqg%3D%3D#page=67) · [The Indian Express: 1977 election](https://indianexpress.com/article/explained/explained-history/emergency-first-non-congress-govt-and-a-promise-belied-9306583/lite/)
 
 <a id="republic-cricket-1983"></a>
 

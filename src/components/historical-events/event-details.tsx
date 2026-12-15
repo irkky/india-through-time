@@ -32,6 +32,10 @@ export function ImageNeeds({
   readonly compact?: boolean;
 }) {
   if (!event.imageNeeds?.length) return null;
+  // Requests for additional evidence can remain open after a gallery is published.
+  if (event.media?.some(({ kind }) => kind === "image" || kind === "illustration")) {
+    return null;
+  }
   return (
     <div
       className={compact ? "image-space image-space-compact" : "image-spaces"}
