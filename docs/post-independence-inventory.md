@@ -2,6 +2,12 @@
 
 Reviewed **1 November 2026**. **55 entries**, **244 evidence sections**, **30 illustrated galleries**, **29 distinct local images** (26 newly researched and three existing images), and **seven external film guides**. The 25 entries without suitable images retain specific acquisition requests; all 55 entries retain an additional evidence tag.
 
+Section 198 update, 12 December 2026. The Gandhi gallery now has three images, bringing the inventory to **31 distinct local images**.
+
+Section 199 update, 12 December 2026. Three images open the Hyderabad gallery, bringing the inventory to **34 distinct local images** across **31 illustrated galleries**.
+
+Section 200 update, 15 December 2026. Three constitutional facsimiles open the adoption gallery, bringing the inventory to **37 distinct local images** across **32 illustrated galleries**.
+
 See the [authoring guide](post-independence-content.md), [new media manifest](post-independence-researched-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
 
 ## How to complete a tag
@@ -12,9 +18,9 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 
 | Entry                                                                             | Date (CE)           | Images | Film      |
 | --------------------------------------------------------------------------------- | ------------------- | -----: | --------- |
-| [Gandhi's assassination: loss in a divided country](#republic-gandhi-1948)        | 1948                |      1 | Publisher |
-| [Hyderabad and the difficult integration of princely states](#republic-hyderabad) | 1948                |      0 | —         |
-| [The Constitution is adopted](#republic-constitution-adopted)                     | 1949                |      0 | —         |
+| [Gandhi's assassination: loss in a divided country](#republic-gandhi-1948)        | 1948                |      3 | YouTube   |
+| [Hyderabad and the difficult integration of princely states](#republic-hyderabad) | 1948                |      3 | YouTube   |
+| [The Constitution is adopted](#republic-constitution-adopted)                     | 1949                |      3 | YouTube   |
 | [India becomes a republic](#republic-republic)                                    | 1950                |      1 | —         |
 | [The First Five-Year Plan: organising development](#republic-first-plan)          | 1951–1956           |      1 | —         |
 | [The first general election](#republic-first-election)                            | 1951–1952           |      1 | —         |
@@ -75,24 +81,24 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 - ID: `republic-gandhi-1948`
 - Dates: 1948 CE
 - Region: New Delhi
-- Date note: Calendar date or conventional political span. Separate contemporary records from later commemorations; a memorial photograph does not document the assassination itself.
+- Date note: Gandhi fasted from 13 to 18 January 1948. He was assassinated on 30 January. The funeral and cremation took place the next day, and the immersion ceremony at the Sangam was on 12 February. The commemorative stamps were issued on 15 August.
 
-### Available images
+### Gallery order
 
-- [Gandhi funeral, January 1948](https://commons.wikimedia.org/wiki/File:Gandhi_funeral.jpg) — `/assets/images/post-independence/researched/gandhi-funeral.jpg`
-  - The catalogue identifies the funeral in January 1948. This is public mourning after the assassination, not a photograph of the shooting. The scan comes through the Gandhi Smarak Sangrahalaya Samiti collection.
-  - Credit: Unidentified photographer / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Gandhi_funeral.jpg#Licensing).
+1. **Gandhi funeral, January 1948.** Existing photograph of public mourning, `gandhi-funeral.jpg`. Unidentified photographer, scanned from the Gandhi Smarak Sangrahalaya Samiti collection. [Image record and public-domain notice](https://commons.wikimedia.org/wiki/File:Gandhi_funeral.jpg#Licensing).
+2. **Bapu: India Post's 1948 Gandhi memorial stamp.** Ten-rupee stamp issued on 15 August 1948, scanned by Premnath Kudva, `gandhi-memorial-stamp-1948.jpg`. [Image record](https://commons.wikimedia.org/wiki/File:1948_Gandhi_04.jpg) · [Government Open Data License – India](https://www.data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf#page=3).
+3. **Birla House in New Delhi, now Gandhi Smriti.** James G. Howes's 2006 photograph of the memorial site, `gandhi-smriti-birla-house.jpg`. The source summary and upload history disagree on the month. [Image record and permission](https://commons.wikimedia.org/wiki/File:Gandhi_Smriti.jpg#Licensing).
 
-**[Watch the film](https://www.youtube.com/watch?v=4zq_JH_uxvA)** — Contemporary newsreel coverage of public mourning and the funeral. This is edited footage with period narration, not a recording of the assassination itself. Funeral and cremation imagery may be upsetting; viewing is optional. External viewing only; no video file is redistributed.
+The existing British Pathé guide offers edited newsreel coverage of mourning, the funeral and cremation. The site uses the publisher's player and links to the original posting. [British Pathé film](https://www.youtube.com/watch?v=4zq_JH_uxvA).
 
 ### Still to add
 
-- `ADD_REPUBLIC_GANDHI_1948_EVIDENCE`: A dated January 1948 mourning photograph or newspaper front page. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_GANDHI_1948`: Add regional testimony or a dated primary document for Gandhi's assassination: loss in a divided country. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_GANDHI_1948_EVIDENCE` requests a dated Indian newspaper front page reporting Gandhi's death or a dated photograph of mourning outside New Delhi. Include the publication or archive reference, creator if known, original caption, and explicit permission for website reuse.
 
-**Reading guidance:** The funeral photograph and newsreel document collective mourning. Their framing and selection shape how the event is remembered. Read them alongside dated accounts of Gandhi's final peace efforts; neither image is a record of the assassination itself.
+### Reading the evidence
 
-**Sources:** [Nobel Prize: Mahatma Gandhi, the missing laureate](https://www.nobelprize.org/prizes/themes/mahatma-gandhi-the-missing-laureate/) · [Gandhi funeral, January 1948: image record and provenance](https://commons.wikimedia.org/wiki/File:Gandhi_funeral.jpg) · [Watch: Funeral of Mahatma Gandhi: New Delhi, India (1948)](https://www.youtube.com/watch?v=4zq_JH_uxvA)
+- Compare Gandhi's conditions for ending the fast with the commitments reported by Nehru on 18 January. [Gandhi's speech before breaking the fast](https://www.gandhipedia150.in/static/data/highlighted_pdfs_output/Delhi_volume90_book_408.pdf) · [Nehru on the Delhi peace pledge](https://nehruarchive.in/documents/pledge-to-restore-harmony-18-january-1948-48ew6w).
+- Follow Nehru's announcement and later address at the Sangam, then read how public mourning extended beyond Delhi. [Radio announcement, 30 January](https://nehruarchive.in/documents/the-light-has-gone-out-30-january-1948-onxyq1) · [Address at the immersion, 12 February](https://nehruarchive.in/documents/the-last-journey-12-february-1948-onxy6l) · [Yasmin Khan, Performing Peace](https://doi.org/10.1017/S0026749X10000223).
 
 <a id="republic-hyderabad"></a>
 
@@ -101,18 +107,24 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 - ID: `republic-hyderabad`
 - Dates: 1948 CE
 - Region: Hyderabad and the Indian Union
-- Date note: Calendar date or conventional political span. Do not merge Hyderabad's history with Kashmir, Junagadh or Manipur. Each has a separate accession chronology and contested evidence.
+- Date note: The Standstill Agreement was signed on 29 November 1947. Indian forces entered Hyderabad on 13 September 1948, the Nizam ordered a ceasefire on 17 September, and formal military surrender followed on 18 September. The Nizam issued his constitutional proclamation on 23 November 1949, ahead of the Constitution's commencement on 26 January 1950.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. **Hyderabad State across the Deccan, 1909.** J. G. Bartholomew's map from the *Imperial Gazetteer of India*, `hyderabad-state-imperial-gazetteer-1909.jpg`. The early twentieth-century legend and division boundaries are preserved. [Image record and public-domain notice](https://commons.wikimedia.org/wiki/File:Hyderabad_state_1909.jpg#Licensing).
+2. **The Nizam's constitutional proclamation, 23 November 1949.** Opening of the farman on p. 369 of the Government of India's 1950 *White Paper on Indian States*, rendered as `hyderabad-farman-1949.jpg`. [Digitised page](<https://en.wikisource.org/wiki/Page:White_Paper_on_Indian_States_(1950).pdf/379>) · [Continuation](<https://en.wikisource.org/wiki/Page:White_Paper_on_Indian_States_(1950).pdf/380>) · [Reuse information](<https://commons.wikimedia.org/wiki/File:White_Paper_on_Indian_States_(1950).pdf#Licensing>).
+3. **The durbar hall at Chowmahalla Palace.** Nadiraziz's photograph of the Khilwat Mubarak, taken 2 July 2012, `hyderabad-chowmahalla-durbar-hall.jpg`. Commons' revised file credits R8cocin8 for watermark removal. [Image record](https://commons.wikimedia.org/wiki/File:Durbar_Hall,_Chowmohalla_Palace,_Hyderabad.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+The existing video from *The Hindu* covers political and military events in September 1948. Read the sources on civilian experiences alongside it. [Watch the video](https://www.youtube.com/watch?v=S3E_4H2EXYQ).
 
 ### Still to add
 
-- `ADD_REPUBLIC_HYDERABAD_EVIDENCE`: A sourced September 1948 accession or surrender document, with civilian testimony alongside it. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_HYDERABAD`: Add regional testimony or a dated primary document for Hyderabad and the difficult integration of princely states. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_HYDERABAD_EVIDENCE` requests a dated September 1948 ceasefire or surrender record, or a non-graphic civilian photograph or family record from an affected district. Include the archive or family provenance, original caption, date and explicit permission for website reuse.
 
-**Reading guidance:** The surrender instrument, civilian testimony and the political history of accession are different kinds of evidence. Candidate surrender photographs had inconsistent dates and uncertain publication provenance, so they are not treated here as securely cleared images. Avoid substituting a generic portrait of the Nizam.
+### Reading the evidence
 
-**Sources:** [NCERT: Challenges of Nation Building](https://sathee.iitk.ac.in/ncert-books/class-12/political-science/politics-in-india-since-independence/chapter-01-challenges-of-nation-building/)
+- The UN account records competing claims about Hyderabad's status. Compare Nehru's contemporaneous note with the later proclamation and the original First Schedule. [UN Yearbook](https://cdn.un.org/unyearbook/yun/pdf/1947-48/1947-48_481.pdf) · [Nehru's 17 September note](https://nehruarchive.in/documents/the-hyderabad-situation-17-september-1948-pg5z4y) · [Original First Schedule](https://egazette.gov.in/WriteReadData/1949/E-2358-1949-0000-109779.pdf#page=206).
+- The Sundarlal delegation investigated violence in affected districts. Read its findings alongside research on post-intervention administration and on the memories of Muslim residents. [Sundarlal report](https://static1.squarespace.com/static/5fd8d19b84774a17d4cd0bf7/t/69fc96c34da1fd0e0cc30487/1778161348603/Sundarlal%2BCommittee%2BReport%2Bon%2Bthe%2BMassacres%2Bin%2BHyderabad%2B%281948%29.pdf#page=14) · [Taylor C. Sherman](https://eprints.lse.ac.uk/32805/1/Sherman_Integration_princely_state_2007.pdf) · [Afsar Mohammad](https://www.cambridge.org/core/books/remaking-history/C98683E817AB2F54EC937390057E9EA0).
 
 <a id="republic-constitution-adopted"></a>
 
@@ -121,18 +133,24 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 - ID: `republic-constitution-adopted`
 - Dates: 1949 CE
 - Region: Constituent Assembly, New Delhi
-- Date note: Calendar date or conventional political span. Do not place the amended modern Preamble in 1949 without identifying later changes.
+- Date note: The Assembly adopted the Constitution on 26 November 1949. Members signed it on 24 January 1950. Under Article 394, specified provisions came into force immediately and the rest took effect on 26 January 1950.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. **The illuminated Preamble and the date of adoption.** English calligraphy by Prem Behari Narain Raizada and illumination by Beohar Rammanohar Sinha. Scan page 7 of the Survey of India photolithographic reproduction, `constitution-calligraphed-preamble.jpg`. [Scan and transcription](<https://en.wikisource.org/wiki/Page:The_Constitution_of_India_(Original_Calligraphed_and_Illuminated_Version).djvu/7>) · [Reuse information](<https://commons.wikimedia.org/wiki/File:The_Constitution_of_India_(Original_Calligraphed_and_Illuminated_Version).djvu#Licensing>).
+2. **Signatures of Constituent Assembly members.** Page 224 of the calligraphed edition, digital scan page 455, `constitution-assembly-signatures.jpg`. [Image record and reuse information](<https://commons.wikimedia.org/wiki/File:Constitution_of_India_(calligraphic)_455.jpg#Licensing>).
+3. **Article 394 in the Gazette, 26 November 1949.** Gazette page 2548, digital scan page 202, `constitution-article-394-gazette-1949.jpg`. [Scan and transcription](<https://en.wikisource.org/wiki/Page:The_Constitution_of_India_1949_(Gazette_Notification_Version).djvu/202>) · [Reuse information](<https://commons.wikimedia.org/wiki/File:The_Constitution_of_India_1949_(Gazette_Notification_Version).djvu#Licensing>).
+
+The existing Sansad TV video covers the drafting and adoption of the Constitution. [Watch on YouTube](https://www.youtube.com/watch?v=HKB6bKmoWLE).
 
 ### Still to add
 
-- `ADD_REPUBLIC_CONSTITUTION_ADOPTED_EVIDENCE`: The original Constitution's dated adoption page, with document provenance. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_CONSTITUTION_ADOPTED`: Add regional testimony or a dated primary document for The Constitution is adopted. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_CONSTITUTION_ADOPTED_EVIDENCE` requests a dated archival photograph of the 26 November 1949 vote or the 24 January 1950 signing. Include the photographer or collection, original caption, and explicit permission for website reuse.
 
-**Reading guidance:** A facsimile must identify its edition and distinguish the adoption date, signing and commencement. The original and subsequently amended Preamble are not identical. A photograph of a modern display should retain its display date rather than masquerade as the original manuscript.
+### Reading the evidence
 
-**Sources:** [MyGov: Constitution Day](https://www.mygov.in/campaigns/constitution-day) · [Article 394: original commencement provisions](https://www.constitutionofindia.net/articles/394-commencement/)
+- Follow the vote and formal signing in the Assembly proceedings, then use Article 394 to identify the provisions that took effect immediately. [26 November debate](https://www.constitutionofindia.net/debates/26-nov-1949/) · [24 January proceedings](https://www.constitutionofindia.net/debates/24-jan-1950/) · [Article 394](https://www.constitutionofindia.net/articles/394-commencement/).
+- Compare section 2 of the Forty-second Amendment Act with the wording in the illuminated Preamble to identify the later changes. [Forty-second Amendment as published](https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C042Act.pdf).
 
 <a id="republic-republic"></a>
 

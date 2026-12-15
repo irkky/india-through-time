@@ -1,91 +1,265 @@
 import type { EarlyModernRecord } from "../early-modern/records";
 import type { HistoricalSource } from "@/types/history";
 
-// New evidence moments complement, rather than copy, the Colonial Era milestones.
-type Row = [
-  string,
-  number,
-  number | null,
-  string,
-  string,
-  string[],
-  string,
-  string,
-  string,
-  string,
-  string,
-];
-const rows: Row[] = [
-  [
-    "tebhaga",
-    1946,
-    1947,
-    "Tebhaga: sharecroppers demand two-thirds",
-    "Bengal",
-    [],
-    "In September 1946 the Bengal Kisan Sabha called for sharecroppers to retain two-thirds of the crop in the Tebhaga movement.",
-    "Crop shares and control over harvested grain connected political freedom to agrarian livelihoods. The campaign continued into the final year of British rule.",
-    "The cited Kisan Sabha history is a later organisational account with its own political standpoint. Compare it with cultivators' testimony and land-revenue records.",
-    "https://kisansabha.org/aiks/resources/conference-documents/twenty-second-national-conference-of-the-all-india-kisan-sabha/",
-    "All India Kisan Sabha: retrospective presidential address",
-  ],
-  [
-    "rani-regiment",
-    1943,
-    1945,
-    "Rani of Jhansi Regiment: women in the INA",
-    "Southeast Asia and the struggle for Indian independence",
-    ["Subhas Chandra Bose", "Lakshmi Sahgal"],
-    "The Rani of Jhansi Regiment organised women within the Indian National Army during 1943–1945.",
-    "The INA sought Indian independence through armed struggle with Japanese support during the Second World War.",
-    "Training, nursing and combat experience must be distinguished. The regiment's history cannot be reduced to a claim that every member fought in battle.",
-    "https://biblioasia.nlb.gov.sg/all-sections/vol-14-issue-1-apr-jun-2018-warrior-women-rani-jhansi-regiment/",
-    "National Library Board Singapore: Warrior Women",
-  ],
-  [
-    "ina-trials",
-    1945,
-    1946,
-    "INA trials: defence, relief and public mobilisation",
-    "Delhi and across India",
-    ["Jawaharlal Nehru"],
-    "Trials of INA personnel generated defence and relief campaigns in 1945–1946.",
-    "Nehru's correspondence records legal concerns and efforts to support former INA personnel.",
-    "Letters show particular interventions, not the views of every defendant or a complete explanation of Britain's withdrawal.",
-    "https://nehruarchive.in/selectedworks/volume-15-series-1",
-    "Nehru Archive: Selected Works, first series volume 15",
-  ],
-  [
-    "naval-uprising",
-    1946,
-    null,
-    "Naval uprising: ratings challenge colonial service conditions",
-    "Bombay and other naval establishments",
-    [],
-    "Royal Indian Navy ratings rebelled in February 1946 amid grievances over treatment and service conditions.",
-    "Wartime experience and the political climate brought military discontent into the public struggle against colonial rule.",
-    "The uprising had distinct local trajectories. Avoid treating it as the sole cause of independence or assuming unanimous political support.",
-    "https://cmsadmin.amritmahotsav.nic.in/district-reopsitory-detail.htm?25150=",
-    "Ministry of Culture: Royal Indian Navy revolt",
-  ],
-  [
-    "objectives",
-    1946,
-    null,
-    "Objectives Resolution: defining the future republic",
-    "Constituent Assembly, New Delhi",
-    ["Jawaharlal Nehru"],
-    "Nehru introduced the Objectives Resolution in the Constituent Assembly on 13 December 1946.",
-    "The proposal set out principles of sovereignty, justice, equality and protections for minorities.",
-    "Introduction, adoption and the coming into force of the Constitution are different milestones; this entry dates the introduction only.",
-    "https://www.constitutionofindia.net/debates/13-dec-1946/",
-    "Constituent Assembly Debates, 13 December 1946",
-  ],
-];
 export const independenceSources: Record<string, HistoricalSource> = {
-  ...Object.fromEntries(
-    rows.map((r) => [r[0], { id: `independence-source-${r[0]}`, title: r[10], url: r[9] }]),
-  ),
+  objectives: {
+    id: "independence-source-objectives",
+    title: "Constituent Assembly debate and text of the motion, 13 December 1946",
+    publisher: "Constitution of India, Centre for Law and Policy Research",
+    url: "https://www.constitutionofindia.net/debates/13-dec-1946/",
+  },
+  "objectives-sansad": {
+    id: "independence-source-objectives-sansad",
+    title: "Official Constituent Assembly Debates, 13 December 1946",
+    publisher: "Digital Sansad, Constituent Assembly Debates, vol. I",
+    url: "https://sansad.in/uploads/const_Assmbly_Debates_Volume1_13_December1946_bc6b8c0756.pdf",
+  },
+  "objectives-ambedkar": {
+    id: "independence-source-objectives-ambedkar",
+    title: "B. R. Ambedkar on rights, remedies and postponement, 17 December 1946",
+    publisher: "Constitution of India, Constituent Assembly Debates",
+    url: "https://www.constitutionofindia.net/debates/17-dec-1946/",
+  },
+  "objectives-mehta-jaipal": {
+    id: "independence-source-objectives-mehta-jaipal",
+    title: "Hansa Mehta and Jaipal Singh speak on the Resolution, 19 December 1946",
+    publisher: "Constitution of India, Constituent Assembly Debates",
+    url: "https://www.constitutionofindia.net/debates/19-dec-1946/",
+  },
+  "objectives-adoption": {
+    id: "independence-source-objectives-adoption",
+    title: "Official record of the adoption of the Objectives Resolution, 22 January 1947",
+    publisher: "Digital Sansad, Constituent Assembly Debates, vol. II",
+    url: "https://sansad.in/uploads/const_Assmbly_Debates_Volume2_22_January1947_f652fddc32.pdf",
+  },
+  "objectives-assembly": {
+    id: "independence-source-objectives-assembly",
+    title: "The Constituent Assembly and Constitution Hall",
+    publisher: "Digital Sansad, Parliament of India",
+    url: "https://sansad.in/ls/about/constituent-assembly?id=2",
+  },
+  "objectives-nehru": {
+    id: "independence-source-objectives-nehru",
+    title: "On the urgency of passing the Resolution, 22 January 1947",
+    publisher: "Jawaharlal Nehru, The Nehru Archive",
+    url: "https://nehruarchive.in/documents/on-the-urgency-to-pass-the-resolution-on-aims-and-objects-of-the-constituent-assembly-22-january-1947-l5g427",
+  },
+  "objectives-popular-sovereignty": {
+    id: "independence-source-objectives-popular-sovereignty",
+    title: "The Founding of India and Popular Sovereignty",
+    publisher: "Cambridge University Press, When the People Rule",
+    url: "https://www.cambridge.org/core/books/when-the-people-rule/founding-of-india-and-popular-sovereignty/1522B7B934AC8FEF521B8D99D19B5902",
+  },
+  "objectives-constitution": {
+    id: "independence-source-objectives-constitution",
+    title: "Constitution of India, original 1949 Gazette edition",
+    publisher: "Constituent Assembly of India, Gazette of India Extraordinary",
+    url: "https://archive.org/details/TheConstitutionOfIndia1949",
+  },
+  tebhaga: {
+    id: "independence-source-tebhaga",
+    title: "Presidential address to the 22nd Kisan Sabha conference, 1979",
+    publisher: "Z. A. Ahmad, All India Kisan Sabha",
+    url: "https://kisansabha.org/aiks/resources/conference-documents/twenty-second-national-conference-of-the-all-india-kisan-sabha/",
+  },
+  "tebhaga-floud": {
+    id: "independence-source-tebhaga-floud",
+    title: "Bengal Land Revenue Commission report and minutes of dissent",
+    publisher: "British Library, India Office Records, IOR/V/26/310/1",
+    url: "https://searcharchives.bl.uk/catalog/040-000143009",
+  },
+  "tebhaga-banglapedia": {
+    id: "independence-source-tebhaga-banglapedia",
+    title: "Tebhaga Movement",
+    publisher: "Sirajul Islam, Banglapedia, Asiatic Society of Bangladesh",
+    url: "https://en.banglapedia.org/index.php/Tebhaga_Movement",
+  },
+  "tebhaga-bill": {
+    id: "independence-source-tebhaga-bill",
+    title: "February 1947 labour report on the Bengal Bargadars Temporary Regulation Bill",
+    publisher: "International Labour Office, Indian Labour Archives",
+    url: "https://indianlabourarchives.org/jspui/bitstream/20.500.14121/112/26/218%20February%201947.pdf#page=52",
+  },
+  "tebhaga-dinajpur": {
+    id: "independence-source-tebhaga-dinajpur",
+    title: "Tebhaga Movement of Dinajpur and the Reaction of Santal Peasants",
+    publisher: "Raiganj University Journal of History, vol. 1",
+    url: "https://dl3ei8j1uehvu.cloudfront.net/wp-content/uploads/2024/08/09131542/Raiganj-University-Journal-of-History-Vol-1_2019.pdf#page=84",
+  },
+  "tebhaga-khanpur": {
+    id: "independence-source-tebhaga-khanpur",
+    title: "Khanpur: the events of 20 February 1947",
+    publisher: "Dakshin Dinajpur district administration, Government of West Bengal",
+    url: "https://ddinajpur.nic.in/places-of-interest/",
+  },
+  "tebhaga-oral-history": {
+    id: "independence-source-tebhaga-oral-history",
+    title: "Unclaimed Harvest: An Oral History of the Tebhaga Women’s Movement",
+    publisher: "Kavita Panjabi, Zubaan",
+    url: "https://zubaanbooks.com/shop/unclaimed-harvest-panjabi/",
+  },
+  "tebhaga-hore": {
+    id: "independence-source-tebhaga-hore",
+    title: "An artist’s account of Tebhaga: Somnath Hore’s drawings and diary",
+    publisher: "Indian History Collective",
+    url: "https://indianhistorycollective.com/an-artists-account-of-the-tebhaga-movement-in-pictures-and-prosetebhagamovement-jotedarsupse-harikantacaste-peasantbread-harvestmoon-bengals/",
+  },
+  "tebhaga-1950-act": {
+    id: "independence-source-tebhaga-1950-act",
+    title: "West Bengal Bargadars Act, 1950",
+    publisher: "West Bengal Legislature, India Code",
+    url: "https://www.indiacode.nic.in/bitstream/123456789/14369/1/act2.pdf",
+  },
+  "naval-uprising": {
+    id: "independence-source-naval-uprising",
+    title: "Royal Indian Navy revolt",
+    publisher: "Ministry of Culture, Government of India",
+    url: "https://cmsadmin.amritmahotsav.nic.in/district-reopsitory-detail.htm?25150=",
+  },
+  "naval-uprising-demands": {
+    id: "independence-source-naval-uprising-demands",
+    title: "Royal Indian Navy: statement to the Commons, 22 February 1946",
+    publisher: "UK Parliament, Hansard, cols. 1441–1443",
+    url: "https://api.parliament.uk/historic-hansard/commons/1946/feb/22/royal-indian-navy-mutiny",
+  },
+  "naval-uprising-response": {
+    id: "independence-source-naval-uprising-response",
+    title: "Naval and civilian disturbances: statement to the Lords, 26 February 1946",
+    publisher: "UK Parliament, Hansard, cols. 875–877",
+    url: "https://api.parliament.uk/historic-hansard/lords/1946/feb/26/discipline-in-royal-indian-navy",
+  },
+  "naval-uprising-navy-history": {
+    id: "independence-source-naval-uprising-navy-history",
+    title: "Under Two Ensigns: The Royal Indian Navy Mutiny, February 1946",
+    publisher: "Satyindra Singh, Indian Navy, chapter 4",
+    url: "https://indiannavy.gov.in/sites/default/files/Under%20_Two_Ensigns_The_Indian_Navy_1945-1950.pdf#page=87",
+  },
+  "naval-uprising-dutt": {
+    id: "independence-source-naval-uprising-dutt",
+    title: "B. C. Dutt recalls the uprising, 26 January 1970",
+    publisher: "University of Cambridge, Centre of South Asian Studies, interview 237",
+    url: "https://www.s-asian.cam.ac.uk/archive/audio/collection/b-c-dutt/",
+  },
+  "naval-uprising-nehru": {
+    id: "independence-source-naval-uprising-nehru",
+    title: "The Armed Forces and National Freedom, 26 February 1946",
+    publisher: "Jawaharlal Nehru, The Nehru Archive",
+    url: "https://nehruarchive.in/documents/the-armed-forces-and-national-freedom-26-february-1946-qdjy2",
+  },
+  "naval-uprising-davies": {
+    id: "independence-source-naval-uprising-davies",
+    title: "Identity and the assemblages of protest: the spatial politics of the 1946 uprising",
+    publisher: "Andrew Davies, Geoforum",
+    url: "https://www.sciencedirect.com/science/article/pii/S0016718513000717",
+  },
+  "naval-uprising-meyer": {
+    id: "independence-source-naval-uprising-meyer",
+    title: "The Royal Indian Navy Mutiny of 1946: Nationalist Competition and Civil-Military Relations",
+    publisher: "John M. Meyer, The Journal of Imperial and Commonwealth History",
+    url: "https://doi.org/10.1080/03086534.2016.1262645",
+  },
+  "ina-trials": {
+    id: "independence-source-ina-trials",
+    title: "Selected Works of Jawaharlal Nehru, first series, volume 15",
+    publisher: "The Nehru Archive",
+    url: "https://nehruarchive.in/selectedworks/volume-15-series-1",
+  },
+  "ina-trials-defence": {
+    id: "independence-source-ina-trials-defence",
+    title: "Note on the I.N.A. Defence Committee, 2 November 1945",
+    publisher: "Jawaharlal Nehru, The Nehru Archive",
+    url: "https://nehruarchive.in/documents/note-on-the-i-n-a-defence-committee-2-november-1945-onp13n",
+  },
+  "ina-trials-proceedings": {
+    id: "independence-source-ina-trials-proceedings",
+    title: "Two Historic Trials in Red Fort, 1946",
+    publisher: "Moti Ram, published account of the general court-martial, University of North Bengal",
+    url: "https://ir.nbu.ac.in/items/76143b81-5efb-42f8-abb6-106fadf1b268",
+  },
+  "ina-trials-law": {
+    id: "independence-source-ina-trials-law",
+    title: "The “Right to Wage War” against Empire",
+    publisher: "Mithi Mukherjee, Law & Social Inquiry",
+    url: "https://doi.org/10.1017/lsi.2019.12",
+  },
+  "ina-trials-bombay-relief": {
+    id: "independence-source-ina-trials-bombay-relief",
+    title: "To J. Leon D’Souza about local relief, 1 November 1945",
+    publisher: "Jawaharlal Nehru, The Nehru Archive",
+    url: "https://nehruarchive.in/documents/to-j-leon-d-souza-1-november-1945-v913e1",
+  },
+  "ina-trials-relief": {
+    id: "independence-source-ina-trials-relief",
+    title: "Need for Relief, 23 July 1946",
+    publisher: "Joint appeal by Jawaharlal Nehru and Vallabhbhai Patel, The Nehru Archive",
+    url: "https://nehruarchive.in/documents/need-for-relief-23-july-1946-146ej",
+  },
+  "ina-trials-protests": {
+    id: "independence-source-ina-trials-protests",
+    title: "Written answers on the INA and protests in India, 3 December 1945",
+    publisher: "UK Parliament, House of Commons Hansard",
+    url: "https://hansard.parliament.uk/commons/1945-12-03/debates/00a6f0e8-aec5-4481-bbdd-a98a6bcda8d5/WrittenAnswers",
+  },
+  "ina-trials-release": {
+    id: "independence-source-ina-trials-release",
+    title: "On the Release of the I.N.A. Officers, 5 January 1946",
+    publisher: "Jawaharlal Nehru, The Nehru Archive",
+    url: "https://nehruarchive.in/documents/on-the-release-of-the-i-n-a-officers-5-january-1946-gozddx",
+  },
+  "ina-trials-mobilisation": {
+    id: "independence-source-ina-trials-mobilisation",
+    title: "Sentiments and Patriotism: The Indian National Army, General Elections and the Congress’s Appropriation of the INA Legacy",
+    publisher: "William Kuracina, Modern Asian Studies",
+    url: "https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/sentiments-and-patriotism-the-indian-national-army-general-elections-and-the-congresss-appropriation-of-the-ina-legacy/5078B65021CF091F03535E193281814A",
+  },
+  "ina-trials-salimgarh": {
+    id: "independence-source-ina-trials-salimgarh",
+    title: "Salimgarh Fort and the INA detention barracks",
+    publisher: "Press Information Bureau, Government of India",
+    url: "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=39632",
+  },
+  "rani-regiment": {
+    id: "independence-source-rani-regiment",
+    title: "Warrior Women: The Rani of Jhansi Regiment",
+    publisher: "BiblioAsia, National Library Board Singapore",
+    url: "https://biblioasia.nlb.gov.sg/all-sections/vol-14-issue-1-apr-jun-2018-warrior-women-rani-jhansi-regiment/",
+  },
+  "rani-regiment-recruitment": {
+    id: "independence-source-rani-regiment-recruitment",
+    title: "Recruiting the All-Female Rani of Jhansi Regiment",
+    publisher: "Vera Hildebrand, South East Asia Research, 2013",
+    url: "https://doi.org/10.5367/sear.2013.0178",
+  },
+  "rani-regiment-camp": {
+    id: "independence-source-rani-regiment-camp",
+    title: "Location of the Waterloo Street training camp",
+    publisher: "Vera Hildebrand, South East Asia Research, p. 637, note 93",
+    url: "https://files01.core.ac.uk/download/19162204.pdf#page=12",
+  },
+  "rani-regiment-wartime-voices": {
+    id: "independence-source-rani-regiment-wartime-voices",
+    title: "Performing anti-colonial military identities in the Rani of Jhansi Regiment, 1943–1945",
+    publisher: "Shompa Lahiri, Gender & History",
+    url: "https://doi.org/10.1111/1468-0424.12677",
+  },
+  "rani-regiment-sahgal-papers": {
+    id: "independence-source-rani-regiment-sahgal-papers",
+    title: "Lakshmi Sahgal Papers",
+    publisher: "Archives of Contemporary India, Ashoka University",
+    url: "https://archives.ashoka.edu.in/paper_details/70",
+  },
+  "rani-regiment-asha-diary": {
+    id: "independence-source-rani-regiment-asha-diary",
+    title: "The War Diary of Asha-san: From Tokyo to Netaji’s Indian National Army",
+    publisher: "Bharati Sahay Choudhry, translated by Tanvi Srivastava, LBSNAA Library catalogue",
+    url: "https://gsl.lbsnaa.gov.in/cgi-bin/koha/opac-detail.pl?biblionumber=354076",
+  },
+  "rani-regiment-patna-2017": {
+    id: "independence-source-rani-regiment-patna-2017",
+    title: "President of India honours freedom fighters in Patna, 17 April 2017",
+    publisher: "Rashtrapati Bhavan",
+    url: "https://presidentofindia.nic.in/pranab-mukherjee/press_releases/president-india-honours-freedom-fighters-occasion-centenary-mahatma",
+  },
   "congress-radio": {
     id: "independence-source-congress-radio",
     title: "Dr. Usha Mehta",
@@ -868,34 +1042,6 @@ export const independenceSources: Record<string, HistoricalSource> = {
     publisher: "Employment News, Government of India",
     url: "https://employmentnews.gov.in/VOL.%2028%20Rani%20Gaidinliu-%20Daughter%20of%20the%20Hills.pdf#page=2",
   },
-};
-const related: Record<string, string[]> = {
-  tebhaga: ["freedom-karachi"],
-  "rani-regiment": ["freedom-ina-trials"],
-  "ina-trials": ["freedom-naval-uprising"],
-  objectives: ["colonial-independence-1947"],
-};
-const connections: Record<string, string> = {
-  tebhaga:
-    "The demand gives concrete agrarian meaning to debates about economic freedom; political independence did not itself settle tenancy disputes.",
-  "rani-regiment":
-    "The regiment broadens the account of women's participation beyond marches and boycotts, while requiring care over individual roles and experiences.",
-  "ina-trials":
-    "Legal defence and relief connected returning personnel with public politics. Neither trial publicity nor military discontent alone explains independence.",
-  "naval-uprising":
-    "The episode belongs alongside INA mobilisation and constitutional negotiations as part of the turbulent final years of colonial rule.",
-  objectives:
-    "The proposal links the freedom struggle to constitution-making. The republic and the Constitution's commencement belong to a later chapter.",
-};
-const imageSubjects: Record<string, string> = {
-  "rani-regiment":
-    "A dated Rani of Jhansi Regiment training photograph identifying location and participants",
-  "ina-trials": "A verified 1945-46 Red Fort trial or defence-committee photograph",
-  "naval-uprising":
-    "A February 1946 Bombay naval-strike photograph or contemporary ratings' demands",
-  tebhaga:
-    "A 1946-47 sharecroppers' leaflet, crop-share document or securely identified Bengal photograph",
-  objectives: "The Constituent Assembly debate page for 13 December 1946",
 };
 type IndependenceRecord = Omit<EarlyModernRecord, "sources"> & {
   image: string;
@@ -1806,31 +1952,216 @@ const congressRadio: IndependenceRecord = {
     "Acquire a reuse-cleared facsimile of the 9–10 November 1942 bulletins, a dated police monitoring sheet or a page from Special Criminal Court Case No. 7 of 1943. Record the repository, shelfmark, date and reuse terms.",
 };
 
-const condensedRecords: IndependenceRecord[] = rows.map(
-  ([key, start, end, title, region, people, description, background, limits]) => ({
-    id: `freedom-${key}`,
-    start,
-    ...(end === null ? {} : { end }),
-    exact: true,
-    title,
-    region,
-    people,
-    civilization: "Indian freedom movements",
-    theme: key === "objectives" ? "Government" : "Resistance",
-    diagram: key === "objectives" ? "oral" : "network",
-    description,
-    background,
-    consequence: connections[key] ?? background,
-    evidence: limits,
-    significance: connections[key] ?? background,
-    limits,
-    sources: [key],
-    locator: title,
-    related: related[key] ?? [],
-    image: `${imageSubjects[key] ?? `A securely dated document for ${title}`}. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.`,
-    research: `Add regional testimony and a translated contemporary document for ${title}; distinguish contemporary evidence from later remembrance.`,
-  }),
-);
+const raniRegiment: IndependenceRecord = {
+  id: "freedom-rani-regiment",
+  start: 1943,
+  end: 1945,
+  exact: true,
+  title: "Rani of Jhansi Regiment: women in the INA",
+  region: "Southeast Asia and the struggle for Indian independence",
+  people: ["Lakshmi Sahgal", "Subhas Chandra Bose", "Janaki Thevar", "Protima Pal", "Bharati Sahay Choudhry", "Rama Khandwala"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "The Indian National Army began organising the all-women Rani of Jhansi Regiment in Singapore in 1943. Physician Lakshmi Swaminadhan, later known as Lakshmi Sahgal, led the unit. The training camp on Waterloo Street formally opened on 22 October 1943.",
+  background:
+    "The INA pursued Indian independence with Japanese support during the Second World War. The regiment took its name from Lakshmibai, who resisted British rule in 1857–58. Volunteers came from Indian communities in Singapore, Malaya and Burma. They included students and women from plantation communities, with different access to schooling and military roles.",
+  consequence:
+    "Recruits received military instruction, while some trained in nursing and served in hospitals near war zones in Burma. Some remained in reserve. The retreat from Burma and the collapse of Japan’s wartime position ended the INA campaign in 1945. Former recruits returned home or went on to other lives across South and Southeast Asia.",
+  evidence:
+    "A January 1944 issue of the INA newspaper Young India printed a broadcast by recruit Protima Pal. The speech shows how she presented women’s military service to wartime audiences. Compare it with Bharati Sahay Choudhry’s diary and Rama Khandwala’s later documentary interview for distinct personal experiences.",
+  significance:
+    "The regiment brought women of the Indian diaspora into an independence campaign as recruits, officers and medical workers. Their accounts show how decisions to enlist could change women’s roles in their families and communities, even as opportunities varied by education and posting.",
+  limits:
+    "Accounts differ on how many joined and on what should count as combat. Training, a posting in Burma and assignments in hospitals describe different experiences. Wartime publicity and the most visible postwar accounts reveal only part of what rank-and-file members did.",
+  scope:
+    "The 1943–1945 span covers recruitment, training and wartime service. The Waterloo Street camp opened on 22 October 1943. The Patna ceremony and the Singapore site photograph document later commemoration and reuse of the site.",
+  sources: [
+    "rani-regiment",
+    "rani-regiment-recruitment",
+    "rani-regiment-camp",
+    "rani-regiment-wartime-voices",
+    "rani-regiment-sahgal-papers",
+    "rani-regiment-asha-diary",
+    "rani-regiment-patna-2017",
+  ],
+  locator:
+    "Hildebrand, South East Asia Research, p. 637, note 93. Young India, 23 January 1944, cited by Shompa Lahiri. Ashoka University, Lakshmi Sahgal collection, LS Photographs No. 121.",
+  related: ["colonial-rebellion-1857", "freedom-ina-trials"],
+  image:
+    "Obtain reuse permission for Ashoka University’s LS Photographs No. 121 or an independently identified 1943–45 photograph of recruitment or training. Record the creator, participants, date, location, repository and reuse terms.",
+};
+
+const inaTrials: IndependenceRecord = {
+  id: "freedom-ina-trials",
+  start: 1945,
+  end: 1946,
+  exact: true,
+  title: "INA trials: defence, relief and public mobilisation",
+  region: "Delhi and across India",
+  people: ["Shah Nawaz Khan", "Prem Kumar Sahgal", "Gurbaksh Singh Dhillon", "Bhulabhai Desai", "Jawaharlal Nehru"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "On 5 November 1945 a British Indian Army court-martial opened at Delhi’s Red Fort. It tried INA officers Shah Nawaz Khan, Prem Kumar Sahgal and Gurbaksh Singh Dhillon together. The central charge against all three was waging war against the King.",
+  background:
+    "After the war, British authorities brought captured INA personnel back to India and selected some for prosecution. Congress formed an INA Defence Committee in September. Bhulabhai Desai led the defence and argued that the officers had fought as soldiers of the Provisional Government of Free India, with a right to wage war against colonial rule.",
+  consequence:
+    "The court found all three guilty of waging war and sentenced them to transportation for life. Commander-in-Chief Claude Auchinleck remitted that penalty in early January 1946. Dismissal from the army and forfeiture of arrears of pay and allowances stood. Other INA proceedings continued.",
+  evidence:
+    "The published court-martial account distinguishes the charges, arguments and findings. Nehru’s November note separates courtroom defence from proposals to support former personnel. His July 1946 appeal with Vallabhbhai Patel describes continued fundraising for those returning from detention and their dependants.",
+  significance:
+    "The trial became a public dispute over military allegiance and the legitimacy of colonial rule. Rallies and fundraising reached beyond Delhi. Parliament recorded fatal police firing during protests in Madura, now Madurai, and Calcutta in November 1945. Local committees also organised material assistance for former personnel and families.",
+  limits:
+    "The three defendants’ outcome applies to the first joint trial. Other cases had different charges and outcomes. Defence papers and official reports record different perspectives, and the trial’s public impact was one part of a wider postwar political crisis.",
+  scope:
+    "The first joint trial opened on 5 November 1945. The transportation sentences were remitted in early January 1946. The span also includes subsequent proceedings and relief work.",
+  sources: [
+    "ina-trials",
+    "ina-trials-defence",
+    "ina-trials-proceedings",
+    "ina-trials-law",
+    "ina-trials-bombay-relief",
+    "ina-trials-relief",
+    "ina-trials-protests",
+    "ina-trials-release",
+    "ina-trials-mobilisation",
+    "ina-trials-salimgarh",
+  ],
+  locator:
+    "General court-martial at the Red Fort, beginning 5 November 1945, in Moti Ram’s 1946 account. Selected Works of Jawaharlal Nehru, first series, vols. 14–15, committee note and July relief appeal.",
+  related: ["freedom-rani-regiment", "freedom-naval-uprising", "colonial-transfer-1946"],
+  image:
+    "Obtain a reuse-cleared, dated photograph of the first Red Fort court-martial or the 1945 INA Defence Committee, such as a record from the Kulwant Roy collection. Ashoka University’s LS Photographs No. 21 is a separate lead for a photograph of the three officers being honoured. Record the venue, people, date, creator, archive reference and reuse terms.",
+};
+
+const navalUprising: IndependenceRecord = {
+  id: "freedom-naval-uprising",
+  start: 1946,
+  exact: true,
+  title: "Naval uprising: ratings challenge colonial service conditions",
+  region: "Bombay and other naval establishments",
+  people: ["Balai Chandra Dutt", "M. S. Khan", "Madan Singh", "Vallabhbhai Patel", "Muhammad Ali Jinnah"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "On 18 February 1946, Royal Indian Navy ratings at HMIS Talwar, a signals school on shore in Bombay, refused duty. Ratings were sailors below commissioned officer rank. The strike spread to Castle Barracks, ships in Bombay harbour and naval establishments in other ports.",
+  background:
+    "The Navy had recruited heavily during the war. Complaints about poor food, racial discrimination and officers’ treatment met uncertainty about jobs and discharge after the war. The demands presented to the naval authorities included faster demobilisation, better food and the same pay and family allowances as in the Royal Navy. The ratings also called for a national political leader to take part in talks.",
+  consequence:
+    "At Karachi, naval ratings aboard HMIS Hindustan were involved in a separate armed confrontation. In Bombay, workers and students rallied in support, and a general strike on 22 February coincided with fatal street violence. Vallabhbhai Patel and Muhammad Ali Jinnah urged the ratings to end the action. The naval strike committee called it off on 23 February. An official inquiry followed, and some ratings were discharged.",
+  evidence:
+    "The 22 February Commons statement records several demands the naval delegates presented. Compare it with Talwar rating B. C. Dutt’s 1970 recollections of the strike and surrender, Nehru’s speech on 26 February calling for an open inquiry, and the Indian Navy’s later account of the inquiry.",
+  significance:
+    "The uprising connected a workplace dispute inside the colonial armed forces with public mobilisation in the streets. The support organised by trade unionists and Communists, and the appeals to surrender from Congress and League leaders, reveal different views about how to press for freedom.",
+  limits:
+    "Participation and outcomes varied by port and establishment. Official reports and later accounts count casualties and participants differently. The effect on British withdrawal is debated and belongs alongside INA mobilisation, wider postwar unrest and constitutional negotiations.",
+  scope:
+    "18–23 February 1946 dates the main action, from the refusal of duty at Talwar to the strike committee’s decision to end it. The reading material includes the wider disturbances and subsequent inquiry.",
+  sources: [
+    "naval-uprising",
+    "naval-uprising-demands",
+    "naval-uprising-response",
+    "naval-uprising-navy-history",
+    "naval-uprising-dutt",
+    "naval-uprising-nehru",
+    "naval-uprising-davies",
+    "naval-uprising-meyer",
+  ],
+  locator:
+    "Hansard, 22 and 26 February 1946; Under Two Ensigns, chapter 4; Cambridge Centre of South Asian Studies interview 237.",
+  related: ["freedom-ina-trials", "colonial-transfer-1946"],
+  image:
+    "Obtain a reuse-cleared February 1946 photograph of the ratings’ action or a facsimile of their written demands. The Nehru Archive and TimesContent catalogue period photographs. Record venue, date, original caption, creator, reference and reuse terms.",
+};
+
+const tebhaga: IndependenceRecord = {
+  id: "freedom-tebhaga",
+  start: 1946,
+  end: 1947,
+  exact: true,
+  title: "Tebhaga: sharecroppers demand two-thirds",
+  region: "Bengal",
+  people: ["Somnath Hore"],
+  civilization: "Indian freedom movements",
+  theme: "Resistance",
+  diagram: "network",
+  description:
+    "In the 1946–47 harvest season, sharecroppers in undivided Bengal demanded two-thirds of the crop they cultivated, leaving one-third for the landholder. Under the customary half-share arrangement, many cultivators had to hand over half.",
+  background:
+    "Sharecroppers, known as bargadars or adhiars, cultivated land held by others in exchange for a share of the produce. The Bengal Land Revenue Commission had recommended changing the division in 1940. After the wartime famine, the Bengal Provincial Kisan Sabha issued a call in September 1946 for action in the coming harvest. Cultivators in places such as Atwari in Dinajpur took the paddy to their own threshing yards to control how it was measured and divided.",
+  consequence:
+    "The campaign spread through districts including Dinajpur, Rangpur, Jalpaiguri and the 24 Parganas. Some cultivators won local concessions, while elsewhere landholders resisted and police made arrests or opened fire, including at Khanpur in Dinajpur on 20 February 1947. A January 1947 bill proposed two-thirds where the owner did not supply specified inputs and half where the owner did. The bill did not become law. Partition and repression disrupted the campaign, and later tenancy laws addressed the issue separately.",
+  evidence:
+    "Compare the 1947 International Labour Office summary of the draft bill with Somnath Hore’s Rangpur sketches and diary from December 1946. Kavita Panjabi’s oral histories record women’s experiences of collective harvesting, village organising and resistance. The Kisan Sabha’s 1979 address recalls the campaign from the organisers’ perspective.",
+  significance:
+    "Who held the grain before division mattered as much as the fraction demanded. By taking the harvest to their own yards, cultivators challenged landholders’ control over weighing and distribution. Women and Santal and Rajbanshi cultivators were among the people who organised and sustained the campaign in parts of northern Bengal.",
+  limits:
+    "The campaign took different forms from district to district. A draft law, an oral history and a local settlement each record a different part of the story. Later actions in East Bengal and later land reforms in West Bengal have their own dates and outcomes.",
+  scope:
+    "1946–47 marks the main campaign in undivided Bengal. The 1940 inquiry precedes it, and the 1950 West Bengal statute belongs to its post-Partition aftermath.",
+  sources: [
+    "tebhaga",
+    "tebhaga-floud",
+    "tebhaga-banglapedia",
+    "tebhaga-bill",
+    "tebhaga-dinajpur",
+    "tebhaga-khanpur",
+    "tebhaga-oral-history",
+    "tebhaga-hore",
+    "tebhaga-1950-act",
+  ],
+  locator:
+    "Land Revenue Commission vol. 1; Calcutta Gazette Extraordinary, 22 January 1947, part IV-A, pp. 37–40, summarised by the International Labour Office; Somnath Hore, December 1946; West Bengal Act II of 1950.",
+  related: ["freedom-karachi", "colonial-bengal-famine-1943", "colonial-independence-1947"],
+  image:
+    "Obtain a reuse-cleared photograph of the 1946–47 campaign or a dated Tebhaga leaflet, crop-sharing record, or Somnath Hore field sketch. Include the district or village, date, creator, archive reference and reuse terms, plus a translation for any Bengali document.",
+};
+
+const objectivesResolution: IndependenceRecord = {
+  id: "freedom-objectives",
+  start: 1946,
+  exact: true,
+  title: "Objectives Resolution: defining the future republic",
+  region: "Constituent Assembly, New Delhi",
+  people: ["Jawaharlal Nehru", "Rajendra Prasad", "M. R. Jayakar", "B. R. Ambedkar", "Hansa Mehta", "Jaipal Singh Munda"],
+  civilization: "Indian freedom movements",
+  theme: "Government",
+  diagram: "oral",
+  description:
+    "On 13 December 1946, Jawaharlal Nehru moved the Objectives Resolution in the Constituent Assembly. The motion set out the aims of an independent, sovereign republic whose authority would come from the people.",
+  background:
+    "The Assembly met for the first time on 9 December under arrangements proposed by the Cabinet Mission. The Muslim League stayed away. Nehru’s motion envisaged a union with autonomous units and proposed social, economic and political justice, equality, freedoms of belief and expression, and safeguards for minorities and disadvantaged communities and areas.",
+  consequence:
+    "The Assembly deferred a decision in December after debate about proceeding without the Muslim League and representatives of the princely states. It adopted the Resolution on 22 January 1947, with the members present standing in support. Its principles informed the Constitution’s Preamble, adopted with the Constitution on 26 November 1949. Most provisions came into force on 26 January 1950.",
+  evidence:
+    "Read the eight clauses in the 13 December proceedings. On 17 December, B. R. Ambedkar asked how people would obtain redress when rights were violated. On 19 December, Hansa Mehta stressed equality of opportunity for women and Jaipal Singh Munda drew attention to Adivasi representation. The 22 January record shows how the Assembly adopted the motion.",
+  significance:
+    "The Resolution set a public agenda for constitution-making by locating authority in the people and linking independence with political equality and social justice. The debates show how members pressed for those principles to shape enforceable rights and representation.",
+  limits:
+    "The vote records agreement among those present. The Resolution stated aims for the coming Constitution. Decisions about Union powers, representation and the enforcement of rights continued as the Assembly drafted and debated the constitutional text.",
+  scope:
+    "The timeline dates the introduction on 13 December 1946. The discussion follows the vote on 22 January 1947 and distinguishes it from the adoption of the Constitution in 1949 and its principal commencement in 1950.",
+  sources: [
+    "objectives",
+    "objectives-sansad",
+    "objectives-ambedkar",
+    "objectives-mehta-jaipal",
+    "objectives-adoption",
+    "objectives-assembly",
+    "objectives-nehru",
+    "objectives-popular-sovereignty",
+    "objectives-constitution",
+  ],
+  locator:
+    "Constituent Assembly Debates, vols. I–II, sittings of 13, 17 and 19 December 1946 and 22 January 1947. Constitution of India, original Preamble and Article 394.",
+  related: ["colonial-transfer-1946", "colonial-independence-1947", "republic-constitution-adopted"],
+  image:
+    "Add a reuse-cleared facsimile of the eight-clause motion or the photograph catalogued by The Nehru Archive for 13 December 1946. Record the holding archive, page or accession, date, creator and rights statement.",
+};
 
 export const independenceRecords: readonly IndependenceRecord[] = [
   ghadar,
@@ -1857,5 +2188,9 @@ export const independenceRecords: readonly IndependenceRecord[] = [
   gaidinliu,
   lahoreResolution,
   congressRadio,
-  ...condensedRecords,
+  raniRegiment,
+  inaTrials,
+  navalUprising,
+  tebhaga,
+  objectivesResolution,
 ];

@@ -1,52 +1,6 @@
 import type { EarlyModernRecord } from "../early-modern/records";
 import type { colonialSources } from "./sources";
 
-// Each row keeps the dated claim, context, consequence and evidence caveat together.
-type Row = [
-  id: string,
-  start: number,
-  end: number | null,
-  title: string,
-  region: string,
-  theme: string,
-  source: keyof typeof colonialSources,
-  description: string,
-  background: string,
-  consequence: string,
-  limits: string,
-  image: string,
-];
-const rows: Row[] = [
-  [
-    "colonial-transfer-1946",
-    1946,
-    null,
-    "Negotiating the transfer of power",
-    "British India",
-    "Politics",
-    "transfer",
-    "British and Indian leaders negotiated the constitutional transfer of power in 1946.",
-    "Mass politics, wartime upheaval and competing constitutional demands shaped negotiations.",
-    "Disagreement over the future union preceded the final partition settlement.",
-    "Official British memoranda must be read alongside Indian political positions and public experience.",
-    "A Cabinet Mission document with archive identifier and explanatory caption.",
-  ],
-  [
-    "colonial-independence-1947",
-    1947,
-    null,
-    "British rule ends: independence and Partition",
-    "Indian subcontinent",
-    "Politics",
-    "partition",
-    "British rule ended in August 1947 as India and Pakistan became independent dominions.",
-    "The transfer was accompanied by territorial partition and disputed boundaries.",
-    "Independence coincided with mass displacement, communal violence and enduring family ruptures.",
-    "Neither a single migration total nor one community's experience captures Partition. Princely-state integration requires its own chronology.",
-    "A dated boundary document and responsibly sourced survivor testimony; avoid unverified migration images.",
-  ],
-];
-
 export type ColonialRecord = Omit<EarlyModernRecord, "sources"> & {
   sources: (keyof typeof colonialSources)[];
 };
@@ -1099,53 +1053,90 @@ const bengalFamine1943: ColonialRecord = {
     "A reuse-cleared photograph of a documented relief kitchen, ration shop or medical team in a named Bengal locality during 1943–44. Include the original caption, date, creator, archive reference and reuse terms.",
 };
 
-const links: Record<string, string[]> = {
-  "colonial-transfer-1946": ["colonial-act-1935", "colonial-independence-1947"],
+const cabinetMission: ColonialRecord = {
+  id: "colonial-transfer-1946",
+  start: 1946,
+  exact: true,
+  title: "Negotiating the transfer of power",
+  region: "British India",
+  theme: "Politics",
+  civilization: "India under colonial rule",
+  people: ["Abul Kalam Azad", "Jawaharlal Nehru", "Muhammad Ali Jinnah", "Frederick Pethick-Lawrence", "Stafford Cripps", "A. V. Alexander", "Archibald Wavell"],
+  diagram: "network",
+  description:
+    "On 16 May 1946, the British Cabinet Mission and Viceroy Wavell proposed an Indian Union with limited central powers, a Constituent Assembly and an interim government.",
+  background:
+    "After wartime upheaval and the 1945–46 elections, the Mission consulted Indian parties and delegations. The Muslim League sought Pakistan, while Congress favoured Indian unity with a stronger centre. Talks at Simla ended without agreement. The Mission's May plan assigned foreign affairs, defence and communications to the Union and placed British Indian provinces in three sections to frame provincial and possible group constitutions.",
+  consequence:
+    "The League initially accepted the plan and withdrew its acceptance in July as disagreements over grouping and the interim administration persisted. The Interim Government took office on 2 September under the Viceroy, with Nehru as vice-president of the Executive Council. League nominees joined in October. The Constituent Assembly first sat on 9 December, with the League staying away.",
+  evidence:
+    "Read paragraphs 15 and 19 of the May statement for the Union's powers and the procedure for grouping. Compare Congress's response and the League's July withdrawal with Santokh Singh's letter on Sikh concerns and the December debate over Assam's place in the proposed eastern group.",
+  significance:
+    "The talks shaped both the transfer of administrative responsibility and the forum in which India drafted its constitution. Disagreement about when a province could leave its group put provincial autonomy and minority safeguards at the centre of the dispute over a united India.",
+  limits:
+    "The 1946 proposal and the June 1947 Partition plan belong to different stages. Official records and photographs record particular meetings and positions. Understanding public experience also requires local accounts of the communal violence of 1946, including in Calcutta, Noakhali and Bihar.",
+  scope:
+    "1946 covers the Mission's consultations, the May plan, the Interim Government and the opening of the Constituent Assembly. The separate June 1947 plan and August transfer are covered in the independence and Partition record.",
+  sources: [
+    "transfer",
+    "transferMayPlan",
+    "transferCmd6829",
+    "transferCongress",
+    "transferLeague",
+    "transferSikhLetter",
+    "transferInterim",
+    "transferLeagueJoins",
+    "transferAssembly",
+    "transferAssam",
+    "transferScholarship",
+  ],
+  locator: "May statement, paras. 15 and 19; Cmd. 6829; Nehru, 2 September and 21 November 1946; Assembly debates, 9 and 18 December 1946.",
+  related: ["colonial-act-1935", "freedom-lahore-resolution", "freedom-ina-trials", "colonial-independence-1947"],
+  image:
+    "A legible facsimile of the 16 May Cabinet Mission statement (Cmd. 6821), preferably a page showing paragraphs 15 or 19. Include the archive reference, page number and reuse terms.",
 };
-const condensedRecords: ColonialRecord[] = rows.map(
-  ([
-    id,
-    start,
-    end,
-    title,
-    region,
-    theme,
-    source,
-    description,
-    background,
-    consequence,
-    limits,
-    image,
-  ]) => ({
-    id,
-    start,
-    ...(end === null ? {} : { end }),
-    exact: true,
-    title,
-    region,
-    theme,
-    civilization:
-      theme === "Resistance" ? "Indian resistance and communities" : "India under colonial rule",
-    people: [],
-    diagram:
-      theme === "Education" || theme === "Government"
-        ? "oral"
-        : theme === "Architecture"
-          ? "town"
-          : "network",
-    description,
-    background,
-    consequence,
-    evidence: limits,
-    significance: consequence,
-    limits,
-    sources: [source],
-    locator: title,
-    related: links[id] ?? [],
-    image,
-    research: `Add a translated primary document and regional scholarship for ${title}; include author, date, archive reference and disagreements.`,
-  }),
-);
+
+const independencePartition: ColonialRecord = {
+  id: "colonial-independence-1947",
+  start: 1947,
+  exact: true,
+  title: "British rule ends: independence and Partition",
+  region: "Indian subcontinent",
+  theme: "Politics",
+  civilization: "India under colonial rule",
+  people: ["Jawaharlal Nehru", "Muhammad Ali Jinnah", "Louis Mountbatten", "Cyril Radcliffe"],
+  diagram: "network",
+  description:
+    "British rule ended in August 1947. India and Pakistan became independent dominions, and Partition divided Punjab and Bengal. The boundary awards were published on 17 August, after the independence ceremonies.",
+  background:
+    "After the Cabinet Mission's plan for a united India failed, the 3 June 1947 plan set out a route to Partition. The Indian Independence Act received royal assent on 18 July and designated 15 August as the appointed day for both dominions. Jinnah and Mountbatten addressed Pakistan's Constituent Assembly in Karachi on 14 August. In New Delhi, Nehru addressed India's Constituent Assembly as it met on the night of 14–15 August.",
+  consequence:
+    "Communal violence and fear uprooted millions. Across the Punjab border, Muslims fled toward Pakistan while Hindus and Sikhs fled toward India. Both countries faced urgent demands for evacuation, shelter and resettlement. In Bengal, cross-border migration continued in successive waves for years. Families lost homes, livelihoods and relatives, and some were separated for decades.",
+  evidence:
+    "Read sections 1–4 of the Act beside the Gazette notification of 17 August. The Act set the date and allowed provisional boundaries. The reports record the awards chaired by Cyril Radcliffe, including a separate decision on Sylhet and adjoining areas. After a July referendum, most of Sylhet joined East Bengal in Pakistan, while part stayed in Assam. Compare those official records with survivor interviews held by the Partition Museum.",
+  significance:
+    "Decades of struggle for self-government culminated in independence. At the same time, the division of provinces and the movement of people made borders, citizenship and resettlement immediate concerns for both new states.",
+  limits:
+    "The Act and boundary reports can date legal decisions. Estimates of deaths and displacement vary by region, time span and source. Individual testimonies recover experiences that official files often omit. Under section 7 of the Act, British Crown suzerainty over princely states lapsed. Their accession and integration followed separate processes.",
+  scope:
+    "1947 dates the transfer of power and publication of the boundary awards. The regional discussion follows displacement and resettlement beyond August, especially in Bengal.",
+  sources: [
+    "partition",
+    "partitionChronology",
+    "partitionMidnightAssembly",
+    "partitionGazette",
+    "partitionSylhet",
+    "partitionBengalMigration",
+    "partitionOralHistory",
+    "partitionMuseum",
+    "partitionStamp",
+  ],
+  locator:
+    "Indian Independence Act, sections 1–4 and 7. Constituent Assembly, 14 August 1947, vol. V. Gazette of India Extraordinary, 17 August 1947, notification F. 68/47-R.",
+  related: ["colonial-transfer-1946", "freedom-lahore-resolution", "freedom-objectives", "republic-constitution-adopted"],
+  image:
+    "A dated photograph of a Partition refugee camp or a family object brought across the border, with a named archive or family provenance, an original caption or catalogue reference, and explicit permission for website reuse.",
+};
 
 export const colonialRecords: readonly ColonialRecord[] = [
   bengalFamine,
@@ -1182,5 +1173,6 @@ export const colonialRecords: readonly ColonialRecord[] = [
   governmentOfIndiaAct1935,
   quitIndia,
   bengalFamine1943,
-  ...condensedRecords,
+  cabinetMission,
+  independencePartition,
 ];

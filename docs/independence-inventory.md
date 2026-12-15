@@ -46,6 +46,16 @@ Section 187 update, 10 December 2026. Two public-domain images establish the Lah
 
 Section 189 update, 10 December 2026. A 1924 street plan and a published list of broadcast addresses join the Congress Radio gallery, bringing the chapter to **79 distinct local images** across **24 illustrated galleries**.
 
+Section 191 update, 11 December 2026. A 1945 map, a veteran photograph and a view of the former training-ground area establish the Rani of Jhansi Regiment gallery, bringing the chapter to **82 distinct local images** across **25 illustrated galleries**.
+
+Section 192 update, 11 December 2026. An archival photograph, a detention-site photograph and an India Post stamp establish the INA trials gallery, bringing the chapter to **85 distinct local images** across **26 illustrated galleries**.
+
+Section 194 update, 11 December 2026. Two photographs and a harbour map establish the naval uprising gallery, bringing the chapter to **88 distinct local images** across **27 illustrated galleries**.
+
+Section 195 update, 11 December 2026. A Dinajpur photograph and a legislative facsimile open the Tebhaga gallery, bringing the chapter to **90 distinct local images** across **28 illustrated galleries**.
+
+Section 196 update, 11 December 2026. A photograph of the Assembly’s venue and the original Gazette Preamble open the Objectives Resolution gallery, bringing the chapter to **92 distinct local images** across **29 illustrated galleries**.
+
 See the [authoring guide](independence-movement-content.md), [new media manifest](independence-researched-media-manifest.json) and [original photo manifest](independence-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
 
 ## How to complete a tag
@@ -80,11 +90,11 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Gaidinliu: resistance and imprisonment in the northeast](#freedom-gaidinliu)            | 1932–1947 |      4 | YouTube   |
 | [Lahore Resolution: a competing constitutional future](#freedom-lahore-resolution)       | 1940      |      2 | YouTube   |
 | [Congress Radio: underground voices during Quit India](#freedom-congress-radio)          | 1942      |      3 | YouTube   |
-| [Rani of Jhansi Regiment: women in the INA](#freedom-rani-regiment)                      | 1943–1945 |      0 | Publisher |
-| [INA trials: defence, relief and public mobilisation](#freedom-ina-trials)               | 1945–1946 |      0 | —         |
-| [Naval uprising: ratings challenge colonial service conditions](#freedom-naval-uprising) | 1946      |      0 | Publisher |
-| [Tebhaga: sharecroppers demand two-thirds](#freedom-tebhaga)                             | 1946–1947 |      0 | —         |
-| [Objectives Resolution: defining the future republic](#freedom-objectives)               | 1946      |      0 | Publisher |
+| [Rani of Jhansi Regiment: women in the INA](#freedom-rani-regiment)                      | 1943–1945 |      3 | Publisher |
+| [INA trials: defence, relief and public mobilisation](#freedom-ina-trials)               | 1945–1946 |      3 | YouTube   |
+| [Naval uprising: ratings challenge colonial service conditions](#freedom-naval-uprising) | 1946      |      3 | YouTube + publisher |
+| [Tebhaga: sharecroppers demand two-thirds](#freedom-tebhaga)                             | 1946–1947 |      2 | YouTube   |
+| [Objectives Resolution: defining the future republic](#freedom-objectives)               | 1946      |      2 | YouTube + publisher |
 
 <a id="freedom-ghadar"></a>
 
@@ -691,20 +701,23 @@ Read the Pitt Rivers Museum account alongside Arkotong Longkumer’s research fo
 - ID: `freedom-rani-regiment`
 - Dates: 1943–1945 CE
 - Region: Southeast Asia and the struggle for Indian independence
-- Date note: Calendar date or conventional political span. Training, nursing and combat experience must be distinguished. The regiment's history cannot be reduced to a claim that every member fought in battle.
+- Date note: The regiment was organised in 1943. The Waterloo Street training camp formally opened on 22 October 1943. Recruitment, training, medical service and later remembrance each have their own records.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
 
-**[Watch the film](https://www.youtube.com/watch?v=TLuEqp_F2AI)** — A later biographical documentary featuring INA veteran Rama Khandwala and her memories. Distinguish retrospective testimony, present-day scenes and any archival inserts. This is not a continuous wartime recording of the Rani of Jhansi Regiment. External viewing only; no video file is redistributed.
+1. **Singapore and Johore Bahru, June 1945.** A British military survey map showing Singapore and neighbouring southern Malaya, where the regiment also recruited. `rani-regiment-singapore-johore-map-1945.jpg`. [Map and public-domain record](https://commons.wikimedia.org/wiki/File:Singapore_Map_-_1945.jpg#Licensing).
+2. **Regiment veteran Bharati Sahay Choudhry honoured in Patna.** Photograph by Ivnat from the 17 April 2017 Champaran centenary ceremony. `rani-regiment-bharati-sahay-patna-2017.jpg`. [Image record](https://commons.wikimedia.org/wiki/File:Lt_Bharati_%27Asha%27_Sahay_Choudhry_of_the_Rani_of_Jhansi_Regiment,_Indian_National_Army.jpg) · [Official date and event record](https://presidentofindia.nic.in/pranab-mukherjee/press_releases/president-india-honours-freedom-fighters-occasion-centenary-mahatma) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+3. **Part of the former Waterloo Street camp area, 2018.** Hong Huazheng’s photograph of Campus Green at Singapore Management University, which occupies part of the earlier playing field. `rani-regiment-waterloo-camp-area-2018.jpg`. [Image record](https://commons.wikimedia.org/wiki/File:SMU_Campus_Green.jpg) · [Camp location, note 93](https://files01.core.ac.uk/download/19162204.pdf#page=12) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ### Still to add
 
-- `ADD_FREEDOM_RANI_REGIMENT_EVIDENCE`: Acquire permission and precise dating for Ashoka Archives, Lakshmi Sahgal collection, LS Photographs No. 121 (guard of honour), or an identified NLB recruitment/training photograph. Confirm creator, participants, place and reuse terms; do not substitute fictional drama stills.
-- `RESEARCH_PLACEHOLDER_FREEDOM_RANI_REGIMENT`: Add regional testimony and a translated contemporary document for Rani of Jhansi Regiment: women in the INA; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_RANI_REGIMENT_EVIDENCE` — Obtain reuse permission for the Ashoka University guard-of-honour photograph, LS Photographs No. 121, or a separately identified 1943–45 training photograph. Record the creator, participants, date, location, archive reference and reuse terms.
 
-**Reading guidance:** The documentary follows Rama Khandwala's later memories; the NLB article identifies archival photographs of recruitment and training. The Ashoka collection has a specific guard-of-honour photograph with donor-controlled rights. A useful catalogue lead is not permission to redistribute the image.
+**Reading guidance** · Compare Hildebrand’s recruitment study with Protima Pal’s wartime address, discussed by Lahiri. Read Bharati Sahay Choudhry’s diary and watch Rama Khandwala’s later interview for individual experiences. [Recruitment study](https://doi.org/10.5367/sear.2013.0178) · [Wartime broadcasts and press](https://doi.org/10.1111/1468-0424.12677) · [The War Diary of Asha-san](https://gsl.lbsnaa.gov.in/cgi-bin/koha/opac-detail.pl?biblionumber=354076).
 
-**Sources:** [National Library Board Singapore: Warrior Women](https://biblioasia.nlb.gov.sg/all-sections/vol-14-issue-1-apr-jun-2018-warrior-women-rani-jhansi-regiment/) · [Lakshmi Sahgal collection: LS Photographs No. 121](https://archives.ashoka.edu.in/visit_details/76098) · [Elephants Do Remember: documentary description](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1765225) · [Watch: Elephants Do Remember (2019)](https://www.youtube.com/watch?v=TLuEqp_F2AI)
+**Sources** · [National Library Board Singapore: Warrior Women](https://biblioasia.nlb.gov.sg/all-sections/vol-14-issue-1-apr-jun-2018-warrior-women-rani-jhansi-regiment/) · [Lakshmi Sahgal papers](https://archives.ashoka.edu.in/paper_details/70) · [Guard-of-honour photograph catalogue](https://archives.ashoka.edu.in/visit_details/76098).
+
+**Videos** · [Elephants Do Remember, featuring Rama Khandwala](https://www.youtube.com/watch?v=TLuEqp_F2AI) · [Films Division documentary description](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1765225) · [CEC lecture on the INA](https://www.youtube.com/watch?v=CFkD0upsRoQ).
 
 <a id="freedom-ina-trials"></a>
 
@@ -713,18 +726,23 @@ Read the Pitt Rivers Museum account alongside Arkotong Longkumer’s research fo
 - ID: `freedom-ina-trials`
 - Dates: 1945–1946 CE
 - Region: Delhi and across India
-- Date note: Calendar date or conventional political span. Letters show particular interventions, not the views of every defendant or a complete explanation of Britain's withdrawal.
+- Date note: The first joint court-martial opened on 5 November 1945. The three transportation sentences were remitted in early January 1946. Subsequent proceedings and relief work continued in 1946.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. **Nehru and Bhulabhai Desai before the trials, 1939.** An earlier photograph of two future defence figures with Rajendra Prasad at a Congress gathering. `ina-trials-nehru-desai-aicc-1939.png`. [The Hindu archive reproduction and public-domain record](https://commons.wikimedia.org/wiki/File:Nehru_bhulabhaidesai_rajendraprasd_aicc.png#Licensing).
+2. **Salimgarh Fort jail, a detention site.** Nishant88dp’s 2012 photograph of the jail near the Red Fort, where the trial was held. `ina-trials-salimgarh-jail-2012.jpg`. [Photograph](https://commons.wikimedia.org/wiki/File:A_jail_in_Salimgarh_Fort.JPG) · [Government account of detention](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=39632) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+3. **India Post commemorates the three defendants, 1997.** The two-rupee issue depicts Shah Nawaz Khan, G. S. Dhillon and P. K. Sahgal above the Red Fort. `ina-trials-three-defendants-stamp-1997.jpg`. [India Post catalogue](https://www.indiapost.gov.in/VAS/Pages/News/Indian_Postage_Stamp_Catalogue_1947-2011.pdf#page=26) · [Image and licence record](https://commons.wikimedia.org/wiki/File:Stamp_of_India_-_1997_-_Colnect_163615_-_Three_INA_Stalwarts_-_Shah_Nawaz_Khan_GSDhillon_-_PKSah.jpeg#Licensing).
 
 ### Still to add
 
-- `ADD_FREEDOM_INA_TRIALS_EVIDENCE`: A verified 1945-46 Red Fort trial or defence-committee photograph. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_INA_TRIALS`: Add regional testimony and a translated contemporary document for INA trials: defence, relief and public mobilisation; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_INA_TRIALS_EVIDENCE` — Obtain a reuse-cleared 1945–46 courtroom or defence-committee photograph, such as an identified Kulwant Roy image. For a separate photograph of the officers being honoured, consult Ashoka’s LS Photographs No. 21. Record the venue, date, people, creator and reuse terms. [Kulwant Roy photographs](https://indianexpress.com/article/research/ina-trials-from-the-lens-of-photojournalist-kulwant-roy-4819120/) · [Ashoka archive catalogue](https://archives.ashoka.edu.in/visit_details/75953).
 
-**Reading guidance:** A trial photograph must identify the court, defendants, date and archive; a modern museum display cannot silently stand in for a 1945 courtroom. Nehru's correspondence documents particular defence and relief efforts, which should be distinguished from all defendants' views.
+**Reading guidance** · Compare the published proceedings with Nehru’s defence committee note, the local relief correspondence and the July 1946 appeal. The Hansard answer records the official account of the November protests. [Court-martial account](https://ir.nbu.ac.in/items/76143b81-5efb-42f8-abb6-106fadf1b268) · [Defence committee note](https://nehruarchive.in/documents/note-on-the-i-n-a-defence-committee-2-november-1945-onp13n) · [Bombay relief letter](https://nehruarchive.in/documents/to-j-leon-d-souza-1-november-1945-v913e1) · [July relief appeal](https://nehruarchive.in/documents/need-for-relief-23-july-1946-146ej) · [Hansard](https://hansard.parliament.uk/commons/1945-12-03/debates/00a6f0e8-aec5-4481-bbdd-a98a6bcda8d5/WrittenAnswers).
 
-**Sources:** [Nehru Archive: Selected Works, first series volume 15](https://nehruarchive.in/selectedworks/volume-15-series-1)
+**Sources** · [Mithi Mukherjee on the legal argument](https://doi.org/10.1017/lsi.2019.12) · [Nehru on the officers’ release](https://nehruarchive.in/documents/on-the-release-of-the-i-n-a-officers-5-january-1946-gozddx) · [Nehru Archive: Selected Works, first series volume 15](https://nehruarchive.in/selectedworks/volume-15-series-1).
+
+**Videos** · [CEC lecture on the INA](https://www.youtube.com/watch?v=CFkD0upsRoQ) · [Prime Ministers Museum and Library lecture on the trials](https://www.youtube.com/watch?v=rZMLIKLbYjA).
 
 <a id="freedom-naval-uprising"></a>
 
@@ -733,20 +751,21 @@ Read the Pitt Rivers Museum account alongside Arkotong Longkumer’s research fo
 - ID: `freedom-naval-uprising`
 - Dates: 1946 CE
 - Region: Bombay and other naval establishments
-- Date note: Calendar date or conventional political span. The uprising had distinct local trajectories. Avoid treating it as the sole cause of independence or assuming unanimous political support.
+- Date note: 18–23 February 1946 covers the main action, from the refusal of duty at Talwar to the strike committee’s decision to end it. The evidence also covers the inquiry and later recollections.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
 
-**[Watch the film](https://film.iwmcollections.org.uk/record/40218)** — This official newsreel welcomes returning troops and covers a British parliamentary delegation. Its reassuring presentation contrasts with contemporary military unrest. It is contextual evidence of official publicity, not a film of naval ratings taking over ships. External viewing only; no video file is redistributed.
+1. **Mechanical training at HMIS Talwar, 1941.** Wartime photograph of trainee engineers at the shore establishment. Public-domain scan of a UK government photograph. [Imperial War Museums IND 43 and rights record](https://commons.wikimedia.org/wiki/File:The_War_Effort_in_India,_1941_IND43.jpg#Licensing).
+2. **Karachi harbour and Manora, 1911.** John Bartholomew & Co.’s guidebook map supplies geographic context for the Karachi episode. No known copyright restrictions. [Internet Archive Book Images](https://www.flickr.com/photos/internetarchivebookimages/14758615946/) · [Rights record](https://commons.wikimedia.org/wiki/File:Karachi_map_1911.jpg#Licensing).
+3. **Naval Uprising Memorial entrance, Mumbai, 2018.** Pinakpani’s photograph of the memorial entrance at Cooperage in Colaba. CC BY-SA 4.0. Resized without cropping. [Photograph](https://commons.wikimedia.org/wiki/File:Indian_Navy_revolt_memorial_in_Mumbai_15.jpg#Licensing) · [PIB account](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1808301&lang=2&reg=48).
 
 ### Still to add
 
-- `ADD_FREEDOM_NAVAL_UPRISING_EVIDENCE`: A February 1946 Bombay naval-strike photograph or contemporary ratings' demands. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_NAVAL_UPRISING`: Add regional testimony and a translated contemporary document for Naval uprising: ratings challenge colonial service conditions; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_NAVAL_UPRISING_EVIDENCE` — Obtain a reuse-cleared photograph of the February 1946 strike or a facsimile of the ratings’ written demands. The two photographs below are available through their archives. Record the place, date, creator, original caption, archive reference and reuse terms before adding a local copy. [Nehru Archive photograph](https://nehruarchive.in/visuals/mutiny-in-the-navy-mumbai-bombay-bombay-city-feb-1946-wdqp81) · [TimesContent photograph 528537](https://timescontent.timesofindia.com/photo/news/Mutiny/528537).
 
-**Reading guidance:** Compare the official newsreel's welcome for returning troops with diplomatic discussion of unrest. The film supplies a contrasting official narrative, not footage of the uprising itself. A verified ratings' statement or February 1946 photograph remains an important gap.
+**Reading guidance** — Compare the Commons’ account of the demands with Talwar rating B. C. Dutt’s recollections recorded in 1970. Read Nehru’s 26 February appeal for an inquiry and the United States memorandum for contemporary political and diplomatic perspectives. [House of Commons](https://api.parliament.uk/historic-hansard/commons/1946/feb/22/royal-indian-navy-mutiny) · [Dutt interview and transcripts](https://www.s-asian.cam.ac.uk/archive/audio/collection/b-c-dutt/) · [Nehru’s speech](https://nehruarchive.in/documents/the-armed-forces-and-national-freedom-26-february-1946-qdjy2) · [US diplomatic memorandum](https://history.state.gov/historicaldocuments/frus1946v05/d50).
 
-**Sources:** [Ministry of Culture: Royal Indian Navy revolt](https://cmsadmin.amritmahotsav.nic.in/district-reopsitory-detail.htm?25150=) · [Berry to Henderson: memorandum, 4 April 1946](https://history.state.gov/historicaldocuments/frus1946v05/d50) · [Watch: Indian News Parade No. 155 (1946)](https://film.iwmcollections.org.uk/record/40218)
+**Videos** — The Prasar Bharati episode covers the uprising. The official newsreel records the welcome for returning troops and a parliamentary delegation, providing context for official publicity that year. [Prasar Bharati](https://www.youtube.com/watch?v=eFoNs9tSKR4) · [Indian News Parade No. 155](https://film.iwmcollections.org.uk/record/40218).
 
 <a id="freedom-tebhaga"></a>
 
@@ -755,18 +774,22 @@ Read the Pitt Rivers Museum account alongside Arkotong Longkumer’s research fo
 - ID: `freedom-tebhaga`
 - Dates: 1946–1947 CE
 - Region: Bengal
-- Date note: Calendar date or conventional political span. The cited Kisan Sabha history is a later organisational account with its own political standpoint. Compare it with cultivators' testimony and land-revenue records.
+- Date note: 1946–47 covers the main campaign in undivided Bengal. The Floud Commission reported in 1940. The January 1947 bill remained a proposal, and the 1950 West Bengal statute belongs to the post-Partition aftermath.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. **Paddy fields in Dinajpur, 2020.** Kritzolina’s photograph of modern rice cultivation in Dinajpur district, Bangladesh, gives geographic and agricultural context. CC BY-SA 4.0. Resized without cropping. [Photograph and licence](https://commons.wikimedia.org/wiki/File:Paddy_fields_in_Dinajpur_District_01.jpg#Licensing).
+2. **West Bengal Bargadars Act, 1950.** The opening page of West Bengal Act II of 1950 shows the Act’s definition of a bargadar and its provision for conciliation boards. Legislative extract with commentary. [Official scan](https://www.indiacode.nic.in/bitstream/123456789/14369/1/act2.pdf#page=1) · [Reproduction provision](https://ipindia.gov.in/acts/copyright-act-1957/section-52-2).
 
 ### Still to add
 
-- `ADD_FREEDOM_TEBHAGA_EVIDENCE`: A 1946-47 sharecroppers' leaflet, crop-share document or securely identified Bengal photograph. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_TEBHAGA`: Add regional testimony and a translated contemporary document for Tebhaga: sharecroppers demand two-thirds; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_TEBHAGA_EVIDENCE` — Obtain a documented 1946–47 photograph, sharecroppers’ leaflet, crop-division record, or permission to reproduce one of Somnath Hore’s field sketches. Record the place, date, creator, archive reference and reuse terms. For a Bengali document, include a translation. [Hore’s published sketches and diary](https://indianhistorycollective.com/an-artists-account-of-the-tebhaga-movement-in-pictures-and-prosetebhagamovement-jotedarsupse-harikantacaste-peasantbread-harvestmoon-bengals/).
 
-**Reading guidance:** A sharecroppers' leaflet or crop-division record would be more relevant than a modern train named Tebhaga. Read later Kisan Sabha recollections as an organisation's retrospective account, and add dated local testimony to establish differences between districts and participants.
+**Reading guidance** — Follow the 1946 harvest in Hore’s account, then compare women’s recollections in Kavita Panjabi’s oral history with the conditional terms described in the February 1947 labour report. For Dinajpur, read the local study of Santal cultivators alongside the district account of the Khanpur firing. [Panjabi’s oral history](https://zubaanbooks.com/shop/unclaimed-harvest-panjabi/) · [1947 labour report](https://indianlabourarchives.org/jspui/bitstream/20.500.14121/112/26/218%20February%201947.pdf#page=52) · [Dinajpur study](https://dl3ei8j1uehvu.cloudfront.net/wp-content/uploads/2024/08/09131542/Raiganj-University-Journal-of-History-Vol-1_2019.pdf#page=84) · [Khanpur account](https://ddinajpur.nic.in/places-of-interest/).
 
-**Sources:** [All India Kisan Sabha: retrospective presidential address](https://kisansabha.org/aiks/resources/conference-documents/twenty-second-national-conference-of-the-all-india-kisan-sabha/)
+**Sources** — [Floud Commission report catalogue](https://searcharchives.bl.uk/catalog/040-000143009) · [Banglapedia](https://en.banglapedia.org/index.php/Tebhaga_Movement) · [Kisan Sabha’s retrospective address](https://kisansabha.org/aiks/resources/conference-documents/twenty-second-national-conference-of-the-all-india-kisan-sabha/).
+
+**Video** — [Tebhaga Revolt, Swayam Prabha / IIT Kanpur](https://www.youtube.com/watch?v=cuvXMD9snBI).
 
 <a id="freedom-objectives"></a>
 
@@ -775,20 +798,20 @@ Read the Pitt Rivers Museum account alongside Arkotong Longkumer’s research fo
 - ID: `freedom-objectives`
 - Dates: 1946 CE
 - Region: Constituent Assembly, New Delhi
-- Date note: Calendar date or conventional political span. Introduction, adoption and the coming into force of the Constitution are different milestones; this entry dates the introduction only.
+- Date note: The timeline anchors the event to Nehru’s introduction on 13 December 1946. The Assembly adopted the Resolution on 22 January 1947 and the Constitution on 26 November 1949. Most constitutional provisions came into force on 26 January 1950.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
 
-**[Watch the film](https://www.constitutionofindia.net/video/the-making-of-indias-constitution/)** — A modern educational animation tracing constitutional choices across several decades. Use it as orientation, then read the 13 December 1946 debate. Animation and retrospective explanation are not archival footage of that sitting. External viewing only; no video file is redistributed.
+1. **Old Parliament House from Vijay Chowk, 2014.** Nikhilb239’s photograph locates the building that housed Constitution Hall. CC BY-SA 4.0. Resized without cropping. [Photograph and licence](https://commons.wikimedia.org/wiki/File:Sansad_Bhavan,_New_Delhi.jpg#Licensing) · [Parliament’s account of the venue](https://sansad.in/ls/about/constituent-assembly?id=2).
+2. **The original Preamble in the Gazette, 26 November 1949.** The front page of the Gazette of India Extraordinary (p. 2847) contains the adoption notification and the original Preamble. Government edict. [Digitised Gazette and rights record](https://commons.wikimedia.org/wiki/File:The_Constitution_of_India_1949_(Gazette_Notification_Version).djvu#Licensing).
 
 ### Still to add
 
-- `ADD_FREEDOM_OBJECTIVES_EVIDENCE`: The Constituent Assembly debate page for 13 December 1946. Supply creator, archive accession, date, original caption, source URL and reuse terms. Label later memorials explicitly.
-- `RESEARCH_PLACEHOLDER_FREEDOM_OBJECTIVES`: Add regional testimony and a translated contemporary document for Objectives Resolution: defining the future republic; distinguish contemporary evidence from later remembrance.
+- `ADD_FREEDOM_OBJECTIVES_EVIDENCE` — Add a reuse-cleared facsimile of the eight-clause motion or the photograph of Nehru moving it. Record the archive, date, page or accession, creator and reuse terms. [Nehru Archive photograph](https://nehruarchive.in/visuals/moving-the-objectives-resolution-in-the-constituent-assembly-13-dec-1946-wdqke6) · [1947 pamphlet catalogue](https://digital.library.manoa.hawaii.edu/items/show/3296).
 
-**Reading guidance:** Read the 13 December 1946 debate as the introduction of a proposal. Adoption in January 1947 and the Constitution's later commencement are separate milestones. A photograph of another Assembly sitting cannot identify this specific speech.
+**Reading guidance** — Compare the eight clauses with Ambedkar’s questions about remedies and the interventions by Hansa Mehta and Jaipal Singh Munda. The January proceedings record adoption. Compare the motion’s rights and safeguards with the Preamble and the provisions of the later Constitution. [13 December debate](https://www.constitutionofindia.net/debates/13-dec-1946/) · [Hindi proceedings](https://www.constitutionofindia.net/wp-content/uploads/2023/05/cad_13-12-1946_hindi.pdf) · [17 December debate](https://www.constitutionofindia.net/debates/17-dec-1946/) · [19 December debate](https://www.constitutionofindia.net/debates/19-dec-1946/) · [22 January vote](https://www.constitutionofindia.net/debates/22-jan-1947/).
 
-**Sources:** [Constituent Assembly Debates, 13 December 1946](https://www.constitutionofindia.net/debates/13-dec-1946/) · [Watch: The Making of India's Constitution (2021)](https://www.constitutionofindia.net/video/the-making-of-indias-constitution/)
+**Video** — The CLPR animation traces the wider process of making the Constitution. [Publisher’s page](https://www.constitutionofindia.net/video/the-making-of-indias-constitution/) · [YouTube](https://www.youtube.com/watch?v=XrKEtEzqZ7g).
 
 ## Video guide update ? 4 November 2026
 

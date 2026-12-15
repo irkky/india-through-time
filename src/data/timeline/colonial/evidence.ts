@@ -70,9 +70,9 @@ export const colonialVisualNotes: Readonly<Record<string, string>> = {
   "colonial-bengal-famine-1943":
     "The price chart ends in January 1943, before the worst months of the famine. Read the January Cabinet notes and the May–June reports from Chittagong to compare official discussion with local conditions. The mortality chart counts all reported deaths and shows how they differed from the previous five-year average.",
   "colonial-transfer-1946":
-    "Use dated Cabinet Mission documents, election evidence and identified accounts of violence together. Separate proposals, negotiations and outcomes. A proposed boundary line must not be relabelled as the final Radcliffe award or as a map of every migration route.",
+    "Compare the photograph of Jinnah with the Cabinet delegation, the portrait of three delegates from other Muslim organisations and the photograph of Gandhi after his meeting. They show who was photographed during the April consultations. Use the May statement and the later party records to trace what was proposed, accepted and disputed.",
   "colonial-independence-1947":
-    "The statute page distinguishes royal assent on 18 July from the appointed transfer date of 15 August 1947. It does not depict celebrations, displacement or a boundary award. The Noakhali film adds the context of peace work during the year of independence and Partition.",
+    "Read the Act's 18 July date beside the Gazette's 17 August notification. The stamp commemorates 15 August but was issued in November. The modern photograph shows the Amritsar Town Hall entrance to the museum that preserves Partition accounts and objects.",
 };
 export const colonialAdditionalSources: Readonly<Record<string, readonly HistoricalSource[]>> = {
   "colonial-indigo-1859": [
@@ -116,6 +116,20 @@ export const colonialAdditionalSources: Readonly<Record<string, readonly Histori
       title: "Unsung flag martyrs: Kanaklata Barua",
       url: "https://amritkaalcms.culture.gov.in/unsung-flag-martyrs-hgt",
       publisher: "Ministry of Culture, Government of India",
+    },
+  ],
+  "colonial-transfer-1946": [
+    {
+      id: "colonial-transfer-1946-jinnah-photo-catalogue",
+      title: "Second Cabinet Mission meeting with the Muslim League, 16 April 1946",
+      url: "https://searcharchives.bl.uk/catalog/040-003082214",
+      publisher: "British Library, Photo 429(12)",
+    },
+    {
+      id: "colonial-transfer-1946-interim-photo-catalogue",
+      title: "With Muslim League representatives in the Interim Government, 26 October 1946",
+      url: "https://nehruarchive.in/visuals/with-muslim-league-representatives-in-the-interim-government-26-oct-1946-e9w287",
+      publisher: "The Nehru Archive",
     },
   ],
   "colonial-independence-1947": [
@@ -233,6 +247,16 @@ export const colonialReadingNotes: Readonly<
     title: "Warnings, relief and the limits of death records",
     text: "Read Wallace Murray’s 28 August warning alongside the November parliamentary debate and the 1945 inquiry. A warning about shipping, a statement about relief and a district report record different stages of the response. Use the inquiry’s discussion of missing registrations alongside later estimates before citing a death toll.",
     sourceKeys: ["famine", "famine1943Hansard", "famine1943Inquiry", "famine1943Demography"],
+  },
+  "colonial-transfer-1946": {
+    title: "Why provincial grouping mattered",
+    text: "Section C paired Assam with Bengal. Read the Mission's procedure for drawing up group constitutions alongside the objections raised in the Assembly on 18 December. Compare those objections with Santokh Singh's June letter about Sikh representation in Punjab. The two sources show how the same proposal raised different regional concerns.",
+    sourceKeys: ["transferMayPlan", "transferAssam", "transferSikhLetter"],
+  },
+  "colonial-independence-1947": {
+    title: "Compare official dates with family memories",
+    text: "Read the midnight Assembly proceedings alongside the Gazette notice to distinguish the transfer of power from publication of the boundary awards. Then compare Sahib Singh Virdi's account of his family's journey from Punjab with Ila Banerjee's account of leaving Mymensingh in 1950. Listen for what shaped each family's decision and when they could leave.",
+    sourceKeys: ["partitionMidnightAssembly", "partitionGazette", "partitionOralHistory", "partitionBengalMigration"],
   },
   "colonial-quit-india": {
     title: "Compare a national resolution with local action",

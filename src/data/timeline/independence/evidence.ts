@@ -49,15 +49,15 @@ export const independenceVisualNotes: Readonly<Record<string, string>> = {
   "freedom-congress-radio":
     "Find Girgaum Back Road and Sandhurst Road on the 1924 map, then use the dated address list to see how the station moved in 1942. The later portrait identifies Usha Mehta. Her recorded interview is available through the Cambridge archive.",
   "freedom-rani-regiment":
-    "The documentary follows Rama Khandwala's later memories; the NLB article identifies archival photographs of recruitment and training. The Ashoka collection has a specific guard-of-honour photograph with donor-controlled rights. A useful catalogue lead is not permission to redistribute the image.",
+    "Use the 1945 map to place Singapore and southern Malaya. The Campus Green photograph shows part of the former training-ground area after redevelopment. The Patna photograph documents recognition of veteran Bharati Sahay Choudhry in 2017. Follow the Ashoka and National Library Board links for wartime photographs and their archive captions.",
   "freedom-ina-trials":
-    "A trial photograph must identify the court, defendants, date and archive; a modern museum display cannot silently stand in for a 1945 courtroom. Nehru's correspondence documents particular defence and relief efforts, which should be distinguished from all defendants' views.",
+    "The 1939 photograph identifies two future defence lawyers. The 2012 photograph shows the detention site at Salimgarh, and the 1997 stamp commemorates the three defendants. Read the court record and committee papers for what happened in 1945–46.",
   "freedom-naval-uprising":
-    "Compare the official newsreel's welcome for returning troops with diplomatic discussion of unrest. The film supplies a contrasting official narrative, not footage of the uprising itself. A verified ratings' statement or February 1946 photograph remains an important gap.",
+    "The 1941 photograph shows training at Talwar before the strike. Use the 1911 map to locate Karachi’s harbour and Manora, then read the contemporary reports for the separate confrontation in Karachi. The Colaba entrance photograph records how the uprising is commemorated in Mumbai.",
   "freedom-tebhaga":
-    "A sharecroppers' leaflet or crop-division record would be more relevant than a modern train named Tebhaga. Read later Kisan Sabha recollections as an organisation's retrospective account, and add dated local testimony to establish differences between districts and participants.",
+    "The modern Dinajpur photograph shows the rice-growing landscape of one of the campaign’s main regions. The opening page of the 1950 West Bengal Act shows how the state later defined a bargadar. For visual evidence from the campaign itself, open Somnath Hore’s December 1946 field sketches in the linked collection.",
   "freedom-objectives":
-    "Read the 13 December 1946 debate as the introduction of a proposal. Adoption in January 1947 and the Constitution's later commencement are separate milestones. A photograph of another Assembly sitting cannot identify this specific speech.",
+    "The exterior photograph locates the building that housed Constitution Hall. Open the Nehru Archive photograph for the sitting on 13 December 1946. The Gazette facsimile shows the original Preamble as adopted in 1949, two years after the Assembly voted for the Resolution.",
 };
 export const independenceAdditionalSources: Readonly<Record<string, readonly HistoricalSource[]>> =
   {
@@ -96,6 +96,24 @@ export const independenceAdditionalSources: Readonly<Record<string, readonly His
         url: "https://history.state.gov/historicaldocuments/frus1946v05/d50",
         publisher: "US Department of State, Office of the Historian",
       },
+      {
+        id: "freedom-naval-uprising-nehru-photo",
+        title: "Mutiny in the Navy: February 1946 photograph",
+        url: "https://nehruarchive.in/visuals/mutiny-in-the-navy-mumbai-bombay-bombay-city-feb-1946-wdqp81",
+        publisher: "The Nehru Archive, Selected Works of Jawaharlal Nehru, first series, vol. 15",
+      },
+      {
+        id: "freedom-naval-uprising-procession-photo",
+        title: "Bombay procession, 19 February 1946: photo archive",
+        url: "https://timescontent.timesofindia.com/photo/news/Mutiny/528537",
+        publisher: "TimesContent, photograph 528537",
+      },
+      {
+        id: "freedom-naval-uprising-memorial",
+        title: "Official account of the Colaba memorial and the 2022 commemoration",
+        url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1808301&lang=2&reg=48",
+        publisher: "Press Information Bureau, Ministry of Defence",
+      },
     ],
     "freedom-rani-regiment": [
       {
@@ -109,6 +127,40 @@ export const independenceAdditionalSources: Readonly<Record<string, readonly His
         title: "Elephants Do Remember: documentary description",
         url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1765225",
         publisher: "Press Information Bureau / Films Division",
+      },
+    ],
+    "freedom-ina-trials": [
+      {
+        id: "freedom-ina-trials-kulwant-roy",
+        title: "Kulwant Roy photographs of the INA trials and defence committee",
+        url: "https://indianexpress.com/article/research/ina-trials-from-the-lens-of-photojournalist-kulwant-roy-4819120/",
+        publisher: "The Indian Express, from the Aditya Arya visual archive",
+      },
+      {
+        id: "freedom-ina-trials-officers-photo",
+        title: "The three INA officers being honoured, LS Photographs No. 21",
+        url: "https://archives.ashoka.edu.in/visit_details/75953",
+        publisher: "Archives of Contemporary India, Ashoka University",
+      },
+    ],
+    "freedom-objectives": [
+      {
+        id: "freedom-objectives-nehru-photo",
+        title: "Nehru moving the Objectives Resolution, 13 December 1946",
+        url: "https://nehruarchive.in/visuals/moving-the-objectives-resolution-in-the-constituent-assembly-13-dec-1946-wdqke6",
+        publisher: "The Nehru Archive, Selected Works of Jawaharlal Nehru, second series, vol. 1, pp. 256–257",
+      },
+      {
+        id: "freedom-objectives-hindi-debate",
+        title: "Constituent Assembly proceedings, 13 December 1946, Hindi edition",
+        url: "https://www.constitutionofindia.net/wp-content/uploads/2023/05/cad_13-12-1946_hindi.pdf",
+        publisher: "Constituent Assembly Debates, via the Centre for Law and Policy Research",
+      },
+      {
+        id: "freedom-objectives-pamphlet",
+        title: "India’s Charter of Freedom, 1947 pamphlet",
+        url: "https://digital.library.manoa.hawaii.edu/items/show/3296",
+        publisher: "Constituent Assembly of India / University of Hawaiʻi at Mānoa Library",
       },
     ],
     "freedom-round-table": [
@@ -174,16 +226,24 @@ export const independenceReadingNotes: Readonly<Record<string, { title: string; 
     text: "On the Cambridge archive page, listen to Mehta’s interview of 30 October 1969 or open its transcript. Compare her recollection with the dated November 1942 bulletin reproduction and the historian’s account of the police monitoring and trial. The interview was recorded 27 years after the broadcasts.",
   },
   "freedom-rani-regiment": {
-    title: "Recruitment, service and remembered experience",
-    text: "The National Library Board account describes women recruited from Indian communities in Singapore, Malaya and Burma. Training, nursing and service must be distinguished from combat. Rama Khandwala's later filmed memories offer one participant's experience; they should not be treated as the experiences of every member or as footage recorded during the war.",
+    title: "Recruitment, public speech and remembered experience",
+    text: "Compare the accounts of recruitment with Protima Pal’s appeal in the INA’s wartime press. Pal addressed a public audience to make a case for women’s service. Bharati Sahay Choudhry’s diary and Rama Khandwala’s later film interview give individual accounts of participation from different moments.",
+  },
+  "freedom-ina-trials": {
+    title: "Courtroom defence and relief outside the court",
+    text: "Compare the 2 November note’s arrangements for interviews and legal defence with the letter to J. Leon D’Souza about Bombay’s local relief committee. In July 1946, Nehru and Patel were still asking for funds. These sources show different kinds of work continuing beyond the first trial.",
   },
   "freedom-naval-uprising": {
-    title: "Different assessments of unrest",
-    text: "An April 1946 US diplomatic memorandum compared reports from Bombay, Karachi and Madras and recorded differing assessments of Communist involvement. It is evidence of officials trying to interpret unrest after the event, not direct testimony from ratings or proof of a single organisation controlling every disturbance.",
+    title: "Read the ratings’ grievances from several perspectives",
+    text: "Start with the demands listed in the Commons statement, then read or listen to Talwar rating B. C. Dutt’s later account. The April US diplomatic memorandum relays different assessments of unrest in Bombay, Karachi and Madras. Together these sources show what the sailors asked for and how officials explained events at the time.",
+  },
+  "freedom-tebhaga": {
+    title: "Why the threshing yard mattered",
+    text: "Compare Hore’s observations of the Rangpur harvest with Panjabi’s interviews about women’s organising. Moving the paddy to the cultivator’s own yard changed who controlled the grain before it was divided. The February 1947 labour report gives the draft bill’s conditional shares. The 1950 scan shows later legislation for West Bengal.",
   },
   "freedom-objectives": {
-    title: "A proposal, an adoption and a Constitution",
-    text: "Nehru introduced the Objectives Resolution on 13 December 1946. The debate framed sovereignty and a future republic as aims of constitution-making, while acknowledging absent members. Read the proposal in its own setting rather than as the already operative Constitution; the timeline continues to later constitutional milestones in the next chapter.",
+    title: "From a motion to the Preamble",
+    text: "Compare clauses 4–6 of the December motion with the 1949 Preamble. Trace popular sovereignty, justice and equality across the two texts. The motion explicitly discusses minority safeguards and autonomous units. In the Constitution the institutional detail is dealt with in its articles and schedules. The January proceedings record the vote on the motion itself.",
   },
 };
 export const independenceVideoGuides: Readonly<
@@ -225,7 +285,4 @@ export const independenceVideoGuides: Readonly<
       "A modern educational animation tracing constitutional choices across several decades. Use it as orientation, then read the 13 December 1946 debate. Animation and retrospective explanation are not archival footage of that sitting.",
   },
 };
-export const independenceAdditionalImageNeeds: Readonly<Record<string, string>> = {
-  "freedom-rani-regiment":
-    "Acquire permission and precise dating for Ashoka Archives, Lakshmi Sahgal collection, LS Photographs No. 121 (guard of honour), or an identified NLB recruitment/training photograph. Confirm creator, participants, place and reuse terms; do not substitute fictional drama stills.",
-};
+export const independenceAdditionalImageNeeds: Readonly<Record<string, string>> = {};

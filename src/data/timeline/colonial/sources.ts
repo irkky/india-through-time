@@ -995,10 +995,100 @@ const entries = {
     "The National Archives",
     "https://www.nationalarchives.gov.uk/education/teaching-resources/indian-independence-part-two/",
   ],
+  transferMayPlan: [
+    "Statement by the Cabinet Mission and the Viceroy, 16 May 1946",
+    "UK Parliament, House of Lords debates",
+    "https://hansard.parliament.uk/Lords/1946-05-16/debates/1c3973b1-ab17-44c5-9e82-16322708241a/IndiaStatementByTheCabinetMission",
+  ],
+  transferCmd6829: [
+    "Cabinet Mission conference correspondence, May 1946",
+    "His Majesty's Stationery Office, Cmd. 6829, digitised by the Gokhale Institute of Politics and Economics",
+    "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/52164/GIPE-039462-02.pdf?isAllowed=y&sequence=1",
+  ],
+  transferCongress: [
+    "Congress resolution on the Cabinet Mission statement, 24 May 1946",
+    "The Nehru Archive",
+    "https://nehruarchive.in/documents/congress-resolution-on-the-cabinet-mission-statement-24-may-1946-lp7o7",
+  ],
+  transferLeague: [
+    "The Muslim League withdraws from the Cabinet Mission plan, July 1946",
+    "Constitution of India, Centre for Law and Policy Research",
+    "https://www.constitutionofindia.net/blog/this-month-in-constitution-making-july-1946-muslim-league-walks-from-constitution-making-calls-for-direct-action/",
+  ],
+  transferSikhLetter: [
+    "Santokh Singh's letter, 1 June 1946",
+    "The National Archives, Partition of British India, source 2b",
+    "https://cdn.nationalarchives.gov.uk/documents/education/partition-of-british-india.pdf#page=18",
+  ],
+  transferInterim: [
+    "Nehru on the tasks of the Interim Government, 2 September 1946",
+    "The Nehru Archive",
+    "https://nehruarchive.in/documents/the-tasks-of-the-interim-government-2-september-1946-6npyo2",
+  ],
+  transferLeagueJoins: [
+    "Nehru on the Interim Government and constitutional deadlock, 21 November 1946",
+    "The Nehru Archive",
+    "https://nehruarchive.in/documents/an-independent-sovereign-republic-21-november-1946-wdggq6",
+  ],
+  transferAssembly: [
+    "First sitting of the Constituent Assembly, 9 December 1946",
+    "Parliament of India, Constituent Assembly Debates",
+    "https://eparlib.sansad.in/bitstream/123456789/762978/1/cad_09-12-1946.pdf",
+  ],
+  transferAssam: [
+    "Constituent Assembly debate on grouping, 18 December 1946",
+    "Constitution of India, Centre for Law and Policy Research",
+    "https://www.constitutionofindia.net/debates/18-dec-1946/",
+  ],
+  transferScholarship: [
+    "Towards Freedom–I: the Cabinet Mission and the dispute over grouping",
+    "Indira Gandhi National Open University",
+    "https://egyankosh.ac.in/bitstream/123456789/106095/1/MHI-109.pdf#page=281",
+  ],
   partition: [
     "Partition of British India",
     "The National Archives",
     "https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/",
+  ],
+  partitionChronology: [
+    "The Partition of India: chronology of the transfer, 1947",
+    "Ian Talbot and Gurharpal Singh, Cambridge University Press",
+    "https://assets.cambridge.org/97805216/72566/frontmatter/9780521672566_frontmatter.pdf#page=17",
+  ],
+  partitionMidnightAssembly: [
+    "Constituent Assembly Debates: the midnight sitting, 14–15 August 1947",
+    "Constitution of India, Centre for Law and Policy Research",
+    "https://www.constitutionofindia.net/debates/14-aug-1947/",
+  ],
+  partitionGazette: [
+    "Boundary Commission reports, Gazette of India Extraordinary, 17 August 1947",
+    "Government of India, Legislative Department, notification F. 68/47-R",
+    "https://upload.wikimedia.org/wikipedia/commons/8/80/Report_of_the_Bengal_Boundary_Commission_%28Radcliffe_Award%29.pdf",
+  ],
+  partitionSylhet: [
+    "The Making and Unmaking of Assam-Bengal Borders and the Sylhet Referendum",
+    "Ashfaque Hossain, Modern Asian Studies, Cambridge University Press",
+    "https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/making-and-unmaking-of-assambengal-borders-and-the-sylhet-referendum/A75509398FB7B75CF274CA11A399B581",
+  ],
+  partitionBengalMigration: [
+    "The Spoils of Partition: Bengal and India, 1947–1967",
+    "Joya Chatterji, Cambridge University Press, chapter 3 on refugees in West Bengal",
+    "https://www.cambridge.org/core/books/spoils-of-partition/4164723F7B2A2D3370E4D0B22A066DEF/listing",
+  ],
+  partitionOralHistory: [
+    "Survivors' oral histories of Partition",
+    "The Partition Museum",
+    "https://www.partitionmuseum.org/oral-history",
+  ],
+  partitionMuseum: [
+    "How the Partition Museum was created at Amritsar Town Hall",
+    "The Partition Museum",
+    "https://www.partitionmuseum.org/about-us",
+  ],
+  partitionStamp: [
+    "Commemorative postage stamp: Jai Hind 15 Aug 1947 – National Flag",
+    "India Post, official stamps catalogue, issue dated 21 November 1947",
+    "https://postagestamps.gov.in/Stamps_List.aspx",
   ],
 } as const;
 

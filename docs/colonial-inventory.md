@@ -70,6 +70,10 @@ Section 188 update, 10 December 2026. Two documentary images and a detention-sit
 
 Section 190 update, 11 December 2026. Four documentary images open the Bengal famine gallery, bringing the Colonial Era inventory to **137 distinct local images** across **35 illustrated galleries**.
 
+Section 193 update, 11 December 2026. Three public-domain photographs open the Cabinet Mission gallery, bringing the Colonial Era inventory to **140 distinct local images** across **36 illustrated galleries**.
+
+Section 197 update, 11 December 2026. A Gazette facsimile, a 1947 stamp and a photograph of the Partition Museum join the independence and Partition gallery, bringing the Colonial Era inventory to **143 distinct local images** across **36 illustrated galleries**.
+
 Video update, 4 November 2026: **34 selected on-demand publisher videos** now accompany all five periods and 36 entries. The six earlier archive/heritage references remain available. See the [video guide](colonial-videos.md) for sources, scope notes and remaining focused-video requests.
 
 See the [authoring guide](colonial-india-content.md), [new media manifest](colonial-researched-media-manifest.json) and [original Met manifest](colonial-media-manifest.json). Download URLs, credits, licences, capture dates and SHA-256 hashes are recorded in the new manifest.
@@ -116,8 +120,8 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Government of India Act: provincial autonomy with imperial limits](#colonial-act-1935)      | 1935                |      4 | Published |
 | [Quit India: mass protest and wartime repression](#colonial-quit-india)                      | 1942                |      5 | Published |
 | [Bengal famine: wartime hunger and failures of relief](#colonial-bengal-famine-1943)         | 1943                |      4 | Published |
-| [Negotiating the transfer of power](#colonial-transfer-1946)                                 | 1946                |      0 | —         |
-| [British rule ends: independence and Partition](#colonial-independence-1947)                 | 1947                |      1 | Publisher |
+| [Negotiating the transfer of power](#colonial-transfer-1946)                                 | 1946                |      3 | YouTube   |
+| [British rule ends: independence and Partition](#colonial-independence-1947)                 | 1947                |      4 | YouTube and publisher |
 
 <a id="colonial-bengal-famine"></a>
 
@@ -989,18 +993,21 @@ Compare how the Calcutta speech addresses Congress delegates, how the Bombay not
 - ID: `colonial-transfer-1946`
 - Dates: 1946 CE
 - Region: British India
-- Date note: Calendar date or conventional political span. Official British memoranda must be read alongside Indian political positions and public experience.
+- Date note: This record follows the 1946 negotiations, the 16 May plan, the Interim Government from September and the Constituent Assembly’s opening in December. The June 1947 plan and August transfer have their own event.
 
-**Image still needed:** use the acquisition brief below.
+### Gallery order
+
+1. **Jinnah meets the Cabinet Mission, 16 April.** British government photograph, with the meeting and participants identified by the British Library. [Photo 429(12)](https://searcharchives.bl.uk/catalog/040-003082214) · [Public-domain record](https://commons.wikimedia.org/wiki/File:Cabinet_mission_to_india1946.jpg#Licensing).
+2. **Delegates from three Muslim organisations, 16 April.** The Imperial War Museums photograph shows representatives of the All-India Muslim Majlis, the All-India Momin Conference and the All-India Ahrars after a separate consultation. [IND 5092 and public-domain record](https://commons.wikimedia.org/wiki/File:British_Cabinet_Mission_To_India,_1946_IND5092.jpg#Licensing).
+3. **Gandhi with Pethick-Lawrence, 18 April.** The Imperial War Museums photograph was taken after their meeting. [IND 5083 and public-domain record](https://commons.wikimedia.org/wiki/File:British_Cabinet_Mission_To_India,_1946_IND5083.jpg#Licensing).
 
 ### Still to add
 
-- `ADD_COLONIAL_TRANSFER_1946_EVIDENCE`: A Cabinet Mission document with archive identifier and explanatory caption.
-- `RESEARCH_PLACEHOLDER_COLONIAL_TRANSFER_1946`: Add a translated primary document and regional scholarship for Negotiating the transfer of power; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_TRANSFER_1946_EVIDENCE` — Add a legible facsimile page from the 16 May statement (Cmd. 6821), preferably one showing paragraphs 15 or 19. Include the archive identifier, page number and reuse terms. The text is linked now. [Hansard transcription](https://hansard.parliament.uk/Lords/1946-05-16/debates/1c3973b1-ab17-44c5-9e82-16322708241a/IndiaStatementByTheCabinetMission).
 
-**Reading guidance:** Use dated Cabinet Mission documents, election evidence and identified accounts of violence together. Separate proposals, negotiations and outcomes. A proposed boundary line must not be relabelled as the final Radcliffe award or as a map of every migration route.
+**Reading guidance** — Read the May statement alongside the Congress response and the League’s July withdrawal. Compare the Sikh letter with the Assembly debate on Assam for two regional perspectives on grouping. Use the September address and December proceedings to distinguish the work of the Interim Government from the work of the Assembly. [Congress response](https://nehruarchive.in/documents/congress-resolution-on-the-cabinet-mission-statement-24-may-1946-lp7o7) · [League withdrawal](https://www.constitutionofindia.net/blog/this-month-in-constitution-making-july-1946-muslim-league-walks-from-constitution-making-calls-for-direct-action/) · [Santokh Singh’s letter](https://cdn.nationalarchives.gov.uk/documents/education/partition-of-british-india.pdf#page=18) · [Assam debate](https://www.constitutionofindia.net/debates/18-dec-1946/) · [Interim Government address](https://nehruarchive.in/documents/the-tasks-of-the-interim-government-2-september-1946-6npyo2) · [First Assembly sitting](https://eparlib.sansad.in/bitstream/123456789/762978/1/cad_09-12-1946.pdf).
 
-**Sources:** [Indian independence, part two](https://www.nationalarchives.gov.uk/education/teaching-resources/indian-independence-part-two/)
+**Video** — [From Cripps Mission to Cabinet Mission, CEC-UGC](https://www.youtube.com/watch?v=AqVh0i8aEwo).
 
 <a id="colonial-independence-1947"></a>
 
@@ -1009,21 +1016,22 @@ Compare how the Calcutta speech addresses Congress delegates, how the Bombay not
 - ID: `colonial-independence-1947`
 - Dates: 1947 CE
 - Region: Indian subcontinent
-- Date note: Calendar date or conventional political span. Neither a single migration total nor one community's experience captures Partition. Princely-state integration requires its own chronology.
+- Date note: The Act received royal assent on 18 July 1947. The Karachi transfer ceremony took place on 14 August, the Act set 15 August as the appointed day for both dominions, and the boundary awards were made public on 17 August.
 
-### Available images
+### Gallery order
 
-- [Indian Independence Act 1947: opening page](<https://commons.wikimedia.org/wiki/File:First-page_of_Indian_Independence_Act,_1947_(10_%26_11_Geo._6._Ch._30.).jpg>) — `/assets/images/colonial/researched/independence-act.jpg`
-  - The Act received royal assent on 18 July 1947 and provided for two independent Dominions from 15 August. This is the opening page, not the full Act, the Radcliffe boundary award or a record of refugee experiences. Open the official text for the complete provisions. Reproduced without further cropping.
-  - Credit: Government of the United Kingdom of Great Britain and Northern Ireland / Wikimedia Commons. [Public domain](<https://commons.wikimedia.org/wiki/File:First-page_of_Indian_Independence_Act,_1947_(10_%26_11_Geo._6._Ch._30.).jpg#Licensing>).
+1. **Indian Independence Act 1947: opening page.** Existing image, `independence-act.jpg`. UK government, public domain. [Image record and rights](<https://commons.wikimedia.org/wiki/File:First-page_of_Indian_Independence_Act,_1947_(10_%26_11_Geo._6._Ch._30.).jpg#Licensing>).
+2. **The boundary awards are published, 17 August 1947.** Government of India, Gazette of India Extraordinary, p. 1059. The opening page of the source PDF was rendered as `partition-radcliffe-gazette-1947.jpg` without cropping. [Digitised Gazette](<https://commons.wikimedia.org/wiki/File:Report_of_the_Bengal_Boundary_Commission_(Radcliffe_Award).pdf>) · [Official Gazette reproduction provision, section 52(1)(q)(i)](https://ipindia.gov.in/acts/copyright-act-1957/section-52-2).
+3. **Jai Hind: a postage stamp of independent India.** India Post, scanned by Premnath Kudva, `independence-jai-hind-stamp-1947.jpg`. The date in the design commemorates independence. The stamp itself was issued on 21 November 1947. [Image record](https://commons.wikimedia.org/wiki/File:1947_India_Flag_3%C2%BD_annas.jpg) · [Government Open Data License – India](https://www.data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf#page=3).
+4. **Partition Museum, Amritsar: preserving family histories.** Tamjeed Ahmed's 17 May 2024 photograph of the Amritsar Town Hall entrance, `partition-museum-amritsar.jpg`. [Image record](https://commons.wikimedia.org/wiki/File:Entrance_to_Partition_Museum,_Amritsar_Punjab.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-**[Watch the film](https://www.britishcouncil.in/india-on-film/)** — Choose Kanu Gandhi's 1947 Noakhali film on the publisher's page. It follows peace work in a region now in Bangladesh, directly relevant to the history of communal violence and Partition. It is not footage of the independence ceremony or a generic refugee column. External viewing only; no video file is redistributed.
+The existing CEC-UGC lectures cover the [Indian Independence Act](https://www.youtube.com/watch?v=I_g8L5e29KU) and [Partition migration and settlement](https://www.youtube.com/watch?v=IZ8WeRrglng). Kanu Gandhi's 1947 Noakhali film records peace work in present-day Bangladesh and is available to watch through the publisher. [British Council India on Film](https://www.britishcouncil.in/india-on-film/).
 
 ### Still to add
 
-- `ADD_COLONIAL_INDEPENDENCE_1947_EVIDENCE`: A dated boundary document and responsibly sourced survivor testimony; avoid unverified migration images.
-- `RESEARCH_PLACEHOLDER_COLONIAL_INDEPENDENCE_1947`: Add a translated primary document and regional scholarship for British rule ends: independence and Partition; include author, date, archive reference and disagreements.
+- `ADD_COLONIAL_INDEPENDENCE_1947_EVIDENCE` requests a dated refugee-camp photograph or a documented family object carried across the border. Add the original caption or catalogue reference, named archive or family provenance, and explicit website reuse permission. The oral histories are available through the museum's own recordings.
 
-**Reading guidance:** The statute page distinguishes royal assent on 18 July from the appointed transfer date of 15 August 1947. It does not depict celebrations, displacement or a boundary award. The Noakhali film adds the context of peace work during the year of independence and Partition.
+### Reading the evidence
 
-**Sources:** [Partition of British India](https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/) · [Indian Independence Act 1947: opening page: image record and provenance](<https://commons.wikimedia.org/wiki/File:First-page_of_Indian_Independence_Act,_1947_(10_%26_11_Geo._6._Ch._30.).jpg>) · [Indian Independence Act 1947: original enacted text](https://www.legislation.gov.uk/ukpga/1947/30/pdfs/ukpga_19470030_en.pdf) · [Watch: Mahatma Gandhi Noa Khali March (1947)](https://www.britishcouncil.in/india-on-film/)
+- Compare the date set in the Act with the midnight sitting in New Delhi and the later Gazette announcement. Section 7 of the Act separately addresses the lapse of Crown suzerainty over the princely states. [Indian Independence Act, as enacted](https://www.legislation.gov.uk/ukpga/1947/30/pdfs/ukpga_19470030_en.pdf) · [Constituent Assembly debates](https://www.constitutionofindia.net/debates/14-aug-1947/) · [Cambridge chronology](https://assets.cambridge.org/97805216/72566/frontmatter/9780521672566_frontmatter.pdf#page=17).
+- Compare the official records with regional research on Sylhet and later migration from East Bengal. The museum's interviews with Sahib Singh Virdi and Ila Banerjee record different journeys and different timelines. [The National Archives, Partition of British India](https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/) · [Ashfaque Hossain on the Sylhet referendum](https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/making-and-unmaking-of-assambengal-borders-and-the-sylhet-referendum/A75509398FB7B75CF274CA11A399B581) · [Joya Chatterji on refugees in West Bengal](https://www.cambridge.org/core/books/spoils-of-partition/4164723F7B2A2D3370E4D0B22A066DEF/listing) · [The Partition Museum oral histories](https://www.partitionmuseum.org/oral-history).

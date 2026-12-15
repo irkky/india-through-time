@@ -1,11 +1,11 @@
 import type { HistoricalSource } from "@/types/history";
 export const postIndependenceVisualNotes: Readonly<Record<string, string>> = {
   "republic-gandhi-1948":
-    "The funeral photograph and newsreel document collective mourning. Their framing and selection shape how the event is remembered. Read them alongside dated accounts of Gandhi's final peace efforts; neither image is a record of the assassination itself.",
+    "The funeral photograph and Pathé newsreel show public mourning. The Birla House photograph shows the later Gandhi Smriti memorial site, and the August 1948 stamp shows how India Post commemorated Gandhi on the first anniversary of independence.",
   "republic-hyderabad":
-    "The surrender instrument, civilian testimony and the political history of accession are different kinds of evidence. Candidate surrender photographs had inconsistent dates and uncertain publication provenance, so they are not treated here as securely cleared images. Avoid substituting a generic portrait of the Nizam.",
+    "The 1909 map shows the extent of the princely state across the Deccan. The printed farman records the Nizam's constitutional decision in 1949. The durbar hall photograph shows the court's ceremonial setting in a later view. Read the Sundarlal report for civilian experiences that these images cannot show.",
   "republic-constitution-adopted":
-    "A facsimile must identify its edition and distinguish the adoption date, signing and commencement. The original and subsequently amended Preamble are not identical. A photograph of a modern display should retain its display date rather than masquerade as the original manuscript.",
+    "Find 26 November 1949 near the foot of the illuminated Preamble. Then compare the page of members' signatures with Article 394 in the printed Gazette. The three images show the adoption date, the signed text and the timetable for bringing its provisions into force.",
   "republic-republic":
     "The carriage photograph documents Republic Day ceremony in 1950. The Constitution's adoption occurred earlier. Compare the ceremonial image with Article 394 and the official proceedings rather than deriving constitutional dates from a newsreel title alone.",
   "republic-first-plan":
@@ -234,9 +234,17 @@ export const postIndependenceAdditionalSources: Readonly<
 export const postIndependenceReadingNotes: Readonly<
   Record<string, { title: string; text: string }>
 > = {
+  "republic-gandhi-1948": {
+    title: "From a peace pledge to public mourning",
+    text: "Start with Gandhi's speech of 18 January and the commitments in Nehru's account of the Delhi peace pledge. Compare Nehru's announcement on the evening of 30 January with his speech at the Sangam on 12 February. Each had a different audience and purpose. Yasmin Khan's study follows how mourning extended beyond New Delhi through radio and ceremonies for the ashes.",
+  },
+  "republic-hyderabad": {
+    title: "Read the surrender and the constitutional proclamation separately",
+    text: "Start with the 17 September ceasefire and the formal military surrender on 18 September 1948. Then read the 23 November 1949 farman, including its continuation on the next page, alongside Part B of the original First Schedule. Compare this sequence with the Sundarlal delegation's report and Afsar Mohammad's account of local memory to see what the official documents leave out.",
+  },
   "republic-constitution-adopted": {
-    title: "Adoption is not the same as commencement",
-    text: "The Constitution was adopted on 26 November 1949. Article 394 brought specified transitional provisions into effect immediately and assigned 26 January 1950 to the remaining provisions. A dated adoption page, the signatures and Republic Day celebrations therefore record different stages of the constitutional transition.",
+    title: "Trace the adoption vote, signing and commencement",
+    text: "Read Ambedkar's closing speech on 25 November and the motion passed on 26 November. Then compare the January signing record and the manuscript facsimile with the list in Article 394. Read section 2 of the Forty-second Amendment Act of 1976 alongside the original Preamble to identify the later changes.",
   },
   "republic-republic": {
     title: "Read the date in the document",

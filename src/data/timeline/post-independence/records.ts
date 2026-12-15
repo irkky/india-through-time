@@ -21,51 +21,6 @@ type Row = [
 ];
 const rows: Row[] = [
   [
-    "gandhi-1948",
-    1948,
-    null,
-    "Gandhi's assassination: loss in a divided country",
-    "New Delhi",
-    "Society",
-    "Mahatma Gandhi was assassinated on 30 January 1948, less than six months after independence.",
-    "His final months unfolded amid Partition and the struggle to restore communal peace.",
-    "His death became a defining moment of mourning in the new nation and an enduring reference in debates about nonviolence.",
-    "Separate contemporary records from later commemorations; a memorial photograph does not document the assassination itself.",
-    "https://www.nobelprize.org/prizes/themes/mahatma-gandhi-the-missing-laureate/",
-    "Nobel Prize: Mahatma Gandhi, the missing laureate",
-    "A dated January 1948 mourning photograph or newspaper front page",
-  ],
-  [
-    "hyderabad",
-    1948,
-    null,
-    "Hyderabad and the difficult integration of princely states",
-    "Hyderabad and the Indian Union",
-    "Government",
-    "Indian forces entered Hyderabad in September 1948; the Nizam surrendered and the state was integrated into India.",
-    "Accession negotiations, peasant resistance and Razakar violence formed part of a complex regional conflict.",
-    "Integration was not uniformly peaceful; political unification and the experience of civilians need to be studied together.",
-    "Do not merge Hyderabad's history with Kashmir, Junagadh or Manipur. Each has a separate accession chronology and contested evidence.",
-    "https://sathee.iitk.ac.in/ncert-books/class-12/political-science/politics-in-india-since-independence/chapter-01-challenges-of-nation-building/",
-    "NCERT: Challenges of Nation Building",
-    "A sourced September 1948 accession or surrender document, with civilian testimony alongside it",
-  ],
-  [
-    "constitution-adopted",
-    1949,
-    null,
-    "The Constitution is adopted",
-    "Constituent Assembly, New Delhi",
-    "Government",
-    "The Constituent Assembly adopted the Constitution on 26 November 1949.",
-    "Debate translated demands for freedom into institutions, rights and arrangements for a diverse union.",
-    "Adoption and the republic's inauguration are distinct milestones in the constitutional transition.",
-    "Do not place the amended modern Preamble in 1949 without identifying later changes.",
-    "https://www.mygov.in/campaigns/constitution-day",
-    "MyGov: Constitution Day",
-    "The original Constitution's dated adoption page, with document provenance",
-  ],
-  [
     "republic",
     1950,
     null,
@@ -847,13 +802,225 @@ const rows: Row[] = [
   ],
 ];
 
-export const postIndependenceSources: Record<string, HistoricalSource> = Object.fromEntries(
-  rows.map((r) => [r[0], { id: `republic-source-${r[0]}`, url: r[10], title: r[11] }]),
-);
+export const postIndependenceSources: Record<string, HistoricalSource> = {
+  ...Object.fromEntries(
+    rows.map((r) => [r[0], { id: `republic-source-${r[0]}`, url: r[10], title: r[11] }]),
+  ),
+  "gandhi-1948": {
+    id: "republic-source-gandhi-1948",
+    title: "Nobel Prize: Mahatma Gandhi, the missing laureate",
+    url: "https://www.nobelprize.org/prizes/themes/mahatma-gandhi-the-missing-laureate/",
+  },
+  gandhiSmritiChronology: {
+    id: "republic-source-gandhi-smriti-chronology",
+    title: "Gandhi's last 144 days at Birla House",
+    publisher: "Gandhi Smriti and Darshan Samiti",
+    url: "https://www.gandhismriti.gov.in/last-144-days",
+  },
+  gandhiSpeechBeforeBreakingFast: {
+    id: "republic-source-gandhi-speech-before-breaking-fast",
+    title: "Gandhi's speech before breaking his fast, 18 January 1948",
+    publisher: "The Collected Works of Mahatma Gandhi, vol. 90, item 408, via Gandhipedia",
+    url: "https://www.gandhipedia150.in/static/data/highlighted_pdfs_output/Delhi_volume90_book_408.pdf",
+  },
+  gandhiDelhiPledge: {
+    id: "republic-source-gandhi-delhi-pledge",
+    title: "Nehru on the pledge to restore harmony, 18 January 1948",
+    publisher: "The Nehru Archive",
+    url: "https://nehruarchive.in/documents/pledge-to-restore-harmony-18-january-1948-48ew6w",
+  },
+  gandhiDeathBroadcast: {
+    id: "republic-source-gandhi-death-broadcast",
+    title: "Nehru's radio announcement of Gandhi's death, 30 January 1948",
+    publisher: "The Nehru Archive, broadcast transcript and editorial notes",
+    url: "https://nehruarchive.in/documents/the-light-has-gone-out-30-january-1948-onxyq1",
+  },
+  gandhiCremation: {
+    id: "republic-source-gandhi-cremation",
+    title: "Birla House and Rajghat in the Gandhi Heritage Sites register",
+    publisher: "Gandhi Heritage Portal",
+    url: "https://www.gandhiheritageportal.org/gandhi_heritage_site/writeup/NDM=",
+  },
+  gandhiLastJourney: {
+    id: "republic-source-gandhi-last-journey",
+    title: "Nehru at the immersion of Gandhi's ashes, 12 February 1948",
+    publisher: "The Nehru Archive",
+    url: "https://nehruarchive.in/documents/the-last-journey-12-february-1948-onxy6l",
+  },
+  gandhiPublicMourning: {
+    id: "republic-source-gandhi-public-mourning",
+    title: "Performing Peace: Gandhi's assassination and public mourning",
+    publisher: "Yasmin Khan, Modern Asian Studies, Cambridge University Press",
+    url: "https://doi.org/10.1017/S0026749X10000223",
+  },
+  gandhiMemorialStamps: {
+    id: "republic-source-gandhi-memorial-stamps",
+    title: "Gandhi commemorative stamps, issued 15 August 1948",
+    publisher: "India Post, philatelic guide",
+    url: "https://postagestamps.gov.in/Pdf/MgsIndia.pdf#page=3",
+  },
+  hyderabad: {
+    id: "republic-source-hyderabad",
+    title: "Challenges of Nation Building: Hyderabad",
+    publisher: "NCERT, via IIT Kanpur SATHEE",
+    url: "https://sathee.iitk.ac.in/ncert-books/class-12/political-science/politics-in-india-since-independence/chapter-01-challenges-of-nation-building/",
+  },
+  hyderabadUnitedNations: {
+    id: "republic-source-hyderabad-united-nations",
+    title: "The Hyderabad question and the 1947 Standstill Agreement",
+    publisher: "Yearbook of the United Nations 1947–48, p. 459",
+    url: "https://cdn.un.org/unyearbook/yun/pdf/1947-48/1947-48_481.pdf",
+  },
+  hyderabadCeasefire: {
+    id: "republic-source-hyderabad-ceasefire",
+    title: "Nehru's note on the Hyderabad situation, 17 September 1948",
+    publisher: "The Nehru Archive",
+    url: "https://nehruarchive.in/documents/the-hyderabad-situation-17-september-1948-pg5z4y",
+  },
+  hyderabadSurrender: {
+    id: "republic-source-hyderabad-surrender",
+    title: "Hyderabad chronology and contemporaneous accounts in the Hyderabad Fund judgment",
+    publisher: "High Court of England and Wales, [2019] EWHC 2551 (Ch)",
+    url: "https://www.judiciary.uk/wp-content/uploads/2022/07/pakistan-v-prince-muffakham-jah-judgment-021019-1.pdf#page=32",
+  },
+  hyderabadSundarlal: {
+    id: "republic-source-hyderabad-sundarlal",
+    title: "The Sundarlal delegation's report on violence in Hyderabad State",
+    publisher: "Digitised report of Sundarlal, Qazi Abdul Ghaffar and Maulana Abdulla Misri",
+    url: "https://static1.squarespace.com/static/5fd8d19b84774a17d4cd0bf7/t/69fc96c34da1fd0e0cc30487/1778161348603/Sundarlal%2BCommittee%2BReport%2Bon%2Bthe%2BMassacres%2Bin%2BHyderabad%2B%281948%29.pdf#page=14",
+  },
+  hyderabadSherman: {
+    id: "republic-source-hyderabad-sherman",
+    title: "The integration of the princely state of Hyderabad and the making of the postcolonial state in India, 1948–56",
+    publisher: "Taylor C. Sherman, Indian Economic & Social History Review, via LSE Research Online",
+    url: "https://eprints.lse.ac.uk/32805/1/Sherman_Integration_princely_state_2007.pdf",
+  },
+  hyderabadMohammad: {
+    id: "republic-source-hyderabad-mohammad",
+    title: "Remaking History: 1948 Police Action and the Muslims of Hyderabad",
+    publisher: "Afsar Mohammad, Cambridge University Press",
+    url: "https://www.cambridge.org/core/books/remaking-history/C98683E817AB2F54EC937390057E9EA0",
+  },
+  hyderabadFarman: {
+    id: "republic-source-hyderabad-farman",
+    title: "The Hyderabad farman of 23 November 1949, Appendix LIV",
+    publisher: "Ministry of States, White Paper on Indian States (1950), pp. 369–370",
+    url: "https://en.wikisource.org/wiki/White_Paper_on_Indian_States_(1950)/Part_11/Procedure_for_the_ratification_of_the_Constitution_by_the_States",
+  },
+  hyderabadConstitution: {
+    id: "republic-source-hyderabad-constitution",
+    title: "Hyderabad in Part B of the original First Schedule",
+    publisher: "The Constitution of India as published in the Gazette of India, 26 November 1949",
+    url: "https://egazette.gov.in/WriteReadData/1949/E-2358-1949-0000-109779.pdf#page=206",
+  },
+  hyderabadPalace: {
+    id: "republic-source-hyderabad-palace",
+    title: "Khilwat Mubarak: the durbar hall commissioned by the seventh Nizam",
+    publisher: "Chowmahalla Palace",
+    url: "https://www.chowmahalla.in/khilwatmubarak/",
+  },
+  "constitution-adopted": {
+    id: "republic-source-constitution-adopted",
+    title: "MyGov: Constitution Day",
+    url: "https://www.mygov.in/campaigns/constitution-day",
+  },
+  constitutionStages: {
+    id: "republic-source-constitution-stages",
+    title: "Stages of Constitution Making",
+    publisher: "Centre for Law and Policy Research",
+    url: "https://www.constitutionofindia.net/stages-of-constitution-making/",
+  },
+  constitutionFinalDebate: {
+    id: "republic-source-constitution-final-debate",
+    title: "Constituent Assembly Debates, 25 November 1949",
+    publisher: "Constituent Assembly of India, via the Centre for Law and Policy Research",
+    url: "https://www.constitutionofindia.net/debates/25-nov-1949/",
+  },
+  constitutionAdoptionVote: {
+    id: "republic-source-constitution-adoption-vote",
+    title: "Constituent Assembly Debates, 26 November 1949",
+    publisher: "Constituent Assembly of India, via the Centre for Law and Policy Research",
+    url: "https://www.constitutionofindia.net/debates/26-nov-1949/",
+  },
+  constitutionSigning: {
+    id: "republic-source-constitution-signing",
+    title: "Constituent Assembly Debates, 24 January 1950",
+    publisher: "Constituent Assembly of India, via the Centre for Law and Policy Research",
+    url: "https://www.constitutionofindia.net/debates/24-jan-1950/",
+  },
+  constitutionAssemblySummary: {
+    id: "republic-source-constitution-assembly-summary",
+    title: "The Constituent Assembly of India: facts and chronology",
+    publisher: "Lok Sabha Secretariat, Select Proceedings of the Constituent Assembly",
+    url: "https://eparlib.sansad.in/bitstream/123456789/782459/1/Golden_Jubilee_Republic_of_India.pdf#page=93",
+  },
+  constitutionOriginalPreamble: {
+    id: "republic-source-constitution-original-preamble",
+    title: "The Preamble in the calligraphed edition",
+    publisher: "Constituent Assembly of India, facsimile and transcription via Wikisource",
+    url: "https://en.wikisource.org/wiki/Page:The_Constitution_of_India_(Original_Calligraphed_and_Illuminated_Version).djvu/7",
+  },
+  constitutionGazetteCommencement: {
+    id: "republic-source-constitution-gazette-commencement",
+    title: "Articles 393–395 in the original Gazette of India",
+    publisher: "Gazette of India Extraordinary, 26 November 1949, p. 2548",
+    url: "https://en.wikisource.org/wiki/Page:The_Constitution_of_India_1949_(Gazette_Notification_Version).djvu/202",
+  },
+  constitutionFortySecondAmendment: {
+    id: "republic-source-constitution-forty-second-amendment",
+    title: "The Constitution (Forty-second Amendment) Act, 1976, section 2",
+    publisher: "Gazette of India Extraordinary, via the Bombay High Court",
+    url: "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C042Act.pdf",
+  },
+};
+
+type PostIndependenceRecord = Omit<EarlyModernRecord, "sources"> & {
+  image: string;
+  sources: string[];
+};
+
+const gandhi1948: PostIndependenceRecord = {
+  id: "republic-gandhi-1948",
+  start: 1948,
+  exact: true,
+  title: "Gandhi's assassination: loss in a divided country",
+  region: "New Delhi",
+  theme: "Society",
+  civilization: "Republic of India",
+  people: ["Mahatma Gandhi", "Jawaharlal Nehru", "Rajendra Prasad", "Nathuram Godse"],
+  diagram: "network",
+  description:
+    "Nathuram Godse assassinated Mahatma Gandhi on 30 January 1948 as Gandhi was going to evening prayers at Birla House, New Delhi. Jawaharlal Nehru announced his death on All India Radio that evening.",
+  background:
+    "Amid the displacement and communal violence that followed Partition, Gandhi began a fast in Delhi on 13 January. He ended it on 18 January after a peace committee convened by Rajendra Prasad made a cross-community pledge. Its commitments included ending the boycott of Muslims, making it safe for them to move through the city, and restoring access to mosques.",
+  consequence:
+    "Crowds gathered for the funeral procession and cremation at Rajghat on 31 January. Mourning continued beyond Delhi. On 12 February, at the Sangam in Allahabad (now Prayagraj), Nehru spoke at the immersion of Gandhi's ashes and urged people to carry forward his work for religious harmony.",
+  significance:
+    "The assassination came less than six months after independence. Gandhi's final fast and the public response to his death show how urgently the new country faced the question of whether people of every faith could live safely as equal members of society.",
+  evidence:
+    "Compare Gandhi's 18 January speech with Nehru's account of the peace pledge and his radio announcement on 30 January. The funeral photograph and newsreel record public mourning. The August India Post stamp shows how the first anniversary of independence became an occasion to commemorate Gandhi.",
+  limits:
+    "The pledge records commitments made in Delhi. Its fulfilment requires separate evidence. The radio broadcast conveys the government's immediate public response, while the funeral photograph records a particular scene of mourning. The modern view of Birla House documents its use as a memorial site.",
+  scope:
+    "30 January 1948 dates the assassination. The entry also follows Gandhi's final fast, the January funeral, the February immersion, and the August memorial stamps.",
+  sources: [
+    "gandhiSmritiChronology",
+    "gandhiSpeechBeforeBreakingFast",
+    "gandhiDelhiPledge",
+    "gandhiDeathBroadcast",
+    "gandhiCremation",
+    "gandhiLastJourney",
+    "gandhiPublicMourning",
+    "gandhiMemorialStamps",
+    "gandhi-1948",
+  ],
+  locator: "Collected Works of Mahatma Gandhi, vol. 90, item 408. Nehru broadcasts and speeches of 18 and 30 January and 12 February 1948.",
+  related: ["colonial-independence-1947"],
+  image:
+    "A dated Indian newspaper front page reporting Gandhi's death, or a dated photograph of mourning outside New Delhi. Include the publication or archive reference, creator if known, original caption, and explicit permission for website reuse.",
+};
+
 const people: Record<string, string[]> = {
-  "gandhi-1948": ["Mahatma Gandhi"],
-  hyderabad: ["Vallabhbhai Patel"],
-  "constitution-adopted": ["B. R. Ambedkar", "Rajendra Prasad"],
   republic: ["Rajendra Prasad"],
   "first-plan": ["Jawaharlal Nehru"],
   "pather-panchali": ["Satyajit Ray"],
@@ -864,9 +1031,92 @@ const people: Record<string, string[]> = {
   mizoram: ["Laldenga"],
   reforms: ["P. V. Narasimha Rao", "Manmohan Singh"],
 };
+
+const hyderabadIntegration: PostIndependenceRecord = {
+  id: "republic-hyderabad",
+  start: 1948,
+  exact: true,
+  title: "Hyderabad and the difficult integration of princely states",
+  region: "Hyderabad and the Indian Union",
+  theme: "Government",
+  civilization: "Republic of India",
+  people: ["Mir Osman Ali Khan", "Vallabhbhai Patel", "Jawaharlal Nehru"],
+  diagram: "oral",
+  description:
+    "Indian forces entered Hyderabad State on 13 September 1948. The Nizam ordered a ceasefire on 17 September, and the Hyderabad State Army formally surrendered the next day.",
+  background:
+    "When British paramountcy lapsed in 1947, Nizam Mir Osman Ali Khan sought to keep Hyderabad outside the Indian Union. A Standstill Agreement with India on 29 November 1947 temporarily maintained existing arrangements while negotiations continued. Inside the state, the Telangana peasant rebellion challenged landlord power, while the Razakar militia used violence against opponents and civilians.",
+  consequence:
+    "Military administration followed the surrender. During and after the intervention, Muslims were targeted in widespread killings and other violence, particularly in parts of Marathwada and Telangana. Indian soldiers were implicated in some places. The Nizam remained in office and issued a proclamation accepting the forthcoming Indian Constitution on 23 November 1949. Hyderabad became a Part B state when the Constitution came into force on 26 January 1950.",
+  significance:
+    "Hyderabad shows how negotiation, armed intervention and constitutional change could occur at different stages of integration. For residents, the transition also raised questions about safety, land and belonging in the new Union.",
+  evidence:
+    "Read the UN account of the dispute, Nehru's 17 September note and the Nizam's 1949 proclamation in date order. Compare the official records with the Sundarlal delegation's investigation and Afsar Mohammad's work on how Muslim residents remembered the violence and its aftermath.",
+  limits:
+    "The Government of India called the intervention a 'police action'. Hyderabad's representatives contested that description at the UN. The Sundarlal delegation concentrated on badly affected districts, so its statewide death estimates should be read as estimates. Hyderabad's political and legal chronology was specific to the state.",
+  scope:
+    "1948 dates the intervention and military surrender. The account begins with the 1947 Standstill Agreement and follows Hyderabad's constitutional transition to January 1950.",
+  sources: [
+    "hyderabadUnitedNations",
+    "hyderabadCeasefire",
+    "hyderabadSurrender",
+    "hyderabadSundarlal",
+    "hyderabadSherman",
+    "hyderabadMohammad",
+    "hyderabadFarman",
+    "hyderabadConstitution",
+    "hyderabadPalace",
+    "hyderabad",
+  ],
+  locator:
+    "UN Yearbook 1947–48, p. 459. Nehru's note of 17 September 1948. White Paper on Indian States, appendix LIV, pp. 369–370. Original First Schedule, Part B.",
+  related: ["colonial-independence-1947", "republic-constitution-adopted", "republic-republic"],
+  image:
+    "A dated September 1948 ceasefire or surrender record, or a non-graphic civilian photograph or family record from an affected district. Include the archive or family provenance, original caption, date, and explicit permission for website reuse.",
+};
+const constitutionAdoption: PostIndependenceRecord = {
+  id: "republic-constitution-adopted",
+  start: 1949,
+  exact: true,
+  title: "The Constitution is adopted",
+  region: "Constituent Assembly, New Delhi",
+  theme: "Government",
+  civilization: "Republic of India",
+  people: ["B. R. Ambedkar", "Rajendra Prasad", "B. N. Rau"],
+  diagram: "oral",
+  description:
+    "On 26 November 1949, the Constituent Assembly voted to adopt the Constitution of India. B. R. Ambedkar chaired the Drafting Committee and Rajendra Prasad presided over the Assembly.",
+  background:
+    "The Assembly first met in December 1946 and adopted the Objectives Resolution in January 1947. Its committees examined proposals on rights, the Union and the provinces. Constitutional adviser B. N. Rau prepared a preliminary draft, which the Drafting Committee revised. Assembly members then debated and amended the text article by article before the final vote.",
+  consequence:
+    "The adopted text contained 395 articles and eight schedules. Article 394 brought specified provisions into force immediately, including provisions on citizenship and the Election Commission. Members formally signed the Constitution on 24 January 1950. The remaining provisions came into force on 26 January 1950.",
+  significance:
+    "The Constitution set up representative institutions, defined the distribution of powers between the Union and states, guaranteed Fundamental Rights and set out Directive Principles for government. These choices followed sustained debate over how political freedom would translate into rights, social reform and public institutions.",
+  evidence:
+    "Read the 26 November proceedings for the adoption vote, the January proceedings and facsimile for signing, and the original Gazette's Article 394 for the legal timetable. The calligraphed Preamble carries the date chosen by the Assembly and can be read alongside the printed wording.",
+  limits:
+    "The 1949 Preamble describes a sovereign democratic republic. The Forty-second Amendment Act of 1976 added 'socialist' and 'secular' and amended the wording on national unity to include integrity. The historic wording, the date of signatures and the commencement date each need their own identification.",
+  scope:
+    "26 November 1949 dates adoption. Members signed on 24 January 1950, and the remaining provisions commenced on 26 January 1950.",
+  sources: [
+    "constitutionAdoptionVote",
+    "constitutionFinalDebate",
+    "constitutionSigning",
+    "constitutionAssemblySummary",
+    "constitutionStages",
+    "constitutionOriginalPreamble",
+    "constitutionGazetteCommencement",
+    "constitutionFortySecondAmendment",
+    "constitution-adopted",
+  ],
+  locator:
+    "Constituent Assembly Debates, 25 and 26 November 1949 and 24 January 1950. Original Preamble and Article 394. Forty-second Amendment Act, section 2.",
+  related: ["freedom-objectives", "republic-republic"],
+  image:
+    "A dated archival photograph of the Assembly voting on 26 November 1949 or signing on 24 January 1950. Include the photographer or collection, original caption, and explicit permission for website reuse.",
+};
+
 const related: Record<string, string[]> = {
-  "gandhi-1948": ["colonial-independence-1947"],
-  "constitution-adopted": ["freedom-objectives", "republic-republic"],
   republic: ["freedom-purna-swaraj", "republic-first-election"],
   "first-election": ["republic-election-1977", "republic-election-2024"],
   "green-revolution": ["republic-operation-flood", "republic-farm-repeal"],
@@ -879,10 +1129,7 @@ const related: Record<string, string[]> = {
   "mandal-judgment": ["freedom-poona-pact", "republic-local-government"],
   lockdown: ["republic-vaccination"],
 };
-export const postIndependenceRecords: readonly (Omit<EarlyModernRecord, "sources"> & {
-  image: string;
-  sources: string[];
-})[] = rows.map(
+const standardRecords: PostIndependenceRecord[] = rows.map(
   ([
     key,
     start,
@@ -926,3 +1173,10 @@ export const postIndependenceRecords: readonly (Omit<EarlyModernRecord, "sources
     research: `Add regional testimony or a dated primary document for ${title}. Keep published statistics, estimates and later interpretations distinct.`,
   }),
 );
+
+export const postIndependenceRecords: readonly PostIndependenceRecord[] = [
+  gandhi1948,
+  hyderabadIntegration,
+  constitutionAdoption,
+  ...standardRecords,
+];
