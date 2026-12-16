@@ -2646,6 +2646,63 @@
     "sha256": "af61873414628ea8eb107b82a9c2cc91d0d1905e25e7bc72e6ec2ff57dab3f82"
   },
   {
+    "filename": "spadex-ground-test.png",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APSLV-C60%2C_SpaDEx_%E2%80%94_Chaser_%28SDX01%29_and_Target_%28SDX02%29_spacecrafts_during_testing.png",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/PSLV-C60%2C_SpaDEx_%E2%80%94_Chaser_%28SDX01%29_and_Target_%28SDX02%29_spacecrafts_during_testing.png",
+    "src": "/assets/images/post-independence/researched/spadex-ground-test.png",
+    "eventIds": [
+      "republic-spadex"
+    ],
+    "title": "Chaser and Target during ground testing",
+    "alt": "Two box-shaped spacecraft with gold insulation and dark panels stand side by side in a test facility",
+    "caption": "ISRO tested two separate spacecraft for the Space Docking Experiment (SpaDeX). SDX01, the Chaser, would approach SDX02, the Target, in Earth orbit. This photograph shows the hardware before launch.",
+    "category": "Site photograph",
+    "credit": "Indian Space Research Organisation / Wikimedia Commons",
+    "license": "GODL-India",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "captureDate": "21 December 2024 (catalogue date)",
+    "verified": "2026-12-16",
+    "sha256": "ce9b36bc654fc772cdb3ac554441b6b230a08de3437d9cfd12637ae6cb374772"
+  },
+  {
+    "filename": "spadex-pslv-c60.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APSLV-C60%2C_SpaDeX_%E2%80%94_LV_on_First_Launch_Pad_with_MST_retracted_01.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/PSLV-C60%2C_SpaDeX_%E2%80%94_LV_on_First_Launch_Pad_with_MST_retracted_01.jpg",
+    "src": "/assets/images/post-independence/researched/spadex-pslv-c60.jpg",
+    "eventIds": [
+      "republic-spadex"
+    ],
+    "title": "PSLV-C60 on the launch pad",
+    "alt": "A white and red PSLV stands upright beside a retracted blue service tower at Sriharikota",
+    "caption": "PSLV-C60 stands on the first launch pad at the Satish Dhawan Space Centre in Sriharikota. ISRO launched the two spacecraft on 30 December 2024, two days after the date listed for this photograph.",
+    "category": "Site photograph",
+    "credit": "Indian Space Research Organisation / Wikimedia Commons",
+    "license": "GODL-India",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "captureDate": "28 December 2024 (catalogue date)",
+    "verified": "2026-12-16",
+    "sha256": "ba8ff4a1be674adc6165e596f034fb8a262e51bc55bd88cf45090d2f08d13e69"
+  },
+  {
+    "filename": "spadex-docked-render.png",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APSLV-C60%2C_SpaDEx_%E2%80%94_Render_of_Chaser_%28SDX01%29_and_Target_%28SDX02%29_in_docked_configuration.png",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/PSLV-C60%2C_SpaDEx_%E2%80%94_Render_of_Chaser_%28SDX01%29_and_Target_%28SDX02%29_in_docked_configuration.png",
+    "src": "/assets/images/post-independence/researched/spadex-docked-render.png",
+    "eventIds": [
+      "republic-spadex"
+    ],
+    "title": "How the spacecraft joined in orbit — ISRO illustration",
+    "alt": "Computer rendering of two spacecraft connected through a central docking mechanism with solar panels extending outwards",
+    "caption": "ISRO’s pre-launch rendering shows how the two spacecraft fit together. They first docked on 16 January 2025. The rendering illustrates the configuration and does not record that moment.",
+    "category": "Illustration",
+    "credit": "Indian Space Research Organisation / Wikimedia Commons",
+    "license": "GODL-India",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "captureDate": "21 December 2024 (rendering)",
+    "verified": "2026-12-16",
+    "sha256": "2f547f84025fc85faefaca22a9f4f6e206368974172c82c2ac7f3d8bc9a54405"
+  },
+  {
     "filename": "pragyan-rollout.webp",
     "src": "/assets/images/post-independence/researched/pragyan-rollout.webp",
     "eventIds": ["republic-chandrayaan-3"],
@@ -2680,6 +2737,63 @@
     "captureDate": "30 August 2023",
     "verified": "2026-12-16",
     "sha256": "07a638e4a26ada15d87a1e792f5b03bb2f4ee8086e95916277cfeda396e17fab"
+  },
+  {
+    "filename": "salher-2012.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salher_Fort.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Salher_Fort.jpg",
+    "src": "/assets/images/post-independence/researched/salher-2012.jpg",
+    "eventIds": [
+      "republic-maratha-unesco"
+    ],
+    "title": "Salher in the hills of Maharashtra",
+    "alt": "A steep peak with horizontal bands of exposed rock rising above hazy ridges",
+    "caption": "Bhushan Kotakar photographed Salher on 22 December 2012. Seen from a distance, the hill dominates the view. Compare the bands of exposed rock here with the masonry at the water’s edge at Sindhudurg.",
+    "category": "Site photograph",
+    "credit": "Bhushan Kotakar / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "captureDate": "22 December 2012",
+    "verified": "2026-12-16",
+    "sha256": "c89b6dd3efc23f08dbf4ff0a45dff910ec6972dae8184c4f6a33100c32daea68"
+  },
+  {
+    "filename": "sindhudurg-2016.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sindhudurg_fort_maharashtra.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Sindhudurg_fort_maharashtra.jpg",
+    "src": "/assets/images/post-independence/researched/sindhudurg-2016.jpg",
+    "eventIds": [
+      "republic-maratha-unesco"
+    ],
+    "title": "Sindhudurg at the water’s edge",
+    "alt": "A long stone wall follows a rocky shoreline beside shallow water and the open sea",
+    "caption": "At Sindhudurg, an island fort off the Maharashtra coast, the wall meets the rocky shore. This view from 31 December 2016 shows how different the setting is from the inland heights of Salher.",
+    "category": "Site photograph",
+    "credit": "Omkar d. chavan / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "captureDate": "31 December 2016",
+    "verified": "2026-12-16",
+    "sha256": "2f85133666c63e72f4d5387101066dd5b7afa3f637ec6edb581c93cc1414278d"
+  },
+  {
+    "filename": "gingee-2017.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gingee_fort_top_view.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Gingee_fort_top_view.jpg",
+    "src": "/assets/images/post-independence/researched/gingee-2017.jpg",
+    "eventIds": [
+      "republic-maratha-unesco"
+    ],
+    "title": "Gingee, the Tamil Nadu component",
+    "alt": "Stone pillars and roof slabs in the foreground frame a valley ringed by rocky hills",
+    "caption": "Photographed on 5 March 2017, this view from Gingee looks across a landscape of rocky hills. Gingee is the only one of the twelve listed forts in Tamil Nadu. The other eleven are in Maharashtra.",
+    "category": "Site photograph",
+    "credit": "Vinodtgv / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "captureDate": "5 March 2017",
+    "verified": "2026-12-16",
+    "sha256": "a7942ef333423fb7f393c30b5ca0b9cbb610aeada6db2b9fcfc3ff46cc022478"
   },
   {
     "filename": "kargil-town-2005.jpg",

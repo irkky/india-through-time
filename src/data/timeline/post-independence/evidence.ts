@@ -107,9 +107,9 @@ export const postIndependenceVisualNotes: Readonly<Record<string, string>> = {
   "republic-election-2024":
     "Bhubaneswar voted in phase six. The Patna photograph shows preparations for phase seven. The results table groups seats by party, so the 204 other seats include coalition partners. The oath ceremony followed the election.",
   "republic-spadex":
-    "ISRO's video is the clearest verified visual source found for the docking demonstration. Keep its camera views and explanatory sequences distinct. The timeline ends in 2025; proposed future applications do not become completed events in this chapter.",
+    "The two photographs show preparations on Earth. The third image is ISRO’s rendering of the docked pair. In the linked film, distinguish onboard camera views from explanatory animations and ground-team scenes.",
   "republic-maratha-unesco":
-    "The existing Raigad photograph was taken in 2018 and predates the 2025 inscription. UNESCO lists a serial property of twelve components. One fort image represents one component, not every site or the seventeenth-century military landscape as it originally appeared.",
+    "The Raigad crowd gathered for commemorations in 2018. The other photographs show Salher, Sindhudurg and Gingee. Compare the hill and island settings across the four views. All predate the 2025 inscription.",
 };
 export const postIndependenceAdditionalSources: Readonly<
   Record<string, readonly HistoricalSource[]>
@@ -684,7 +684,27 @@ export const postIndependenceAdditionalSources: Readonly<
       publisher: "Election Commission of India; 2025 publication",
     },
   ],
+  "republic-maratha-unesco": [
+    {
+      id: "republic-maratha-unesco-inscription",
+      title: "Maratha Military Landscapes of India inscribed on the World Heritage List, 11 July 2025",
+      url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2144154&lang=2&reg=48",
+      publisher: "Press Information Bureau, Government of India",
+    },
+  ],
   "republic-spadex": [
+    {
+      id: "republic-spadex-launch",
+      title: "ISRO Annual Report 2024–25, launch and first docking",
+      url: "https://www.isro.gov.in/media_isro/pdf/AnnualReport/Annual_Report_2024_25_Eng.pdf#page=198",
+      publisher: "Indian Space Research Organisation",
+    },
+    {
+      id: "republic-spadex-power",
+      title: "Second docking and power transfer, 21 April 2025",
+      url: "https://www.isro.gov.in/ISRO_EN/Spadex_Successful_demonstration_of_Second_Docking_and_Power_Transfer.html",
+      publisher: "Indian Space Research Organisation",
+    },
     {
       id: "republic-spadex-undocking",
       title: "SpaDeX undocking, 13 March 2025",
@@ -911,8 +931,8 @@ export const postIndependenceReadingNotes: Readonly<
     text: "Only one candidate remained in Surat, Gujarat, so the seat was uncontested and no poll took place there. The Election Commission counted all 543 seats but excluded Surat from the 66.10% turnout calculation. Its Atlas rounds the electorate to 97.98 crore and votes cast to 64.64 crore.",
   },
   "republic-spadex": {
-    title: "A sequence of demonstrations within 2025",
-    text: "ISRO records the first docking on 16 January 2025 and undocking on 13 March. The year-end review records another docking on 20 April and power-transfer testing on 21 April. Distinguish camera observations from explanatory animation, and these completed demonstrations from proposed future missions.",
+    title: "What changed on the second approach?",
+    text: "In January, operators paused the approach at a separation of three metres. On 20 April, the spacecraft completed the final 15 metres autonomously. The next day, each spacecraft powered a heater on the other during a test lasting about four minutes.",
   },
 };
 export const postIndependenceVideoGuides: Readonly<

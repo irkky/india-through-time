@@ -95,8 +95,8 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Chandrayaan-3 lands on the Moon](#republic-chandrayaan-3)                        | 2023                |      4 | Publisher |
 | [India hosts the G20 summit](#republic-g20)                                       | 2023                |      3 | Publisher |
 | [The eighteenth Lok Sabha election](#republic-election-2024)                      | 2024                |      4 | —         |
-| [SpaDeX demonstrates orbital docking](#republic-spadex)                           | 2025                |      0 | Publisher |
-| [Maratha forts enter the World Heritage List](#republic-maratha-unesco)           | 2025                |      1 | —         |
+| [SpaDeX demonstrates orbital docking](#republic-spadex)                           | 2025                |      3 | Publisher |
+| [Maratha forts enter the World Heritage List](#republic-maratha-unesco)           | 2025                |      4 | —         |
 
 <a id="republic-gandhi-1948"></a>
 
@@ -1484,20 +1484,29 @@ The three report plates come from the 1955 Government of India publication and a
 - ID: `republic-spadex`
 - Dates: 2025 CE
 - Region: Indian space programme; Earth orbit
-- Date note: Calendar date or conventional political span. Do not describe future crewed missions or space stations as completed because this demonstration succeeded.
+- Date note: The images date to December 2024. The first docking occurred on 16 January 2025.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+- [Chaser and Target during ground testing](https://commons.wikimedia.org/wiki/File%3APSLV-C60%2C_SpaDEx_%E2%80%94_Chaser_%28SDX01%29_and_Target_%28SDX02%29_spacecrafts_during_testing.png) — `/assets/images/post-independence/researched/spadex-ground-test.png`
+  - ISRO tested two separate spacecraft for the Space Docking Experiment (SpaDeX). SDX01, the Chaser, would approach SDX02, the Target, in Earth orbit. This photograph shows the hardware before launch.
+  - Credit: Indian Space Research Organisation / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
+- [PSLV-C60 on the launch pad](https://commons.wikimedia.org/wiki/File%3APSLV-C60%2C_SpaDeX_%E2%80%94_LV_on_First_Launch_Pad_with_MST_retracted_01.jpg) — `/assets/images/post-independence/researched/spadex-pslv-c60.jpg`
+  - PSLV-C60 stands on the first launch pad at the Satish Dhawan Space Centre in Sriharikota. ISRO launched the two spacecraft on 30 December 2024, two days after the date listed for this photograph.
+  - Credit: Indian Space Research Organisation / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
+- [How the spacecraft joined in orbit — ISRO illustration](https://commons.wikimedia.org/wiki/File%3APSLV-C60%2C_SpaDEx_%E2%80%94_Render_of_Chaser_%28SDX01%29_and_Target_%28SDX02%29_in_docked_configuration.png) — `/assets/images/post-independence/researched/spadex-docked-render.png`
+  - ISRO’s pre-launch rendering shows how the two spacecraft fit together. They first docked on 16 January 2025. The rendering illustrates the configuration and does not record that moment.
+  - Credit: Indian Space Research Organisation / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
 
 **[Watch the film](https://www.isro.gov.in/spadex_docking.html)** — The official presentation concerns the successful docking on 16 January 2025. Distinguish onboard observations, ground-team scenes and explanatory visualisations. The January event should not be confused with the March undocking or April power-transfer tests. External viewing only; no video file is redistributed.
 
 ### Still to add
 
 - `ADD_REPUBLIC_SPADEX_EVIDENCE`: Add a licensed ISRO onboard docking frame with its camera, timestamp and phase. The official presentation is linked; label animations separately from observations.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_SPADEX`: Add regional testimony or a dated primary document for SpaDeX demonstrates orbital docking. Keep published statistics, estimates and later interpretations distinct.
 
-**Reading guidance:** ISRO's video is the clearest verified visual source found for the docking demonstration. Keep its camera views and explanatory sequences distinct. The timeline ends in 2025; proposed future applications do not become completed events in this chapter.
+**Reading guidance:** The two photographs show preparations on Earth. The third image is ISRO’s rendering of the docked pair. In the linked film, distinguish onboard camera views from explanatory animations and ground-team scenes.
 
-**Sources:** [ISRO: SpaDeX docking, 16 January 2025](https://www.isro.gov.in/spadex_docking.html) · [SpaDeX undocking, 13 March 2025](https://new1.isro.gov.in/spadex_undocking_successful.html) · [2025 space programme review: second docking and power transfer](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2205387&lang=1&reg=1) · [Watch: SpaDeX docking event](https://www.isro.gov.in/spadex_docking.html)
+**Sources:** [ISRO Annual Report 2024–25, launch and first docking](https://www.isro.gov.in/media_isro/pdf/AnnualReport/Annual_Report_2024_25_Eng.pdf#page=198) · [Second docking and power transfer, 21 April 2025](https://www.isro.gov.in/ISRO_EN/Spadex_Successful_demonstration_of_Second_Docking_and_Power_Transfer.html) · [ISRO: SpaDeX docking, 16 January 2025](https://www.isro.gov.in/spadex_docking.html) · [SpaDeX undocking, 13 March 2025](https://new1.isro.gov.in/spadex_undocking_successful.html) · [2025 space programme review: second docking and power transfer](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2205387&lang=1&reg=1) · [Watch: SpaDeX docking event](https://www.isro.gov.in/spadex_docking.html)
 
 <a id="republic-maratha-unesco"></a>
 
@@ -1513,15 +1522,19 @@ The three report plates come from the 1955 Government of India publication and a
 - [Raigad Fort during commemorations, 6 June 2018](https://commons.wikimedia.org/wiki/File:Raighad_Fort_by_21st.jpg) — `/assets/images/post-independence/raigad-2018.jpg`
   - Photographed 6 June 2018 during Shivrajyabhishek commemorations. Raigad is one component of the property inscribed in 2025. This photograph predates inscription and does not depict a seventeenth-century event. Commons' watermark-removed revision is reproduced at reduced resolution without further editing.
   - Credit: Sagarkolhe21; watermark removal by R8cocin8, Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Salher in the hills of Maharashtra](https://commons.wikimedia.org/wiki/File:Salher_Fort.jpg) — `/assets/images/post-independence/researched/salher-2012.jpg`
+  - Bhushan Kotakar photographed Salher on 22 December 2012. Seen from a distance, the hill dominates the view. Compare the bands of exposed rock here with the masonry at the water’s edge at Sindhudurg.
+  - Credit: Bhushan Kotakar / Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- [Sindhudurg at the water’s edge](https://commons.wikimedia.org/wiki/File:Sindhudurg_fort_maharashtra.jpg) — `/assets/images/post-independence/researched/sindhudurg-2016.jpg`
+  - At Sindhudurg, an island fort off the Maharashtra coast, the wall meets the rocky shore. This view from 31 December 2016 shows how different the setting is from the inland heights of Salher.
+  - Credit: Omkar d. chavan / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Gingee, the Tamil Nadu component](https://commons.wikimedia.org/wiki/File:Gingee_fort_top_view.jpg) — `/assets/images/post-independence/researched/gingee-2017.jpg`
+  - Photographed on 5 March 2017, this view from Gingee looks across a landscape of rocky hills. Gingee is the only one of the twelve listed forts in Tamil Nadu. The other eleven are in Maharashtra.
+  - Credit: Vinodtgv / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-### Still to add
+**Reading guidance:** The Raigad crowd gathered for commemorations in 2018. The other photographs show Salher, Sindhudurg and Gingee. Compare the hill and island settings across the four views. All predate the 2025 inscription.
 
-- `ADD_REPUBLIC_MARATHA_UNESCO_EVIDENCE`: A licensed photograph of a named component fort with its modern capture date. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_MARATHA_UNESCO`: Add regional testimony or a dated primary document for Maratha forts enter the World Heritage List. Keep published statistics, estimates and later interpretations distinct.
-
-**Reading guidance:** The existing Raigad photograph was taken in 2018 and predates the 2025 inscription. UNESCO lists a serial property of twelve components. One fort image represents one component, not every site or the seventeenth-century military landscape as it originally appeared.
-
-**Sources:** [UNESCO World Heritage Centre: Maratha Military Landscapes](https://whc.unesco.org/en/list/1739/) · [Raigad Fort during commemorations, 6 June 2018: image record and provenance](https://commons.wikimedia.org/wiki/File:Raighad_Fort_by_21st.jpg)
+**Sources:** [Government inscription announcement, 11 July 2025](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2144154&lang=2&reg=48) · [UNESCO World Heritage Centre: Maratha Military Landscapes](https://whc.unesco.org/en/list/1739/) · [Raigad Fort during commemorations, 6 June 2018: image record and provenance](https://commons.wikimedia.org/wiki/File:Raighad_Fort_by_21st.jpg)
 
 ## Video guide update — 4 November 2026
 
