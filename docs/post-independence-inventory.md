@@ -75,16 +75,16 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Constitutional status for local government](#republic-local-government)          | 1993                |      3 | —         |
 | [Pokhran-II: nuclear tests](#republic-pokhran-1998)                               | 1998                |      2 | —         |
 | [Kargil: conflict in the high mountains](#republic-kargil)                        | 1999                |      3 | —         |
-| [Gujarat violence and the demand for accountability](#republic-gujarat)           | 2002                |      0 | —         |
-| [The Indian Ocean tsunami reaches India's coasts](#republic-tsunami)              | 2004                |      1 | —         |
-| [The Right to Information Act](#republic-rti)                                     | 2005                |      0 | —         |
-| [Rural employment guarantee begins implementation](#republic-nrega)               | 2006                |      0 | —         |
-| [Mumbai attacks: civilian loss and security response](#republic-mumbai-attacks)   | 2008                |      1 | —         |
-| [The right to education enters into force](#republic-education)                   | 2010                |      0 | —         |
-| [Polio-free certification](#republic-polio)                                       | 2014                |      1 | —         |
-| [Mars Orbiter Mission reaches Mars](#republic-mars)                               | 2014                |      1 | —         |
-| [UPI: a new payment network](#republic-upi)                                       | 2016                |      0 | —         |
-| [Withdrawal of specified banknotes](#republic-demonetisation)                     | 2016                |      1 | —         |
+| [Gujarat violence and the demand for accountability](#republic-gujarat)           | 2002                |      3 | —         |
+| [The Indian Ocean tsunami reaches India's coasts](#republic-tsunami)              | 2004                |      3 | —         |
+| [The Right to Information Act](#republic-rti)                                     | 2005                |      3 | —         |
+| [Rural employment guarantee begins implementation](#republic-nrega)               | 2006                |      2 | —         |
+| [Mumbai attacks: civilian loss and security response](#republic-mumbai-attacks)   | 2008                |      3 | —         |
+| [The right to education enters into force](#republic-education)                   | 2010                |      3 | —         |
+| [Polio-free certification](#republic-polio)                                       | 2014                |      3 | —         |
+| [Mars Orbiter Mission reaches Mars](#republic-mars)                               | 2014                |      3 | —         |
+| [UPI: a new payment network](#republic-upi)                                       | 2016                |      3 | —         |
+| [Withdrawal of specified banknotes](#republic-demonetisation)                     | 2016                |      3 | —         |
 | [GST begins](#republic-gst)                                                       | 2017                |      0 | —         |
 | [Puttaswamy: privacy as a fundamental right](#republic-privacy)                   | 2017                |      1 | —         |
 | [Navtej Johar: decriminalising consensual same-sex intimacy](#republic-navtej)    | 2018                |      1 | —         |
@@ -979,16 +979,21 @@ The three report plates come from the 1955 Government of India publication and a
 - Region: Gujarat
 - Date note: Calendar date or conventional political span. Commission proceedings, individual criminal cases and broader political interpretations must be distinguished; do not assign collective guilt.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
 
-### Still to add
+- [The human rights petition](https://api.sci.gov.in/jonew/judis/34487.pdf#page=1) — `/assets/images/post-independence/researched/gujarat-nhrc-court-p1.webp`
+  - The National Human Rights Commission brought this petition against Gujarat and other respondents. The case number refers to 2003. The Supreme Court delivered this judgment on 1 May 2009.
+  - Credit: Supreme Court of India, NHRC v. State of Gujarat and Others, W.P. (Criminal) 109 of 2003, p. 1 (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(iv) (judgment reproduction exception)](<https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35>).
+- [Investigations and fair trials](https://api.sci.gov.in/jonew/judis/34487.pdf#page=7) — `/assets/images/post-independence/researched/gujarat-nhrc-court-p7.webp`
+  - The Court noted that further investigation had brought additional people into the cases as accused. Being named as an accused person does not establish guilt.
+  - Credit: Supreme Court of India, NHRC v. State of Gujarat and Others, W.P. (Criminal) 109 of 2003, p. 7 (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(iv) (judgment reproduction exception)](<https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35>).
+- [Giving evidence without fear](https://api.sci.gov.in/jonew/judis/34487.pdf#page=40) — `/assets/images/post-independence/researched/gujarat-nhrc-court-p40.webp`
+  - The Court directed that witnesses be able to travel safely to and from court. The order documents what the Court required. It cannot establish how every witness experienced the trial process.
+  - Credit: Supreme Court of India, NHRC v. State of Gujarat and Others, W.P. (Criminal) 109 of 2003, p. 40 (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(iv) (judgment reproduction exception)](<https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35>).
 
-- `ADD_REPUBLIC_GUJARAT_EVIDENCE`: An NHRC document or non-graphic relief photograph with explicit date and provenance. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_GUJARAT`: Add regional testimony or a dated primary document for Gujarat violence and the demand for accountability. Keep published statistics, estimates and later interpretations distinct.
+**Reading guidance:** Compare the 2002 NHRC proceedings on access to police in relief camps with the 2009 court directions on witness protection. The three gallery pages are from the later judgment. They address the trial process, not individual verdicts.
 
-**Reading guidance:** Use the NHRC report and identified legal or relief records, with non-graphic imagery and careful captions. An unrelated riot photograph would misrepresent victims and events. Distinguish contemporary reporting, investigation and later judicial proceedings.
-
-**Sources:** [NHRC: proceedings concerning Gujarat, 2002](https://nhrc.nic.in/assets/uploads/publication/GUJARAT.pdf)
+**Sources:** [NHRC: proceedings concerning Gujarat, 2002](https://nhrc.nic.in/assets/uploads/publication/GUJARAT.pdf) · [Supreme Court judgment](https://api.sci.gov.in/jonew/judis/34487.pdf) · [Human Rights Watch field interviews (distressing accounts)](https://www.hrw.org/reports/2002/india/)
 
 <a id="republic-tsunami"></a>
 
@@ -1004,15 +1009,16 @@ The three report plates come from the 1955 Government of India publication and a
 - [Tsunami waves near the Godavari mouth, 26 December 2004](https://science.nasa.gov/earth/earth-observatory/breaking-tsunami-waves-along-indias-eastern-coast-5186/) — `/assets/images/post-independence/tsunami-2004.jpg`
   - Terra/MISR observations on 26 December 2004, published 22 January 2005. Four frames show the Andhra Pradesh coast near the Godavari mouth; original timestamps, arrows and scale are retained. This is remote sensing, not a ground photograph or a casualty map.
   - Credit: NASA/GSFC/LaRC/JPL, MISR Team. [NASA media usage guidelines (educational/informational use)](https://www.nasa.gov/nasa-brand-center/images-and-media/).
+- [Rebuilding homes in Nagapattinam](https://commons.wikimedia.org/wiki/File:Permanent_Shelter_for_Tsunami_Affected-_Nagapattinam-_India.JPG) — `/assets/images/post-independence/researched/nagapattinam-housing-2005.jpg`
+  - This 2005 photograph from Nagapattinam, Tamil Nadu, shows a permanent shelter intended for a family that lost its home. The sign identifies its purpose but does not tell us when a family moved in.
+  - Credit: Toksave / Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- [Restoring the fish trade in Kanyakumari](https://commons.wikimedia.org/wiki/File:Kanyakumari_Progetto_di_riabilitazione_per_il_porto_di_pescatori_dopo_lo_tsunami.JPG) — `/assets/images/post-independence/researched/kanyakumari-harbour-2008.jpg`
+  - In August 2008, a sign in Kanyakumari district identified a fish auction centre as part of tsunami rehabilitation. Fishing communities needed places to sell their catch as well as boats. The sign does not establish when the centre opened.
+  - Credit: Omyekiae / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Kanyakumari_Progetto_di_riabilitazione_per_il_porto_di_pescatori_dopo_lo_tsunami.JPG#Licensing).
 
-### Still to add
+**Reading guidance:** The NASA sequence records waves off Andhra Pradesh on 26 December 2004. The later photographs document housing and fishing projects at two different places in Tamil Nadu. They are not before-and-after views of the same coastline.
 
-- `ADD_REPUBLIC_TSUNAMI_EVIDENCE`: A dated, non-graphic Indian coastal recovery photograph or warning-system diagram. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_TSUNAMI`: Add regional testimony or a dated primary document for The Indian Ocean tsunami reaches India's coasts. Keep published statistics, estimates and later interpretations distinct.
-
-**Reading guidance:** The existing satellite sequence shows wave behaviour near the Godavari mouth on 26 December 2004. It is not a casualty or damage map. Local recovery photographs and the later warning-system account would supply complementary ground-level and institutional perspectives.
-
-**Sources:** [Home Minister's statement: tsunami relief and rehabilitation](https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=7647) · [Tsunami waves near the Godavari mouth, 26 December 2004: image record and provenance](https://science.nasa.gov/earth/earth-observatory/breaking-tsunami-waves-along-indias-eastern-coast-5186/) · [Indian Tsunami Early Warning Centre: origins and preparedness](https://tsunami.incois.gov.in/TEWS/abouttsunamiready.jsp)
+**Sources:** [Home Minister's statement: tsunami relief and rehabilitation](https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=7647) · [Tsunami waves near the Godavari mouth, 26 December 2004: image record and provenance](https://science.nasa.gov/earth/earth-observatory/breaking-tsunami-waves-along-indias-eastern-coast-5186/) · [Indian Tsunami Early Warning Centre: origins and preparedness](https://tsunami.incois.gov.in/TEWS/abouttsunamiready.jsp) · [World Bank: tsunami reconstruction](https://documents1.worldbank.org/curated/en/836831468260056688/pdf/ICR22150P094510C0disclosed070260120.pdf)
 
 <a id="republic-rti"></a>
 
@@ -1023,16 +1029,21 @@ The three report plates come from the 1955 Government of India publication and a
 - Region: India
 - Date note: Calendar date or conventional political span. The Act includes exemptions and procedures; this historical entry is not current legal guidance or a promise that every record is disclosable.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
 
-### Still to add
+- [The Right to Information Act enters the Gazette](https://utcs.delhi.gov.in/sites/default/files/2024-07/rti-act2005.pdf#page=1) — `/assets/images/post-independence/researched/rti-act-2005-p1.webp`
+  - The Act received presidential assent on 15 June 2005. The Gazette published it on 21 June. These dates explain why the document predates the October opening of the request process.
+  - Credit: Ministry of Law and Justice, Gazette of India Extraordinary, 21 June 2005, p. 1 / Government of Delhi archive (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(ii) (legislation reproduced with commentary)](<https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35>).
+- [What should public authorities publish?](https://utcs.delhi.gov.in/sites/default/files/2024-07/rti-act2005.pdf#page=4) — `/assets/images/post-independence/researched/rti-act-2005-p4.webp`
+  - Section 3 recognises the right of citizens to information. Section 4 puts duties on public authorities, including organising records and publishing details of their functions, decision procedures and budgets.
+  - Credit: Ministry of Law and Justice, Gazette of India Extraordinary, 21 June 2005, p. 4 / Government of Delhi archive (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(ii) (legislation reproduced with commentary)](<https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35>).
+- [Asking for a record without giving a reason](https://utcs.delhi.gov.in/sites/default/files/2024-07/rti-act2005.pdf#page=6) — `/assets/images/post-independence/researched/rti-act-2005-p6.webp`
+  - Under section 6, applicants had to describe the information they wanted but did not have to explain why. Officers had to help put an oral request in writing when the applicant could not do so.
+  - Credit: Ministry of Law and Justice, Gazette of India Extraordinary, 21 June 2005, p. 6 / Government of Delhi archive (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(ii) (legislation reproduced with commentary)](<https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35>).
 
-- `ADD_REPUBLIC_RTI_EVIDENCE`: The Act's title page or an anonymised historical RTI application. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_RTI`: Add regional testimony or a dated primary document for The Right to Information Act. Keep published statistics, estimates and later interpretations distinct.
+**Reading guidance:** Compare section 4 on what authorities must publish with section 6 on what citizens may request. These pages show the law as published in 2005. They cannot establish how a particular office handled an application.
 
-**Reading guidance:** The 2005 Act and a properly anonymised historical application would explain the right and its use. A later seminar photograph does not demonstrate how a request was answered. Any future example should remove personal identifiers while retaining document date and provenance.
-
-**Sources:** [Right to Information Act, 2005: statutory text](https://rti.iiti.ac.in/api/uploads/file-1759820794846-594138451.pdf)
+**Sources:** [Right to Information Act, 2005: statutory text](https://rti.iiti.ac.in/api/uploads/file-1759820794846-594138451.pdf) · [Kerala State Election Commission: RTI commencement](https://sec.kerala.gov.in/portal/rti/faq)
 
 <a id="republic-nrega"></a>
 
@@ -1043,16 +1054,18 @@ The three report plates come from the 1955 Government of India publication and a
 - Region: Initially 200 Indian districts
 - Date note: Calendar date or conventional political span. Distinguish enactment, phased implementation and later expansion; promised work and actual delivery need separate evidence.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
 
-### Still to add
+- [Clearing a village pond in Asir](https://commons.wikimedia.org/wiki/File:Two_MGNREGA_workers_removing_mud_from_a_dry_pond.jpg) — `/assets/images/post-independence/researched/asir-pond-work-2023.jpg`
+  - Mulkh Singh photographed workers removing mud from a pond in Asir, Sirsa district, Haryana, on 24 February 2023. This example of rural employment under MGNREGA comes seventeen years after the first phase began.
+  - Credit: Mulkh Singh / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [A break at the pond worksite](https://commons.wikimedia.org/wiki/File:Working_women_in_rest_time.jpg) — `/assets/images/post-independence/researched/asir-pond-break-2023.jpg`
+  - Workers rest during pond clearance in Asir, Sirsa district, Haryana, on 24 February 2023. The photograph documents a working day. Attendance and payment records would be needed to establish days worked and wages paid.
+  - Credit: Mulkh Singh / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-- `ADD_REPUBLIC_NREGA_EVIDENCE`: A dated worksite photograph or anonymised job card with district and year. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_NREGA`: Add regional testimony or a dated primary document for Rural employment guarantee begins implementation. Keep published statistics, estimates and later interpretations distinct.
+**Reading guidance:** Both photographs show the same Haryana worksite in 2023 under the later name MGNREGA. Use the November 2007 ministry report for the first two phases. A photograph alone cannot establish whether a household received all the work it requested.
 
-**Reading guidance:** A verified worksite, dated muster roll or anonymised job card would show implementation more directly than a ministerial anniversary speech. Keep enactment in 2005 distinct from the implementation milestone in 2006 and subsequent expansion.
-
-**Sources:** [Ministry of Rural Development: NREGA implementation](https://www.pib.gov.in/newsite/erelcontent.aspx?relid=33284)
+**Sources:** [Ministry of Rural Development: NREGA implementation](https://www.pib.gov.in/newsite/erelcontent.aspx?relid=33284) · [Indian Economic Service: phased implementation](https://ies.gov.in/arthapedia/concept/mahatma-gandhi-national-rural-employment-guarantee-act-mgnrega-2005)
 
 <a id="republic-mumbai-attacks"></a>
 
@@ -1061,22 +1074,23 @@ The three report plates come from the 1955 Government of India publication and a
 - ID: `republic-mumbai-attacks`
 - Dates: 2008 CE
 - Region: Mumbai
-- Date note: Calendar date or conventional political span. Use non-graphic imagery. Keep victims, responders and attackers separate when reporting casualty figures.
+- Date note: Calendar date or conventional political span. The attacks took place from 26 to 29 November 2008.
 
 ### Available images
 
+- [Peace march at the Gateway of India](https://commons.wikimedia.org/wiki/File:2008_Mumbai_Attacks_Public_Response.jpg) — `/assets/images/post-independence/researched/mumbai-peace-2008.jpg`
+  - On 3 December 2008, people gathered near the Gateway of India for a peace march. Across the square stood the Taj Mahal Palace hotel, one of the sites attacked days earlier.
+  - Credit: Stuti Sakhalkar / Wikimedia Commons. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
 - [Commemoration of the Mumbai attacks at the Taj hotel](https://commons.wikimedia.org/wiki/File:The_Prime_Minister_of_the_Republic_of_Slovenia,_Mr._Borut_Pahor_laying_wreath,_at_the_memorial_for_victims_of_2611_terror_attacks,_at_Hotel_Taj_Mahal,_in_Mumbai_on_June_13,_2011.jpg) — `/assets/images/post-independence/researched/mumbai-memorial-2011.jpg`
   - The Ministry of External Affairs identifies a wreath-laying visit by Slovenian Prime Minister Borut Pahor on 13 June 2011. The image records later remembrance of the 2008 attacks.
   - Credit: Ministry of External Affairs / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
+- [A memorial at Chhatrapati Shivaji Terminus](https://commons.wikimedia.org/wiki/File:IAshishTripathi_Mumbai_26Nov2008_CST-Memorial.jpg) — `/assets/images/post-independence/researched/mumbai-cst-2017.jpg`
+  - Photographed on 18 January 2017, the memorial recalls those killed at the railway terminus. It places remembrance in a space that passengers use every day.
+  - Credit: IAshishTripathi / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-### Still to add
+**Reading guidance:** The march records a public response within days of the attacks. The Taj hotel tribute in 2011 and the station memorial photographed in 2017 show how people remembered the victims in later years.
 
-- `ADD_REPUBLIC_MUMBAI_ATTACKS_EVIDENCE`: A licensed memorial or dated exterior photograph, avoiding sensational images of victims. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_MUMBAI_ATTACKS`: Add regional testimony or a dated primary document for Mumbai attacks: civilian loss and security response. Keep published statistics, estimates and later interpretations distinct.
-
-**Reading guidance:** The wreath-laying image documents a 2011 commemorative visit. It is not footage of the 2008 attacks. The memorial offers a non-graphic way to discuss remembrance while dated records establish the attacks and response.
-
-**Sources:** [Home Minister's parliamentary statement on Mumbai attacks](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=3&relid=45446) · [Commemoration of the Mumbai attacks at the Taj hotel: image record and provenance](https://commons.wikimedia.org/wiki/File:The_Prime_Minister_of_the_Republic_of_Slovenia,_Mr._Borut_Pahor_laying_wreath,_at_the_memorial_for_victims_of_2611_terror_attacks,_at_Hotel_Taj_Mahal,_in_Mumbai_on_June_13,_2011.jpg)
+**Sources:** [Home Minister's parliamentary statement on Mumbai attacks](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=3&relid=45446) · [Commemoration of the Mumbai attacks at the Taj hotel: image record and provenance](https://commons.wikimedia.org/wiki/File:The_Prime_Minister_of_the_Republic_of_Slovenia,_Mr._Borut_Pahor_laying_wreath,_at_the_memorial_for_victims_of_2611_terror_attacks,_at_Hotel_Taj_Mahal,_in_Mumbai_on_June_13,_2011.jpg) · [UN case study 27](https://www.un.org/counterterrorism/sites/default/files/2026-03/VT_Technical_Guide_Public_Transportation_EN_March_2026.pdf#page=72)
 
 <a id="republic-education"></a>
 
@@ -1087,16 +1101,21 @@ The three report plates come from the 1955 Government of India publication and a
 - Region: India
 - Date note: Calendar date or conventional political span. The commencement date is not evidence of universal attendance or learning outcomes; assess implementation with dated surveys.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
 
-### Still to add
+- [The education law appears in the Gazette](https://cdnbbsr.s3waas.gov.in/s3f708f064faaf32a43e4d3c784e6af9ea/uploads/2025/02/202502201442916754.pdf#page=1) — `/assets/images/post-independence/researched/rte-act-2009-p1.webp`
+  - The President gave assent on 26 August 2009. The Gazette published the Act the next day. Section 1 left the start date to a separate notification, which explains the gap before 1 April 2010.
+  - Credit: Ministry of Law and Justice, Gazette of India Extraordinary, 27 August 2009, p. 1 (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(ii) (legislation reproduced with commentary)](https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35).
+- [Joining school after a missed start](https://cdnbbsr.s3waas.gov.in/s3f708f064faaf32a43e4d3c784e6af9ea/uploads/2025/02/202502201442916754.pdf#page=3) — `/assets/images/post-independence/researched/rte-act-2009-p3.webp`
+  - Section 3 guarantees free elementary education for children aged six to fourteen. Section 4 provides for a child who missed school to enter a class appropriate to their age and receive special training to catch up.
+  - Credit: Ministry of Law and Justice, Gazette of India Extraordinary, 27 August 2009, p. 3 (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(ii) (legislation reproduced with commentary)](https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35).
+- [What a school had to provide](https://cdnbbsr.s3waas.gov.in/s3f708f064faaf32a43e4d3c784e6af9ea/uploads/2025/02/202502201442916754.pdf#page=13) — `/assets/images/post-independence/researched/rte-act-2009-p13.webp`
+  - The Schedule set minimums of 200 working days for classes I to V and 220 for classes VI to VIII. It also required a library with storybooks. These standards give families specific things to look for when assessing a school.
+  - Credit: Ministry of Law and Justice, Gazette of India Extraordinary, 27 August 2009, p. 13 (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(ii) (legislation reproduced with commentary)](https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35).
 
-- `ADD_REPUBLIC_EDUCATION_EVIDENCE`: A consent-cleared school photograph or the Act's commencement notification. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_EDUCATION`: Add regional testimony or a dated primary document for The right to education enters into force. Keep published statistics, estimates and later interpretations distinct.
+**Reading guidance:** Read the Gazette alongside the announcement of 1 April 2010. The Act sets out what children could claim and what schools had to provide. Attendance records and classroom studies would help show how those rights worked in practice.
 
-**Reading guidance:** The Act and its commencement notification establish the legal milestone. A school photograph needs a location, date and appropriate permission, and cannot by itself establish access or learning outcomes. Avoid exposing identifiable student records.
-
-**Sources:** [Ministry of Education: RTE commencement](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=60011)
+**Sources:** [Ministry of Women and Child Development, 1 April 2010](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=60011) · [Gazette of India, 27 August 2009](https://cdnbbsr.s3waas.gov.in/s3f708f064faaf32a43e4d3c784e6af9ea/uploads/2025/02/202502201442916754.pdf)
 
 <a id="republic-polio"></a>
 
@@ -1112,15 +1131,16 @@ The three report plates come from the 1955 Government of India publication and a
 - [Polio vaccination in India, 2002](https://commons.wikimedia.org/wiki/File:Vaccination-polio-india.jpg) — `/assets/images/post-independence/researched/polio-campaign-2002.jpg`
   - The CDC catalogue identifies an Indian vaccination campaign in 2002. It predates the last wild-poliovirus case in 2011 and regional certification in 2014; the three dates describe different stages.
   - Credit: Centers for Disease Control and Prevention / Wikimedia Commons. [Public domain](https://commons.wikimedia.org/wiki/File:Vaccination-polio-india.jpg#Licensing).
+- [India celebrates three years without a reported wild-polio case](https://commons.wikimedia.org/wiki/File%3AThe_Prime_Minister%2C_Dr._Manmohan_Singh_addressing_at_a_function_to_celebrate_%E2%80%9CIndia%E2%80%99s_Victory_Over_Polio%E2%80%9D%2C_in_New_Delhi_on_February_11%2C_2014.jpg) — `/assets/images/post-independence/researched/polio-celebration-2014.jpg`
+  - Prime Minister Manmohan Singh addressed India’s Victory Over Polio in New Delhi on 11 February 2014. The celebration marked three years since India’s last reported wild-poliovirus case. Regional certification followed in March.
+  - Credit: Prime Minister's Office, Government of India / Press Information Bureau via Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
+- [Vaccination continues after certification](https://commons.wikimedia.org/wiki/File%3AThe_Union_Minister_for_Health_and_Family_Welfare%2C_Dr._Harsh_Vardhan_administering_the_polio_vaccine_drops_to_children_under-five_years_to_mark_the_World_Polio_Day%2C_in_New_Delhi_on_October_24%2C_2014.jpg) — `/assets/images/post-independence/researched/polio-world-day-2014.jpg`
+  - On World Polio Day, 24 October 2014, Health Minister Harsh Vardhan gave oral vaccine drops in New Delhi. The campaign continued after certification to protect children against the risk of the virus returning.
+  - Credit: Ministry of Health and Family Welfare, Government of India / Press Information Bureau via Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
 
-### Still to add
+**Reading guidance:** The 2002 photograph shows the campaign in progress. The February 2014 celebration came before regional certification on 27 March. The October photograph shows why the story continues beyond that date.
 
-- `ADD_REPUBLIC_POLIO_EVIDENCE`: Add the 2014 regional certification document or a dated campaign map. The 2002 vaccination photograph does not depict certification.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_POLIO`: Add regional testimony or a dated primary document for Polio-free certification. Keep published statistics, estimates and later interpretations distinct.
-
-**Reading guidance:** The CDC image shows vaccination work in 2002, before the 2011 last wild-virus case and 2014 certification. The caption keeps these dates separate. It is campaign context, not evidence that every child was reached at that moment.
-
-**Sources:** [WHO India: the push to vaccinate every child](https://www.who.int/india/news-room/feature-stories/detail/a-push-to-vaccinate-every-child-everywhere-ended-polio-in-india) · [Polio vaccination in India, 2002: image record and provenance](https://commons.wikimedia.org/wiki/File:Vaccination-polio-india.jpg)
+**Sources:** [WHO regional certification announcement, 27 March 2014](https://www.who.int/southeastasia/news/detail/27-03-2014-who-south-east-asia-region-certified-polio-free) · [WHO India: the push to vaccinate every child](https://www.who.int/india/news-room/feature-stories/detail/a-push-to-vaccinate-every-child-everywhere-ended-polio-in-india) · [Polio vaccination in India, 2002: image record and provenance](https://commons.wikimedia.org/wiki/File:Vaccination-polio-india.jpg)
 
 <a id="republic-mars"></a>
 
@@ -1133,18 +1153,19 @@ The three report plates come from the 1955 Government of India publication and a
 
 ### Available images
 
+- [How the Mars orbiter stayed in touch](https://commons.wikimedia.org/wiki/File:Mars_Orbiter_Mission_Spacecraft.jpg) — `/assets/images/post-independence/researched/mom-spacecraft-2013.jpg`
+  - ISRO’s illustration shows the broad solar array that supplied power and the dish-shaped high-gain antenna used to communicate with Earth. The spacecraft carried five scientific instruments into orbit.
+  - Credit: Indian Space Research Organisation, Mars Orbiter Mission Spacecraft, 2013 / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
+- [Watching the arrival at Mars](https://commons.wikimedia.org/wiki/File:PM_witnesses_the_insertion_of_Mars_Orbiter_Mission_into_Martian_orbit.jpg) — `/assets/images/post-independence/researched/mom-orbit-day-2014.jpg`
+  - On 24 September 2014, Prime Minister Narendra Modi watched the mission team’s progress from Earth. The spacecraft had to slow down enough for Mars to capture it in orbit.
+  - Credit: Prime Minister’s Office, Government of India / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
 - [Mars observed by India's Mars Orbiter Mission](<https://commons.wikimedia.org/wiki/File:Tharsis_and_Valles_Marineris_-_Mars_Orbiter_Mission_(30055660701).png>) — `/assets/images/post-independence/researched/mars-orbiter-view.png`
   - ISRO observations acquired on 10 October 2014, processed by Justin Cowart and published in 2016. This is an image of Mars from the mission, not a photograph of the spacecraft or a view taken at the instant of orbit insertion.
   - Credit: ISRO / ISSDC; image processing by Justin Cowart / Wikimedia Commons. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).
 
-### Still to add
+**Reading guidance:** The diagram explains the spacecraft’s design. The photograph records the view from Earth on 24 September. The Mars image uses data acquired on 10 October 2014 and processed by Justin Cowart in 2016.
 
-- `ADD_REPUBLIC_MARS_EVIDENCE`: Add an authorised spacecraft photograph or mission instrument diagram. The processed Mars observation already supplies a genuine mission view.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_MARS`: Add regional testimony or a dated primary document for Mars Orbiter Mission reaches Mars. Keep published statistics, estimates and later interpretations distinct.
-
-**Reading guidance:** The Mars image comes from Indian spacecraft observations acquired in October 2014 and processed later. The processor is credited alongside ISRO. An artist's concept of the spacecraft was not substituted for actual mission observations.
-
-**Sources:** [ISRO announcement: Mars orbit insertion](https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=3&relid=109972) · [Mars observed by India's Mars Orbiter Mission: image record and provenance](<https://commons.wikimedia.org/wiki/File:Tharsis_and_Valles_Marineris_-_Mars_Orbiter_Mission_(30055660701).png>)
+**Sources:** [ISRO mission review, 2022](https://www.isro.gov.in/MOM_NationalMeet_2022SEP.html) · [ISRO announcement: Mars orbit insertion](https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=3&relid=109972) · [Mars observed by India's Mars Orbiter Mission: image record and provenance](<https://commons.wikimedia.org/wiki/File:Tharsis_and_Valles_Marineris_-_Mars_Orbiter_Mission_(30055660701).png>)
 
 <a id="republic-upi"></a>
 
@@ -1153,18 +1174,23 @@ The three report plates come from the 1955 Government of India publication and a
 - ID: `republic-upi`
 - Dates: 2016 CE
 - Region: India
-- Date note: Calendar date or conventional political span. Pilot launch, bank-app rollout and subsequent adoption are different milestones; do not display current transaction totals without an as-of date.
+- Date note: April 2016 pilot, August public rollout and December BHIM launch.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
 
-### Still to add
+- [How a UPI transfer connects two banks](https://www.pib.gov.in/FactsheetDetails.aspx?Id=150962&lang=1&reg=1) — `/assets/images/post-independence/researched/upi-bank-transfer.png`
+  - In this simplified example, a sender uses a payment app to pay someone at another bank. The arrows show the direction of the payment. The drawing omits processing steps and contains no real account details.
+  - Credit: India Through Time, original diagram based on the Press Information Bureau account of UPI. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+- [BHIM launches in New Delhi](https://commons.wikimedia.org/wiki/File:The_Prime_Minister%2C_Shri_Narendra_Modi_launching_a_mobile_app_%E2%80%98BHIM%E2%80%99_to_make_digital_payments_easier%2C_at_the_DigiDhan_Mela%2C_in_New_Delhi.jpg) — `/assets/images/post-independence/researched/bhim-launch-2016.jpg`
+  - On 30 December 2016, Prime Minister Narendra Modi launched BHIM at the DigiDhan Mela in New Delhi. Participating banks had already begun offering UPI through their own apps in August.
+  - Credit: Prime Minister's Office, Government of India / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
+- [India’s UPI connects to Singapore’s PayNow](https://commons.wikimedia.org/wiki/File:UPI-Paynow_India_Singapore.jpg) — `/assets/images/post-independence/researched/upi-paynow-2023.jpg`
+  - On 21 February 2023, the two prime ministers witnessed the launch of the UPI–PayNow link. It allowed people using participating institutions to send money between India and Singapore, nearly seven years after the Indian pilot.
+  - Credit: Prime Minister's Office, Government of India / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
 
-- `ADD_REPUBLIC_UPI_EVIDENCE`: An anonymised, non-functional payment-flow diagram; no live QR code or personal account data. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_UPI`: Add regional testimony or a dated primary document for UPI: a new payment network. Keep published statistics, estimates and later interpretations distinct.
+**Reading guidance:** The diagram shows a fictional transfer. The photographs document two later milestones, the BHIM app in December 2016 and the Singapore link in February 2023. Neither shows the April pilot.
 
-**Reading guidance:** Explain the network through the original launch announcement and a clearly labelled conceptual flow. A live QR code, real account identifier or modern app screen is not needed. Infrastructure, an individual payment app and the payment itself are different things.
-
-**Sources:** [NPCI: milestones](https://www.npci.org.in/who-we-are/milestone) · [UPI launch press release, 11 April 2016](https://www.npci.org.in/PDF/npci/press-releases/2016/UPI_Launch_Press_Release_April_11_2016.pdf)
+**Sources:** [PIB timeline](https://www.pib.gov.in/FactsheetDetails.aspx?Id=150962&lang=1&reg=1) · [RBI launch statement](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=55260) · [NPCI: milestones](https://www.npci.org.in/who-we-are/milestone) · [UPI launch press release, 11 April 2016](https://www.npci.org.in/PDF/npci/press-releases/2016/UPI_Launch_Press_Release_April_11_2016.pdf)
 
 <a id="republic-demonetisation"></a>
 
@@ -1177,18 +1203,19 @@ The three report plates come from the 1955 Government of India publication and a
 
 ### Available images
 
+- [The notification withdrawing legal-tender status](https://egazette.gov.in/WriteReadData/2016/172521.pdf#page=3) — `/assets/images/post-independence/researched/banknotes-order-2016-p3.png`
+  - The English text of S.O. 3407(E) begins on this page. The Ministry of Finance issued the order on 8 November. It withdrew legal-tender status from the specified ₹500 and ₹1,000 notes from 9 November, subject to the terms of the order.
+  - Credit: Ministry of Finance, Government of India, Gazette of India Extraordinary No. 2652, page 3 (full page rendered as PNG). [Copyright Act 1957, section 52(1)(q)(i), Official Gazette notification](https://commons.wikimedia.org/wiki/File:Statutory_Order_3407_%28E%29_%28Demonetisation_Order,_India%29.djvu#Licensing).
+- [At a bank in Salt Lake, Kolkata](https://commons.wikimedia.org/wiki/File:Queue_at_Bank_to_Exchange_INR_500_and_1000_Notes_-_Salt_Lake_City_-_Kolkata_2016-11-10_02103.jpg) — `/assets/images/post-independence/researched/salt-lake-bank-2016.jpg`
+  - Biswarup Ganguly photographed people waiting to deposit or exchange notes in Sector V, Salt Lake, on 10 November 2016. Banks had spent the previous day preparing for the change.
+  - Credit: Biswarup Ganguly / Wikimedia Commons. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 - [ATM queue at Paravur, Kerala, November 2016](https://commons.wikimedia.org/wiki/File:People_gathered_at_SBI_ATM_in_Paravur_near_Kollam_city_in_Kerala_due_to_Indian_currency_demonetisation,_Nov_2016.jpg) — `/assets/images/post-independence/researched/atm-queue-2016.jpg`
   - Photographed on 19 November 2016 after the withdrawal of specified notes. This local queue illustrates one experience of cash access; it cannot establish the policy's aggregate economic effects.
   - Credit: Arunvrparavur / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
 
-### Still to add
+**Reading guidance:** Compare the bank queue in Kolkata on 10 November with the ATM queue in Paravur on 19 November. The first records people seeking deposits or exchanges, the second access to cash. Neither photograph tells us how long people waited or how common these queues were nationwide.
 
-- `ADD_REPUBLIC_DEMONETISATION_EVIDENCE`: The RBI notification or a dated bank queue photograph with reuse rights. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_DEMONETISATION`: Add regional testimony or a dated primary document for Withdrawal of specified banknotes. Keep published statistics, estimates and later interpretations distinct.
-
-**Reading guidance:** The Paravur photograph documents one ATM queue on 19 November 2016. It supplies local experience after the announcement. The notification, currency statistics and household or business evidence are needed to assess broader effects.
-
-**Sources:** [RBI: withdrawal of legal-tender character, November 2016](https://www.rbi.org.in/commonman/english/Scripts/Notification.aspx?Id=1938) · [ATM queue at Paravur, Kerala, November 2016: image record and provenance](https://commons.wikimedia.org/wiki/File:People_gathered_at_SBI_ATM_in_Paravur_near_Kollam_city_in_Kerala_due_to_Indian_currency_demonetisation,_Nov_2016.jpg)
+**Sources:** [Gazette of India, S.O. 3407(E)](https://egazette.gov.in/WriteReadData/2016/172521.pdf) · [RBI: withdrawal of legal-tender character, November 2016](https://www.rbi.org.in/commonman/english/Scripts/Notification.aspx?Id=1938) · [ATM queue at Paravur, Kerala, November 2016: image record and provenance](https://commons.wikimedia.org/wiki/File:People_gathered_at_SBI_ATM_in_Paravur_near_Kollam_city_in_Kerala_due_to_Indian_currency_demonetisation,_Nov_2016.jpg)
 
 <a id="republic-gst"></a>
 

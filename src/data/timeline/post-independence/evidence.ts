@@ -67,25 +67,25 @@ export const postIndependenceVisualNotes: Readonly<Record<string, string>> = {
   "republic-kargil":
     "The photographs show Kargil in 2005 and Drass and its memorial in 2012. None records the fighting in 1999. Compare the official account of the campaign with the experiences of residents interviewed in Drass.",
   "republic-gujarat":
-    "Use the NHRC report and identified legal or relief records, with non-graphic imagery and careful captions. An unrelated riot photograph would misrepresent victims and events. Distinguish contemporary reporting, investigation and later judicial proceedings.",
+    "Compare the 2002 NHRC proceedings on access to police in relief camps with the 2009 court directions on witness protection. The three gallery pages are from the later judgment. They address the trial process, not individual verdicts.",
   "republic-tsunami":
-    "The existing satellite sequence shows wave behaviour near the Godavari mouth on 26 December 2004. It is not a casualty or damage map. Local recovery photographs and the later warning-system account would supply complementary ground-level and institutional perspectives.",
+    "The NASA sequence records waves off Andhra Pradesh on 26 December 2004. The later photographs document housing and fishing projects at two different places in Tamil Nadu. They are not before-and-after views of the same coastline.",
   "republic-rti":
-    "The 2005 Act and a properly anonymised historical application would explain the right and its use. A later seminar photograph does not demonstrate how a request was answered. Any future example should remove personal identifiers while retaining document date and provenance.",
+    "Compare section 4 on what authorities must publish with section 6 on what citizens may request. These pages show the law as published in 2005. They cannot establish how a particular office handled an application.",
   "republic-nrega":
-    "A verified worksite, dated muster roll or anonymised job card would show implementation more directly than a ministerial anniversary speech. Keep enactment in 2005 distinct from the implementation milestone in 2006 and subsequent expansion.",
+    "Both photographs show the same Haryana worksite in 2023 under the later name MGNREGA. Use the November 2007 ministry report for the first two phases. A photograph alone cannot establish whether a household received all the work it requested.",
   "republic-mumbai-attacks":
-    "The wreath-laying image documents a 2011 commemorative visit. It is not footage of the 2008 attacks. The memorial offers a non-graphic way to discuss remembrance while dated records establish the attacks and response.",
+    "The march records a public response within days of the attacks. The Taj hotel tribute in 2011 and the station memorial photographed in 2017 show how people remembered the victims in later years.",
   "republic-education":
-    "The Act and its commencement notification establish the legal milestone. A school photograph needs a location, date and appropriate permission, and cannot by itself establish access or learning outcomes. Avoid exposing identifiable student records.",
+    "Read the Gazette alongside the announcement of 1 April 2010. The Act sets out what children could claim and what schools had to provide. Attendance records and classroom studies would help show how those rights worked in practice.",
   "republic-polio":
-    "The CDC image shows vaccination work in 2002, before the 2011 last wild-virus case and 2014 certification. The caption keeps these dates separate. It is campaign context, not evidence that every child was reached at that moment.",
+    "The 2002 photograph shows the campaign in progress. The February 2014 celebration came before regional certification on 27 March. The October photograph shows why the story continues beyond that date.",
   "republic-mars":
-    "The Mars image comes from Indian spacecraft observations acquired in October 2014 and processed later. The processor is credited alongside ISRO. An artist's concept of the spacecraft was not substituted for actual mission observations.",
+    "The diagram explains the spacecraft’s design. The photograph records the view from Earth on 24 September. The Mars image uses data acquired on 10 October 2014 and processed by Justin Cowart in 2016.",
   "republic-upi":
-    "Explain the network through the original launch announcement and a clearly labelled conceptual flow. A live QR code, real account identifier or modern app screen is not needed. Infrastructure, an individual payment app and the payment itself are different things.",
+    "The diagram shows a fictional transfer. The photographs document two later milestones, the BHIM app in December 2016 and the Singapore link in February 2023. Neither shows the April pilot.",
   "republic-demonetisation":
-    "The Paravur photograph documents one ATM queue on 19 November 2016. It supplies local experience after the announcement. The notification, currency statistics and household or business evidence are needed to assess broader effects.",
+    "Compare the bank queue in Kolkata on 10 November with the ATM queue in Paravur on 19 November. The first records people seeking deposits or exchanges, the second access to cash. Neither photograph tells us how long people waited or how common these queues were nationwide.",
   "republic-gst":
     "Use the commencement record and contemporary Council material to explain the 2017 milestone. Current rate charts can change and should not be inserted as if they describe the launch. A sourced historical flow should state the period it covers.",
   "republic-privacy":
@@ -198,6 +198,20 @@ export const postIndependenceAdditionalSources: Readonly<
       title: "Reserve Bank history: nationalisation and the 1991 crisis",
       url: "https://systemhealth.rbi.org.in/Scripts/Project1.aspx.html",
       publisher: "Reserve Bank of India",
+    },
+  ],
+  "republic-gujarat": [
+    {
+      id: "republic-gujarat-nhrc-court",
+      title: "NHRC v. State of Gujarat and Others, 1 May 2009, pp. 1, 7 and 40",
+      url: "https://api.sci.gov.in/jonew/judis/34487.pdf",
+      publisher: "Supreme Court of India",
+    },
+    {
+      id: "republic-gujarat-accounts",
+      title: "Gujarat field interviews and report, April 2002 (contains distressing accounts)",
+      url: "https://www.hrw.org/reports/2002/india/",
+      publisher: "Human Rights Watch",
     },
   ],
   "republic-kargil": [
@@ -422,7 +436,61 @@ export const postIndependenceAdditionalSources: Readonly<
       publisher: "National Dairy Development Board",
     },
   ],
+  "republic-mars": [
+    {
+      id: "republic-mars-isro-review",
+      title: "Mars Orbiter Mission: eight years in orbit, 27 September 2022",
+      url: "https://www.isro.gov.in/MOM_NationalMeet_2022SEP.html",
+      publisher: "Indian Space Research Organisation",
+    },
+  ],
+  "republic-polio": [
+    {
+      id: "republic-polio-regional-certification",
+      title: "WHO South-East Asia Region certified polio-free, 27 March 2014",
+      url: "https://www.who.int/southeastasia/news/detail/27-03-2014-who-south-east-asia-region-certified-polio-free",
+      publisher: "World Health Organization, South-East Asia",
+    },
+  ],
+  "republic-education": [
+    {
+      id: "republic-education-act-2009",
+      title: "Right of Children to Free and Compulsory Education Act, 2009, sections 1, 3, 4, 8 and 9 and the Schedule",
+      url: "https://cdnbbsr.s3waas.gov.in/s3f708f064faaf32a43e4d3c784e6af9ea/uploads/2025/02/202502201442916754.pdf",
+      publisher: "Ministry of Law and Justice, Gazette of India",
+    },
+  ],
+  "republic-mumbai-attacks": [
+    {
+      id: "republic-mumbai-investigation",
+      title: "International Investigative Support Following the Attacks in Mumbai, India (case study 27)",
+      url: "https://www.un.org/counterterrorism/sites/default/files/2026-03/VT_Technical_Guide_Public_Transportation_EN_March_2026.pdf#page=72",
+      publisher: "United Nations Office of Counter-Terrorism",
+    },
+  ],
+  "republic-nrega": [
+    {
+      id: "republic-nrega-rollout",
+      title: "Mahatma Gandhi National Rural Employment Guarantee Act: entitlement and phased implementation",
+      url: "https://ies.gov.in/arthapedia/concept/mahatma-gandhi-national-rural-employment-guarantee-act-mgnrega-2005",
+      publisher: "Indian Economic Service, Arthapedia",
+    },
+  ],
+  "republic-rti": [
+    {
+      id: "republic-rti-commencement",
+      title: "Right to Information: commencement and provisions of the Act",
+      url: "https://sec.kerala.gov.in/portal/rti/faq",
+      publisher: "State Election Commission, Kerala",
+    },
+  ],
   "republic-tsunami": [
+    {
+      id: "republic-tsunami-reconstruction",
+      title: "India Emergency Tsunami Reconstruction Project, implementation completion report",
+      url: "https://documents1.worldbank.org/curated/en/836831468260056688/pdf/ICR22150P094510C0disclosed070260120.pdf",
+      publisher: "World Bank",
+    },
     {
       id: "republic-tsunami-warning",
       title: "Indian Tsunami Early Warning Centre: origins and preparedness",
@@ -430,7 +498,27 @@ export const postIndependenceAdditionalSources: Readonly<
       publisher: "INCOIS, Ministry of Earth Sciences",
     },
   ],
+  "republic-demonetisation": [
+    {
+      id: "republic-demonetisation-gazette",
+      title: "Gazette of India, S.O. 3407(E), 8 November 2016, pages 3–4",
+      url: "https://egazette.gov.in/WriteReadData/2016/172521.pdf",
+      publisher: "Ministry of Finance, Department of Economic Affairs",
+    },
+  ],
   "republic-upi": [
+    {
+      id: "republic-upi-rollout",
+      title: "UPI timeline: pilot, public rollout and BHIM",
+      url: "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150962&lang=1&reg=1",
+      publisher: "Press Information Bureau",
+    },
+    {
+      id: "republic-upi-paynow",
+      title: "India and Singapore link their payment systems, 21 February 2023",
+      url: "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=55260",
+      publisher: "Reserve Bank of India",
+    },
     {
       id: "republic-upi-launch",
       title: "UPI launch press release, 11 April 2016",
@@ -576,6 +664,10 @@ export const postIndependenceReadingNotes: Readonly<
     title: "A sporting result and its later cultural life",
     text: "The ICC archive identifies the 1983 final against West Indies as the event shown in its highlights. Match footage, the scorecard and later interviews answer different questions: what happened in play, how the result was recorded, and how participants remembered it. A later feature film is a reconstruction, not the original match.",
   },
+  "republic-gujarat": {
+    title: "Could displaced families report crimes?",
+    text: "The state reported that police had recorded thousands of statements in relief camps. The NHRC also asked how many camps had police desks. The number of statements alone could not show whether families in every camp had access to police.",
+  },
   "republic-kargil": {
     title: "What changed for people in Drass?",
     text: "In 2014, residents described new concrete homes and work linked to tourism. Their accounts help explain changes visible in the valley. Experiences in one town cannot stand for every community affected by the conflict.",
@@ -600,17 +692,41 @@ export const postIndependenceReadingNotes: Readonly<
     title: "A crisis followed by several kinds of reform",
     text: "The RBI reports that foreign currency assets fell from US$3.1 billion in August 1990 to US$975 million on 12 July 1991. This measure excludes gold. The figures show the urgency of the payments crisis, but they cannot tell us how later reforms affected employment or household incomes.",
   },
+  "republic-mars": {
+    title: "How could the camera see the whole planet?",
+    text: "The spacecraft followed an elongated orbit. At the far end, Mars fitted within the camera’s field of view. ISRO reports that these full-disc views helped researchers follow changes in the Martian atmosphere.",
+  },
   "republic-polio": {
-    title: "The last wild-virus case and certification",
-    text: "WHO distinguishes the last reported wild-poliovirus case in India on 13 January 2011 from regional polio-free certification on 27 March 2014. Surveillance and immunisation continued after certification. A campaign photograph illustrates the work involved; it does not show a certification ceremony unless independently identified as such.",
+    title: "Why did certification take three years?",
+    text: "The commission needed evidence that countries could detect cases. It required at least three years without a confirmed case caused by indigenous wild poliovirus, backed by laboratory surveillance. The decision covered the whole region, so India’s last reported case alone could not settle it.",
+  },
+  "republic-education": {
+    title: "What if a child turned fourteen before finishing school?",
+    text: "Consider a twelve-year-old entering school for the first time. Section 4 provides for placement with children of the same age and extra support. If the child turns fourteen before completing elementary education, the right to free education continues until completion.",
+  },
+  "republic-mumbai-attacks": {
+    title: "What happened after the attacks?",
+    text: "On 11 December 2008, the Home Minister told Parliament that the Mumbai Police Crime Branch had taken charge of the investigation. A later United Nations case study describes how investigators also received assistance from abroad.",
+  },
+  "republic-nrega": {
+    title: "How were days of work counted?",
+    text: "Suppose two adults from one household each worked five days. Together they would account for ten person-days. This is why a district total of person-days cannot tell us how many households reached 100 days.",
+  },
+  "republic-rti": {
+    title: "Why did the Act take effect in stages?",
+    text: "The June provisions covered duties such as designating information officers and organising records. The 120-day interval gave authorities time to prepare before the remaining provisions took effect in October.",
   },
   "republic-tsunami": {
     title: "From disaster observation to early warning",
     text: "INCOIS describes the Indian Tsunami Early Warning Centre as a response to the 26 December 2004 disaster, operational from October 2007. Keep those dates separate. Satellite wave observations, ground-level accounts and later warning-system diagrams document different parts of this history.",
   },
+  "republic-demonetisation": {
+    title: "Could people still deposit the withdrawn notes?",
+    text: "Yes. The order changed which notes people could use for ordinary payments. It also set out how holders could deposit the specified notes into bank accounts or exchange them under separate conditions. Page 4 records the initial restrictions on cash withdrawals.",
+  },
   "republic-upi": {
     title: "A payment network, not a single app",
-    text: "NPCI announced the UPI launch on 11 April 2016. The historical milestone concerns payment infrastructure and interoperability. A later app screen cannot stand in for the original interface; any teaching diagram should use fictional identifiers and explain its date rather than expose a real payment address.",
+    text: "Imagine two people with accounts at different banks. One starts a transfer in BHIM. UPI connects the participating banks so that the money reaches the other account. In 2023, a new link extended that idea across borders by connecting UPI with Singapore’s PayNow.",
   },
   "republic-lockdown": {
     title: "An empty street is only one perspective",
@@ -701,10 +817,6 @@ export const postIndependenceAdditionalImageNeeds: Readonly<Record<string, strin
     "A reproduction of the July 1991 Budget page with explicit Ministry of Finance permission. The official speech is linked and the RBI figures are in the reading note.",
   "republic-basic-structure":
     "A reuse-cleared facsimile of the relevant 1973 Supreme Court Reports pages, with page or paragraph references. The linked judgment supplies the text.",
-  "republic-polio":
-    "Add the 2014 regional certification document or a dated campaign map. The 2002 vaccination photograph does not depict certification.",
-  "republic-mars":
-    "Add an authorised spacecraft photograph or mission instrument diagram. The processed Mars observation already supplies a genuine mission view.",
   "republic-election-2024":
     "Add a permission-cleared final ECI result table with the atlas edition and page, preserving rounding and the turnout exclusion for uncontested Surat.",
   "republic-spadex":
