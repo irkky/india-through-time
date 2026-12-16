@@ -85,16 +85,16 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Mars Orbiter Mission reaches Mars](#republic-mars)                               | 2014                |      3 | —         |
 | [UPI: a new payment network](#republic-upi)                                       | 2016                |      3 | —         |
 | [Withdrawal of specified banknotes](#republic-demonetisation)                     | 2016                |      3 | —         |
-| [GST begins](#republic-gst)                                                       | 2017                |      0 | —         |
-| [Puttaswamy: privacy as a fundamental right](#republic-privacy)                   | 2017                |      1 | —         |
-| [Navtej Johar: decriminalising consensual same-sex intimacy](#republic-navtej)    | 2018                |      1 | —         |
-| [Jammu and Kashmir's constitutional reorganisation](#republic-jk-reorganisation)  | 2019                |      0 | —         |
-| [COVID-19: nationwide lockdown](#republic-lockdown)                               | 2020                |      1 | —         |
-| [COVID-19 vaccination rollout](#republic-vaccination)                             | 2021                |      1 | —         |
-| [Repeal of the three farm laws](#republic-farm-repeal)                            | 2021                |      1 | —         |
-| [Chandrayaan-3 lands on the Moon](#republic-chandrayaan-3)                        | 2023                |      2 | Publisher |
-| [India hosts the G20 summit](#republic-g20)                                       | 2023                |      1 | Publisher |
-| [The eighteenth Lok Sabha election](#republic-election-2024)                      | 2024                |      1 | —         |
+| [GST begins](#republic-gst)                                                       | 2017                |      2 | —         |
+| [Puttaswamy: privacy as a fundamental right](#republic-privacy)                   | 2017                |      3 | —         |
+| [Navtej Johar: decriminalising consensual same-sex intimacy](#republic-navtej)    | 2018                |      3 | —         |
+| [Jammu and Kashmir's constitutional reorganisation](#republic-jk-reorganisation)  | 2019                |      3 | —         |
+| [COVID-19: nationwide lockdown](#republic-lockdown)                               | 2020                |      3 | —         |
+| [COVID-19 vaccination rollout](#republic-vaccination)                             | 2021                |      3 | —         |
+| [Repeal of the three farm laws](#republic-farm-repeal)                            | 2021                |      4 | —         |
+| [Chandrayaan-3 lands on the Moon](#republic-chandrayaan-3)                        | 2023                |      4 | Publisher |
+| [India hosts the G20 summit](#republic-g20)                                       | 2023                |      3 | Publisher |
+| [The eighteenth Lok Sabha election](#republic-election-2024)                      | 2024                |      4 | —         |
 | [SpaDeX demonstrates orbital docking](#republic-spadex)                           | 2025                |      0 | Publisher |
 | [Maratha forts enter the World Heritage List](#republic-maratha-unesco)           | 2025                |      1 | —         |
 
@@ -1224,18 +1224,20 @@ The three report plates come from the 1955 Government of India publication and a
 - ID: `republic-gst`
 - Dates: 2017 CE
 - Region: India
-- Date note: Calendar date or conventional political span. GST did not replace every tax; rates, exemptions and compliance rules changed later and must be dated separately.
+- Date note: The notification of 28 June set 1 July 2017 as the commencement date for specified Central GST Act provisions.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
 
-### Still to add
+- [The GST Council meets in Udaipur](https://commons.wikimedia.org/wiki/File%3AThe_Union_Minister_for_Finance_and_Corporate_Affairs%2C_Shri_Arun_Jaitley_chairing_the_10th_meeting_of_the_Goods_and_Service_Tax_Council%2C_at_Udaipur%2C_Rajasthan.jpg) — `/assets/images/post-independence/researched/gst-udaipur-2017.jpg`
+  - On 18 February 2017, Union Finance Minister Arun Jaitley chaired the tenth GST Council meeting in Rajasthan. The agenda included a draft law to compensate states for revenue losses arising from the transition to GST.
+  - Credit: Ministry of Finance, Government of India, PIB photo 99061 / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
+- [The midnight launch in Parliament](https://commons.wikimedia.org/wiki/File%3AThe_President%2C_Shri_Pranab_Mukherjee_and_the_Prime_Minister%2C_Shri_Narendra_Modi_at_the_ceremony_to_launch_the_Goods_%26_Service_Tax_%28GST%29%2C_in_Central_Hall_of_Parliament%2C_in_New_Delhi%2C_in_the_midnight_of_June_30-_July_01%2C_2017.jpg) — `/assets/images/post-independence/researched/gst-launch-2017.jpg`
+  - President Pranab Mukherjee and Prime Minister Narendra Modi marked the launch of GST in New Delhi as 30 June turned to 1 July 2017. A notification issued on 28 June had set the commencement date for key provisions of the Central GST Act.
+  - Credit: President's Secretariat, Government of India / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
 
-- `ADD_REPUBLIC_GST_EVIDENCE`: The commencement notification or a dated Council document, not a current tax-advice chart. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_GST`: Add regional testimony or a dated primary document for GST begins. Keep published statistics, estimates and later interpretations distinct.
+**Reading guidance:** The Udaipur photograph shows the Council at work, and its minutes record the issues members discussed. The Parliament photograph shows the public launch. Notification 9/2017 identifies which provisions of the Central GST Act took effect on 1 July.
 
-**Reading guidance:** Use the commencement record and contemporary Council material to explain the 2017 milestone. Current rate charts can change and should not be inserted as if they describe the launch. A sourced historical flow should state the period it covers.
-
-**Sources:** [GST Council: The GST Saga](https://gstcouncil.gov.in/sites/default/files/2024-04/the-gst_saga.pdf)
+**Sources:** [Tenth GST Council meeting](https://gstcouncil.gov.in/sites/default/files/Minutes/signed-minutes-10th-gst-council_meeting.pdf) · [Central Tax Notification 9/2017](https://gstcouncil.gov.in/sites/default/files/2024-04/notfctn-9-central-tax-english.pdf) · [GST Council: The GST Saga](https://gstcouncil.gov.in/sites/default/files/2024-04/the-gst_saga.pdf)
 
 <a id="republic-privacy"></a>
 
@@ -1248,18 +1250,19 @@ The three report plates come from the 1955 Government of India publication and a
 
 ### Available images
 
+- [The Court explains the right to privacy](https://api.sci.gov.in/supremecourt/2012/35071/35071_2012_Judgement_24-Aug-2017.pdf#page=546) — `/assets/images/post-independence/researched/puttaswamy-order-2017-p3.png`
+  - In paragraph 2(iii), the Court located privacy within the protection of life and personal liberty under Article 21 and the other freedoms in Part III. This is printed page 3 of the order, PDF page 546.
+  - Credit: Supreme Court of India, K. S. Puttaswamy (Retd.) v. Union of India, 2017 INSC 801, Order of the Court, p. 3 (full page rendered as PNG). [Copyright Act 1957, section 52(1)(q)(iv), reproduction of court judgments and orders](https://indiacode.ecourtsindia.com/copyright-act/section/52/).
+- [Nine judges, one order](https://api.sci.gov.in/supremecourt/2012/35071/35071_2012_Judgement_24-Aug-2017.pdf#page=547) — `/assets/images/post-independence/researched/puttaswamy-order-2017-p4.png`
+  - The final page lists all nine judges and dates the order to 24 August 2017. Read with the preceding page, it shows how six opinions led to one unanimous answer on the constitutional status of privacy. This is PDF page 547.
+  - Credit: Supreme Court of India, K. S. Puttaswamy (Retd.) v. Union of India, 2017 INSC 801, Order of the Court, p. 4 (full page rendered as PNG). [Copyright Act 1957, section 52(1)(q)(iv), reproduction of court judgments and orders](https://indiacode.ecourtsindia.com/copyright-act/section/52/).
 - [Supreme Court buildings, 2019](https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India,_inside_buildings_02.jpg) — `/assets/images/post-independence/researched/supreme-court-2019.jpg`
   - Photographed in September 2019. This supplies institutional context for the linked judgment; it is not a photograph of the bench delivering that decision. The judgment text remains the evidence for the holding.
   - Credit: Pinakpani / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
 
-### Still to add
+**Reading guidance:** Start with paragraph 2(iii) on the first image, then look for the date on the next page. The photograph shows the Supreme Court in 2019, two years after the order.
 
-- `ADD_REPUBLIC_PRIVACY_EVIDENCE`: A judgment page showing the date and holding, with its citation. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_PRIVACY`: Add regional testimony or a dated primary document for Puttaswamy: privacy as a fundamental right. Keep published statistics, estimates and later interpretations distinct.
-
-**Reading guidance:** The 2019 courthouse photograph supplies institutional context for the 2017 judgment. The judgment's date and reasoning should remain the focus. Distinguish this constitutional privacy decision from later Aadhaar litigation and subsequent legislation.
-
-**Sources:** [Supreme Court: K. S. Puttaswamy, 24 August 2017](https://indiankanoon.org/doc/91938676/) · [Supreme Court buildings, 2019: image record and provenance](https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India,_inside_buildings_02.jpg)
+**Sources:** [2017 INSC 801](https://api.sci.gov.in/supremecourt/2012/35071/35071_2012_Judgement_24-Aug-2017.pdf) · [Aadhaar judgment, 2018](https://webapi.sci.gov.in/supremecourt/2012/35071/35071_2012_Judgement_26-Sep-2018.pdf) · [Supreme Court: K. S. Puttaswamy, 24 August 2017](https://indiankanoon.org/doc/91938676/) · [Supreme Court buildings, 2019: image record and provenance](https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India,_inside_buildings_02.jpg)
 
 <a id="republic-navtej"></a>
 
@@ -1272,18 +1275,19 @@ The three report plates come from the 1955 Government of India publication and a
 
 ### Available images
 
+- [The human cost of criminalisation](https://api.sci.gov.in/supremecourt/2016/14961/14961_2016_Judgement_06-Sep-2018.pdf#page=493) — `/assets/images/post-independence/researched/navtej-malhotra-2018-p50.png`
+  - Justice Indu Malhotra described the years of exclusion experienced by LGBT people and their families. In paragraph 20 she linked that experience to equality, freedom from discrimination, dignity and privacy. The conclusion begins at the foot of the page.
+  - Credit: Supreme Court of India, Navtej Singh Johar v. Union of India, W.P. (Criminal) 76 of 2016, Indu Malhotra J., p. 50 (PDF p. 493, full page rendered as PNG). [Copyright Act 1957, section 52(1)(q)(iv), reproduction of court judgments and orders](https://indiacode.ecourtsindia.com/copyright-act/section/52/).
+- [Where the Court drew the line](https://api.sci.gov.in/supremecourt/2016/14961/14961_2016_Judgement_06-Sep-2018.pdf#page=494) — `/assets/images/post-independence/researched/navtej-malhotra-2018-p51.png`
+  - The conclusion continues here. Justice Malhotra explained that adults must consent freely, without coercion. The 2018 ruling protected private, consensual intimacy between adults while leaving the provision applicable at that time to non-consensual acts and acts involving minors.
+  - Credit: Supreme Court of India, Navtej Singh Johar v. Union of India, W.P. (Criminal) 76 of 2016, Indu Malhotra J., p. 51 (PDF p. 494, full page rendered as PNG). [Copyright Act 1957, section 52(1)(q)(iv), reproduction of court judgments and orders](https://indiacode.ecourtsindia.com/copyright-act/section/52/).
 - [Supreme Court buildings, 2019](https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India,_inside_buildings_02.jpg) — `/assets/images/post-independence/researched/supreme-court-2019.jpg`
   - Photographed in September 2019. This supplies institutional context for the linked judgment; it is not a photograph of the bench delivering that decision. The judgment text remains the evidence for the holding.
   - Credit: Pinakpani / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
 
-### Still to add
+**Reading guidance:** Read the last lines of printed page 50 together with the top of page 51. The two images come from Justice Indu Malhotra’s opinion in the 2018 judgment. The 2019 photograph shows the courthouse a year later.
 
-- `ADD_REPUBLIC_NAVTEJ_EVIDENCE`: A judgment page or permission-cleared celebration photograph without exposing private individuals. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_NAVTEJ`: Add regional testimony or a dated primary document for Navtej Johar: decriminalising consensual same-sex intimacy. Keep published statistics, estimates and later interpretations distinct.
-
-**Reading guidance:** The court building is shown without attributing personal identities or orientations to bystanders. The 2018 judgment provides the legal evidence. Decriminalisation and other questions of relationship recognition are distinct; a celebration photograph would need its own date and context.
-
-**Sources:** [Supreme Court: Navtej Singh Johar, 6 September 2018](https://indiankanoon.org/doc/168671544/) · [Supreme Court buildings, 2019: image record and provenance](https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India,_inside_buildings_02.jpg)
+**Sources:** [Supreme Court judgment, W.P. (Criminal) 76 of 2016](https://api.sci.gov.in/supremecourt/2016/14961/14961_2016_Judgement_06-Sep-2018.pdf) · [Supreme Court: Navtej Singh Johar, 6 September 2018](https://indiankanoon.org/doc/168671544/) · [Supreme Court buildings, 2019: image record and provenance](https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India,_inside_buildings_02.jpg)
 
 <a id="republic-jk-reorganisation"></a>
 
@@ -1294,16 +1298,21 @@ The three report plates come from the 1955 Government of India publication and a
 - Region: Jammu and Kashmir; Ladakh
 - Date note: Calendar date or conventional political span. Separate the 2019 measures from later court decisions, elections and statehood debates. Official descriptions do not encompass all residents' experiences.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
 
-### Still to add
+- [The Reorganisation Act receives assent](https://mha.gov.in/files/acts_rules_documets/AnnexureB-16022026.pdf#page=1) — `/assets/images/post-independence/researched/jk-reorganisation-act-2019-p1.png`
+  - The President gave assent on 9 August 2019. Section 2(a) left the central government to appoint the day of reorganisation by notification. That distinction explains why the two union territories came into existence in October.
+  - Credit: Ministry of Law and Justice, Gazette of India, Act 34 of 2019, p. 1 / Ministry of Home Affairs archive (full page rendered as PNG). [Copyright Act 1957, section 52(1)(q)(ii), legislation reproduced with original commentary](https://copyright.gov.in/documents/copyrightrules1957.pdf#page=42).
+- [How the Act divided the former state](https://mha.gov.in/files/acts_rules_documets/AnnexureB-16022026.pdf#page=2) — `/assets/images/post-independence/researched/jk-reorganisation-act-2019-p2.png`
+  - Section 3 named Kargil and Leh districts as the territory of Ladakh. Section 4 assigned the rest of the former state to Jammu and Kashmir. The Act provided for a legislature in Jammu and Kashmir only.
+  - Credit: Ministry of Law and Justice, Gazette of India, Act 34 of 2019, p. 2 / Ministry of Home Affairs archive (full page rendered as PNG). [Copyright Act 1957, section 52(1)(q)(ii), legislation reproduced with original commentary](https://copyright.gov.in/documents/copyrightrules1957.pdf#page=42).
+- [India’s official map and territorial claims, November 2019](https://commons.wikimedia.org/wiki/File:Map_of_UT_of_Jammu_and_Kashmir_and_UT_of_Ladakh.jpg) — `/assets/images/post-independence/researched/jk-ladakh-official-map-2019.jpg`
+  - The Ministry of Home Affairs released this map on 2 November 2019. Yellow represents Jammu and Kashmir and blue represents Ladakh under India’s territorial claims. The outlines include areas administered by Pakistan or China and do not show the full pattern of control on the ground.
+  - Credit: Ministry of Home Affairs, Government of India, PIB release 1590112 / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
 
-- `ADD_REPUBLIC_JK_REORGANISATION_EVIDENCE`: The 2019 Act and a sourced administrative map clearly distinguishing territorial claims. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_JK_REORGANISATION`: Add regional testimony or a dated primary document for Jammu and Kashmir's constitutional reorganisation. Keep published statistics, estimates and later interpretations distinct.
+**Reading guidance:** Read sections 3 and 4 alongside the map. The colours distinguish the two union territories as defined by India. The map does not mark the Line of Control separating Indian- and Pakistani-administered areas or distinguish all areas under Chinese control.
 
-**Reading guidance:** The Act and commencement record should anchor the 2019 change. Any map must state its date and distinguish administrative arrangements from competing territorial claims. A modern outline without a legend would conceal those distinctions.
-
-**Sources:** [Ministry of Home Affairs: Annual Report 2019-20](https://www.mha.gov.in/sites/default/files/AnnualReport_19_20.pdf)
+**Sources:** [Jammu and Kashmir Reorganisation Act, 2019, sections 2–4](https://mha.gov.in/files/acts_rules_documets/AnnexureB-16022026.pdf) · [Constitutional orders of 5 and 6 August 2019, recounted in the judgment of 13 February 2023](https://api.sci.gov.in/supremecourt/2022/9598/9598_2022_16_1501_41932_Judgement_13-Feb-2023.pdf#page=2) · [Formation on 31 October and publication of the two union territory maps](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1590112&lang=2&reg=48) · [Kashmir and territorial control, background briefing (2025)](https://commonslibrary.parliament.uk/research-briefings/CDP-2025-0237/) · [Ministry of Home Affairs: Annual Report 2019-20](https://www.mha.gov.in/sites/default/files/AnnualReport_19_20.pdf)
 
 <a id="republic-lockdown"></a>
 
@@ -1316,18 +1325,19 @@ The three report plates come from the 1955 Government of India publication and a
 
 ### Available images
 
+- [Waiting for food in Delhi](https://commons.wikimedia.org/wiki/File%3AMigrant_workers_stand_in_a_queue_for_food_at_Delhi_Govt_school_during_COVID-19_Lockdown_at_Delhi_IMG_20200331_132400.jpg) — `/assets/images/post-independence/researched/delhi-food-queue-2020.jpg`
+  - On 31 March 2020, Goutam1962 photographed migrant workers waiting for food at a Delhi government school. Four days earlier, the Union Home Secretary had asked states and union territories to provide food and shelter to stranded workers.
+  - Credit: Goutam1962 / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - [Ponkunnam during the 2020 lockdown](https://commons.wikimedia.org/wiki/File:Empty_street_during_COVID-19_pandemic_lockdown_in_India_@_Ponkunnam.jpg) — `/assets/images/post-independence/researched/ponkunnam-lockdown.jpg`
   - A view along K.K. Road, Ponkunnam, catalogued 1 April 2020, with a temporary police checkpoint. It documents a particular street during lockdown, not all households' experiences or the announcement itself.
   - Credit: Praveenp / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [A pause near New Delhi railway station](https://commons.wikimedia.org/wiki/File%3AStranded_migrant_workers_during_fourth_phase_of_the_lockdown_IMG_20200523_125500.jpg) — `/assets/images/post-independence/researched/delhi-migrant-journey-2020.jpg`
+  - Sumita Roy Dutta photographed migrant workers resting near New Delhi railway station on 23 May 2020 during the fourth phase of lockdown. The photographer describes a journey home. The photograph cannot tell us when the travellers arrived.
+  - Credit: Sumita Roy Dutta / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-### Still to add
+**Reading guidance:** The Delhi food queue and the Ponkunnam street were photographed one day apart during the initial lockdown. The travellers near New Delhi railway station were photographed in May, after several extensions. These scenes show how the need for food and travel persisted during restrictions.
 
-- `ADD_REPUBLIC_LOCKDOWN_EVIDENCE`: A dated, non-graphic Indian lockdown photograph or original public-health notice. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_LOCKDOWN`: Add regional testimony or a dated primary document for COVID-19: nationwide lockdown. Keep published statistics, estimates and later interpretations distinct.
-
-**Reading guidance:** The Ponkunnam street photograph shows a local scene in April 2020, not the March announcement itself. Read it alongside community evidence about work, food, health and schooling. Empty roads do not reveal all the consequences of restrictions.
-
-**Sources:** [Government announcement: nationwide lockdown, 24 March 2020](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1608009&lang=2&reg=48) · [Ponkunnam during the 2020 lockdown: image record and provenance](https://commons.wikimedia.org/wiki/File:Empty_street_during_COVID-19_pandemic_lockdown_in_India_@_Ponkunnam.jpg) · [Assessing the impact of COVID-19 on vulnerable populations](https://www.unicef.org/india/reports/assessing-impact-covid-19-pandemic)
+**Sources:** [Food and shelter advisory for migrant workers, 27 March 2020](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1608518&lang=2&reg=48) · [Extension of lockdown through 31 May, 17 May 2020](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1624763&lang=2&reg=48) · [Government announcement: nationwide lockdown, 24 March 2020](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1608009&lang=2&reg=48) · [Ponkunnam during the 2020 lockdown: image record and provenance](https://commons.wikimedia.org/wiki/File:Empty_street_during_COVID-19_pandemic_lockdown_in_India_@_Ponkunnam.jpg) · [Assessing the impact of COVID-19 on vulnerable populations](https://www.unicef.org/india/reports/assessing-impact-covid-19-pandemic)
 
 <a id="republic-vaccination"></a>
 
@@ -1340,18 +1350,19 @@ The three report plates come from the 1955 Government of India publication and a
 
 ### Available images
 
+- [A rehearsal at GTB Hospital, Shahdara](https://commons.wikimedia.org/wiki/File%3AThe_Union_Minister_for_Health_%26_Family_Welfare%2C_Science_%26_Technology_and_Earth_Sciences%2C_Dr._Harsh_Vardhan_visiting_the_GTB_Hospital%2C_Shahdara_to_review_the_preparedness_of_Dry_Run_of_COVID-19_vaccine%2C_in_Delhi_on_January_02%2C_2021_%282%29.jpg) — `/assets/images/post-independence/researched/gtb-dry-run-2021.jpg`
+  - On 2 January 2021, Health Minister Harsh Vardhan reviewed a dry run at GTB Hospital in Delhi. Teams rehearsed the arrangements for vaccination two weeks before the national launch.
+  - Credit: Ministry of Health and Family Welfare, Government of India / Press Information Bureau via Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
+- [Launch day at AIIMS, New Delhi](https://commons.wikimedia.org/wiki/File%3ACOVID-19_vaccination_roll_out_in_AIIMS%2C_New_Delhi%2C_India_on_16_Jan_2021.jpg) — `/assets/images/post-independence/researched/aiims-rollout-2021.jpg`
+  - Health workers at the All India Institute of Medical Sciences took part in the national rollout on 16 January 2021. This photograph and the one from Ram Manohar Lohia Hospital document separate sessions in the same city.
+  - Credit: Ministry of Health and Family Welfare, Government of India / Press Information Bureau via Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
 - [Vaccination rollout at Ram Manohar Lohia Hospital](https://commons.wikimedia.org/wiki/File:Health_care_workers_administering_covid-19_vaccination_in_New_Delhi_on_16_January_2021.jpg) — `/assets/images/post-independence/researched/vaccination-delhi-2021.jpg`
   - The official caption identifies healthcare workers administering vaccines in New Delhi on 16 January 2021. This is launch-day documentation, not a measure of later national coverage.
   - Credit: Ministry of Health and Family Welfare / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
 
-### Still to add
+**Reading guidance:** The first photograph shows a rehearsal on 2 January. The other two show vaccination at different Delhi hospitals on 16 January. Together they document preparation and launch in one city. National coverage requires separate records.
 
-- `ADD_REPUBLIC_VACCINATION_EVIDENCE`: A consent-cleared vaccination photograph with location and January 2021 date. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_VACCINATION`: Add regional testimony or a dated primary document for COVID-19 vaccination rollout. Keep published statistics, estimates and later interpretations distinct.
-
-**Reading guidance:** The Ram Manohar Lohia Hospital photograph is identified with the national rollout date. It is not a later mass-vaccination image. Separate the initial priority groups from subsequent expansion and avoid reading national coverage from one launch-day scene.
-
-**Sources:** [WHO India: COVID-19 vaccination rollout](https://www.who.int/india/news-room/feature-stories/detail/india-rolls-out-the-world-s-largest-covid-19-vaccination-drive) · [Vaccination rollout at Ram Manohar Lohia Hospital: image record and provenance](https://commons.wikimedia.org/wiki/File:Health_care_workers_administering_covid-19_vaccination_in_New_Delhi_on_16_January_2021.jpg)
+**Sources:** [Review of vaccination dry runs in Delhi, 2 January 2021](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1685611&lang=2&reg=48) · [National rollout arrangements and Co-WIN, January 2021](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1688607&lang=2&reg=48) · [Vaccination in India, timeline of eligibility and coverage](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/feb/doc20222813501.pdf#page=7) · [WHO India: COVID-19 vaccination rollout](https://www.who.int/india/news-room/feature-stories/detail/india-rolls-out-the-world-s-largest-covid-19-vaccination-drive) · [Vaccination rollout at Ram Manohar Lohia Hospital: image record and provenance](https://commons.wikimedia.org/wiki/File:Health_care_workers_administering_covid-19_vaccination_in_New_Delhi_on_16_January_2021.jpg)
 
 <a id="republic-farm-repeal"></a>
 
@@ -1364,18 +1375,22 @@ The three report plates come from the 1955 Government of India publication and a
 
 ### Available images
 
+- [Handwritten signs at Tikri](https://commons.wikimedia.org/wiki/File:Farmer_Protest_at_Tikri_Border.jpg) — `/assets/images/post-independence/researched/farmers-tikri-2020.jpg`
+  - Jagmit Singh Brar photographed this display at the Tikri border in Delhi on 27 December 2020. The signs show how participants made their arguments visible at one of the protest sites.
+  - Credit: Jagmit Singh Brar / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - [Farmers at the Singhu protest, February 2021](<https://commons.wikimedia.org/wiki/File:Farmers%27_protest_at_Singhu_Border_(15_February_2021).jpg>) — `/assets/images/post-independence/researched/farmers-singhu-2021.jpg`
   - Satdeep Gill photographed participants at Singhu on 15 February 2021. This belongs to the protest period before the November repeal legislation; it does not show the passage or signature of the repeal Act.
   - Credit: Satdeep Gill / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- [Three laws repealed in one Act](https://egazette.gov.in/WriteReadData/2021/231519.pdf#page=1) — `/assets/images/post-independence/researched/farm-laws-repeal-2021-p1.png`
+  - Parliament passed the bill on 29 November. The President gave assent on 30 November, and the Gazette published the Act on 1 December. Section 2 lists the three 2020 laws by name.
+  - Credit: Ministry of Law and Justice, Gazette of India Extraordinary No. 57, Act 40 of 2021, p. 1 (full page rendered as PNG). [Copyright Act 1957, section 52(1)(q)(ii), legislation reproduced with original commentary](https://copyright.gov.in/documents/copyrightrules1957.pdf#page=42).
+- [What changed in the 1955 law?](https://egazette.gov.in/WriteReadData/2021/231519.pdf#page=2) — `/assets/images/post-independence/researched/farm-laws-repeal-2021-p2.png`
+  - The repeal left the Essential Commodities Act of 1955 in place. Section 3 removed subsection (1A) from section 3 of that older Act, reversing the provision on agricultural commodities introduced in 2020.
+  - Credit: Ministry of Law and Justice, Gazette of India Extraordinary No. 57, Act 40 of 2021, p. 2 (full page rendered as PNG). [Copyright Act 1957, section 52(1)(q)(ii), legislation reproduced with original commentary](https://copyright.gov.in/documents/copyrightrules1957.pdf#page=42).
 
-### Still to add
+**Reading guidance:** The photographs show two protest sites months before the vote. Compare the dates on the Gazette’s first page, then turn to page 2 to see what Parliament changed in the older law.
 
-- `ADD_REPUBLIC_FARM_REPEAL_EVIDENCE`: The repeal Act's Gazette page and a separately sourced, dated protest photograph. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_FARM_REPEAL`: Add regional testimony or a dated primary document for Repeal of the three farm laws. Keep published statistics, estimates and later interpretations distinct.
-
-**Reading guidance:** The Singhu photograph belongs to February 2021, during the protests. The repeal Act belongs to November. The photograph and legislation should be read together without captioning the protest scene as a parliamentary event.
-
-**Sources:** [India Code: Farm Laws Repeal Act, 2021](https://www.indiacode.nic.in/bitstream/123456789/16976/1/A2021-40.pdf) · [Farmers at the Singhu protest, February 2021: image record and provenance](<https://commons.wikimedia.org/wiki/File:Farmers%27_protest_at_Singhu_Border_(15_February_2021).jpg>)
+**Sources:** [Address to the nation, 19 November 2021](https://www.pmindia.gov.in/en/news_updates/pm-addresses-the-nation-3/) · [The Farm Laws Repeal Bill, 2021: legislative history and summary](https://prsindia.org/billtrack/the-farm-laws-repeal-bill-2021) · [Farm Laws Repeal Act, 2021, Gazette of India, 1 December 2021](https://egazette.gov.in/WriteReadData/2021/231519.pdf) · [India Code: Farm Laws Repeal Act, 2021](https://www.indiacode.nic.in/bitstream/123456789/16976/1/A2021-40.pdf) · [Farmers at the Singhu protest, February 2021: image record and provenance](<https://commons.wikimedia.org/wiki/File:Farmers%27_protest_at_Singhu_Border_(15_February_2021).jpg>)
 
 <a id="republic-chandrayaan-3"></a>
 
@@ -1391,20 +1406,21 @@ The three report plates come from the 1955 Government of India publication and a
 - [Chandrayaan-3 landing site observed from lunar orbit](https://www.nasa.gov/image-article/nasas-lro-observes-chandrayaan-3-landing-site/) — `/assets/images/post-independence/chandrayaan-3-lro.png`
   - NASA's LRO observed the site on 27 August 2023, four days after landing. Frame M1447750764LR spans approximately 1,738 metres. The small central feature is the landing site; this is an orbital observation, not a close-up of the lander or an image of the exact south pole.
   - Credit: NASA's Goddard Space Flight Center/Arizona State University. [NASA media usage guidelines (educational/informational use)](https://www.nasa.gov/nasa-brand-center/images-and-media/).
+- [Chandrayaan-3 lifts off from Sriharikota](https://commons.wikimedia.org/wiki/File%3ALVM3_M4%2C_Chandrayaan-3_-_Launch_vehicle_lifting_off_from_the_Second_Launch_Pad_%28SLP%29_of_SDSC-SHAR%2C_Sriharikota_02.webp) — `/assets/images/post-independence/researched/chandrayaan-3-liftoff-2023.webp`
+  - On 14 July 2023, ISRO launched Chandrayaan-3 aboard LVM3-M4 from the second launch pad at Satish Dhawan Space Centre, Sriharikota. The journey from this launch to the lunar landing took 40 days.
+  - Credit: Indian Space Research Organisation / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
 - [Pragyan rover rolls down the lander ramp](https://commons.wikimedia.org/wiki/File:Chandrayaan-3_%E2%80%93_Pragyan_rover_rolling_out_of_Vikram_lander_via_ramp_with_Indian_emblem_and_flag.webp) — `/assets/images/post-independence/researched/pragyan-rollout.webp`
   - ISRO imagery catalogued 24 August 2023 shows the rover leaving the lander. Compare this surface-camera view with the later LRO observation. The source may be a frame from released footage; the catalogue day is not asserted as an independently verified camera timestamp.
+  - Credit: Indian Space Research Organisation / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
+- [Pragyan looks back at Vikram](https://commons.wikimedia.org/wiki/File%3AChandrayaan-3_%E2%80%93_Image_of_Vikram_lander_on_lunar_surface_taken_by_Pragyan_rover_navcam_at_1104_IST%2C_30_August_2023_from_15_meters_away_%28without_text%29.webp) — `/assets/images/post-independence/researched/vikram-from-pragyan-2023.webp`
+  - On 30 August 2023, Pragyan’s navigation camera photographed Vikram from about 15 metres away. Compare this view with the rollout image. Here the rover is behind the camera and the lander is in the frame.
   - Credit: Indian Space Research Organisation / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
 
 **[Watch the film](https://new1.isro.gov.in/ISRO_EN/Ch3_Video_Lunar_Orbit_Insertion.html)** — ISRO provides separately labelled orbital views, rover motion and the later lander hop experiment. Read each clip description and date. These viewpoints are distinct from NASA's orbital image and from explanatory spacecraft animations. External viewing only; no video file is redistributed.
 
-### Still to add
+**Reading guidance:** Start with the orbital view for scale. The ISRO images then follow the mission from launch to the rover’s descent and its view back towards Vikram. The landing site lies in the southern high latitudes, away from the geographic pole.
 
-- `ADD_REPUBLIC_CHANDRAYAAN_3_EVIDENCE`: An authorised lander/rover image or NASA orbital observation with scale and capture date. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_CHANDRAYAAN_3`: Add regional testimony or a dated primary document for Chandrayaan-3 lands on the Moon. Keep published statistics, estimates and later interpretations distinct.
-
-**Reading guidance:** Compare surface imagery of Pragyan leaving the ramp with the later LRO orbital observation. They have different cameras, scales and dates. The video collection also contains later experiments; those must not all be described as footage of the landing.
-
-**Sources:** [ISRO: Chandrayaan-3 mission updates](https://www.isro.gov.in/ISRO_EN/Chandrayaan3.html) · [Chandrayaan-3 landing site observed from lunar orbit: image record and provenance](https://www.nasa.gov/image-article/nasas-lro-observes-chandrayaan-3-landing-site/) · [Pragyan rover rolls down the lander ramp: image record and provenance](https://commons.wikimedia.org/wiki/File:Chandrayaan-3_%E2%80%93_Pragyan_rover_rolling_out_of_Vikram_lander_via_ramp_with_Indian_emblem_and_flag.webp) · [Watch: Chandrayaan-3: rover and lander camera sequences](https://new1.isro.gov.in/ISRO_EN/Ch3_Video_Lunar_Orbit_Insertion.html)
+**Sources:** [Chandrayaan-3 mission gallery](https://www.isro.gov.in/chandrayaan3_gallery.html) · [Pragyan’s LIBS instrument confirms sulphur, 28 August 2023](https://www.isro.gov.in/ISRO_EN/LIBSResults.html) · [ISRO: Chandrayaan-3 mission updates](https://www.isro.gov.in/ISRO_EN/Chandrayaan3.html) · [Chandrayaan-3 landing site observed from lunar orbit: image record and provenance](https://www.nasa.gov/image-article/nasas-lro-observes-chandrayaan-3-landing-site/) · [Pragyan rover rolls down the lander ramp: image record and provenance](https://commons.wikimedia.org/wiki/File:Chandrayaan-3_%E2%80%93_Pragyan_rover_rolling_out_of_Vikram_lander_via_ramp_with_Indian_emblem_and_flag.webp) · [Watch: Chandrayaan-3: rover and lander camera sequences](https://new1.isro.gov.in/ISRO_EN/Ch3_Video_Lunar_Orbit_Insertion.html)
 
 <a id="republic-g20"></a>
 
@@ -1417,20 +1433,21 @@ The three report plates come from the 1955 Government of India publication and a
 
 ### Available images
 
+- [The African Union joins the G20](https://commons.wikimedia.org/wiki/File%3AG20_2023_Chairman_Narendra_Modi_greets_the_President_of_African_Union.jpg) — `/assets/images/post-independence/researched/g20-african-union-2023.jpg`
+  - On 9 September 2023, Prime Minister Narendra Modi welcomed African Union chair Azali Assoumani in New Delhi. Paragraph 76 of the leaders’ declaration records the African Union’s admission as a permanent member.
+  - Credit: Chandan Shah / G20 India 2023 / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
 - [Delegates at the G20 summit in New Delhi](<https://commons.wikimedia.org/wiki/File:Lee_Hsien_Loong_and_Ursula_von_der_Leyen_at_G20_New_Delhi_-_2023_(P061767-357834).jpg>) — `/assets/images/post-independence/researched/g20-new-delhi-2023.jpg`
   - European Commission photographer Dati Bendo identifies Lee Hsien Loong and Ursula von der Leyen at the New Delhi summit on 10 September 2023. This is one summit encounter, not a photograph of every delegation or the adoption of each declaration clause.
   - Credit: Dati Bendo / European Commission / Wikimedia Commons. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+- [India passes the G20 gavel to Brazil](https://commons.wikimedia.org/wiki/File%3A10.09.2023_-_Encerramento_da_C%C3%BApula_do_G20._-_53176733697.jpg) — `/assets/images/post-independence/researched/g20-closing-2023.jpg`
+  - At the closing ceremony on 10 September 2023, Modi handed the presidency gavel to Brazilian President Luiz Inácio Lula da Silva. The ceremony marked the coming transition. India retained the presidency through November.
+  - Credit: Ricardo Stuckert / Presidência da República, Brazil, via Lula Oficial / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 **[Watch the film](https://india.un.org/en/245545-g20-leaders-adopt-declaration-new-delhi)** — The UN hosts highlights alongside its account of the September 2023 summit and declaration. The selection reflects an institutional viewpoint; ceremonial footage is not evidence that the declaration's commitments were already fulfilled. External viewing only; no video file is redistributed.
 
-### Still to add
+**Reading guidance:** The photographs show a welcome, a meeting between delegates and a ceremonial handover. Read paragraph 76 to see what changed for the African Union. The closing remarks explain why India still held the presidency after the summit.
 
-- `ADD_REPUBLIC_G20_EVIDENCE`: A licensed September 2023 summit photograph or declaration cover. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_G20`: Add regional testimony or a dated primary document for India hosts the G20 summit. Keep published statistics, estimates and later interpretations distinct.
-
-**Reading guidance:** The European Commission photograph records delegates at the summit hosted in New Delhi. Its narrowly identified scene complements the declaration and UN highlights. It is not a photograph of every participant or proof that commitments were fulfilled.
-
-**Sources:** [United Nations in India: G20 New Delhi declaration](https://india.un.org/en/245545-g20-leaders-adopt-declaration-new-delhi) · [Delegates at the G20 summit in New Delhi: image record and provenance](<https://commons.wikimedia.org/wiki/File:Lee_Hsien_Loong_and_Ursula_von_der_Leyen_at_G20_New_Delhi_-_2023_(P061767-357834).jpg>) · [Watch: Highlights of the G20 summit in New Delhi](https://india.un.org/en/245545-g20-leaders-adopt-declaration-new-delhi)
+**Sources:** [G20 New Delhi Leaders’ Declaration, paragraph 76 on African Union membership](https://www.mea.gov.in/images/CPV/G20-New-Delhi-Leaders-Declaration.pdf#page=31) · [Statement at the closing ceremony of the G20 summit, 10 September 2023](https://www.pmindia.gov.in/en/news_updates/pms-statement-at-the-closing-ceremony-of-the-g20-summit/) · [United Nations in India: G20 New Delhi declaration](https://india.un.org/en/245545-g20-leaders-adopt-declaration-new-delhi) · [Delegates at the G20 summit in New Delhi: image record and provenance](<https://commons.wikimedia.org/wiki/File:Lee_Hsien_Loong_and_Ursula_von_der_Leyen_at_G20_New_Delhi_-_2023_(P061767-357834).jpg>) · [Watch: Highlights of the G20 summit in New Delhi](https://india.un.org/en/245545-g20-leaders-adopt-declaration-new-delhi)
 
 <a id="republic-election-2024"></a>
 
@@ -1443,16 +1460,20 @@ The three report plates come from the 1955 Government of India publication and a
 
 ### Available images
 
+- [Sixth-phase polling in Bhubaneswar](https://commons.wikimedia.org/wiki/File%3AVoters_casting_their_votes_at_a_polling_booth_during_the_6th_Phase_of_General_Elections-2024_at_Govt_Primary_School_NAC_Colony_in_Bhubaneswar%2C_Odisha_on_May_25%2C_2024_%281%29.jpg) — `/assets/images/post-independence/researched/polling-bhubaneswar-2024.jpg`
+  - On 25 May 2024, voters cast ballots at the government primary school in NAC Colony, Bhubaneswar, Odisha. This was the sixth of seven polling phases.
+  - Credit: Election Commission of India / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
 - [Election preparations in Patna, May 2024](<https://commons.wikimedia.org/wiki/File:Polling_officials_are_carrying_Electronic_Voting_Machine_(EVMs)_and_other_election_related_materials_required_for_the_General_Elections_2024,_in_Patna_on_May_31,_2024_(2).jpg>) — `/assets/images/post-independence/researched/polling-equipment-2024.jpg`
   - The ECI caption identifies officials carrying voting equipment for the seventh phase at Kanya M.S. Golghar Park, Patna, on 31 May 2024. This is preparation for polling, not a counting-day result.
   - Credit: Election Commission of India / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
+- [The 2024 election in figures](https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page27.html) — `/assets/images/post-independence/researched/lok-sabha-results-2024.png`
+  - The Election Commission’s Atlas 2024, page 27, rounds the electorate and vote totals and excludes uncontested Surat from turnout. Surat still counts among the 543 seats. The 204 seats outside the two largest parties include allies of both.
+  - Credit: India Through Time, original table using Election Commission of India, Atlas 2024 (14 February 2025), p. 27, and IPU Parline election results. [CC0 1.0 (original table design)](https://creativecommons.org/publicdomain/zero/1.0/).
+- [The swearing-in at Rashtrapati Bhavan](https://commons.wikimedia.org/wiki/File%3APrime_Minister_Modi_Oath_Ceremony.jpg) — `/assets/images/post-independence/researched/oath-new-delhi-2024.jpg`
+  - President Droupadi Murmu administered the oath of office to Narendra Modi in New Delhi on 9 June 2024. Modi began a third term as prime minister with the support of the National Democratic Alliance.
+  - Credit: Prime Minister’s Office, Government of India / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
 
-### Still to add
-
-- `ADD_REPUBLIC_ELECTION_2024_EVIDENCE`: Add a permission-cleared final ECI result table with the atlas edition and page, preserving rounding and the turnout exclusion for uncontested Surat.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_ELECTION_2024`: Add regional testimony or a dated primary document for The eighteenth Lok Sabha election. Keep published statistics, estimates and later interpretations distinct.
-
-**Reading guidance:** The Patna photograph shows officials transporting polling equipment before the seventh phase. The final ECI statistical publication supplies national figures. Preparations, votes cast, results and government formation are related but distinct stages.
+**Reading guidance:** Bhubaneswar voted in phase six. The Patna photograph shows preparations for phase seven. The results table groups seats by party, so the 204 other seats include coalition partners. The oath ceremony followed the election.
 
 **Sources:** [Inter-Parliamentary Union: India election, 2024](https://data.ipu.org/parliament/IN/IN-LC01/election/IN-LC01-E20240419/) · [Election preparations in Patna, May 2024: image record and provenance](<https://commons.wikimedia.org/wiki/File:Polling_officials_are_carrying_Electronic_Voting_Machine_(EVMs)_and_other_election_related_materials_required_for_the_General_Elections_2024,_in_Patna_on_May_31,_2024_(2).jpg>) · [Atlas 2024: election at a glance, page 27](https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page27.html)
 

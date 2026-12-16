@@ -87,25 +87,25 @@ export const postIndependenceVisualNotes: Readonly<Record<string, string>> = {
   "republic-demonetisation":
     "Compare the bank queue in Kolkata on 10 November with the ATM queue in Paravur on 19 November. The first records people seeking deposits or exchanges, the second access to cash. Neither photograph tells us how long people waited or how common these queues were nationwide.",
   "republic-gst":
-    "Use the commencement record and contemporary Council material to explain the 2017 milestone. Current rate charts can change and should not be inserted as if they describe the launch. A sourced historical flow should state the period it covers.",
+    "The Udaipur photograph shows the Council at work, and its minutes record the issues members discussed. The Parliament photograph shows the public launch. Notification 9/2017 identifies which provisions of the Central GST Act took effect on 1 July.",
   "republic-privacy":
-    "The 2019 courthouse photograph supplies institutional context for the 2017 judgment. The judgment's date and reasoning should remain the focus. Distinguish this constitutional privacy decision from later Aadhaar litigation and subsequent legislation.",
+    "Start with paragraph 2(iii) on the first image, then look for the date on the next page. The photograph shows the Supreme Court in 2019, two years after the order.",
   "republic-navtej":
-    "The court building is shown without attributing personal identities or orientations to bystanders. The 2018 judgment provides the legal evidence. Decriminalisation and other questions of relationship recognition are distinct; a celebration photograph would need its own date and context.",
+    "Read the last lines of printed page 50 together with the top of page 51. The two images come from Justice Indu Malhotra’s opinion in the 2018 judgment. The 2019 photograph shows the courthouse a year later.",
   "republic-jk-reorganisation":
-    "The Act and commencement record should anchor the 2019 change. Any map must state its date and distinguish administrative arrangements from competing territorial claims. A modern outline without a legend would conceal those distinctions.",
+    "Read sections 3 and 4 alongside the map. The colours distinguish the two union territories as defined by India. The map does not mark the Line of Control separating Indian- and Pakistani-administered areas or distinguish all areas under Chinese control.",
   "republic-lockdown":
-    "The Ponkunnam street photograph shows a local scene in April 2020, not the March announcement itself. Read it alongside community evidence about work, food, health and schooling. Empty roads do not reveal all the consequences of restrictions.",
+    "The Delhi food queue and the Ponkunnam street were photographed one day apart during the initial lockdown. The travellers near New Delhi railway station were photographed in May, after several extensions. These scenes show how the need for food and travel persisted during restrictions.",
   "republic-vaccination":
-    "The Ram Manohar Lohia Hospital photograph is identified with the national rollout date. It is not a later mass-vaccination image. Separate the initial priority groups from subsequent expansion and avoid reading national coverage from one launch-day scene.",
+    "The first photograph shows a rehearsal on 2 January. The other two show vaccination at different Delhi hospitals on 16 January. Together they document preparation and launch in one city. National coverage requires separate records.",
   "republic-farm-repeal":
-    "The Singhu photograph belongs to February 2021, during the protests. The repeal Act belongs to November. The photograph and legislation should be read together without captioning the protest scene as a parliamentary event.",
+    "The photographs show two protest sites months before the vote. Compare the dates on the Gazette’s first page, then turn to page 2 to see what Parliament changed in the older law.",
   "republic-chandrayaan-3":
-    "Compare surface imagery of Pragyan leaving the ramp with the later LRO orbital observation. They have different cameras, scales and dates. The video collection also contains later experiments; those must not all be described as footage of the landing.",
+    "Start with the orbital view for scale. The ISRO images then follow the mission from launch to the rover’s descent and its view back towards Vikram. The landing site lies in the southern high latitudes, away from the geographic pole.",
   "republic-g20":
-    "The European Commission photograph records delegates at the summit hosted in New Delhi. Its narrowly identified scene complements the declaration and UN highlights. It is not a photograph of every participant or proof that commitments were fulfilled.",
+    "The photographs show a welcome, a meeting between delegates and a ceremonial handover. Read paragraph 76 to see what changed for the African Union. The closing remarks explain why India still held the presidency after the summit.",
   "republic-election-2024":
-    "The Patna photograph shows officials transporting polling equipment before the seventh phase. The final ECI statistical publication supplies national figures. Preparations, votes cast, results and government formation are related but distinct stages.",
+    "Bhubaneswar voted in phase six. The Patna photograph shows preparations for phase seven. The results table groups seats by party, so the 204 other seats include coalition partners. The oath ceremony followed the election.",
   "republic-spadex":
     "ISRO's video is the clearest verified visual source found for the docking demonstration. Keep its camera views and explanatory sequences distinct. The timeline ends in 2025; proposed future applications do not become completed events in this chapter.",
   "republic-maratha-unesco":
@@ -498,6 +498,68 @@ export const postIndependenceAdditionalSources: Readonly<
       publisher: "INCOIS, Ministry of Earth Sciences",
     },
   ],
+  "republic-jk-reorganisation": [
+    {
+      id: "republic-jk-reorganisation-act",
+      title: "Jammu and Kashmir Reorganisation Act, 2019, sections 2–4",
+      url: "https://mha.gov.in/files/acts_rules_documets/AnnexureB-16022026.pdf",
+      publisher: "Ministry of Home Affairs",
+    },
+    {
+      id: "republic-jk-reorganisation-orders",
+      title: "Constitutional orders of 5 and 6 August 2019, recounted in the judgment of 13 February 2023",
+      url: "https://api.sci.gov.in/supremecourt/2022/9598/9598_2022_16_1501_41932_Judgement_13-Feb-2023.pdf#page=2",
+      publisher: "Supreme Court of India",
+    },
+    {
+      id: "republic-jk-reorganisation-map",
+      title: "Formation on 31 October and publication of the two union territory maps",
+      url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1590112&lang=2&reg=48",
+      publisher: "Ministry of Home Affairs, Press Information Bureau",
+    },
+    {
+      id: "republic-jk-reorganisation-context",
+      title: "Kashmir and territorial control, background briefing (2025)",
+      url: "https://commonslibrary.parliament.uk/research-briefings/CDP-2025-0237/",
+      publisher: "House of Commons Library",
+    },
+  ],
+  "republic-navtej": [
+    {
+      id: "republic-navtej-judgment",
+      title: "Navtej Singh Johar v. Union of India, 6 September 2018, W.P. (Criminal) 76 of 2016, PDF pages 493–495",
+      url: "https://api.sci.gov.in/supremecourt/2016/14961/14961_2016_Judgement_06-Sep-2018.pdf",
+      publisher: "Supreme Court of India",
+    },
+  ],
+  "republic-privacy": [
+    {
+      id: "republic-privacy-order",
+      title: "K. S. Puttaswamy (Retd.) v. Union of India, 2017 INSC 801, order on PDF pages 546–547",
+      url: "https://api.sci.gov.in/supremecourt/2012/35071/35071_2012_Judgement_24-Aug-2017.pdf",
+      publisher: "Supreme Court of India",
+    },
+    {
+      id: "republic-privacy-aadhaar",
+      title: "Aadhaar judgment, 26 September 2018",
+      url: "https://webapi.sci.gov.in/supremecourt/2012/35071/35071_2012_Judgement_26-Sep-2018.pdf",
+      publisher: "Supreme Court of India",
+    },
+  ],
+  "republic-gst": [
+    {
+      id: "republic-gst-udaipur",
+      title: "Minutes of the tenth GST Council meeting, 18 February 2017",
+      url: "https://gstcouncil.gov.in/sites/default/files/Minutes/signed-minutes-10th-gst-council_meeting.pdf",
+      publisher: "GST Council",
+    },
+    {
+      id: "republic-gst-commencement",
+      title: "Notification No. 9/2017 – Central Tax, 28 June 2017",
+      url: "https://gstcouncil.gov.in/sites/default/files/2024-04/notfctn-9-central-tax-english.pdf",
+      publisher: "Ministry of Finance, Department of Revenue",
+    },
+  ],
   "republic-demonetisation": [
     {
       id: "republic-demonetisation-gazette",
@@ -526,7 +588,87 @@ export const postIndependenceAdditionalSources: Readonly<
       publisher: "National Payments Corporation of India",
     },
   ],
+  "republic-g20": [
+    {
+      id: "republic-g20-declaration",
+      title: "G20 New Delhi Leaders’ Declaration, paragraph 76 on African Union membership",
+      url: "https://www.mea.gov.in/images/CPV/G20-New-Delhi-Leaders-Declaration.pdf#page=31",
+      publisher: "Ministry of External Affairs, India",
+    },
+    {
+      id: "republic-g20-closing",
+      title: "Statement at the closing ceremony of the G20 summit, 10 September 2023",
+      url: "https://www.pmindia.gov.in/en/news_updates/pms-statement-at-the-closing-ceremony-of-the-g20-summit/",
+      publisher: "Prime Minister’s Office, India",
+    },
+  ],
+  "republic-chandrayaan-3": [
+    {
+      id: "republic-chandrayaan-3-gallery",
+      title: "Chandrayaan-3 mission gallery",
+      url: "https://www.isro.gov.in/chandrayaan3_gallery.html",
+      publisher: "Indian Space Research Organisation",
+    },
+    {
+      id: "republic-chandrayaan-3-libs",
+      title: "Pragyan’s LIBS instrument confirms sulphur, 28 August 2023",
+      url: "https://www.isro.gov.in/ISRO_EN/LIBSResults.html",
+      publisher: "Indian Space Research Organisation",
+    },
+  ],
+  "republic-farm-repeal": [
+    {
+      id: "republic-farm-repeal-address",
+      title: "Address to the nation, 19 November 2021",
+      url: "https://www.pmindia.gov.in/en/news_updates/pm-addresses-the-nation-3/",
+      publisher: "Prime Minister’s Office",
+    },
+    {
+      id: "republic-farm-repeal-bill",
+      title: "The Farm Laws Repeal Bill, 2021: legislative history and summary",
+      url: "https://prsindia.org/billtrack/the-farm-laws-repeal-bill-2021",
+      publisher: "PRS Legislative Research",
+    },
+    {
+      id: "republic-farm-repeal-gazette",
+      title: "Farm Laws Repeal Act, 2021, Gazette of India, 1 December 2021",
+      url: "https://egazette.gov.in/WriteReadData/2021/231519.pdf",
+      publisher: "Ministry of Law and Justice",
+    },
+  ],
+  "republic-vaccination": [
+    {
+      id: "republic-vaccination-rehearsal",
+      title: "Review of vaccination dry runs in Delhi, 2 January 2021",
+      url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1685611&lang=2&reg=48",
+      publisher: "Press Information Bureau, Government of India",
+    },
+    {
+      id: "republic-vaccination-launch",
+      title: "National rollout arrangements and Co-WIN, January 2021",
+      url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1688607&lang=2&reg=48",
+      publisher: "Press Information Bureau, Government of India",
+    },
+    {
+      id: "republic-vaccination-phases",
+      title: "Vaccination in India, timeline of eligibility and coverage",
+      url: "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/feb/doc20222813501.pdf#page=7",
+      publisher: "Press Information Bureau, Government of India",
+    },
+  ],
   "republic-lockdown": [
+    {
+      id: "republic-lockdown-relief",
+      title: "Food and shelter advisory for migrant workers, 27 March 2020",
+      url: "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1608518&lang=2&reg=48",
+      publisher: "Ministry of Home Affairs, Press Information Bureau",
+    },
+    {
+      id: "republic-lockdown-extension",
+      title: "Extension of lockdown through 31 May, 17 May 2020",
+      url: "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1624763&lang=2&reg=48",
+      publisher: "Ministry of Home Affairs, Press Information Bureau",
+    },
     {
       id: "republic-lockdown-social-impact",
       title: "Assessing the impact of COVID-19 on vulnerable populations",
@@ -720,6 +862,22 @@ export const postIndependenceReadingNotes: Readonly<
     title: "From disaster observation to early warning",
     text: "INCOIS describes the Indian Tsunami Early Warning Centre as a response to the 26 December 2004 disaster, operational from October 2007. Keep those dates separate. Satellite wave observations, ground-level accounts and later warning-system diagrams document different parts of this history.",
   },
+  "republic-jk-reorganisation": {
+    title: "Why do August and October both appear in this history?",
+    text: "The August presidential orders concerned Article 370 and the application of the Constitution. Parliament addressed the territorial division in a separate law. The two union territories began operating on the appointed day, 31 October 2019.",
+  },
+  "republic-navtej": {
+    title: "What did it mean to read down Section 377?",
+    text: "The judges narrowed the law’s reach. In 2018, adults who freely chose same-sex intimacy in private could no longer be prosecuted for it under Section 377. The ruling left other applications of the section in place, including cases involving coercion.",
+  },
+  "republic-privacy": {
+    title: "Why are there six opinions but only one order?",
+    text: "Justice D. Y. Chandrachud wrote for four judges. Five others wrote separately. All nine agreed that the Constitution protects privacy. The common order overruled earlier findings in M. P. Sharma and Kharak Singh only insofar as they denied that protection.",
+  },
+  "republic-gst": {
+    title: "Why do the records show several dates?",
+    text: "In February, the Council considered draft legislation in Udaipur. On 28 June, the Union government named 1 July as the start date for specified provisions, including section 9 on the levy of central GST. The midnight ceremony marked that date.",
+  },
   "republic-demonetisation": {
     title: "Could people still deposit the withdrawn notes?",
     text: "Yes. The order changed which notes people could use for ordinary payments. It also set out how holders could deposit the specified notes into bank accounts or exchange them under separate conditions. Page 4 records the initial restrictions on cash withdrawals.",
@@ -729,20 +887,28 @@ export const postIndependenceReadingNotes: Readonly<
     text: "Imagine two people with accounts at different banks. One starts a transfer in BHIM. UPI connects the participating banks so that the money reaches the other account. In 2023, a new link extended that idea across borders by connecting UPI with Singapore’s PayNow.",
   },
   "republic-lockdown": {
-    title: "An empty street is only one perspective",
-    text: "UNICEF monitored vulnerable communities in seven states over four rounds during 2020 and reported disruptions to livelihoods, food access, health services and education. Its report was published in October 2021. Read it alongside the lockdown announcement: a quiet street does not reveal conditions inside homes or the experiences of stranded migrants.",
+    title: "What happened beyond the street?",
+    text: "UNICEF followed vulnerable communities in seven states over four rounds of monitoring from June to December 2020. Its October 2021 report describes how families coped with interruptions to work, food access, health care and education. That later research gives context to the spring photographs without identifying the people in them.",
+  },
+  "republic-chandrayaan-3": {
+    title: "How did Pragyan detect sulphur?",
+    text: "The rover’s LIBS instrument aimed a short laser pulse at the ground. The heated material emitted light at wavelengths characteristic of particular elements. The resulting spectrum revealed sulphur at the sampled site. A photograph alone cannot establish that composition.",
+  },
+  "republic-farm-repeal": {
+    title: "When did the promise become law?",
+    text: "On 19 November, Prime Minister Narendra Modi announced that the government would seek repeal. Ten days later, the Lok Sabha and Rajya Sabha passed the bill on the same day. The Act records presidential assent on 30 November 2021.",
   },
   "republic-vaccination": {
-    title: "Rollout priorities and later expansion",
-    text: "The national COVID-19 vaccination rollout began on 16 January 2021, initially prioritising healthcare workers. Later eligibility changes and vaccination totals belong to later stages. A launch-day image cannot demonstrate nationwide access or coverage, and historical programme information is not current medical guidance.",
+    title: "Who became eligible after launch day?",
+    text: "Frontline workers joined the programme on 2 February 2021. On 1 March, eligibility expanded to people aged 60 and over and those aged 45 to 59 with specified health conditions. These dates describe the rules in 2021. They do not tell us when each person obtained an appointment.",
   },
   "republic-g20": {
-    title: "A summit, a declaration and continuing commitments",
-    text: "The New Delhi summit took place on 9-10 September 2023. The UN account records consensus on the declaration and the African Union joining the grouping. A meeting photograph establishes who was present in that frame; it does not demonstrate that every announced commitment was subsequently implemented.",
+    title: "Did India’s presidency end when the summit closed?",
+    text: "The leaders left New Delhi in September, but India’s term continued through November. In the same speech in which he passed the gavel to Brazil, Modi proposed a virtual meeting to review progress on the summit’s decisions.",
   },
   "republic-election-2024": {
-    title: "Use the final election figures and their definitions",
-    text: "The ECI Atlas reports 543 parliamentary constituencies, 97.98 crore electors and 64.64 crore EVM-plus-postal votes. Its turnout figure is 66.10%, explicitly excluding the uncontested Surat constituency. These are rounded figures from a later statistical publication about the 2024 election, not a live result counter.",
+    title: "Why does Surat count for seats but not turnout?",
+    text: "Only one candidate remained in Surat, Gujarat, so the seat was uncontested and no poll took place there. The Election Commission counted all 543 seats but excluded Surat from the 66.10% turnout calculation. Its Atlas rounds the electorate to 97.98 crore and votes cast to 64.64 crore.",
   },
   "republic-spadex": {
     title: "A sequence of demonstrations within 2025",
@@ -817,8 +983,6 @@ export const postIndependenceAdditionalImageNeeds: Readonly<Record<string, strin
     "A reproduction of the July 1991 Budget page with explicit Ministry of Finance permission. The official speech is linked and the RBI figures are in the reading note.",
   "republic-basic-structure":
     "A reuse-cleared facsimile of the relevant 1973 Supreme Court Reports pages, with page or paragraph references. The linked judgment supplies the text.",
-  "republic-election-2024":
-    "Add a permission-cleared final ECI result table with the atlas edition and page, preserving rounding and the turnout exclusion for uncontested Surat.",
   "republic-spadex":
     "Add a licensed ISRO onboard docking frame with its camera, timestamp and phase. The official presentation is linked; label animations separately from observations.",
 };
