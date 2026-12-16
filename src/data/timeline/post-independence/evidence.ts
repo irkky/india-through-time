@@ -47,25 +47,25 @@ export const postIndependenceVisualNotes: Readonly<Record<string, string>> = {
   "republic-election-1977":
     "The three Anefo records are dated 21 March 1977. They identify political figures, not scenes of voting. Compare the Rae Bareli contest with the national seat totals in Election Commission table 6.11.",
   "republic-cricket-1983":
-    "The official ICC highlights show selected play from the final. Their upload date is much later than the match. A licensed scorecard or contemporary team photograph remains useful; stills from the feature film 83 would require a clear reconstruction label.",
+    "The trophy and pavilion photographs date from 2005 and 2017. For the play itself, watch the ICC archive clip and compare the batting and bowling figures in the ICC summary of the 1983 final.",
   "republic-anti-sikh-violence":
-    "The commission report and carefully contextualised survivor testimony are more appropriate than unidentified or graphic images. Keep the assassination, organised attacks and later investigations distinct. A memorial photograph, if added, must identify its dedication and capture date.",
+    "These pages come from the 2005 inquiry into the 1984 attacks. Start with the account of displacement, then compare the gaps in police records with the recommendations for families. Commission findings do not establish criminal convictions.",
   "republic-bhopal":
-    "The memorial image records remembrance after the gas disaster; its original exposure date is unconfirmed. Its inscription and sculptural form can be examined without treating it as an eyewitness scene. Industrial records, exposure evidence and survivors' accounts address different parts of the history.",
+    "The factory, memorial and clinic document the site, remembrance and continuing care. None shows the release itself. The original capture dates of the factory and memorial photographs remain uncertain.",
   "republic-mizoram":
-    "The accord and its signatures should anchor the visual record. A later portrait or anniversary celebration must retain its actual date. Pair the agreement with accounts of implementation and civilian experience rather than assume that a signature photograph explains the whole peace process.",
+    "Compare paragraph 4.2 of the June settlement with section 3 of the State of Mizoram Act. The gallery shows the implementing legislation. The agreement itself is available through UN Peacemaker.",
   "republic-reforms":
-    "The Budget-day interview photograph records a particular moment in July 1991. Read it with the Budget text, economic data and accounts from workers and businesses. It is not a transcript of the parliamentary speech or proof of a particular economic outcome.",
+    "The interview followed the Budget speech on 24 July 1991. The Rao portrait and the Mumbai photograph are later views. Compare the measures proposed in the speech with the Reserve Bank account of decisions already taken in early July.",
   "republic-mandal-judgment":
-    "The courthouse photograph is later institutional context. The 1992 judgment and relevant paragraphs establish the decision. Do not substitute a generic protest photograph for a documented account of reservation policy or assume every participant shared one position.",
+    "Start with the case heading on printed page 454. Read paragraph 123(B) across pages 698 and 699, then the ruling in paragraph 124. The 2019 photograph shows the court buildings decades after the decision.",
   "republic-babri":
-    "A pre-demolition image must identify the actual mosque, viewpoint and date. Search results depicting unrelated monuments were excluded. The 1992 demolition and the later title judgment are different events; imagery and captions must preserve that distinction.",
+    "Read finding XVII across pages 913 and 914, then compare the discussion of dispossession on page 923. These pages record the 2019 civil judgment, written nearly 27 years after the demolition.",
   "republic-local-government":
-    "The Goela Kalan meeting is a dated 2016 example of local public participation. It does not show the passage or commencement of the constitutional amendments. Compare local proceedings and implementation records before claiming uniform powers or outcomes across states.",
+    "Compare a meeting of village voters in Haryana, a village council office in Kerala and a municipal headquarters in Maharashtra. All three photographs postdate 1993. They cannot tell us how much funding or authority each state transferred.",
   "republic-pokhran-1998":
-    "The official statement and correctly identified test-site evidence are preferable to a generic mushroom cloud. No unverified explosion image is inserted. A future diagram should distinguish a schematic underground-test explanation from an actual observation.",
+    "The May 1998 memorandum records a US policy decision. The March 2000 photograph shows a later meeting in New Delhi. Neither depicts the test site or establishes the economic effects of sanctions.",
   "republic-kargil":
-    "The Drass memorial was photographed in 2012, after the 1999 conflict. It records commemoration. Operational maps or photographs still need their original dates and precise locations; the surrounding landscape alone cannot establish a battle sequence.",
+    "The photographs show Kargil in 2005 and Drass and its memorial in 2012. None records the fighting in 1999. Compare the official account of the campaign with the experiences of residents interviewed in Drass.",
   "republic-gujarat":
     "Use the NHRC report and identified legal or relief records, with non-graphic imagery and careful captions. An unrelated riot photograph would misrepresent victims and events. Distinguish contemporary reporting, investigation and later judicial proceedings.",
   "republic-tsunami":
@@ -200,7 +200,77 @@ export const postIndependenceAdditionalSources: Readonly<
       publisher: "Reserve Bank of India",
     },
   ],
+  "republic-kargil": [
+    {
+      id: "republic-kargil-commemoration",
+      title: "Kargil Vijay Diwas, Lok Sabha reply, 18 August 2005",
+      url: "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=11377",
+      publisher: "Ministry of Defence, Government of India",
+    },
+    {
+      id: "republic-kargil-drass-residents",
+      title: "Drass fifteen years after the Kargil War: homes, tourism and jobs",
+      url: "https://indianexpress.com/article/india/india-others/15-yrs-after-kargil-war-drass-is-a-tourist-town-with-money-new-houses-jobs/",
+      publisher: "The Indian Express",
+    },
+  ],
+  "republic-pokhran-1998": [
+    {
+      id: "republic-pokhran-1998-un",
+      title: "Security Council Resolution 1172, 6 June 1998",
+      url: "https://digitallibrary.un.org/record/255150",
+      publisher: "United Nations",
+    },
+    {
+      id: "republic-pokhran-1998-dialogue",
+      title: "Press briefing on the New Delhi talks, 21 March 2000",
+      url: "https://clintonwhitehouse4.archives.gov/textonly/WH/New/SouthAsia/briefings/20000321.html",
+      publisher: "Clinton White House Archives",
+    },
+  ],
+  "republic-local-government": [
+    {
+      id: "republic-local-government-panchayat-seats",
+      title: "Reservation of seats for women in panchayats",
+      url: "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=3&relid=48206",
+      publisher: "Press Information Bureau, Government of India",
+    },
+    {
+      id: "republic-local-government-municipalities",
+      title: "74th Amendment and Municipalities in India",
+      url: "https://secforuts.mha.gov.in/74th-amendment-and-municipalities-in-india/",
+      publisher: "Election Commission for UTs",
+    },
+  ],
+  "republic-babri": [
+    {
+      id: "republic-babri-verdict-context",
+      title: "Ayodhya verdict: full text and summary, 9 November 2019",
+      url: "https://indianexpress.com/article/india/ayodhya-verdict-full-text-supreme-court-6111349/",
+      publisher: "The Indian Express",
+    },
+  ],
+  "republic-mandal-judgment": [
+    {
+      id: "republic-mandal-judgment-scr",
+      title: "Indra Sawhney v. Union of India, Supreme Court Reports, pp. 698-699, paragraphs 123(B) and 124",
+      url: "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/documents/aor_notice_circular/7.pdf#page=245",
+      publisher: "Supreme Court of India",
+    },
+  ],
   "republic-reforms": [
+    {
+      id: "republic-reforms-budget-1991",
+      title: "Manmohan Singh, Budget speech, 24 July 1991",
+      url: "https://www.indiabudget.gov.in/budget2019-20/doc/bspeech/bs199192.pdf",
+      publisher: "Ministry of Finance, Government of India",
+    },
+    {
+      id: "republic-reforms-foreign-currency",
+      title: "Foreign currency assets and exchange-rate adjustments, paragraphs 7.72 and 7.73",
+      url: "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=10847",
+      publisher: "Reserve Bank of India",
+    },
     {
       id: "republic-reforms-rbi-history",
       title: "Reserve Bank history: the balance-of-payments crisis and reforms",
@@ -220,6 +290,50 @@ export const postIndependenceAdditionalSources: Readonly<
       title: "Kesavananda Bharati v State of Kerala, [1973] Supp SCR 1",
       url: "https://www.sci.gov.in/document/his-holiness-kesavananda-bharati-v-state-of-kerala-1973-supp-scr-1/",
       publisher: "Supreme Court of India",
+    },
+  ],
+  "republic-mizoram": [
+    {
+      id: "republic-mizoram-state-act",
+      title: "State of Mizoram Act, 1986, sections 3, 10 and 11",
+      url: "https://upload.indiacode.nic.in/view-casepdf?id=AC_CEN_5_5_00054_198634_1517807327034&type=act",
+      publisher: "India Code",
+    },
+    {
+      id: "republic-mizoram-amendment",
+      title: "Constitution (Fifty-third Amendment) Act, 1986, Article 371G",
+      url: "https://www.legislative.gov.in/static/uploads/2025/07/f1b620ba6a4d19f4fc9b83bb1d892160.pdf",
+      publisher: "Legislative Department, Government of India",
+    },
+  ],
+  "republic-bhopal": [
+    {
+      id: "republic-bhopal-respiratory",
+      title: "Chronic respiratory morbidity in the Bhopal gas disaster cohorts, 1986 to 2016",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32750505/",
+      publisher: "PubMed, US National Library of Medicine",
+    },
+    {
+      id: "republic-bhopal-sambhavna",
+      title: "Our history: opening the Sambhavna Trust Clinic",
+      url: "https://www.bhopal.org/about-us/our-history/",
+      publisher: "Bhopal Medical Appeal",
+    },
+  ],
+  "republic-anti-sikh-violence": [
+    {
+      id: "republic-anti-sikh-violence-lok-sabha",
+      title: "Lok Sabha question 4066 on the inquiry and government action, 15 December 2009",
+      url: "https://eparlib.sansad.in/bitstream/123456789/654089/1/79779.pdf",
+      publisher: "Ministry of Home Affairs, Lok Sabha",
+    },
+  ],
+  "republic-cricket-1983": [
+    {
+      id: "republic-cricket-1983-figures",
+      title: "Six months to CWC 2011 final: match summaries, 1983 final",
+      url: "https://www.icc-cricket.com/news/six-months-to-cwc-2011-final",
+      publisher: "International Cricket Council",
     },
   ],
   "republic-election-1977": [
@@ -446,13 +560,45 @@ export const postIndependenceReadingNotes: Readonly<
     title: "Spacecraft operation and orbital lifetime",
     text: "ISRO lists a planned mission of six months and reports that the spacecraft mainframe remained active until March 1981. Aryabhata stayed in orbit until 10 February 1992. Neither the mainframe date nor the re-entry date tells us how long each experiment returned data.",
   },
+  "republic-mizoram": {
+    title: "What did the Assembly gain the power to decide?",
+    text: "Article 371G covers specific subjects, including Mizo religious and social practices, customary law and the ownership and transfer of land. For new Acts of Parliament on these subjects to apply in Mizoram, the Assembly must agree by resolution.",
+  },
+  "republic-bhopal": {
+    title: "What did the long-term study measure?",
+    text: "In 1985 researchers established four groups, three with different levels of exposure and one unexposed comparison group. Surveys from 1986 to 2016 tracked chronic respiratory illness. These results describe illness among people surveyed and cannot establish a total death toll.",
+  },
+  "republic-anti-sikh-violence": {
+    title: "Why is a report from 2005 shown here?",
+    text: "The government appointed the Nanavati Commission on 8 May 2000. It submitted its report on 9 February 2005. Its retrospective account draws on testimony and records, including police files whose omissions the commission itself documented.",
+  },
   "republic-cricket-1983": {
     title: "A sporting result and its later cultural life",
     text: "The ICC archive identifies the 1983 final against West Indies as the event shown in its highlights. Match footage, the scorecard and later interviews answer different questions: what happened in play, how the result was recorded, and how participants remembered it. A later feature film is a reconstruction, not the original match.",
   },
+  "republic-kargil": {
+    title: "What changed for people in Drass?",
+    text: "In 2014, residents described new concrete homes and work linked to tourism. Their accounts help explain changes visible in the valley. Experiences in one town cannot stand for every community affected by the conflict.",
+  },
+  "republic-pokhran-1998": {
+    title: "Why does the memorandum carry two dates?",
+    text: "The heading records the presidential decision on 13 May. The page header gives the publication date of 20 May. Both precede the Pakistani tests mentioned in the subsequent UN resolution.",
+  },
+  "republic-local-government": {
+    title: "Who takes part in a Gram Sabha?",
+    text: "A Gram Sabha consists of people on the electoral rolls of a village within a panchayat area. The Gram Panchayat is the elected council. State laws determine what the assembly can decide and which responsibilities the council carries out.",
+  },
+  "republic-babri": {
+    title: "What did the civil court decide?",
+    text: "The judges weighed competing claims to the property and considered a remedy for dispossession. Their decision on title did not make the demolition lawful or determine individual criminal guilt.",
+  },
+  "republic-mandal-judgment": {
+    title: "Why are there two memoranda?",
+    text: "The 1990 memorandum introduced the 27% reservation. A second memorandum in September 1991 proposed changes, including a separate 10% reservation on economic grounds. Paragraph 124 rejected that separate provision. The decision addressed the constitutional framework in force in 1992.",
+  },
   "republic-reforms": {
     title: "A crisis followed by several kinds of reform",
-    text: "The RBI history connects the 1991 balance-of-payments crisis with domestic imbalances and deteriorating external conditions. It treats fiscal, financial and external-sector changes as a sequence. The Budget-day photograph captures one moment in that process; it cannot by itself establish the distribution of later gains and costs.",
+    text: "The RBI reports that foreign currency assets fell from US$3.1 billion in August 1990 to US$975 million on 12 July 1991. This measure excludes gold. The figures show the urgency of the payments crisis, but they cannot tell us how later reforms affected employment or household incomes.",
   },
   "republic-polio": {
     title: "The last wild-virus case and certification",
@@ -552,7 +698,7 @@ export const postIndependenceAdditionalImageNeeds: Readonly<Record<string, strin
   "republic-war-1971":
     "Seek a refugee account with consent for publication and an archive reference. Check the Salt Lake negative against the original collection register before assigning a capture date.",
   "republic-reforms":
-    "Add a 1991 Budget page and a properly sourced foreign-exchange series with units. The Budget-day interview is already illustrated.",
+    "A reproduction of the July 1991 Budget page with explicit Ministry of Finance permission. The official speech is linked and the RBI figures are in the reading note.",
   "republic-basic-structure":
     "A reuse-cleared facsimile of the relevant 1973 Supreme Court Reports pages, with page or paragraph references. The linked judgment supplies the text.",
   "republic-polio":

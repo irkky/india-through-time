@@ -65,16 +65,16 @@ Supply the exact object or site requested, its catalogue or archive identifier, 
 | [Aryabhata: India's first satellite](#republic-aryabhata)                         | 1975                |      2 | —         |
 | [The Emergency: civil liberties under pressure](#republic-emergency)              | 1975–1977           |      3 | —         |
 | [The 1977 election and a change of government](#republic-election-1977)           | 1977                |      3 | —         |
-| [India wins the men's Cricket World Cup](#republic-cricket-1983)                  | 1983                |      0 | Publisher |
-| [Assassination and anti-Sikh violence](#republic-anti-sikh-violence)              | 1984                |      0 | —         |
-| [Bhopal: industrial disaster and public safety](#republic-bhopal)                 | 1984                |      1 | —         |
-| [Mizoram Peace Accord](#republic-mizoram)                                         | 1986                |      0 | —         |
-| [Economic crisis and reform](#republic-reforms)                                   | 1991                |      1 | —         |
-| [Indra Sawhney: reservation and representation](#republic-mandal-judgment)        | 1992                |      1 | —         |
-| [The demolition of the Babri Masjid](#republic-babri)                             | 1992                |      0 | —         |
-| [Constitutional status for local government](#republic-local-government)          | 1993                |      1 | —         |
-| [Pokhran-II: nuclear tests](#republic-pokhran-1998)                               | 1998                |      0 | —         |
-| [Kargil: conflict in the high mountains](#republic-kargil)                        | 1999                |      1 | —         |
+| [India wins the men's Cricket World Cup](#republic-cricket-1983)                  | 1983                |      2 | Publisher |
+| [Assassination and anti-Sikh violence](#republic-anti-sikh-violence)              | 1984                |      3 | —         |
+| [Bhopal: industrial disaster and public safety](#republic-bhopal)                 | 1984                |      3 | —         |
+| [Mizoram Peace Accord](#republic-mizoram)                                         | 1986                |      2 | —         |
+| [Economic crisis and reform](#republic-reforms)                                   | 1991                |      3 | —         |
+| [Indra Sawhney: reservation and representation](#republic-mandal-judgment)        | 1992                |      4 | —         |
+| [The demolition of the Babri Masjid](#republic-babri)                             | 1992                |      3 | —         |
+| [Constitutional status for local government](#republic-local-government)          | 1993                |      3 | —         |
+| [Pokhran-II: nuclear tests](#republic-pokhran-1998)                               | 1998                |      2 | —         |
+| [Kargil: conflict in the high mountains](#republic-kargil)                        | 1999                |      3 | —         |
 | [Gujarat violence and the demand for accountability](#republic-gujarat)           | 2002                |      0 | —         |
 | [The Indian Ocean tsunami reaches India's coasts](#republic-tsunami)              | 2004                |      1 | —         |
 | [The Right to Information Act](#republic-rti)                                     | 2005                |      0 | —         |
@@ -707,18 +707,25 @@ The three report plates come from the 1955 Government of India publication and a
 - Region: Lord's, London; India
 - Date note: Calendar date or conventional political span. Sports photographs and broadcast footage are not automatically free to reuse; a modern trophy image is contextual, not a 1983 photograph.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+- [The Prudential Cup at Lord's](https://commons.wikimedia.org/wiki/File:Prudential_Cup.jpg) — `/assets/images/post-independence/researched/prudential-cup-2005.jpg`
+  - Photographed at Lord's in 2005, this cup shows the trophy design used in the early World Cups. The catalogue does not establish that this particular cup was presented to Kapil Dev in 1983.
+  - Credit: Mskadu / Wikimedia Commons. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+- [The pavilion at Lord's](https://commons.wikimedia.org/wiki/File:Lords-Cricket-Ground-Pavilion-06-08-2017.jpg) — `/assets/images/post-independence/researched/lords-pavilion-2017.jpg`
+  - India defended a total of 183 at this London ground on 25 June 1983. Yorkspotter photographed the pavilion on 6 August 2017, during a different match.
+  - Credit: Yorkspotter / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 **[Watch the film](https://www.icc-cricket.com/tournaments/cricketworldcup/news/on-this-day-india-win-the-1983-world-cup)** — The ICC retrospective includes a short archive clip of the 1983 final, listed as 46 seconds in its publisher metadata. This is an edited selection, not the complete match. Compare it with the scorecard and distinguish the match date from the later publication. External viewing only; no video file is redistributed.
 
 ### Still to add
 
 - `ADD_REPUBLIC_CRICKET_1983_EVIDENCE`: A licensed 1983 final photograph or original scorecard. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_CRICKET_1983`: Add regional testimony or a dated primary document for India wins the men's Cricket World Cup. Keep published statistics, estimates and later interpretations distinct.
+- `RESEARCH_PLACEHOLDER_REPUBLIC_CRICKET_1983`: Seek a dated account from a player or spectator documenting the 1983 final or its reception in India.
 
-**Reading guidance:** The official ICC highlights show selected play from the final. Their upload date is much later than the match. A licensed scorecard or contemporary team photograph remains useful; stills from the feature film 83 would require a clear reconstruction label.
+**Reading guidance:** The trophy and pavilion photographs date from 2005 and 2017. For the play itself, watch the ICC archive clip and compare the batting and bowling figures in the ICC summary of the 1983 final.
 
-**Sources:** [ICC: India win the 1983 World Cup](https://www.icc-cricket.com/tournaments/cricketworldcup/news/on-this-day-india-win-the-1983-world-cup) · [Watch: India wins the 1983 World Cup: archive clip](https://www.icc-cricket.com/tournaments/cricketworldcup/news/on-this-day-india-win-the-1983-world-cup)
+**Sources:** [ICC: India win the 1983 World Cup](https://www.icc-cricket.com/tournaments/cricketworldcup/news/on-this-day-india-win-the-1983-world-cup) · [Watch: India wins the 1983 World Cup: archive clip](https://www.icc-cricket.com/tournaments/cricketworldcup/news/on-this-day-india-win-the-1983-world-cup) · [ICC: 1983 final figures](https://www.icc-cricket.com/news/six-months-to-cwc-2011-final)
 
 <a id="republic-anti-sikh-violence"></a>
 
@@ -729,16 +736,21 @@ The three report plates come from the 1955 Government of India publication and a
 - Region: Delhi and other Indian cities
 - Date note: Calendar date or conventional political span. Distinguish commission findings, allegations and court convictions. Responsibility must not be assigned collectively to a religious community.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
 
-### Still to add
+- [Families forced from their homes](https://delhihighcourt.nic.in/files/reports/nanavati-i_eng_0.pdf#page=3) — `/assets/images/post-independence/researched/nanavati-vol1-p1.webp`
+  - The commission describes families seeking safety in relief camps and elsewhere. It also names Kanpur, Bokaro and Chas. The figures on this page come from an earlier parliamentary statement and should not be read as a final death toll.
+  - Credit: Justice Nanavati Commission of Inquiry, Volume I, p. 1, 9 February 2005 / Delhi High Court archive (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(iii) (tabled commission report exception)](<https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35>).
+- [How gaps in police records affected the inquiry](https://delhihighcourt.nic.in/files/reports/nanavati-i_eng_0.pdf#page=185) — `/assets/images/post-independence/researched/nanavati-vol1-p183.webp`
+  - The commission found that police failed to register separate reports for individual incidents and to record witness accounts accurately. These gaps later hampered efforts to establish individual responsibility.
+  - Credit: Justice Nanavati Commission of Inquiry, Volume I, p. 183, 9 February 2005 / Delhi High Court archive (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(iii) (tabled commission report exception)](<https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35>).
+- [Recommendations for relief and rehabilitation](https://delhihighcourt.nic.in/files/reports/nanavati-i_eng_0.pdf#page=186) — `/assets/images/post-independence/researched/nanavati-vol1-p184.webp`
+  - The commission recommended uniform compensation and proposed employment assistance for families who had lost their earners under specified conditions. This page records recommendations, not proof that families received assistance.
+  - Credit: Justice Nanavati Commission of Inquiry, Volume I, p. 184, 9 February 2005 / Delhi High Court archive (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(iii) (tabled commission report exception)](<https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35>).
 
-- `ADD_REPUBLIC_ANTI_SIKH_VIOLENCE_EVIDENCE`: A non-graphic, licensed contemporary photograph or commission document, with survivor-sensitive context. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_ANTI_SIKH_VIOLENCE`: Add regional testimony or a dated primary document for Assassination and anti-Sikh violence. Keep published statistics, estimates and later interpretations distinct.
+**Reading guidance:** These pages come from the 2005 inquiry into the 1984 attacks. Start with the account of displacement, then compare the gaps in police records with the recommendations for families. Commission findings do not establish criminal convictions.
 
-**Reading guidance:** The commission report and carefully contextualised survivor testimony are more appropriate than unidentified or graphic images. Keep the assassination, organised attacks and later investigations distinct. A memorial photograph, if added, must identify its dedication and capture date.
-
-**Sources:** [Nanavati Commission: 1984 anti-Sikh violence, volume I](https://www.mha.gov.in/web/sites/default/files/2022-08/Nanavati-I_eng_3%5B1%5D.pdf)
+**Sources:** [Nanavati Commission: 1984 anti-Sikh violence, volume I](https://www.mha.gov.in/web/sites/default/files/2022-08/Nanavati-I_eng_3%5B1%5D.pdf) · [Lok Sabha question 4066](https://eparlib.sansad.in/bitstream/123456789/654089/1/79779.pdf) · [Report tabled in Parliament, 8 August 2005](https://www.rediff.com/news/report/nanavati/20050808.htm)
 
 <a id="republic-bhopal"></a>
 
@@ -751,18 +763,24 @@ The three report plates come from the 1955 Government of India publication and a
 
 ### Available images
 
+- [The Union Carbide India plant in Bhopal](<https://commons.wikimedia.org/wiki/File:Union_Carbide_pesticide_factory,_Bhopal,_India,_1985.jpg>) — `/assets/images/post-independence/researched/bhopal-factory-stott.jpg`
+  - Martin Stott photographed the pesticide plant where the December 1984 release occurred. The filename mentions 1985, while the catalogue date is in 2014. The exposure date is uncertain. This view shows the site, not the gas release.
+  - Credit: Martin Stott / Bhopal Medical Appeal / Wikimedia Commons. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
 - [Bhopal disaster memorial](https://commons.wikimedia.org/wiki/File:Ruth_Waterman_Memorial_Statue_of_the_Bhopal_disaster_in_1985.jpg) — `/assets/images/post-independence/researched/bhopal-memorial.jpg`
   - A Bhopal Medical Appeal image of the memorial associated with 1985. The catalogue file date is 30 May 2014; the original exposure date is unconfirmed. The plinth credits Ruth Waterman and Sanjay Mitra. This is a memorial, not a photograph of the gas release.
   - Credit: Bhopal Medical Appeal; sculpture credited to Ruth Waterman and Sanjay Mitra / Wikimedia Commons. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0).
+- [Continuing care at the Sambhavna Trust Clinic](<https://commons.wikimedia.org/wiki/File:Bhopal_Sambhavna_Trust_01_(14041227704).jpg>) — `/assets/images/post-independence/researched/bhopal-sambhavna-2014.jpg`
+  - The Sambhavna Trust Clinic opened in 1996 to care for people affected by the disaster. This photograph of its grounds on 11 April 2014 shows how the work of caring for survivors extended decades beyond the emergency.
+  - Credit: Stefan Krasowski / Wikimedia Commons. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
 
 ### Still to add
 
 - `ADD_REPUBLIC_BHOPAL_EVIDENCE`: A non-graphic plant plan or dated memorial photograph, with clear historical context. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
 - `RESEARCH_PLACEHOLDER_REPUBLIC_BHOPAL`: Add regional testimony or a dated primary document for Bhopal: industrial disaster and public safety. Keep published statistics, estimates and later interpretations distinct.
 
-**Reading guidance:** The memorial image records remembrance after the gas disaster; its original exposure date is unconfirmed. Its inscription and sculptural form can be examined without treating it as an eyewitness scene. Industrial records, exposure evidence and survivors' accounts address different parts of the history.
+**Reading guidance:** The factory, memorial and clinic document the site, remembrance and continuing care. None shows the release itself. The original capture dates of the factory and memorial photographs remain uncertain.
 
-**Sources:** [UK Health and Safety Executive: Bhopal accident case study](https://www.hse.gov.uk/comah/sragtech/caseuncarbide84.htm) · [Bhopal disaster memorial: image record and provenance](https://commons.wikimedia.org/wiki/File:Ruth_Waterman_Memorial_Statue_of_the_Bhopal_disaster_in_1985.jpg)
+**Sources:** [UK Health and Safety Executive: Bhopal accident case study](https://www.hse.gov.uk/comah/sragtech/caseuncarbide84.htm) · [Bhopal disaster memorial: image record and provenance](https://commons.wikimedia.org/wiki/File:Ruth_Waterman_Memorial_Statue_of_the_Bhopal_disaster_in_1985.jpg) · [Respiratory health study](https://pubmed.ncbi.nlm.nih.gov/32750505/) · [Bhopal Medical Appeal: clinic history](https://www.bhopal.org/about-us/our-history/)
 
 <a id="republic-mizoram"></a>
 
@@ -773,16 +791,22 @@ The three report plates come from the 1955 Government of India publication and a
 - Region: Mizoram
 - Date note: Calendar date or conventional political span. The accord and Mizoram's subsequent statehood are distinct events; local experiences cannot be reduced to the signing ceremony.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+- [From Union Territory to state](https://dpar.mizoram.gov.in/uploads/attachments/9cc5a3983f0ecd527f1297d616b1fc07/pages-72-the-state-of-mizoram-act-1986.pdf#page=3) — `/assets/images/post-independence/researched/mizoram-state-act-1986-p3.webp`
+  - The accord set out a path to statehood. Section 3 of the Act dated 14 August 1986 established the state from an appointed day. The footnote identifies that day as 20 February 1987.
+  - Credit: Parliament of India, State of Mizoram Act 1986, p. 3 / Government of Mizoram, DPAR (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(ii) (legislation reproduced with commentary)](<https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35>).
+- [Representation in the new state](https://dpar.mizoram.gov.in/uploads/attachments/9cc5a3983f0ecd527f1297d616b1fc07/pages-72-the-state-of-mizoram-act-1986.pdf#page=4) — `/assets/images/post-independence/researched/mizoram-state-act-1986-p4.webp`
+  - Section 10 addresses the new Legislative Assembly. Section 11 explains how constituency boundaries were to be drawn, including an opportunity for the public to raise objections. These provisions show how the settlement translated into political representation.
+  - Credit: Parliament of India, State of Mizoram Act 1986, p. 4 / Government of Mizoram, DPAR (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(ii) (legislation reproduced with commentary)](<https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35>).
 
 ### Still to add
 
 - `ADD_REPUBLIC_MIZORAM_EVIDENCE`: The accord's signature page or an authenticated June 1986 meeting photograph. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_MIZORAM`: Add regional testimony or a dated primary document for Mizoram Peace Accord. Keep published statistics, estimates and later interpretations distinct.
 
-**Reading guidance:** The accord and its signatures should anchor the visual record. A later portrait or anniversary celebration must retain its actual date. Pair the agreement with accounts of implementation and civilian experience rather than assume that a signature photograph explains the whole peace process.
+**Reading guidance:** Compare paragraph 4.2 of the June settlement with section 3 of the State of Mizoram Act. The gallery shows the implementing legislation. The agreement itself is available through UN Peacemaker.
 
-**Sources:** [UN Peacemaker: Memorandum of Settlement, Mizoram Accord](https://peacemaker.un.org/en/node/9004)
+**Sources:** [UN Peacemaker: Memorandum of Settlement, Mizoram Accord](https://peacemaker.un.org/en/node/9004) · [State of Mizoram Act](https://dpar.mizoram.gov.in/uploads/attachments/9cc5a3983f0ecd527f1297d616b1fc07/pages-72-the-state-of-mizoram-act-1986.pdf) · [Fifty-third Amendment](https://www.legislative.gov.in/static/uploads/2025/07/f1b620ba6a4d19f4fc9b83bb1d892160.pdf)
 
 <a id="republic-reforms"></a>
 
@@ -798,15 +822,20 @@ The three report plates come from the 1955 Government of India publication and a
 - [Manmohan Singh after presenting the 1991 Budget](https://commons.wikimedia.org/wiki/File:The_Union_Minister_for_Finance_Dr._Manmohan_Singh_giving_TV_interview_after_presenting_the_Union_Budget_for_the_year_1991-92_to_the_Parliament,_in_New_Delhi_on_July_24,_1991.jpg) — `/assets/images/post-independence/researched/budget-interview-1991.jpg`
   - The government caption dates the television interview to 24 July 1991, after the Budget presentation. This is not an image of the parliamentary speech itself.
   - Credit: Government of India / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
+- [Prime Minister P. V. Narasimha Rao](https://commons.wikimedia.org/wiki/File:P._V._Narasimha_Rao.JPG) — `/assets/images/post-independence/researched/reforms-rao-1992.jpg`
+  - Rao headed the government that introduced the July 1991 reforms. Biswarup Ganguly photographed him at the opening of the National Science Centre in Delhi on 9 January 1992, several months after the Budget.
+  - Credit: Biswarup Ganguly / Wikimedia Commons. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- [The Reserve Bank of India in Mumbai](https://commons.wikimedia.org/wiki/File:Tower_and_building_of_Reserve_Bank_of_India,_Mumbai_01.jpg) — `/assets/images/post-independence/researched/reforms-rbi-mumbai-2018.jpg`
+  - The Reserve Bank records two downward adjustments to the rupee in July 1991. This photograph of its Mumbai premises dates to 12 June 2018. The historical figures come from the bank's published account.
+  - Credit: Pinakpani / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ### Still to add
 
-- `ADD_REPUBLIC_REFORMS_EVIDENCE`: Add a 1991 Budget page and a properly sourced foreign-exchange series with units. The Budget-day interview is already illustrated.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_REFORMS`: Add regional testimony or a dated primary document for Economic crisis and reform. Keep published statistics, estimates and later interpretations distinct.
+- `ADD_REPUBLIC_REFORMS_EVIDENCE`: A reproduction of the July 1991 Budget page with explicit Ministry of Finance permission. The official speech is linked and the RBI figures are in the reading note.
 
-**Reading guidance:** The Budget-day interview photograph records a particular moment in July 1991. Read it with the Budget text, economic data and accounts from workers and businesses. It is not a transcript of the parliamentary speech or proof of a particular economic outcome.
+**Reading guidance:** The interview followed the Budget speech on 24 July 1991. The Rao portrait and the Mumbai photograph are later views. Compare the measures proposed in the speech with the Reserve Bank account of decisions already taken in early July.
 
-**Sources:** [RBI: fourth volume of RBI history, crisis and reforms](https://www.rbi.org.in/commonman/Upload/English/PressRelease/PDFs/ENP336BR0813.pdf) · [Manmohan Singh after presenting the 1991 Budget: image record and provenance](https://commons.wikimedia.org/wiki/File:The_Union_Minister_for_Finance_Dr._Manmohan_Singh_giving_TV_interview_after_presenting_the_Union_Budget_for_the_year_1991-92_to_the_Parliament,_in_New_Delhi_on_July_24,_1991.jpg) · [Reserve Bank history: the balance-of-payments crisis and reforms](https://systemhealth.rbi.org.in/Scripts/Project1.aspx.html)
+**Sources:** [RBI: fourth volume of RBI history, crisis and reforms](https://www.rbi.org.in/commonman/Upload/English/PressRelease/PDFs/ENP336BR0813.pdf) · [Manmohan Singh after presenting the 1991 Budget: image record and provenance](https://commons.wikimedia.org/wiki/File:The_Union_Minister_for_Finance_Dr._Manmohan_Singh_giving_TV_interview_after_presenting_the_Union_Budget_for_the_year_1991-92_to_the_Parliament,_in_New_Delhi_on_July_24,_1991.jpg) · [Reserve Bank history: the balance-of-payments crisis and reforms](https://systemhealth.rbi.org.in/Scripts/Project1.aspx.html) · [Budget speech](https://www.indiabudget.gov.in/budget2019-20/doc/bspeech/bs199192.pdf) · [RBI: foreign currency assets](https://www.rbi.org.in/scripts/PublicationsView.aspx?id=10847)
 
 <a id="republic-mandal-judgment"></a>
 
@@ -819,18 +848,22 @@ The three report plates come from the 1955 Government of India publication and a
 
 ### Available images
 
+- [Indra Sawhney v. Union of India](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/documents/aor_notice_circular/7.pdf#page=1) — `/assets/images/post-independence/researched/indra-sawhney-1992-p454.webp`
+  - The opening page identifies the bench and introduces Article 16, which concerns equality of opportunity in public employment. The operative directions appear later in the report.
+  - Credit: Supreme Court of India, Indra Sawhney v. Union of India, [1992] Supp. 2 SCR 454, p. 454 (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(iv) (judgment reproduction exception)](<https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35>).
+- [Who qualified for the reservation?](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/documents/aor_notice_circular/7.pdf#page=245) — `/assets/images/post-independence/researched/indra-sawhney-1992-p698.webp`
+  - In paragraph 123(B), the Court directed the Union government to set criteria for identifying socially advanced members of Other Backward Classes. The direction continues on the next page.
+  - Credit: Supreme Court of India, Indra Sawhney v. Union of India, [1992] Supp. 2 SCR 454, p. 698 (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(iv) (judgment reproduction exception)](<https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35>).
+- [The ruling on the 1990 memorandum](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/documents/aor_notice_circular/7.pdf#page=246) — `/assets/images/post-independence/researched/indra-sawhney-1992-p699.webp`
+  - Read paragraph 124 with paragraph 123(B). The Court upheld the 13 August 1990 memorandum subject to excluding the socially advanced group known as the creamy layer. It considered the later 1991 provisions separately.
+  - Credit: Supreme Court of India, Indra Sawhney v. Union of India, [1992] Supp. 2 SCR 454, p. 699 (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(iv) (judgment reproduction exception)](<https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35>).
 - [Supreme Court buildings, 2019](https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India,_inside_buildings_02.jpg) — `/assets/images/post-independence/researched/supreme-court-2019.jpg`
   - Photographed in September 2019. This supplies institutional context for the linked judgment; it is not a photograph of the bench delivering that decision. The judgment text remains the evidence for the holding.
   - Credit: Pinakpani / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
 
-### Still to add
+**Reading guidance:** Start with the case heading on printed page 454. Read paragraph 123(B) across pages 698 and 699, then the ruling in paragraph 124. The 2019 photograph shows the court buildings decades after the decision.
 
-- `ADD_REPUBLIC_MANDAL_JUDGMENT_EVIDENCE`: The judgment title page and relevant paragraph, with a readable citation. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_MANDAL_JUDGMENT`: Add regional testimony or a dated primary document for Indra Sawhney: reservation and representation. Keep published statistics, estimates and later interpretations distinct.
-
-**Reading guidance:** The courthouse photograph is later institutional context. The 1992 judgment and relevant paragraphs establish the decision. Do not substitute a generic protest photograph for a documented account of reservation policy or assume every participant shared one position.
-
-**Sources:** [Supreme Court judgment: Indra Sawhney, 16 November 1992](https://indiankanoon.org/doc/1363234/) · [Supreme Court buildings, 2019: image record and provenance](https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India,_inside_buildings_02.jpg)
+**Sources:** [Supreme Court judgment: Indra Sawhney, 16 November 1992](https://indiankanoon.org/doc/1363234/) · [Supreme Court buildings, 2019: image record and provenance](https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India,_inside_buildings_02.jpg) · [Supreme Court Reports, paragraphs 123 and 124](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/documents/aor_notice_circular/7.pdf#page=245)
 
 <a id="republic-babri"></a>
 
@@ -841,16 +874,21 @@ The three report plates come from the 1955 Government of India publication and a
 - Region: Ayodhya
 - Date note: Calendar date or conventional political span. A civil title judgment and criminal responsibility are distinct matters. Do not present disputed historical interpretations as established merely by political assertion.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
 
-### Still to add
+- [The order to preserve the site](https://api.sci.gov.in/supremecourt/2010/36350/36350_2010_1_1502_18205_Judgement_09-Nov-2019.pdf#page=913) — `/assets/images/post-independence/researched/ayodhya-judgment-2019-p913.webp`
+  - Finding XVII records that the demolition on 6 December 1992 breached an order to maintain the status quo and an assurance given to the Supreme Court. The finding continues on the next page.
+  - Credit: Supreme Court of India, Civil Appeals 10866-10867 of 2010, Part P, p. 913 (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(iv) (judgment reproduction exception)](<https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35>).
+- [The court on the demolition](https://api.sci.gov.in/supremecourt/2010/36350/36350_2010_1_1502_18205_Judgement_09-Nov-2019.pdf#page=914) — `/assets/images/post-independence/researched/ayodhya-judgment-2019-p914.webp`
+  - The opening lines condemn the destruction as a grave violation of the rule of law. The court then turns to a separate question: what did the evidence establish about rights to the land?
+  - Credit: Supreme Court of India, Civil Appeals 10866-10867 of 2010, Part P, p. 914 (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(iv) (judgment reproduction exception)](<https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35>).
+- [Dispossession and the civil remedy](https://api.sci.gov.in/supremecourt/2010/36350/36350_2010_1_1502_18205_Judgement_09-Nov-2019.pdf#page=923) — `/assets/images/post-independence/researched/ayodhya-judgment-2019-p923.webp`
+  - The judges distinguished the exclusion of Muslim worshippers in December 1949 from the physical demolition in 1992. They found that Muslims had not abandoned the mosque and considered how to remedy their dispossession.
+  - Credit: Supreme Court of India, Civil Appeals 10866-10867 of 2010, Part P, p. 923 (full page rendered as WebP). [Copyright Act 1957, section 52(1)(q)(iv) (judgment reproduction exception)](<https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=35>).
 
-- `ADD_REPUBLIC_BABRI_EVIDENCE`: A licensed pre-demolition archival photograph or a cited judgment page. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_BABRI`: Add regional testimony or a dated primary document for The demolition of the Babri Masjid. Keep published statistics, estimates and later interpretations distinct.
+**Reading guidance:** Read finding XVII across pages 913 and 914, then compare the discussion of dispossession on page 923. These pages record the 2019 civil judgment, written nearly 27 years after the demolition.
 
-**Reading guidance:** A pre-demolition image must identify the actual mosque, viewpoint and date. Search results depicting unrelated monuments were excluded. The 1992 demolition and the later title judgment are different events; imagery and captions must preserve that distinction.
-
-**Sources:** [Supreme Court: Ayodhya civil judgment, 9 November 2019](https://api.sci.gov.in/supremecourt/2010/36350/36350_2010_1_1502_18205_Judgement_09-Nov-2019.pdf)
+**Sources:** [Supreme Court: Ayodhya civil judgment, 9 November 2019](https://api.sci.gov.in/supremecourt/2010/36350/36350_2010_1_1502_18205_Judgement_09-Nov-2019.pdf) · [The Indian Express: Ayodhya verdict](https://indianexpress.com/article/india/ayodhya-verdict-full-text-supreme-court-6111349/)
 
 <a id="republic-local-government"></a>
 
@@ -866,15 +904,20 @@ The three report plates come from the 1955 Government of India publication and a
 - [Gram Sabha at Goela Kalan, Haryana, 2016](https://commons.wikimedia.org/wiki/File:The_Union_Minister_for_Agriculture_and_Farmers_Welfare,_Shri_Radha_Mohan_Singh_addressing_the_Gram_Sabha,_under_the_%E2%80%9CGram_Uday_se_Bharat_Uday_Abhiyan%E2%80%9D,_organised_at_Goela_Kalan_village,_Bhadurgarh,_Jhajjar,_Haryana.jpg) — `/assets/images/post-independence/researched/gram-sabha-2016.jpg`
   - A government photograph identifies the meeting at Goela Kalan on 21 April 2016. It gives a later example of a local public meeting, not the enactment of the constitutional amendments in the early 1990s.
   - Credit: Ministry of Agriculture and Farmers' Welfare / Wikimedia Commons. [GODL-India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf).
+- [Kuzhur Gram Panchayat, Kerala](https://commons.wikimedia.org/wiki/File:Kuzhur_grama_panchayath_building.jpg) — `/assets/images/post-independence/researched/kuzhur-panchayat-2011.jpg`
+  - The office of the elected village council in Kuzhur, Thrissur district, on 17 April 2011. Compare this workplace with the gathering in Haryana: a Gram Sabha brings together registered village voters.
+  - Credit: Rameshng / Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- [Municipal government in Mumbai](https://commons.wikimedia.org/wiki/File:Municipal_Corporation_of_Greater_Mumbai_or_BMC_Headquarters.jpg) — `/assets/images/post-independence/researched/mumbai-bmc-2017.jpg`
+  - Mumbai municipal headquarters on 21 February 2017. A municipal corporation is the form of urban government that Article 243Q provides for larger urban areas. The photograph shows the institution decades after the amendment.
+  - Credit: Abheek Mehta / Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ### Still to add
 
-- `ADD_REPUBLIC_LOCAL_GOVERNMENT_EVIDENCE`: A dated gram sabha or municipal meeting photograph with location and permission. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
 - `RESEARCH_PLACEHOLDER_REPUBLIC_LOCAL_GOVERNMENT`: Add regional testimony or a dated primary document for Constitutional status for local government. Keep published statistics, estimates and later interpretations distinct.
 
-**Reading guidance:** The Goela Kalan meeting is a dated 2016 example of local public participation. It does not show the passage or commencement of the constitutional amendments. Compare local proceedings and implementation records before claiming uniform powers or outcomes across states.
+**Reading guidance:** Compare a meeting of village voters in Haryana, a village council office in Kerala and a municipal headquarters in Maharashtra. All three photographs postdate 1993. They cannot tell us how much funding or authority each state transferred.
 
-**Sources:** [Election Commission for UTs: constitutional provisions](https://secforuts.mha.gov.in/documents/) · [Gram Sabha at Goela Kalan, Haryana, 2016: image record and provenance](https://commons.wikimedia.org/wiki/File:The_Union_Minister_for_Agriculture_and_Farmers_Welfare,_Shri_Radha_Mohan_Singh_addressing_the_Gram_Sabha,_under_the_%E2%80%9CGram_Uday_se_Bharat_Uday_Abhiyan%E2%80%9D,_organised_at_Goela_Kalan_village,_Bhadurgarh,_Jhajjar,_Haryana.jpg)
+**Sources:** [Election Commission for UTs: constitutional provisions](https://secforuts.mha.gov.in/documents/) · [Gram Sabha at Goela Kalan, Haryana, 2016: image record and provenance](https://commons.wikimedia.org/wiki/File:The_Union_Minister_for_Agriculture_and_Farmers_Welfare,_Shri_Radha_Mohan_Singh_addressing_the_Gram_Sabha,_under_the_%E2%80%9CGram_Uday_se_Bharat_Uday_Abhiyan%E2%80%9D,_organised_at_Goela_Kalan_village,_Bhadurgarh,_Jhajjar,_Haryana.jpg) · [PIB: representation in panchayats](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=3&relid=48206) · [Municipal provisions](https://secforuts.mha.gov.in/74th-amendment-and-municipalities-in-india/)
 
 <a id="republic-pokhran-1998"></a>
 
@@ -885,16 +928,22 @@ The three report plates come from the 1955 Government of India publication and a
 - Region: Pokhran, Rajasthan
 - Date note: Calendar date or conventional political span. Technical claims about device yields are contested; this entry dates the tests without resolving those disputes.
 
-**Image still needed:** use the acquisition brief below.
+### Available images
+
+- [The US response to Pokhran-II](https://www.govinfo.gov/content/pkg/FR-1998-05-20/pdf/98-13601.pdf) — `/assets/images/post-independence/researched/pokhran-sanctions-1998.webp`
+  - On 13 May 1998, President Bill Clinton directed the imposition of US sanctions on India. The Federal Register published the decision on 20 May. The document records one government’s response to the tests.
+  - Credit: Office of the US President, Determination 98-22, Federal Register 63 FR 27665 / GovInfo (page rendered as WebP). [Public domain in the United States (17 USC 105)](https://www.law.cornell.edu/uscode/text/17/105).
+- [India and the United States in dialogue](https://commons.wikimedia.org/wiki/File:President_Bill_Clinton_and_Prime_Minister_Atal_Bihari_Vajpayee_shake_hands_after_signing_a_vision_statement,_Hyderabad_House,_New_Delhi.jpg) — `/assets/images/post-independence/researched/vajpayee-clinton-delhi-2000.jpg`
+  - On 21 March 2000, Prime Minister Atal Bihari Vajpayee and President Bill Clinton signed a joint vision statement at Hyderabad House in New Delhi. The visit illustrates continued diplomacy despite disagreements over nuclear policy.
+  - Credit: David Scull / White House Photo Office, Clinton Presidential Archives, via Wikimedia Commons. [Public domain in the United States (17 USC 105)](https://www.law.cornell.edu/uscode/text/17/105).
 
 ### Still to add
 
 - `ADD_REPUBLIC_POKHRAN_1998_EVIDENCE`: A verified test-site or official statement image; no unrelated mushroom-cloud illustration. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_POKHRAN_1998`: Add regional testimony or a dated primary document for Pokhran-II: nuclear tests. Keep published statistics, estimates and later interpretations distinct.
 
-**Reading guidance:** The official statement and correctly identified test-site evidence are preferable to a generic mushroom cloud. No unverified explosion image is inserted. A future diagram should distinguish a schematic underground-test explanation from an actual observation.
+**Reading guidance:** The May 1998 memorandum records a US policy decision. The March 2000 photograph shows a later meeting in New Delhi. Neither depicts the test site or establishes the economic effects of sanctions.
 
-**Sources:** [Department of Atomic Energy: statement on Pokhran-II](https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=3&relid=52814)
+**Sources:** [Department of Atomic Energy: statement on Pokhran-II](https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=3&relid=52814) · [UN resolution 1172](https://digitallibrary.un.org/record/255150) · [New Delhi talks](https://clintonwhitehouse4.archives.gov/textonly/WH/New/SouthAsia/briefings/20000321.html)
 
 <a id="republic-kargil"></a>
 
@@ -907,18 +956,19 @@ The three report plates come from the 1955 Government of India publication and a
 
 ### Available images
 
+- [Kargil town in the river valley](https://commons.wikimedia.org/wiki/File:Kargil_Town_Panorama.jpg) — `/assets/images/post-independence/researched/kargil-town-2005.jpg`
+  - Saurabh Lall photographed Kargil on 28 October 2005, six years after the conflict. The view places the town and its neighbourhoods within the mountain landscape.
+  - Credit: Saurabh Lall / Wikimedia Commons. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+- [Drass and the Tololing range](https://commons.wikimedia.org/wiki/File:Drass_and_Tololing_Range.jpg) — `/assets/images/post-independence/researched/drass-valley-2012.jpg`
+  - This view of Drass dates to 30 May 2012. The fields and homes show the valley as a place where people live and work. Residents later described rebuilding homes after the 2003 ceasefire.
+  - Credit: Narender9 / Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 - [Kargil War Memorial at Drass](https://commons.wikimedia.org/wiki/File:Kargil_War_Memorial,_Operation_Vijay.jpg) — `/assets/images/post-independence/researched/kargil-memorial-2012.jpg`
   - Photographed on 27 August 2012. This is later commemoration of the 1999 conflict, not an operational photograph from the war.
   - Credit: Ashoosaini2002 / Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
 
-### Still to add
+**Reading guidance:** The photographs show Kargil in 2005 and Drass and its memorial in 2012. None records the fighting in 1999. Compare the official account of the campaign with the experiences of residents interviewed in Drass.
 
-- `ADD_REPUBLIC_KARGIL_EVIDENCE`: A dated Kargil operational photograph or clearly labelled modern war memorial. Add creator, collection/accession, source URL, reuse licence, capture date and an explanatory caption.
-- `RESEARCH_PLACEHOLDER_REPUBLIC_KARGIL`: Add regional testimony or a dated primary document for Kargil: conflict in the high mountains. Keep published statistics, estimates and later interpretations distinct.
-
-**Reading guidance:** The Drass memorial was photographed in 2012, after the 1999 conflict. It records commemoration. Operational maps or photographs still need their original dates and precise locations; the surrounding landscape alone cannot establish a battle sequence.
-
-**Sources:** [National War Memorial: Kargil](https://nationalwarmemorial.gov.in/war-depictions/details/8) · [Kargil War Memorial at Drass: image record and provenance](https://commons.wikimedia.org/wiki/File:Kargil_War_Memorial,_Operation_Vijay.jpg)
+**Sources:** [National War Memorial: Kargil](https://nationalwarmemorial.gov.in/war-depictions/details/8) · [Kargil War Memorial at Drass: image record and provenance](https://commons.wikimedia.org/wiki/File:Kargil_War_Memorial,_Operation_Vijay.jpg) · [Ministry of Defence: Kargil Vijay Diwas](https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=11377) · [Drass residents, 2014](https://indianexpress.com/article/india/india-others/15-yrs-after-kargil-war-drass-is-a-tourist-town-with-money-new-houses-jobs/)
 
 <a id="republic-gujarat"></a>
 
